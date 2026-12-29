@@ -1,74 +1,170 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ro">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Capitole — Hub Examene</title>
-  <link rel="stylesheet" href="assets/app.css" />
-</head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="index.html">Hub Titularizare &amp; Definitivat</a>
-    <nav class="nav">
-      <a href="index.html" class="">Acasă</a>
-      <a href="examene.html" class="">Examene</a>
-      <a href="calendar.html" class="">Calendar</a>
-      <a href="capitole.html" class="active">Capitole</a>
-      <a href="blog.html" class="">Blog</a>
-      <a href="despre.html" class="">Despre</a>
-      <a href="cont.html" class="">Cont</a>
-      <span id="nav-auth-status" class="badge">Neautentificat</span>
-    </nav>
-  </header>
-  <main class="container">
-    
-        <section class="hero">
-          <h1>Capitole &amp; Subcapitole (Documente Hub)</h1>
-          <p class="muted">Fiecare subcapitol are document <code>.html</code>, <code>.md</code> și pachet <code>quiz-flashcards.json</code> pe capitol.</p>
-        </section>
-        <section class="grid">
-          <article class="card">
-            <span class="badge">Capitolul 01</span>
-            <h2>Pedagogie și teoria curriculumului</h2>
-            <ul class="list-clean">
-              <li><a href="capitole/cap-01-pedagogie/1-1-concepte-curriculum.html">1.1 Concepte fundamentale de curriculum</a></li>
-              <li><a href="capitole/cap-01-pedagogie/1-2-evaluare-educationala.html">1.2 Evaluarea educațională și bareme</a></li>
-              <li><a href="capitole/cap-01-pedagogie/quiz-flashcards.json">Pachet JSON (grile &amp; flashcarduri)</a></li>
-            </ul>
-          </article>
-          <article class="card">
-            <span class="badge">Capitolul 02</span>
-            <h2>Psihologia educației</h2>
-            <ul class="list-clean">
-              <li><a href="capitole/cap-02-psihologie/2-1-dezvoltare-invatare.html">2.1 Dezvoltarea cognitivă și învățarea</a></li>
-              <li><a href="capitole/cap-02-psihologie/2-2-motivatie-climat.html">2.2 Motivația și climatul clasei</a></li>
-              <li><a href="capitole/cap-02-psihologie/quiz-flashcards.json">Pachet JSON (grile &amp; flashcarduri)</a></li>
-            </ul>
-          </article>
-          <article class="card">
-            <span class="badge">Capitolul 03</span>
-            <h2>Didactica specialității &amp; simulări</h2>
-            <ul class="list-clean">
-              <li><a href="capitole/cap-03-didactica/3-1-proiectare-didactica.html">3.1 Proiectarea unității de învățare</a></li>
-              <li><a href="capitole/cap-03-didactica/3-2-simulare-4h-ghid.html">3.2 Ghid simulare 4h și autocontrol</a></li>
-              <li><a href="capitole/cap-03-didactica/quiz-flashcards.json">Pachet JSON (grile &amp; flashcarduri)</a></li>
-            </ul>
-          </article>
-          <article class="card">
-            <span class="badge">Capitolul 04</span>
-            <h2>Legislație, etică și managementul clasei</h2>
-            <ul class="list-clean">
-              <li><a href="capitole/cap-04-legislatie-management/4-1-deontologie-drepturi.html">4.1 Deontologie și drepturile copilului</a></li>
-              <li><a href="capitole/cap-04-legislatie-management/4-2-incluziune-cerinte-speciale.html">4.2 Incluziune școlară și CES</a></li>
-              <li><a href="capitole/cap-04-legislatie-management/quiz-flashcards.json">Pachet JSON (grile &amp; flashcarduri)</a></li>
-            </ul>
-          </article>
-        </section>
-        
-  </main>
-  <footer class="footer">
-    Structură multi-page v3 pregătită pentru GitHub Pages · Acasă, Cont, Capitole, subcapitole, flashcarduri și grile JSON.
-  </footer>
-  <script src="assets/auth-vip.js"></script>
-</body>
-</html>
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Capitole &amp; Simulări 4h — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/>
+<style>
+.cap-layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px;align-items:start;}
+.cap-sidebar{position:sticky;top:74px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;max-height:calc(100vh - 94px);overflow-y:auto;}
+.chap-item{width:100%;text-align:left;background:var(--card);color:var(--text);border:1px solid transparent;border-radius:10px;padding:8px 10px;font-size:13px;cursor:pointer;margin-bottom:5px;display:flex;justify-content:space-between;gap:6px;}
+.chap-item.active{border-color:var(--accent);background:var(--accent-soft);font-weight:700;}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 16px;border-bottom:1px solid var(--border);padding-bottom:10px;}
+button.tab{background:transparent;color:var(--muted);border:1px solid transparent;border-radius:9px;padding:7px 12px;font-size:13px;cursor:pointer;font-weight:600;}
+button.tab.active{background:var(--accent);color:#fff;}
+.hidden{display:none;}
+.flash,.cloze-box,.quiz-item,.sim-box,.history-item,.err-item{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:10px;}
+.flash{cursor:pointer;padding:20px;}
+.cloze-inp{display:inline-block;width:160px;background:#fff;margin:0 4px;}
+label.check{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer;}
+label.check input[type="checkbox"]{width:18px;height:18px;margin:0;}
+@media(max-width:920px){.cap-layout{grid-template-columns:1fr;}}
+</style></head>
+<body><header class="topbar"><div class="topbar-left"><a class="brand-mark" href="index.html">iT</a><a class="brand-title" href="index.html">iTitularizare</a></div><nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Capitole & 4h</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont & VIP</a></nav></header>
+<main class="wrap">
+  <section class="hero"><div><div class="breadcrumb" id="cap-crumb">Capitole</div><h1 id="cap-title">Se încarcă...</h1><p id="cap-sub"></p></div><div class="actions"><button class="btn" id="mark-read-btn">Marchează citit</button><a class="btn primary" href="cont.html">Cont &amp; VIP</a></div></section>
+  <div class="cap-layout">
+    <aside class="cap-sidebar"><input id="cap-search" type="search" placeholder="Caută capitol..." style="margin-bottom:10px;"/><div id="cap-list"></div></aside>
+    <section class="panel">
+      <div id="vip-lock-notice" class="theory-sec hidden"><h3>Capitol VIP (cu plată)</h3><p class="status">Autentifică-te și activează abonamentul PayPal din <a href="cont.html">Cont &amp; VIP</a>.</p></div>
+      <div class="tabs" id="cap-tabs">
+        <button class="tab active" data-tab="teorie">Teorie</button><button class="tab" data-tab="flash">Flashcarduri</button><button class="tab" data-tab="cloze">Cuvinte lipsă</button>
+        <button class="tab" data-tab="grila">Grilă</button><button class="tab" data-tab="ordine">Ordine metodică</button><button class="tab" data-tab="fisa">Greșeli</button>
+        <button class="tab" data-tab="barem">Barem</button><button class="tab" data-tab="proiect">Șablon lecție</button><button class="tab" data-tab="simulare">Simulări 4h (30)</button>
+      </div>
+      <div id="tab-teorie"></div><div id="tab-flash" class="hidden"></div><div id="tab-cloze" class="hidden"></div><div id="tab-grila" class="hidden"></div>
+      <div id="tab-ordine" class="hidden"></div><div id="tab-fisa" class="hidden"></div><div id="tab-barem" class="hidden"></div>
+      <div id="tab-proiect" class="hidden">
+        <div class="grid2"><div><label class="status">Clasa</label><input id="p-clasa" value="a VI-a"/></div><div><label class="status">Veriga</label><input id="p-veriga" value="Dezvoltarea calităților motrice / Învățare"/></div><div><label class="status">Dozare</label><input id="p-dozare" value="12 min • 3–4 serii x 2–3 execuții"/></div><div><label class="status">Formație</label><input id="p-formatie" value="Pe șiruri / pe echipe"/></div></div>
+        <div class="actions"><button class="btn primary" id="gen-proiect">Generează schița</button></div><textarea id="p-output" readonly style="margin-top:10px;"></textarea>
+      </div>
+      <div id="tab-simulare" class="hidden">
+        <div class="actions" style="margin-top:0;margin-bottom:10px;"><strong id="sim-timer">04:00:00</strong><button class="btn primary" id="sim-toggle">Pornește</button><button class="btn" id="sim-reset">Resetează 4h</button><button class="btn" id="sim-submit">Predă testul</button></div>
+        <div class="grid2" style="margin-bottom:10px;"><select id="sim-area-filter"><option value="ALL">Toate ariile (30 teste)</option><option value="TEFS">TEFS (10 teste)</option><option value="Didactică & Metodică">Didactică &amp; Metodică (10 teste)</option><option value="Metodica Ramuri">Metodica Ramuri (10 teste)</option></select><select id="sim-select"></select></div>
+        <div id="sim-body"></div><h3 style="margin-top:14px;">Istoric simulări</h3><div id="sim-history"></div>
+      </div>
+    </section>
+  </div>
+</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/itit-data.js"></script>
+<script>
+(function(){
+  const sb = (LIVE_CONFIG.supabaseUrl && LIVE_CONFIG.supabaseAnonKey && window.supabase?.createClient)
+    ? window.supabase.createClient(LIVE_CONFIG.supabaseUrl, LIVE_CONFIG.supabaseAnonKey) : null;
+  window.__ititSb = sb;
+  async function refreshSession(){
+    if(!sb) return {user:null,isVip:false};
+    try{
+      const {data:{session}} = await sb.auth.getSession();
+      const user = session?.user || null;
+      window.__ititCurrentUser = user;
+      if(!user){ window.__ititDbVipActive=false; return {user:null,isVip:false}; }
+      const {data:profile} = await sb.from("profiles").select("is_vip,plan_status,paypal_subscription_id").eq("id",user.id).maybeSingle();
+      const active = Boolean(profile?.is_vip) || profile?.plan_status==="ACTIVE" || isOwnerEmail(user.email||"");
+      window.__ititDbVipActive = active;
+      return {user,isVip:active,profile};
+    }catch(_){ window.__ititDbVipActive=false; return {user:null,isVip:false}; }
+  }
+  window.refreshItitSession = refreshSession;
+  window.isVipUnlocked = () => Boolean(window.__ititDbVipActive) || isOwnerEmail(window.__ititCurrentUser?.email||"");
+  document.addEventListener("DOMContentLoaded", ()=>refreshSession().then(info=>window.dispatchEvent(new CustomEvent("itit:auth-ready",{detail:info}))));
+})();
+</script>
+<script>
+(function(){
+  const qs = new URLSearchParams(location.search);
+  let slug = qs.get("slug") || localStorage.getItem(LAST_SLUG_KEY) || "calitati-motrice";
+  let filterText="", flashIdx=0, flashFlipped=false, quizSel={}, baremChecked=[], orderIds=[];
+  let sim=loadSim(), simInterval=null, simArea="ALL", simTestId=SIM_TESTS[0].id;
+  function loadSim(){ try{const p=JSON.parse(localStorage.getItem(SIM_KEY)||"null"); if(p) return {remaining:p.remaining??EXAM_DURATION_SEC,running:false,answers:p.answers||{},checks:p.checks||{},history:p.history||[]};}catch(_){} return {remaining:EXAM_DURATION_SEC,running:false,answers:{},checks:{},history:[]}; }
+  function saveSim(){ localStorage.setItem(SIM_KEY,JSON.stringify({remaining:sim.remaining,answers:sim.answers,checks:sim.checks,history:sim.history})); }
+  function fmtHMS(s){ s=Math.max(0,s); return `${String(Math.floor(s/3600)).padStart(2,"0")}:${String(Math.floor((s%3600)/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`; }
+  const isLocked = s => !FREE_SLUGS.has(s) && !window.isVipUnlocked();
+  const getCh = s => CHAPTERS_MAP[s] || {slug:s,title:s,sub:"Secțiune din cuprinsul complet.",theorySections:[{heading:"Notă",paragraphs:["Capitol indexat în cuprinsul complet."]}],flashcards:[],cloze:{segments:[]},quiz:[],cards:[],errors:[],barem:["Definire","Structură","Aplicații"]};
+  function renderSidebar(){
+    const q=filterText.trim().toLowerCase();
+    const groups=["Start","TEFS","Didactică","Ramuri","Instrumente"];
+    let html="";
+    groups.forEach(grp=>{
+      const items=CUPRINS.filter(c=>{
+        if(c.group!==grp) return false;
+        if(!q) return true;
+        return `${c.num} ${c.title}`.toLowerCase().includes(q) || (c.pages||[]).some(p=>`${p.num} ${p.title}`.toLowerCase().includes(q));
+      });
+      if(!items.length) return;
+      html+=`<div style="font-size:11px;font-weight:800;color:var(--accent-dark);text-transform:uppercase;letter-spacing:.06em;margin:10px 0 5px;">${grp}</div>`;
+      items.forEach(c=>{
+        const lk=isLocked(c.slug);
+        html+=`<button class="chap-item${c.slug===slug?" active":""}" data-slug="${c.slug}"><span><strong>${c.num}</strong> ${c.title}</span><span class="badge ${lk?"vip":"free"}">${lk?"VIP":"Free"}</span></button>`;
+        if(Array.isArray(c.pages)&&c.pages.length){
+          html+=`<div style="margin:-2px 0 8px 10px;padding-left:8px;border-left:2px solid var(--border);">`;
+          c.pages.forEach(p=>{
+            const plk=isLocked(p.slug);
+            html+=`<button class="chap-item${p.slug===slug?" active":""}" data-slug="${p.slug}" style="font-size:12px;padding:6px 8px;"><span><strong>${p.num}</strong> ${p.title}</span><span class="badge ${plk?"vip":"free"}">${plk?"VIP":"Free"}</span></button>`;
+          });
+          html+=`</div>`;
+        }
+      });
+    });
+    document.getElementById("cap-list").innerHTML=html;
+    document.querySelectorAll("[data-slug]").forEach(b=>b.addEventListener("click",()=>selectSlug(b.dataset.slug)));
+  }
+  function switchTab(t){
+    document.querySelectorAll("#cap-tabs .tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));
+    ["teorie","flash","cloze","grila","ordine","fisa","barem","proiect","simulare"].forEach(id=>document.getElementById("tab-"+id).classList.toggle("hidden",id!==t));
+    if(t==="simulare") renderSim();
+  }
+  function selectSlug(s){
+    slug=s; localStorage.setItem(LAST_SLUG_KEY,slug); flashIdx=0; flashFlipped=false; quizSel={};
+    const ch=getCh(slug); orderIds=(ch.cards||[]).map(c=>c.id);
+    try{baremChecked=JSON.parse(localStorage.getItem("itit_"+slug)||"null")?.barem||[];}catch(_){baremChecked=[];}
+    document.getElementById("cap-title").textContent=ch.title; document.getElementById("cap-sub").textContent=ch.sub||""; document.getElementById("cap-crumb").textContent=`Capitole / ${slug}`;
+    document.getElementById("vip-lock-notice").classList.toggle("hidden",!isLocked(slug));
+    renderSidebar(); renderTabs(ch);
+    if(slug==="sablon-lectie") switchTab("proiect");
+    else if(slug==="simulari-4h"||slug==="variante-rezolvare") switchTab("simulare");
+    else switchTab("teorie");
+  }
+  function renderTabs(ch){
+    document.getElementById("tab-teorie").innerHTML=(ch.theorySections||[]).map(sec=>`<div class="theory-sec"><h3>${sec.heading}</h3>${(sec.paragraphs||[]).map(p=>`<p>${p}</p>`).join("")}${sec.bullets?`<ul>${sec.bullets.map(b=>`<li>${b}</li>`).join("")}</ul>`:""}</div>`).join("");
+    const fc=ch.flashcards||[];
+    document.getElementById("tab-flash").innerHTML=fc.length?`<div id="fc-box" class="flash"><div class="breadcrumb">${flashFlipped?"Verso":"Față (click)"}</div><div style="font-size:17px;margin-top:8px;">${flashFlipped?fc[flashIdx%fc.length].a:fc[flashIdx%fc.length].q}</div></div><div class="actions"><button class="btn" id="fc-prev">Înapoi</button><button class="btn" id="fc-next">Următorul</button><span class="status">${(flashIdx%fc.length)+1} / ${fc.length}</span></div>`:`<div class="status">Fără flashcarduri.</div>`;
+    document.getElementById("fc-box")?.addEventListener("click",()=>{flashFlipped=!flashFlipped;renderTabs(ch);});
+    document.getElementById("fc-prev")?.addEventListener("click",()=>{flashIdx=Math.max(0,flashIdx-1);flashFlipped=false;renderTabs(ch);});
+    document.getElementById("fc-next")?.addEventListener("click",()=>{flashIdx++;flashFlipped=false;renderTabs(ch);});
+    const segs=ch.cloze?.segments||[];
+    document.getElementById("tab-cloze").innerHTML=segs.length?`<div class="cloze-box">${segs.map((s,i)=>typeof s==="string"?s:`<input class="cloze-inp" data-ci="${i}" placeholder="${s.hint||"..."}"/>`).join("")}</div><div class="actions"><button class="btn primary" id="chk-cloze">Verifică</button><span class="status" id="cloze-res"></span></div>`:`<div class="status">Fără exercițiu.</div>`;
+    document.getElementById("chk-cloze")?.addEventListener("click",()=>{let ok=0,tot=0;document.querySelectorAll("[data-ci]").forEach(inp=>{tot++;const exp=(segs[Number(inp.dataset.ci)]?.answer||"").toLowerCase(),got=inp.value.trim().toLowerCase();if(got&&(got===exp||exp.includes(got)))ok++;});document.getElementById("cloze-res").textContent=`Corecte: ${ok} / ${tot}`;});
+    const qList=ch.quiz||[];
+    document.getElementById("tab-grila").innerHTML=qList.length?qList.map((item,qi)=>`<div class="quiz-item"><div style="font-weight:700;margin-bottom:6px;">${item.q}</div>${item.opts.map((o,oi)=>`<label style="display:block;padding:4px 0;"><input type="radio" name="q_${qi}" value="${oi}" ${quizSel[qi]===oi?"checked":""}/> ${o}</label>`).join("")}</div>`).join("")+`<div class="actions"><button class="btn primary" id="chk-quiz">Corectează</button><span class="status" id="quiz-res"></span></div>`:`<div class="status">Fără grilă.</div>`;
+    document.querySelectorAll('#tab-grila input[type="radio"]').forEach(r=>r.addEventListener("change",e=>{quizSel[Number(e.target.name.split("_")[1])]=Number(e.target.value);}));
+    document.getElementById("chk-quiz")?.addEventListener("click",()=>{let sc=0;qList.forEach((item,qi)=>{if(quizSel[qi]===item.ans)sc++;});document.getElementById("quiz-res").textContent=`Scor: ${sc} / ${qList.length}`;});
+    const cards=ch.cards||[];
+    document.getElementById("tab-ordine").innerHTML=cards.length?orderIds.map((id,i)=>{const c=cards.find(x=>x.id===id);return `<div class="quiz-item"><strong>${i+1}. ${c.title}</strong> <span class="status">${c.focus||""}</span></div>`;}).join(""):`<div class="status">Fără casete.</div>`;
+    const errs=ch.errors||[];
+    document.getElementById("tab-fisa").innerHTML=errs.length?errs.map(e=>`<div class="err-item"><strong>${e.err}</strong><div class="status">Corecție: ${e.fix}</div></div>`).join(""):`<div class="status">Fără greșeli.</div>`;
+    const b=ch.barem||[];
+    document.getElementById("tab-barem").innerHTML=b.map((txt,i)=>`<label class="check"><input type="checkbox" data-bi="${i}" ${baremChecked.includes(i)?"checked":""}/><span>${txt}</span></label>`).join("")+`<div class="status" id="barem-res">Bifate: ${baremChecked.length} / ${b.length}</div>`;
+    document.querySelectorAll("[data-bi]").forEach(cb=>cb.addEventListener("change",e=>{const i=Number(e.target.dataset.bi);if(e.target.checked){if(!baremChecked.includes(i))baremChecked.push(i);}else baremChecked=baremChecked.filter(x=>x!==i);localStorage.setItem("itit_"+slug,JSON.stringify({barem:baremChecked}));document.getElementById("barem-res").textContent=`Bifate: ${baremChecked.length} / ${b.length}`;}));
+  }
+  function renderSim(){
+    document.getElementById("sim-timer").textContent=fmtHMS(sim.remaining);
+    const sel=document.getElementById("sim-select"), list=simArea==="ALL"?SIM_TESTS:SIM_TESTS.filter(t=>t.area===simArea);
+    if(!list.some(t=>t.id===simTestId)) simTestId=list[0]?.id||SIM_TESTS[0].id;
+    sel.innerHTML=list.map(t=>`<option value="${t.id}" ${t.id===simTestId?"selected":""}>${t.title}</option>`).join("");
+    const test=SIM_TESTS.find(t=>t.id===simTestId)||SIM_TESTS[0], txt=sim.answers[test.id]||"", checked=sim.checks[test.id]||[];
+    document.getElementById("sim-body").innerHTML=`<div class="sim-box"><strong>${test.title}</strong><p class="status">${test.prompt}</p><textarea id="sim-txt">${txt}</textarea><div style="margin-top:8px;">${test.barem.map((b,i)=>`<label class="check"><input type="checkbox" data-sc="${i}" ${checked.includes(i)?"checked":""}/><span>${b}</span></label>`).join("")}</div></div>`;
+    document.getElementById("sim-txt").addEventListener("input",e=>{sim.answers[test.id]=e.target.value;saveSim();});
+    document.querySelectorAll("[data-sc]").forEach(cb=>cb.addEventListener("change",e=>{const i=Number(e.target.dataset.sc);const s=new Set(sim.checks[test.id]||[]);if(e.target.checked)s.add(i);else s.delete(i);sim.checks[test.id]=[...s];saveSim();}));
+    document.getElementById("sim-history").innerHTML=sim.history.length?sim.history.map(h=>`<div class="history-item"><strong>${h.testTitle}</strong> • ${h.date} • Barem: ${h.pct}% • Cuvinte: ${h.words}</div>`).join(""):`<div class="status">Niciun test predat.</div>`;
+  }
+  document.querySelectorAll("#cap-tabs .tab").forEach(b=>b.addEventListener("click",()=>switchTab(b.dataset.tab)));
+  document.getElementById("cap-search").addEventListener("input",e=>{filterText=e.target.value;renderSidebar();});
+  document.getElementById("gen-proiect").addEventListener("click",()=>{document.getElementById("p-output").value=`Capitol: ${getCh(slug).title}\nClasa: ${document.getElementById("p-clasa").value}\nVeriga: ${document.getElementById("p-veriga").value}\nFormație: ${document.getElementById("p-formatie").value}\nDozare: ${document.getElementById("p-dozare").value}`;});
+  document.getElementById("sim-area-filter").addEventListener("change",e=>{simArea=e.target.value;renderSim();});
+  document.getElementById("sim-select").addEventListener("change",e=>{simTestId=e.target.value;renderSim();});
+  document.getElementById("sim-toggle").addEventListener("click",()=>{sim.running=!sim.running;clearInterval(simInterval);if(sim.running)simInterval=setInterval(()=>{if(sim.remaining>0){sim.remaining--;document.getElementById("sim-timer").textContent=fmtHMS(sim.remaining);}},1000);saveSim();});
+  document.getElementById("sim-reset").addEventListener("click",()=>{sim.running=false;clearInterval(simInterval);sim.remaining=EXAM_DURATION_SEC;saveSim();renderSim();});
+  document.getElementById("sim-submit").addEventListener("click",()=>{const test=SIM_TESTS.find(t=>t.id===simTestId)||SIM_TESTS[0];const pct=test.barem.length?Math.round(((sim.checks[test.id]?.length||0)/test.barem.length)*100):0;const words=(sim.answers[test.id]||"").trim().split(/\s+/).filter(Boolean).length;sim.history.unshift({testTitle:test.title,date:new Date().toLocaleString("ro-RO"),pct,words});saveSim();renderSim();});
+  document.getElementById("mark-read-btn").addEventListener("click",()=>{const s=new Set(JSON.parse(localStorage.getItem(PROGRESS_KEY)||"[]"));if(s.has(slug))s.delete(slug);else s.add(slug);localStorage.setItem(PROGRESS_KEY,JSON.stringify([...s]));document.getElementById("mark-read-btn").textContent=s.has(slug)?"✓ Citit":"Marchează citit";});
+  window.addEventListener("itit:auth-ready",()=>{renderSidebar();document.getElementById("vip-lock-notice").classList.toggle("hidden",!isLocked(slug));});
+  selectSlug(slug);
+})();
+</script></body></html>
