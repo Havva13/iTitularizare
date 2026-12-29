@@ -8,42 +8,42 @@
   },
   {
     "num": "1",
-    "slug": "t2012-notiuni-fundamentale",
+    "slug": "notiuni-fundamentale",
     "title": "Noțiuni fundamentale în EFS",
     "group": "TEFS",
     "status": "draft"
   },
   {
     "num": "2–4",
-    "slug": "t2012-ideal-functii-obiective",
+    "slug": "ideal-functii-obiective",
     "title": "Ideal, funcții, concepții și obiective",
     "group": "TEFS",
     "status": "draft"
   },
   {
     "num": "5–6",
-    "slug": "t2012-subsisteme-organizare",
+    "slug": "subsisteme-organizare",
     "title": "Subsisteme și forme de organizare",
     "group": "TEFS",
     "status": "draft"
   },
   {
     "num": "7–8",
-    "slug": "t2012-varste-invatare",
+    "slug": "varste-invatare",
     "title": "Vârstele școlare și învățarea motrică",
     "group": "TEFS",
     "status": "draft"
   },
   {
     "num": "9–10",
-    "slug": "t2012-deprinderi-priceperi",
+    "slug": "deprinderi-priceperi",
     "title": "Cunoștințe, deprinderi și priceperi",
     "group": "TEFS",
     "status": "draft"
   },
   {
     "num": "11",
-    "slug": "t2012-calitati-motrice",
+    "slug": "calitati-motrice",
     "title": "Calități motrice",
     "group": "TEFS",
     "status": "ready"
@@ -53,7 +53,7 @@
     "slug": "calitati-motrice-general",
     "title": "Generalități",
     "group": "TEFS",
-    "parent": "t2012-calitati-motrice",
+    "parent": "calitati-motrice",
     "status": "ready"
   },
   {
@@ -61,7 +61,7 @@
     "slug": "cm-viteza",
     "title": "Viteza",
     "group": "TEFS",
-    "parent": "t2012-calitati-motrice",
+    "parent": "calitati-motrice",
     "status": "ready"
   },
   {
@@ -69,7 +69,7 @@
     "slug": "cm-indemanarea",
     "title": "Îndemânarea",
     "group": "TEFS",
-    "parent": "t2012-calitati-motrice",
+    "parent": "calitati-motrice",
     "status": "ready"
   },
   {
@@ -77,7 +77,7 @@
     "slug": "cm-rezistenta",
     "title": "Rezistența",
     "group": "TEFS",
-    "parent": "t2012-calitati-motrice",
+    "parent": "calitati-motrice",
     "status": "ready"
   },
   {
@@ -85,7 +85,7 @@
     "slug": "cm-forta",
     "title": "Forța",
     "group": "TEFS",
-    "parent": "t2012-calitati-motrice",
+    "parent": "calitati-motrice",
     "status": "ready"
   },
   {
@@ -93,7 +93,7 @@
     "slug": "cm-supletea",
     "title": "Suplețea",
     "group": "TEFS",
-    "parent": "t2012-calitati-motrice",
+    "parent": "calitati-motrice",
     "status": "ready"
   },
   {
@@ -101,19 +101,19 @@
     "slug": "cm-jocuri-miscare",
     "title": "Jocuri de mișcare",
     "group": "TEFS",
-    "parent": "t2012-calitati-motrice",
+    "parent": "calitati-motrice",
     "status": "ready"
   },
   {
     "num": "12–13",
-    "slug": "t2012-mijloace-efort",
+    "slug": "mijloace-efort",
     "title": "Exercițiul fizic, mijloace și efort",
     "group": "TEFS",
     "status": "draft"
   },
   {
     "num": "14–15",
-    "slug": "t2012-profesor-lectie",
+    "slug": "profesor-lectie",
     "title": "Profesorul și lecția de EFS",
     "group": "Didactică",
     "status": "draft"
@@ -127,28 +127,28 @@
   },
   {
     "num": "16–17",
-    "slug": "t2012-organizare-principii-metode",
+    "slug": "organizare-principii-metode",
     "title": "Organizare, principii și metode",
     "group": "Didactică",
     "status": "draft"
   },
   {
     "num": "18–20",
-    "slug": "t2012-proiectare-evidenta-evaluare",
+    "slug": "proiectare-evidenta-evaluare",
     "title": "Proiectare, evidență și evaluare",
     "group": "Didactică",
     "status": "draft"
   },
   {
     "num": "21–24",
-    "slug": "t2012-curriculum-cds",
+    "slug": "curriculum-cds",
     "title": "Curriculum național și CDS",
     "group": "Didactică",
     "status": "draft"
   },
   {
     "num": "25–34",
-    "slug": "t2012-metodica-ramuri-2012",
+    "slug": "metodica-ramuri",
     "title": "Metodica ramurilor și gimnastică/atletism",
     "group": "Ramuri",
     "status": "draft"
