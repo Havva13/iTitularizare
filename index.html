@@ -254,19 +254,22 @@
       </div>
       <div id="vip-auth-panel" style="display:none;margin-bottom:8px;">
         <div class="grid2" style="margin-bottom:8px;">
+          <input id="vip-fullname" type="text" placeholder="Nume și prenume" />
+          <input id="vip-birthdate" type="date" placeholder="Data nașterii" />
+        </div>
+        <div class="grid2" style="margin-bottom:8px;">
           <input id="vip-email" type="email" placeholder="Email" />
-          <input id="vip-password" type="password" placeholder="Parolă" />
+          <input id="vip-password" type="password" placeholder="Parolă (min. 6 caractere)" />
         </div>
         <div class="actions" style="margin-top:0;margin-bottom:8px;">
           <button id="vip-login-btn" class="btn primary" style="flex:1;">Autentificare &amp; Verifică VIP</button>
+          <button id="vip-signup-btn" class="btn">Creează cont</button>
           <button id="vip-logout-btn" class="btn">Ieșire</button>
-          <button id="vip-signup-btn" class="btn">Cont nou</button>
         </div>
+        <div id="vip-auth-msg" class="status" style="margin-bottom:6px;"></div>
       </div>
       <div id="paypal-button-container" style="margin-top:8px;"></div>
-      <button id="vip-activate-btn" class="pay-btn pay-paypal">Simulare / Test VIP local (fără server)</button>
-      <button id="vip-reset-btn" class="pay-btn pay-card" style="display:none;">Resetează starea locală</button>
-    </div>
+      </div>
   </div>
 
   <header class="topbar">
@@ -497,7 +500,7 @@
     const PROGRESS_KEY = "itit_read_progress_v1";
     const LAST_SLUG_KEY = "itit_last_slug_v1";
     const VIP_KEY = "itit_vip_unlocked_v1";
-    function isVipUnlocked() { return localStorage.getItem(VIP_KEY) === "1"; }
+    function isVipUnlocked() { return Boolean(window.__ititDbVipActive); }
     function isChapterLocked(slug) { return !FREE_SLUGS.has(slug) && !isVipUnlocked(); }
 
     const SIM_TESTS = [{"id": "test-01", "area": "TEFS", "title": "Simulare 01 — Domeniu și subsisteme (TEFS)", "prompt": "Definiți educația fizică, sportul, antrenamentul sportiv și cultura fizică; delimitați actul, acțiunea și activitatea motrică.", "barem": ["Definirea corectă a fiecărui subsistem", "Delimitarea act / acțiune / activitate motrică", "Exemple relevante pentru EFS"]}, {"id": "test-02", "area": "TEFS", "title": "Simulare 02 — Psihomotricitatea (TEFS)", "prompt": "Prezentați componentele psihomotricității și rolul lor în formarea deprinderilor motrice la elevi.", "barem": ["Schema corporală, lateralitate, coordonare", "Organizare și orientare spațio-temporală", "Aplicații în lecția de EFS"]}, {"id": "test-03", "area": "TEFS", "title": "Simulare 03 — Dezvoltarea fizică (TEFS)", "prompt": "Explicați obiectivele dezvoltării fizice armonioase și indicii somatometrici/fiziologici utilizați la școală.", "barem": ["Obiective morfologice și funcționale", "Indici de evaluare și interpretare", "Adaptarea pe niveluri de vârstă"]}, {"id": "test-04", "area": "TEFS", "title": "Simulare 04 — Capacitatea motrică (TEFS)", "prompt": "Analizați structura capacității motrice (generală vs. specifică) și relația cu aptitudinile și performanța.", "barem": ["Structura capacității motrice", "Relația aptitudini — deprinderi — performanță", "Exemple de transfer"]}, {"id": "test-05", "area": "TEFS", "title": "Simulare 05 — Competiția sportivă (TEFS)", "prompt": "Caracterizați competiția sportivă ca subsistem și rolul ei educativ în mediul școlar.", "barem": ["Funcții educative și formative", "Riscuri ale suprasolicitării", "Principii de organizare"]}, {"id": "test-06", "area": "TEFS", "title": "Simulare 06 — Exercițiul fizic (TEFS)", "prompt": "Distingeți conținutul de forma exercițiului fizic și prezentați criteriile de sistematizare.", "barem": ["Conținut (mișcări, efort, relații)", "Formă (durată, intensitate, tempo, poziții)", "Sistematizare metodică"]}, {"id": "test-07", "area": "TEFS", "title": "Simulare 07 — Deprinderi și priceperi motrice (TEFS)", "prompt": "Explicați mecanismele formării deprinderilor motrice și diferența față de priceperile motrice.", "barem": ["Etapele formării deprinderilor", "Transfer și interferență", "Rolul automatizării"]}, {"id": "test-08", "area": "TEFS", "title": "Simulare 08 — Viteza și coordonarea (TEFS)", "prompt": "Prezentați formele de manifestare a vitezei și îndemânării/coordonării și reperele de dezvoltare.", "barem": ["Forme de manifestare (reacție, execuție, repetiție)", "Coordonare spațio-temporală și ritmică", "Dozare și pauze de refacere"]}, {"id": "test-09", "area": "TEFS", "title": "Simulare 09 — Forța, rezistența și mobilitatea (TEFS)", "prompt": "Detaliați regimurile de lucru pentru forță, rezistență și mobilitate și precauțiile la elevi.", "barem": ["Regimuri de efort și sisteme energetice", "Dozare pe cicluri curriculare", "Prevenirea accidentărilor"]}, {"id": "test-10", "area": "TEFS", "title": "Simulare 10 — Efortul fizic și adaptarea (TEFS)", "prompt": "Analizați parametrii efortului fizic, mecanismele de adaptare și dinamica efortului în lecție.", "barem": ["Volum, intensitate, complexitate, densitate, pauze", "Compensare și supracompensare", "Curba efortului în lecție"]}, {"id": "test-11", "area": "Didactică & Metodică", "title": "Simulare 11 — Programe școlare și CDȘ (Didactică)", "prompt": "Prezentați structura programei școlare de EFS și modalitățile de valorificare a CDȘ.", "barem": ["Competențe generale/specifice, conținuturi", "Opționale / CDȘ adaptate bazei materiale", "Corelare cu evaluarea"]}, {"id": "test-12", "area": "Didactică & Metodică", "title": "Simulare 12 — Planificarea calendaristică (Didactică)", "prompt": "Elaborați principiile întocmirii planificării calendaristice și legătura cu unitățile de învățare.", "barem": ["Eșalonare pe intervale de învățare", "Repartizarea orelor pe domenii", "Flexibilitate și actualizare"]}, {"id": "test-13", "area": "Didactică & Metodică", "title": "Simulare 13 — Unitatea de învățare (Didactică)", "prompt": "Definiți unitatea de învățare și prezentați elementele componente ale unui proiect de unitate.", "barem": ["Caracter unitar și tematic", "Resurse materiale și temporale", "Instrumente de evaluare"]}, {"id": "test-14", "area": "Didactică & Metodică", "title": "Simulare 14 — Proiectul de lecție (Didactică)", "prompt": "Structurați un proiect didactic pentru o lecție de EFS, precizând obiectivele operaționale și verigile.", "barem": ["Obiective / competențe vizate", "Verigi, formații, dozare", "Măsuri de securitate"]}, {"id": "test-15", "area": "Didactică & Metodică", "title": "Simulare 15 — Verigile lecției de EFS (Didactică)", "prompt": "Descrieți succesiunea verigilor lecției de EFS și rolul fiecăreia în atingerea scopului.", "barem": ["Organizare, pregătire organism, influențare", "Învățare/consolidare, revenire, aprecieri", "Tranziții eficiente"]}, {"id": "test-16", "area": "Didactică & Metodică", "title": "Simulare 16 — Tipuri și clasificarea lecțiilor (Didactică)", "prompt": "Clasificați lecțiile de EFS după scopul didactic și modul de organizare; dați exemple concrete.", "barem": ["Lecții de transmitere, consolidare, verificare, mixte", "Specificul lecției de antrenament/bilanț", "Adecvarea la programa școlară"]}, {"id": "test-17", "area": "Didactică & Metodică", "title": "Simulare 17 — Densitatea lecției (Didactică)", "prompt": "Definiți densitatea motrică și pedagogică; analizați cauzele densității slabe și soluțiile de remediere.", "barem": ["Formule și interpretare", "Cauze organizatorice și metodice", "Optimizarea formațiilor de lucru"]}, {"id": "test-18", "area": "Didactică & Metodică", "title": "Simulare 18 — Etapele învățării motrice (Didactică)", "prompt": "Prezentați cele trei etape ale învățării motrice și sarcinile cadrului didactic în fiecare etapă.", "barem": ["Inițiere/orientare, aprofundare, perfecționare", "Greșeli tipice pe etape", "Feedback adecvat"]}, {"id": "test-19", "area": "Didactică & Metodică", "title": "Simulare 19 — Principii și metode didactice (Didactică)", "prompt": "Analizați metodele verbale, intuitive și practice în predarea EFS și criteriile de selecție.", "barem": ["Explicație, demonstrație, exersare", "Lucru în grupe/circuite/parcurs", "Adaptare la vârsta elevilor"]}, {"id": "test-20", "area": "Didactică & Metodică", "title": "Simulare 20 — Evaluarea în EFS (Didactică)", "prompt": "Prezentați metodele și instrumentele de evaluare, criteriile și descriptorii/baremele adaptate clasei.", "barem": ["Evaluare inițială, continuă, sumativă", "Probe motrice și criterii de progres", "Obiectivitate și feedback"]}, {"id": "test-21", "area": "Metodica Ramuri", "title": "Simulare 21 — Atletism: Săritura în lungime (1 ½ pași)", "prompt": "Elaborați succesiunea metodică la săritura în lungime cu elan (1 ½ pași), etalonarea și corecția greșelilor.", "barem": ["Aterizare → bătaie → zbor → elan → cuplare", "Etalonare 20–30 m și zbor 30–40 cm", "Corecții la frânare și aterizare"]}, {"id": "test-22", "area": "Metodica Ramuri", "title": "Simulare 22 — Atletism: Alergarea de viteză", "prompt": "Prezentați metodica învățării startului de pe blocstart și a alergării lansate pe distanțe scurte.", "barem": ["Poziții la comandă și reacție", "Frecvență și amplitudine", "Greșeli și exerciții corective"]}, {"id": "test-23", "area": "Metodica Ramuri", "title": "Simulare 23 — Atletism: Alergarea de rezistență", "prompt": "Structurați progresia metodică pentru alergarea de durată și reglarea ritmului respirator.", "barem": ["Dozare progresivă și pacing", "Respirație și postură", "Prevenirea suprasolicitării"]}, {"id": "test-24", "area": "Metodica Ramuri", "title": "Simulare 24 — Atletism: Aruncarea mingii de oină", "prompt": "Detaliați etapele de învățare la aruncarea mingii de oină cu elan și măsurile de securitate.", "barem": ["Priza, zvârlirea, blocajul", "Coordonare segmentară", "Organizarea spațiului de aruncare"]}, {"id": "test-25", "area": "Metodica Ramuri", "title": "Simulare 25 — Gimnastică: Acrobatică de bază", "prompt": "Prezentați structura metodică pentru rostogolirea înainte/înapoi, pod și stând pe mâini cu asigurare.", "barem": ["Poziții de ajutor și priză", "Exerciții pregătitoare", "Corectarea devierilor"]}, {"id": "test-26", "area": "Metodica Ramuri", "title": "Simulare 26 — Gimnastică: Sărituri la aparate", "prompt": "Elaborați metodica săriturilor la ladă/capră (apropiat, depărtat), incluzând trambulina și aterizarea.", "barem": ["Elan, bătaie pe trambulină, respingere", "Asigurare și sprijin", "Amortizare și ținută"]}, {"id": "test-27", "area": "Metodica Ramuri", "title": "Simulare 27 — Gimnastică: Ritmică și dans", "prompt": "Structurați un complex de exerciții libere / dans tematic pe muzică pentru ciclul gimnazial.", "barem": ["Ritmicitate, tempo, expresivitate", "Structuri de mișcare", "Adaptare la colectiv"]}, {"id": "test-28", "area": "Metodica Ramuri", "title": "Simulare 28 — Handbal: Elemente tehnico-tactice", "prompt": "Prezentați metodica pasei, prinderii și aruncării la poartă din alergare, plus tranziția atac-apărare.", "barem": ["Tehnică individuală și în perechi", "Circuite și joc condiționat", "Reguli adaptate școlii"]}, {"id": "test-29", "area": "Metodica Ramuri", "title": "Simulare 29 — Baschet: Dribling și aruncare", "prompt": "Detaliați învățarea driblingului cu schimbare de direcție, pivotării și aruncării la coș din oprire/deplasare.", "barem": ["Controlul mingii și protecția ei", "Mecanică de aruncare", "Sisteme de exerciții"]}, {"id": "test-30", "area": "Metodica Ramuri", "title": "Simulare 30 — Volei / Fotbal: Structuri de joc", "prompt": "Elaborați un sistem de exerciții pentru preluare/pasă și acțiuni tactice de grup, cu trecere spre jocul școală.", "barem": ["Execuții de bază și precizie", "Cooperare și spațiere", "Arbitraj și disciplină de joc"]}];
@@ -1038,7 +1041,7 @@
         <div class="vip-lock-banner">
           <div>
             <strong>Capitol VIP (cu plată)</strong>
-            <div class="status">Acest capitol face parte din pachetul VIP. Poți testa deblocarea sau poți deschide capitolele gratuite.</div>
+            <div class="status">Acest capitol face parte din pachetul VIP. Autentifică-te și activează abonamentul PayPal pentru acces complet.</div>
           </div>
           <button class="btn primary" onclick="document.getElementById('vip-modal').classList.add('open')">Deblochează VIP</button>
         </div>` : `<div class="status" style="margin-bottom:10px;"><span class="badge ${FREE_SLUGS.has(activeSlug) ? "free" : "ready"}">${FREE_SLUGS.has(activeSlug) ? "Acces Gratuit" : "Acces VIP activ"}</span></div>`;
@@ -1253,8 +1256,8 @@
     }
     syncVipUi();
     document.getElementById("vip-open-btn").addEventListener("click", () => { syncVipUi(); document.getElementById("vip-modal").classList.add("open"); });
-    document.getElementById("vip-activate-btn").addEventListener("click", () => { localStorage.setItem(VIP_KEY, "1"); syncVipUi(); renderLists(); renderPage(); document.getElementById("vip-modal").classList.remove("open"); });
-    document.getElementById("vip-reset-btn").addEventListener("click", () => { localStorage.removeItem(VIP_KEY); syncVipUi(); renderLists(); renderPage(); document.getElementById("vip-modal").classList.remove("open"); });
+    document.getElementById("vip-activate-btn").addEventListener("click", () => {  syncVipUi(); renderLists(); renderPage(); document.getElementById("vip-modal").classList.remove("open"); });
+    document.getElementById("vip-reset-btn").addEventListener("click", () => {  syncVipUi(); renderLists(); renderPage(); document.getElementById("vip-modal").classList.remove("open"); });
     document.getElementById("vip-close-btn").addEventListener("click", () => document.getElementById("vip-modal").classList.remove("open"));
     document.getElementById("vip-modal").addEventListener("click", (e) => { if (e.target.id === "vip-modal") e.currentTarget.classList.remove("open"); });
 
@@ -1307,27 +1310,91 @@
           .select("is_vip, plan_status, paypal_subscription_id")
           .eq("id", session.user.id)
           .maybeSingle();
+        window.__ititCurrentUser = session.user;
         const ownerVip = typeof isOwnerEmail === "function" && isOwnerEmail(currentUserEmail);
         dbVipActive = Boolean(profile?.is_vip) || profile?.plan_status === "ACTIVE" || ownerVip;
+        window.__ititDbVipActive = dbVipActive;
       } catch (_) {
         dbVipActive = false;
+        window.__ititDbVipActive = false;
       }
     }
 
+    function setAuthMsg(msg, isErr) {
+      const el = document.getElementById("vip-auth-msg");
+      if (!el) return;
+      el.textContent = msg || "";
+      el.style.color = isErr ? "var(--bad)" : "var(--ok)";
+    }
+
     window.isVipUnlocked = function() {
-      return dbVipActive || localStorage.getItem(VIP_KEY) === "1";
+      return Boolean(dbVipActive);
     };
 
     window.syncVipUi = function() {
       const unlocked = window.isVipUnlocked();
-      const source = dbVipActive
-        ? `Supabase VIP (${currentUserEmail || "cont activ"})`
-        : (localStorage.getItem(VIP_KEY) === "1" ? "Mod Test Local" : "Mod Gratuit");
+      const source = currentUserEmail
+        ? (dbVipActive ? `Cont VIP (${currentUserEmail})` : `Cont gratuit (${currentUserEmail})`)
+        : "Neautentificat";
       const st = document.getElementById("vip-status-text");
       if (st) st.textContent = `Status curent: ${unlocked ? "VIP activ" : "Blocat"} • ${source}`;
       const btn = document.getElementById("vip-open-btn");
       if (btn) btn.textContent = unlocked ? "VIP activ" : "Acces VIP";
+      const logoutBtn = document.getElementById("vip-logout-btn");
+      if (logoutBtn) logoutBtn.style.display = currentUserEmail ? "inline-block" : "none";
     };
+
+    // Toggle auth panel
+    document.getElementById("vip-toggle-auth")?.addEventListener("click", () => {
+      const panel = document.getElementById("vip-auth-panel");
+      if (!panel) return;
+      panel.style.display = (panel.style.display === "none" || !panel.style.display) ? "block" : "none";
+    });
+
+    // Sign up with email, password, full name, birthdate
+    document.getElementById("vip-signup-btn")?.addEventListener("click", async () => {
+      const fullName = document.getElementById("vip-fullname")?.value?.trim() || "";
+      const birthDate = document.getElementById("vip-birthdate")?.value || "";
+      const email = document.getElementById("vip-email")?.value?.trim() || "";
+      const password = document.getElementById("vip-password")?.value || "";
+      if (!sbClient) { setAuthMsg("Lipsește configurația Supabase.", true); return; }
+      if (!email || !password) { setAuthMsg("Introdu emailul și parola (min. 6 caractere).", true); return; }
+      if (password.length < 6) { setAuthMsg("Parola trebuie să aibă cel puțin 6 caractere.", true); return; }
+      setAuthMsg("Se creează contul...", false);
+      const { data, error } = await sbClient.auth.signUp({
+        email,
+        password,
+        options: {
+          data: {
+            full_name: fullName,
+            birth_date: birthDate
+          }
+        }
+      });
+      if (error) { setAuthMsg("Eroare la creare cont: " + error.message, true); return; }
+      const uid = data?.user?.id;
+      if (uid) {
+        await sbClient.from("profiles").upsert({
+          id: uid,
+          email: email,
+          full_name: fullName,
+          birth_date: birthDate || null,
+          is_vip: isOwnerEmail(email),
+          plan_status: isOwnerEmail(email) ? "ACTIVE" : "FREE"
+        }, { onConflict: "id" });
+      }
+      if (data?.session) {
+        window.__ititCurrentUser = data.session.user;
+        await refreshSupabaseVip();
+        syncVipUi();
+        renderLists();
+        renderPage();
+        ensurePayPalLiveButtons(data.session.user);
+        setAuthMsg("Cont creat și autentificat cu succes!", false);
+      } else {
+        setAuthMsg("Cont creat! Verifică emailul pentru confirmare, apoi autentifică-te.", false);
+      }
+    });
 
     document.getElementById("vip-login-btn")?.addEventListener("click", async () => {
       const email = document.getElementById("vip-email")?.value?.trim();
@@ -1355,12 +1422,28 @@
       if (sbClient) await sbClient.auth.signOut();
       dbVipActive = false;
       currentUserEmail = "";
-      localStorage.removeItem(VIP_KEY);
+      
       syncVipUi();
       renderLists();
       renderPage();
     });
 
+    if (sbClient?.auth?.onAuthStateChange) {
+      sbClient.auth.onAuthStateChange(async (_event, session) => {
+        window.__ititCurrentUser = session?.user || null;
+        currentUserEmail = session?.user?.email || "";
+        if (!session?.user) {
+          dbVipActive = false;
+          window.__ititDbVipActive = false;
+        } else {
+          await refreshSupabaseVip();
+        }
+        syncVipUi();
+        renderLists();
+        renderPage();
+        ensurePayPalLiveButtons(window.__ititCurrentUser);
+      });
+    }
     (async () => {
       await refreshSupabaseVip();
       syncVipUi();
@@ -1382,14 +1465,16 @@
             custom_id: buildPayPalCustomId(user?.id, user?.email || document.getElementById("vip-email")?.value)
           }),
           onApprove: async (data) => {
-            if (sbClient && window.__ititCurrentUser?.id && data.subscriptionID) {
+            const u = window.__ititCurrentUser;
+            if (sbClient && u?.id && data.subscriptionID) {
               await sbClient.from("profiles").upsert({
-                id: window.__ititCurrentUser.id,
+                id: u.id,
+                email: u.email || currentUserEmail || null,
                 paypal_subscription_id: data.subscriptionID,
                 plan_status: "PENDING_WEBHOOK"
               }, { onConflict: "id" });
             }
-            alert("Abonament PayPal aprobat: " + (data.subscriptionID || "") + ". Se verifică activarea VIP.");
+            alert("Abonament PayPal aprobat (" + (data.subscriptionID || "") + "). Activarea VIP se confirmă prin webhook pe server.");
             if (typeof refreshSupabaseVip === "function") await refreshSupabaseVip();
             if (typeof syncVipUi === "function") syncVipUi();
             if (typeof renderLists === "function") renderLists();
