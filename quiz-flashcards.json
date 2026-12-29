@@ -1,18 +1,18 @@
 {
-  "chapter": "cap-02-psihologie",
+  "chapter": "cap-03-didactica",
   "flashcards": [
     {
-      "q": "Ce reprezintă ZPD (Vîgotski)?",
-      "a": "Distanța dintre nivelul actual de rezolvare independentă și nivelul potențial atins cu sprijin."
+      "q": "Care este rolul unității de învățare?",
+      "a": "Organizează coerent o succesiune de lecții orientate spre aceleași competențe specifice."
     }
   ],
   "quiz": [
     {
-      "q": "Ce tip de feedback susține cel mai bine autonomia?",
+      "q": "Ce este recomandat în ultimele 15 minute ale simulării de 4h?",
       "options": [
-        "Etichetarea",
-        "Feedback specific pe sarcină și strategie",
-        "Comparația publică"
+        "Începerea unui subiect nou",
+        "Verificarea cerințelor din barem și corectura",
+        "Rescrierea ciornei"
       ],
       "answer": 1
     }
