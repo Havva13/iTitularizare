@@ -104,7 +104,7 @@ label.check input[type="checkbox"]{width:18px;height:18px;margin:0;}
       });
     });
     document.getElementById("cap-list").innerHTML=html;
-    document.querySelectorAll("[data-slug]").forEach(b=>b.addEventListener("click",()=>selectSlug(b.dataset.slug)));
+    document.querySelectorAll("[data-slug]").forEach(b=>{b.type="button";b.addEventListener("click",(e)=>{e.preventDefault();selectSlug(b.dataset.slug);});});
   }
   function switchTab(t){
     document.querySelectorAll("#cap-tabs .tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));
