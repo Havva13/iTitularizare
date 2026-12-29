@@ -282,6 +282,22 @@
     }
     @media (max-width: 720px) { .home-grid { grid-template-columns: 1fr; } }
     @media (max-width: 600px) { .topbar { padding: 10px 12px; } .btn { padding: 7px 10px; font-size: 12px; } .timer-pill { font-size: 11.5px; padding: 5px 8px; } .grid2 { grid-template-columns: 1fr; } }
+  
+    .page-view-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; margin-bottom: 16px; box-shadow: 0 6px 22px rgba(2, 132, 199, 0.05); }
+    .countdown-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 14px; }
+    .countdown-card { background: linear-gradient(135deg, #ffffff 0%, #e0f2fe 100%); border: 1px solid rgba(2, 132, 199, 0.25); border-radius: 16px; padding: 20px; }
+    .countdown-nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 14px 0 10px; }
+    .cd-box { background: #ffffff; border: 1px solid var(--border); border-radius: 12px; padding: 12px 6px; text-align: center; }
+    .cd-val { font-size: 24px; font-weight: 800; color: var(--accent-dark); font-variant-numeric: tabular-nums; line-height: 1.1; }
+    .cd-lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 700; margin-top: 4px; }
+    .cal-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
+    .cal-table th, .cal-table td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
+    .cal-table th { background: var(--card); color: var(--accent-dark); font-weight: 800; }
+    .score-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 14px 0; }
+    .score-box { background: var(--card); border: 1px solid rgba(2,132,199,.22); border-radius: 14px; padding: 16px; }
+    .score-num { font-size: 28px; font-weight: 800; color: var(--accent-dark); }
+    @media (max-width: 720px) { .countdown-grid, .score-strip { grid-template-columns: 1fr; } }
+
   </style>
 </head>
 <body>
@@ -338,29 +354,29 @@
       <span class="sidebar-title">Cuprins</span>
       <button id="drawer-close" class="btn" style="padding:4px 9px;">✕</button>
     </div>
-      <div class="nav-menu">
-        <button type="button" class="nav-item" onclick="showHome();closeDrawer();">Examene</button>
-        <button type="button" class="nav-item" onclick="openFromHome('simulari-4h');closeDrawer();">Calendar</button>
-        <button type="button" class="nav-item" onclick="openFromHome('concepte-legaturi');closeDrawer();">Blog</button>
-        <button type="button" class="nav-item" onclick="openFromHome('mre');closeDrawer();">Despre noi</button>
+            <div class="nav-menu">
+        <button type="button" class="nav-item" onclick="openPage('examene');closeDrawer();">Examene</button>
+        <button type="button" class="nav-item" onclick="openPage('calendar');closeDrawer();">Calendar</button>
+        <button type="button" class="nav-item" onclick="openPage('blog');closeDrawer();">Blog</button>
+        <button type="button" class="nav-item" onclick="openPage('despre');closeDrawer();">Despre noi</button>
         <button type="button" class="nav-item" onclick="closeDrawer();openAccountModal('login');">Conectare</button>
         <button type="button" class="nav-item cta" onclick="closeDrawer();openAccountModal('signup');">Înregistrare</button>
       </div>
-    <input id="drawer-search-mobile" type="search" placeholder="Caută capitol..." style="margin-bottom:10px;" />
+<input id="drawer-search-mobile" type="search" placeholder="Caută capitol..." style="margin-bottom:10px;" />
     <div id="drawer-list-mobile"></div>
   </aside>
 
   <div class="layout">
     <aside class="sidebar" aria-label="Meniu și cuprins capitole">
-      <div class="nav-menu">
-        <button type="button" class="nav-item" onclick="showHome();closeDrawer();">Examene</button>
-        <button type="button" class="nav-item" onclick="openFromHome('simulari-4h');closeDrawer();">Calendar</button>
-        <button type="button" class="nav-item" onclick="openFromHome('concepte-legaturi');closeDrawer();">Blog</button>
-        <button type="button" class="nav-item" onclick="openFromHome('mre');closeDrawer();">Despre noi</button>
+            <div class="nav-menu">
+        <button type="button" class="nav-item" onclick="openPage('examene');closeDrawer();">Examene</button>
+        <button type="button" class="nav-item" onclick="openPage('calendar');closeDrawer();">Calendar</button>
+        <button type="button" class="nav-item" onclick="openPage('blog');closeDrawer();">Blog</button>
+        <button type="button" class="nav-item" onclick="openPage('despre');closeDrawer();">Despre noi</button>
         <button type="button" class="nav-item" onclick="closeDrawer();openAccountModal('login');">Conectare</button>
         <button type="button" class="nav-item cta" onclick="closeDrawer();openAccountModal('signup');">Înregistrare</button>
       </div>
-      <div class="sidebar-head">
+<div class="sidebar-head">
         <span class="sidebar-title">Cuprins</span>
         <span id="progress-chip" class="progress-chip">0/0 citite</span>
       </div>
@@ -422,6 +438,122 @@
         <div class="actions">
           <button class="btn primary" onclick="openFromHome('simulari-4h')">Începe simularea de 4 ore</button>
           <button class="btn" onclick="hideHome()">Intră în capitole</button>
+        </div>
+      </section>
+
+
+      <section id="page-examene" class="page-view-card hidden">
+        <div class="breadcrumb">Examene • Numărătoare inversă în timp real</div>
+        <h2 style="margin:6px 0 6px;font-size:22px;">Numărătoare inversă: Titularizare &amp; Definitivat</h2>
+        <p style="margin:0;color:var(--muted);font-size:14px;">Zile, ore, minute și secunde până la estimările calendaristice de examen (poți ajusta data țintă dacă ministerul publică o zi exactă).</p>
+        <div class="countdown-grid">
+          <div class="countdown-card">
+            <div class="badge ready">Examenul Național</div>
+            <h3 style="margin:8px 0 4px;font-size:18px;">Titularizare</h3>
+            <div class="status" id="cd-tit-date-label">Țintă estimată: iulie 2027</div>
+            <div class="countdown-nums">
+              <div class="cd-box"><div class="cd-val" id="cd-tit-d">--</div><div class="cd-lbl">Zile</div></div>
+              <div class="cd-box"><div class="cd-val" id="cd-tit-h">--</div><div class="cd-lbl">Ore</div></div>
+              <div class="cd-box"><div class="cd-val" id="cd-tit-m">--</div><div class="cd-lbl">Min</div></div>
+              <div class="cd-box"><div class="cd-val" id="cd-tit-s">--</div><div class="cd-lbl">Sec</div></div>
+            </div>
+            <label class="focus" for="cd-tit-input">Data / ora țintă (editabilă local)</label>
+            <input id="cd-tit-input" type="datetime-local" value="2027-07-14T09:00" />
+          </div>
+
+          <div class="countdown-card">
+            <div class="badge vip">Examenul Național</div>
+            <h3 style="margin:8px 0 4px;font-size:18px;">Definitivat</h3>
+            <div class="status" id="cd-def-date-label">Țintă estimată: iulie 2027</div>
+            <div class="countdown-nums">
+              <div class="cd-box"><div class="cd-val" id="cd-def-d">--</div><div class="cd-lbl">Zile</div></div>
+              <div class="cd-box"><div class="cd-val" id="cd-def-h">--</div><div class="cd-lbl">Ore</div></div>
+              <div class="cd-box"><div class="cd-val" id="cd-def-m">--</div><div class="cd-lbl">Min</div></div>
+              <div class="cd-box"><div class="cd-val" id="cd-def-s">--</div><div class="cd-lbl">Sec</div></div>
+            </div>
+            <label class="focus" for="cd-def-input">Data / ora țintă (editabilă local)</label>
+            <input id="cd-def-input" type="datetime-local" value="2027-07-08T09:00" />
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn primary" onclick="openPage('calendar')">Vezi calendarul complet</button>
+          <button class="btn" onclick="showHome()">Înapoi la Acasă</button>
+        </div>
+      </section>
+
+      <section id="page-calendar" class="page-view-card hidden">
+        <div class="breadcrumb">Calendar examene • Repere orientative (verifică ordinul MEC)</div>
+        <h2 style="margin:6px 0 6px;font-size:22px;">Calendar Titularizare și Definitivat</h2>
+        <p style="margin:0 0 12px;color:var(--muted);font-size:14px;">Etapele orientative pe baza calendarului anual publicat de Ministerul Educației (în lipsa unei căutări web active în acest mediu, verifică ordinul oficial de ministru pentru anul curent).</p>
+        <h3 style="margin:12px 0 6px;font-size:16px;color:var(--accent-dark);">Titularizare (concurs național de ocupare a posturilor)</h3>
+        <table class="cal-table">
+          <thead><tr><th>Etapă</th><th>Perioadă orientativă</th><th>Detalii</th></tr></thead>
+          <tbody>
+            <tr><td>Înregistrarea dosarelor / înscriere</td><td>Mai</td><td>Depunerea dosarelor la ISJ/ISMB și validarea fișelor.</td></tr>
+            <tr><td>Inspecții la clasă / probe practice</td><td>Mai – Iunie</td><td>Evaluarea activității didactice / profilului de specialitate.</td></tr>
+            <tr><td>Proba scrisă</td><td>Iulie</td><td>Redactare lucrare (4 ore) conform programei.</td></tr>
+            <tr><td>Primele rezultate &amp; contestații</td><td>Iulie – August</td><td>Afișare rezultate inițiale, depunere contestații și rezultate finale.</td></tr>
+          </tbody>
+        </table>
+        <h3 style="margin:18px 0 6px;font-size:16px;color:var(--accent-dark);">Definitivat (examen național de definitivare în învățământ)</h3>
+        <table class="cal-table">
+          <thead><tr><th>Etapă</th><th>Perioadă orientativă</th><th>Detalii</th></tr></thead>
+          <tbody>
+            <tr><td>Înscrierea candidaților</td><td>Octombrie (anul anterior) – Ianuarie/Februarie</td><td>Înscriere în unitatea de învățământ și avizarea dosarelor.</td></tr>
+            <tr><td>Inspecțiile de specialitate</td><td>Pe parcursul anului școlar</td><td>Minimum 2 inspecții la clasă + portofoliu profesional.</td></tr>
+            <tr><td>Proba scrisă</td><td>Iulie</td><td>Probă scrisă unică la nivel național.</td></tr>
+            <tr><td>Rezultate &amp; contestații</td><td>Iulie – August</td><td>Afișare note, contestații și validare rezultate.</td></tr>
+          </tbody>
+        </table>
+        <div class="actions">
+          <button class="btn primary" onclick="openPage('examene')">Vezi numărătoarea inversă</button>
+          <button class="btn" onclick="showHome()">Înapoi la Acasă</button>
+        </div>
+      </section>
+
+      <section id="page-blog" class="page-view-card hidden">
+        <div class="breadcrumb">Blog • Spațiul tău de articole</div>
+        <h2 style="margin:6px 0 6px;font-size:22px;">Blog iTitularizare</h2>
+        <p style="margin:0 0 12px;color:var(--muted);font-size:14px;">Secțiune pregătită pentru articolele tale. Poți adăuga rapid ciorne locale în browser sau lipi direct articolele finale în cod.</p>
+        <div class="theory-sec">
+          <h3>Articol în pregătire</h3>
+          <p>Aici vei publica articolele tale despre structura subiectelor, greșeli frecvente la redactare, planificări și strategii de examen.</p>
+        </div>
+        <div class="grid2" style="margin-bottom:10px;">
+          <input id="blog-title-input" type="text" placeholder="Titlul articolului (ex: Cum gestionezi cele 4 ore)" />
+          <input id="blog-tag-input" type="text" placeholder="Categorie (ex: Titularizare, Definitivat, TEFS)" />
+        </div>
+        <textarea id="blog-body-input" placeholder="Scrie aici conținutul articolului..."></textarea>
+        <div class="actions">
+          <button class="btn primary" id="blog-save-btn">Salvează articol (local)</button>
+          <button class="btn" onclick="showHome()">Înapoi la Acasă</button>
+        </div>
+        <div id="blog-posts-list" style="margin-top:14px;"></div>
+      </section>
+
+      <section id="page-despre" class="page-view-card hidden">
+        <div class="breadcrumb">Despre noi • Experiență reală de examen</div>
+        <h2 style="margin:6px 0 6px;font-size:22px;">Despre iTitularizare</h2>
+        <div class="score-strip">
+          <div class="score-box">
+            <div class="status">Nota obținută</div>
+            <div class="score-num">9,85</div>
+            <div class="focus">Examenul de Titularizare</div>
+          </div>
+          <div class="score-box">
+            <div class="status">Nota obținută</div>
+            <div class="score-num">9,93</div>
+            <div class="focus">Examenul de Definitivat</div>
+          </div>
+        </div>
+        <div class="theory-sec">
+          <h3>Povestea platformei</h3>
+          <p>Am creat această platformă educațională din dorința de a face pregătirea pentru Educație Fizică și Sport mult mai clară, mai aerisită și mai ușor de parcurs. După ce am obținut <strong>9,85 la Titularizare</strong> și <strong>9,93 la Definitivat</strong>, am adunat aici exact structura care m-a ajutat să rețin esențialul fără să mă pierd în zeci de fișiere împrăștiate.</p>
+          <p>Fiecare capitol combină teoria esențială cu flashcarduri, exerciții de completare, grile, ordine metodică, bareme și simulări cronometrate de 4 ore, astfel încât să înveți logic, aplicat și cu încredere.</p>
+        </div>
+        <div class="actions">
+          <button class="btn primary" onclick="openFromHome('calitati-motrice')">Începe studiul</button>
+          <button class="btn" onclick="showHome()">Înapoi la Acasă</button>
         </div>
       </section>
 
@@ -1015,6 +1147,116 @@
         else { setRunning(false); saveSim(); }
       }, 1000);
       renderTimer();
+
+    const DEDICATED_PAGES = ["examene", "calendar", "blog", "despre"];
+    const CD_TIT_KEY = "itit_cd_tit_v1";
+    const CD_DEF_KEY = "itit_cd_def_v1";
+    const BLOG_KEY = "itit_blog_posts_v1";
+
+    function hideAllDedicatedPages() {
+      DEDICATED_PAGES.forEach(p => {
+        const el = document.getElementById("page-" + p);
+        if (el) el.classList.add("hidden");
+      });
+    }
+    window.openPage = function(pageName) {
+      document.getElementById("home-section")?.classList.add("hidden");
+      document.querySelector(".main-col > .panel")?.classList.add("hidden");
+      hideAllDedicatedPages();
+      const target = document.getElementById("page-" + pageName);
+      if (target) target.classList.remove("hidden");
+      if (pageName === "blog") renderBlogPosts();
+      if (pageName === "examene") updateCountdowns();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    const origShowHome = showHome;
+    showHome = function() {
+      hideAllDedicatedPages();
+      origShowHome();
+    };
+    const origHideHome = hideHome;
+    hideHome = function() {
+      hideAllDedicatedPages();
+      origHideHome();
+    };
+
+    function initCountdowns() {
+      const titInp = document.getElementById("cd-tit-input");
+      const defInp = document.getElementById("cd-def-input");
+      if (titInp && localStorage.getItem(CD_TIT_KEY)) titInp.value = localStorage.getItem(CD_TIT_KEY);
+      if (defInp && localStorage.getItem(CD_DEF_KEY)) defInp.value = localStorage.getItem(CD_DEF_KEY);
+      titInp?.addEventListener("change", () => { localStorage.setItem(CD_TIT_KEY, titInp.value); updateCountdowns(); });
+      defInp?.addEventListener("change", () => { localStorage.setItem(CD_DEF_KEY, defInp.value); updateCountdowns(); });
+      updateCountdowns();
+      setInterval(updateCountdowns, 1000);
+    }
+    function setCdBoxes(prefix, isoVal) {
+      const target = new Date(isoVal).getTime();
+      const now = Date.now();
+      const diff = Number.isFinite(target) ? Math.max(0, target - now) : 0;
+      const totalSec = Math.floor(diff / 1000);
+      const d = Math.floor(totalSec / 86400);
+      const h = Math.floor((totalSec % 86400) / 3600);
+      const m = Math.floor((totalSec % 3600) / 60);
+      const s = totalSec % 60;
+      const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = String(val).padStart(2, "0"); };
+      setTxt(prefix + "-d", d);
+      setTxt(prefix + "-h", h);
+      setTxt(prefix + "-m", m);
+      setTxt(prefix + "-s", s);
+      const lbl = document.getElementById(prefix + "-date-label");
+      if (lbl && Number.isFinite(target)) {
+        lbl.textContent = "Țintă: " + new Date(target).toLocaleString("ro-RO", { dateStyle: "medium", timeStyle: "short" });
+      }
+    }
+    function updateCountdowns() {
+      const titVal = document.getElementById("cd-tit-input")?.value || "2027-07-14T09:00";
+      const defVal = document.getElementById("cd-def-input")?.value || "2027-07-08T09:00";
+      setCdBoxes("cd-tit", titVal);
+      setCdBoxes("cd-def", defVal);
+    }
+
+    function renderBlogPosts() {
+      const box = document.getElementById("blog-posts-list");
+      if (!box) return;
+      let posts = [];
+      try { posts = JSON.parse(localStorage.getItem(BLOG_KEY) || "[]"); } catch (_) {}
+      if (!posts.length) { box.innerHTML = ""; return; }
+      box.innerHTML = posts.map((p, i) => `
+        <div class="theory-sec">
+          <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+            <h3 style="margin:0;">${p.title}</h3>
+            <button type="button" class="btn" style="padding:4px 9px;" onclick="deleteBlogPost(${i})">Șterge</button>
+          </div>
+          <div class="status" style="margin:4px 0 8px;">${p.tag || "Articol"} • ${p.date || ""}</div>
+          <p style="margin:0;white-space:pre-line;">${p.body}</p>
+        </div>
+      `).join("");
+    }
+    window.deleteBlogPost = function(idx) {
+      let posts = [];
+      try { posts = JSON.parse(localStorage.getItem(BLOG_KEY) || "[]"); } catch (_) {}
+      posts.splice(idx, 1);
+      localStorage.setItem(BLOG_KEY, JSON.stringify(posts));
+      renderBlogPosts();
+    };
+    document.getElementById("blog-save-btn")?.addEventListener("click", () => {
+      const title = document.getElementById("blog-title-input")?.value?.trim();
+      const tag = document.getElementById("blog-tag-input")?.value?.trim();
+      const body = document.getElementById("blog-body-input")?.value?.trim();
+      if (!title || !body) return;
+      let posts = [];
+      try { posts = JSON.parse(localStorage.getItem(BLOG_KEY) || "[]"); } catch (_) {}
+      posts.unshift({ title, tag, body, date: new Date().toLocaleDateString("ro-RO") });
+      localStorage.setItem(BLOG_KEY, JSON.stringify(posts));
+      document.getElementById("blog-title-input").value = "";
+      document.getElementById("blog-tag-input").value = "";
+      document.getElementById("blog-body-input").value = "";
+      renderBlogPosts();
+    });
+    initCountdowns();
+
     }
     function populateSimSelect() {
       const sel = document.getElementById("sim-select");
