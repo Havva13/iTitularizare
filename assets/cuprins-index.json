@@ -4,188 +4,160 @@
     "slug": "concepte-legaturi",
     "title": "Concepte & legături",
     "group": "Start",
-    "tier": "free"
+    "status": "ready"
   },
   {
     "num": "1",
-    "slug": "notiuni-fundamentale",
+    "slug": "t2012-notiuni-fundamentale",
     "title": "Noțiuni fundamentale în EFS",
     "group": "TEFS",
-    "tier": "free"
+    "status": "draft"
   },
   {
     "num": "2–4",
-    "slug": "ideal-functii-obiective",
+    "slug": "t2012-ideal-functii-obiective",
     "title": "Ideal, funcții, concepții și obiective",
     "group": "TEFS",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "5–6",
-    "slug": "subsisteme-organizare",
+    "slug": "t2012-subsisteme-organizare",
     "title": "Subsisteme și forme de organizare",
     "group": "TEFS",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "7–8",
-    "slug": "varste-invatare",
+    "slug": "t2012-varste-invatare",
     "title": "Vârstele școlare și învățarea motrică",
     "group": "TEFS",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "9–10",
-    "slug": "deprinderi-priceperi",
+    "slug": "t2012-deprinderi-priceperi",
     "title": "Cunoștințe, deprinderi și priceperi",
     "group": "TEFS",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "11",
-    "slug": "calitati-motrice",
+    "slug": "t2012-calitati-motrice",
     "title": "Calități motrice",
     "group": "TEFS",
-    "tier": "free"
+    "status": "ready"
   },
   {
     "num": "11.0",
     "slug": "calitati-motrice-general",
     "title": "Generalități",
     "group": "TEFS",
-    "parent": "calitati-motrice",
-    "tier": "free"
+    "parent": "t2012-calitati-motrice",
+    "status": "ready"
   },
   {
     "num": "11.1",
     "slug": "cm-viteza",
     "title": "Viteza",
     "group": "TEFS",
-    "parent": "calitati-motrice",
-    "tier": "vip"
+    "parent": "t2012-calitati-motrice",
+    "status": "ready"
   },
   {
     "num": "11.2",
     "slug": "cm-indemanarea",
     "title": "Îndemânarea",
     "group": "TEFS",
-    "parent": "calitati-motrice",
-    "tier": "vip"
+    "parent": "t2012-calitati-motrice",
+    "status": "ready"
   },
   {
     "num": "11.3",
     "slug": "cm-rezistenta",
     "title": "Rezistența",
     "group": "TEFS",
-    "parent": "calitati-motrice",
-    "tier": "vip"
+    "parent": "t2012-calitati-motrice",
+    "status": "ready"
   },
   {
     "num": "11.4",
     "slug": "cm-forta",
     "title": "Forța",
     "group": "TEFS",
-    "parent": "calitati-motrice",
-    "tier": "vip"
+    "parent": "t2012-calitati-motrice",
+    "status": "ready"
   },
   {
     "num": "11.5",
     "slug": "cm-supletea",
     "title": "Suplețea",
     "group": "TEFS",
-    "parent": "calitati-motrice",
-    "tier": "vip"
+    "parent": "t2012-calitati-motrice",
+    "status": "ready"
   },
   {
     "num": "11.6",
     "slug": "cm-jocuri-miscare",
     "title": "Jocuri de mișcare",
     "group": "TEFS",
-    "parent": "calitati-motrice",
-    "tier": "vip"
+    "parent": "t2012-calitati-motrice",
+    "status": "ready"
   },
   {
     "num": "12–13",
-    "slug": "mijloace-efort",
+    "slug": "t2012-mijloace-efort",
     "title": "Exercițiul fizic, mijloace și efort",
     "group": "TEFS",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "14–15",
-    "slug": "profesor-lectie",
+    "slug": "t2012-profesor-lectie",
     "title": "Profesorul și lecția de EFS",
     "group": "Didactică",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "15+",
     "slug": "lectia-efs",
     "title": "Lecția de educație fizică (pagină dedicată)",
     "group": "Didactică",
-    "tier": "free"
+    "status": "ready"
   },
   {
     "num": "16–17",
-    "slug": "organizare-principii-metode",
+    "slug": "t2012-organizare-principii-metode",
     "title": "Organizare, principii și metode",
     "group": "Didactică",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "18–20",
-    "slug": "proiectare-evidenta-evaluare",
+    "slug": "t2012-proiectare-evidenta-evaluare",
     "title": "Proiectare, evidență și evaluare",
     "group": "Didactică",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "21–24",
-    "slug": "curriculum-cds",
+    "slug": "t2012-curriculum-cds",
     "title": "Curriculum național și CDS",
     "group": "Didactică",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "25–34",
-    "slug": "metodica-ramuri-2012",
+    "slug": "t2012-metodica-ramuri-2012",
     "title": "Metodica ramurilor și gimnastică/atletism",
     "group": "Ramuri",
-    "tier": "vip"
+    "status": "draft"
   },
   {
     "num": "34+",
     "slug": "atletism-lungime",
     "title": "Atletism — Lungime (1 ½ pași)",
     "group": "Ramuri",
-    "tier": "free"
-  },
-  {
-    "num": "S",
-    "slug": "sablon-lectie",
-    "title": "Șablon lecție",
-    "group": "Instrumente",
-    "tier": "free"
-  },
-  {
-    "num": "30",
-    "slug": "simulari-4h",
-    "title": "Simulări 4h (30)",
-    "group": "Instrumente",
-    "tier": "vip"
-  },
-  {
-    "num": "VR",
-    "slug": "variante-rezolvare",
-    "title": "Variante de rezolvare (4h)",
-    "group": "Instrumente",
-    "tier": "vip"
-  },
-  {
-    "num": "MRE",
-    "slug": "mre",
-    "title": "MRE (Metodica ramurilor / evaluare)",
-    "group": "Instrumente",
-    "tier": "free"
+    "status": "ready"
   }
 ]
