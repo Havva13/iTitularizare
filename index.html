@@ -259,7 +259,7 @@
         <button id="vip-signup-btn" class="btn">Cont nou</button>
       </div>
       <div id="paypal-button-container" style="margin-top:8px;"></div>
-      <button id="vip-activate-btn" class="pay-btn pay-paypal">Simulare / Test VIP local (fără server)</button>
+      <button id="vip-activate-btn" class="pay-btn pay-paypal" style="display:none;">Simulare / Test VIP local (fără server)</button>
       <button id="vip-reset-btn" class="pay-btn pay-card">Resetează starea locală</button>
     </div>
   </div>
@@ -1302,6 +1302,7 @@
           .select("is_vip, plan_status, paypal_subscription_id")
           .eq("id", session.user.id)
           .maybeSingle();
+        window.__ititCurrentUser = session.user;
         const ownerVip = typeof isOwnerEmail === "function" && isOwnerEmail(currentUserEmail);
         dbVipActive = Boolean(profile?.is_vip) || profile?.plan_status === "ACTIVE" || ownerVip;
       } catch (_) {
@@ -1322,6 +1323,10 @@
       if (st) st.textContent = `Status curent: ${unlocked ? "VIP activ" : "Blocat"} • ${source}`;
       const btn = document.getElementById("vip-open-btn");
       if (btn) btn.textContent = unlocked ? "VIP activ" : "Acces VIP";
+      const debugParam = new URLSearchParams(window.location.search).get("vip_debug") === "1";
+      const showTestBtn = debugParam || (typeof isOwnerEmail === "function" && isOwnerEmail(currentUserEmail));
+      const testBtn = document.getElementById("vip-activate-btn");
+      if (testBtn) testBtn.style.display = showTestBtn ? "block" : "none";
     };
 
     document.getElementById("vip-login-btn")?.addEventListener("click", async () => {
@@ -1356,6 +1361,13 @@
       renderPage();
     });
 
+    sbClient?.auth?.onAuthStateChange(async (_event, session) => {
+      window.__ititCurrentUser = session?.user || null;
+      await refreshSupabaseVip();
+      syncVipUi();
+      renderLists();
+      renderPage();
+    });
     (async () => {
       await refreshSupabaseVip();
       syncVipUi();
