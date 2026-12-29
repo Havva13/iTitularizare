@@ -25,41 +25,171 @@
       color: var(--text);
       line-height: 1.55;
     }
-    .wrap { max-width: 1060px; margin: 0 auto; padding: 24px 16px 64px; }
-    .layout { display: grid; grid-template-columns: 270px 1fr; gap: 16px; align-items: start; }
-    @media (max-width: 780px) { .layout { grid-template-columns: 1fr; } }
-    header { margin-bottom: 18px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
-    .tag { display: inline-block; font-size: 12px; color: var(--accent); border: 1px solid rgba(56,189,248,.4); padding: 2px 10px; border-radius: 999px; margin-bottom: 8px; }
-    h1 { margin: 0 0 6px; font-size: 24px; }
-    .sub { color: var(--muted); font-size: 14px; margin: 0; }
+
+    /* Top bar cu buton lateral "..." */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .dots-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .dots-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .brand-title { font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand-sub { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .timers { display: flex; gap: 8px; flex-wrap: wrap; }
     .timer-pill {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
-      padding: 8px 12px; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 14px; color: var(--accent);
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      padding: 6px 10px; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 12.5px; color: var(--accent);
     }
     .timer-pill.read { color: var(--ok); border-color: rgba(34,197,94,.45); }
     .timer-pill.warn { color: var(--warn); border-color: var(--warn); }
     .timer-pill.bad { color: var(--bad); border-color: var(--bad); }
-    .sidebar, .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
-    .pillar { margin-bottom: 14px; }
-    .pillar-title { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
-    .subgroup-title { font-size: 11px; color: var(--muted); margin: 8px 0 4px 6px; }
-    .nav-btn {
-      width: 100%; text-align: left; background: var(--card); color: var(--text); border: 1px solid var(--border);
-      border-radius: 9px; padding: 7px 10px; font-size: 13px; cursor: pointer; margin-bottom: 5px;
-      display: flex; justify-content: space-between; gap: 6px;
+
+    /* Drawer lateral "..." */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.65);
+      z-index: 50;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s ease;
     }
-    .nav-btn.active { border-color: var(--accent); background: rgba(56,189,248,.14); }
-    .badge { font-size: 10px; padding: 1px 6px; border-radius: 999px; background: var(--panel); color: var(--muted); flex-shrink: 0; }
+    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+    .drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: min(350px, 88vw);
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      z-index: 60;
+      transform: translateX(-100%);
+      transition: transform .22s ease;
+      display: flex;
+      flex-direction: column;
+      padding: 16px;
+      overflow-y: auto;
+    }
+    .drawer.open { transform: translateX(0); }
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .drawer-close {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .drawer-search {
+      margin-bottom: 12px;
+    }
+    .drawer-group { margin-bottom: 14px; }
+    .drawer-group-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      margin: 10px 0 6px;
+    }
+    .chap-item {
+      width: 100%;
+      text-align: left;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 13px;
+      cursor: pointer;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .chap-item.active { border-color: var(--accent); background: rgba(56,189,248,.14); }
+    .chap-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .chap-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--panel);
+      border-radius: 6px;
+      padding: 2px 6px;
+      flex-shrink: 0;
+    }
+    .subpages {
+      margin: -2px 0 8px 14px;
+      padding-left: 10px;
+      border-left: 1px solid var(--border);
+    }
+    .subpages .chap-item { padding: 7px 10px; font-size: 12.5px; margin-bottom: 5px; }
+    .badge { font-size: 10px; padding: 2px 6px; border-radius: 999px; background: var(--panel); color: var(--muted); flex-shrink: 0; }
     .badge.ready { color: var(--ok); border: 1px solid rgba(34,197,94,.4); }
-    .subnav-wrap { margin-left: 12px; padding-left: 8px; border-left: 1px solid var(--border); margin-bottom: 6px; }
-    .nav-btn.sub { padding: 6px 9px; font-size: 12.5px; margin-bottom: 4px; }
-    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0; }
+
+    /* Pagină dedicată capitolului */
+    .wrap { max-width: 980px; margin: 0 auto; padding: 22px 16px 64px; }
+    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .page-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .breadcrumb { font-size: 12px; color: var(--accent); margin-bottom: 6px; }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    .sub { color: var(--muted); font-size: 14px; margin: 0; }
+    .page-nav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+    .subpage-pills { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+    .pill-btn {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 999px; padding: 5px 12px; font-size: 12px; cursor: pointer;
+    }
+    .pill-btn.active { border-color: var(--accent); background: rgba(56,189,248,.16); color: var(--accent); font-weight: 600; }
+
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
     button.tab {
       background: var(--card); color: var(--text); border: 1px solid var(--border);
       border-radius: 10px; padding: 8px 12px; font-size: 13px; cursor: pointer;
     }
-    button.tab.active { background: var(--accent); color: #06131f; font-weight: 600; border-color: var(--accent); }
+    button.tab.active { background: var(--accent); color: #06131f; font-weight: 700; border-color: var(--accent); }
     .hidden { display: none; }
     .theory-sec { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
     .theory-sec h3 { margin: 0 0 8px; font-size: 15px; color: var(--accent); }
@@ -74,11 +204,11 @@
     .focus { color: var(--muted); font-size: 12px; margin-top: 4px; }
     .warn { color: var(--warn); font-size: 12px; margin-top: 6px; }
     .controls { display: flex; flex-direction: column; gap: 4px; }
-    .controls button, .actions button {
+    .controls button, .actions button, .page-nav button {
       background: var(--panel); color: var(--text); border: 1px solid var(--border);
-      border-radius: 8px; padding: 6px 10px; font-size: 12px; cursor: pointer;
+      border-radius: 8px; padding: 6px 11px; font-size: 12.5px; cursor: pointer;
     }
-    .actions button.primary { background: var(--accent); color: #06131f; font-weight: 600; border-color: var(--accent); }
+    .actions button.primary { background: var(--accent); color: #06131f; font-weight: 700; border-color: var(--accent); }
     .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
     .status { font-size: 13px; color: var(--muted); }
     .flash { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; cursor: pointer; }
@@ -113,147 +243,176 @@
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div>
-        <div class="tag">iTitularizare • Educație Fizică și Sport</div>
-        <h1 id="chapter-title">Calități motrice &amp; Jocuri de mișcare</h1>
-        <p class="sub" id="chapter-sub">Pilonul 1 • TEFS</p>
+  <div class="topbar">
+    <div class="topbar-left">
+      <button id="drawer-toggle" class="dots-btn" aria-label="Deschide cuprinsul" title="Cuprins">•••</button>
+      <div style="min-width:0;">
+        <div class="brand-title" id="top-title">Cuprins • Educație Fizică și Sport</div>
+        <div class="brand-sub" id="top-sub">Apasă „•••” pentru a deschide capitolele</div>
       </div>
-      <div class="timers">
-        <div id="read-timer" class="timer-pill read" title="Timp lectură teorie (30 min)">Lectură: 30:00</div>
-        <div id="header-timer" class="timer-pill" title="Cronometru simulare 4 ore">04:00:00</div>
-      </div>
-    </header>
-
-    <div class="layout">
-      <aside class="sidebar" id="sidebar"></aside>
-
-      <main class="panel">
-        <div class="tabs">
-          <button class="tab active" data-tab="teorie">Teorie (30 min)</button>
-          <button class="tab" data-tab="flash">Flashcarduri</button>
-          <button class="tab" data-tab="cloze">Cuvinte lipsă</button>
-          <button class="tab" data-tab="grila">Grilă (10)</button>
-          <button class="tab" data-tab="ordine">Ordine metodică</button>
-          <button class="tab" data-tab="fisa">Greșeli</button>
-          <button class="tab" data-tab="barem">Barem</button>
-          <button class="tab" data-tab="proiect">Șablon lecție</button>
-          <button class="tab" data-tab="simulare">Simulări 4h (30)</button>
-        </div>
-
-        <section id="tab-teorie">
-          <div class="sim-head">
-            <div class="status">Cronometrul de 30 de minute pornește automat când intri pe Teorie.</div>
-            <div class="actions" style="margin:0;">
-              <button id="read-toggle">Pauză lectură</button>
-              <button id="read-reset">Resetează 30 min</button>
-            </div>
-          </div>
-          <div id="theory-sections" style="margin-top:10px;"></div>
-        </section>
-
-        <section id="tab-flash" class="hidden">
-          <div id="flash-card" class="flash">
-            <div id="flash-side" class="flash-label"></div>
-            <div id="flash-text" class="flash-text"></div>
-          </div>
-          <div class="actions">
-            <button id="flip-flash">Întoarce</button>
-            <button id="prev-flash">Înapoi</button>
-            <button id="next-flash">Următorul</button>
-            <span id="flash-counter" class="status"></span>
-          </div>
-        </section>
-
-        <section id="tab-cloze" class="hidden">
-          <p class="status" style="margin-top:0;">Completează spațiile libere (cu indicii între paranteze) și verifică.</p>
-          <div id="cloze-box" class="cloze-box"></div>
-          <div class="actions">
-            <button class="primary" id="check-cloze">Verifică textul</button>
-            <button id="reveal-cloze">Arată răspunsurile</button>
-            <span id="cloze-result" class="status"></span>
-          </div>
-        </section>
-
-        <section id="tab-grila" class="hidden">
-          <div id="quiz-list"></div>
-          <div class="actions">
-            <button class="primary" id="check-quiz">Corectează grila</button>
-            <button id="reset-quiz">Resetează</button>
-            <span id="quiz-result" class="status"></span>
-          </div>
-        </section>
-
-        <section id="tab-ordine" class="hidden">
-          <p id="order-prompt" style="margin-top:0;color:var(--muted);font-size:13px;"></p>
-          <div id="cards-list"></div>
-          <div class="actions">
-            <button id="check-order">Verifică ordinea</button>
-            <button id="shuffle-order">Amestecă</button>
-            <span id="order-result" class="status"></span>
-          </div>
-        </section>
-
-        <section id="tab-fisa" class="hidden">
-          <h2 style="margin:0 0 8px;font-size:16px;">Greșeli frecvente &amp; corecții</h2>
-          <div id="errors-list"></div>
-        </section>
-
-        <section id="tab-barem" class="hidden">
-          <div id="barem-list"></div>
-          <div id="barem-score" class="status" style="margin-top:8px;"></div>
-        </section>
-
-        <section id="tab-proiect" class="hidden">
-          <div class="grid2">
-            <div><label class="focus">Clasa / Nivelul</label><input id="p-clasa" value="a VI-a" /></div>
-            <div><label class="focus">Veriga lecției</label><input id="p-veriga" value="Dezvoltarea calităților motrice / Învățare" /></div>
-            <div><label class="focus">Durata / Dozarea</label><input id="p-dozare" value="12 min • 3–4 serii x 2–3 execuții" /></div>
-            <div><label class="focus">Formația de lucru</label><input id="p-formatie" value="Pe șiruri / pe echipe" /></div>
-          </div>
-          <div class="actions">
-            <button id="gen-proiect">Generează schița</button>
-            <button id="copy-proiect">Copiază</button>
-            <span id="copy-status" class="status"></span>
-          </div>
-          <div style="margin-top:10px;"><textarea id="p-output" readonly></textarea></div>
-        </section>
-
-        <section id="tab-simulare" class="hidden">
-          <div class="sim-head">
-            <div>
-              <h2 style="margin:0;font-size:17px;">Bancă de 30 simulări cronometrate — 4 ore (240 min)</h2>
-              <div class="status">Alege unul dintre cele 30 de teste. Timpul și redactarea se salvează automat în browser.</div>
-            </div>
-            <div class="actions" style="margin:0;">
-              <button class="primary" id="sim-toggle">Pornește</button>
-              <button id="sim-reset">Resetează 4h</button>
-              <button id="sim-submit">Predă testul</button>
-            </div>
-          </div>
-          <div class="grid2" style="margin-bottom:12px;">
-            <div>
-              <label class="focus">Filtrează după arie</label>
-              <select id="sim-area-filter">
-                <option value="ALL">Toate ariile (30 teste)</option>
-                <option value="TEFS">TEFS (10 teste)</option>
-                <option value="Didactică & Metodică">Didactică &amp; Metodică (10 teste)</option>
-                <option value="Metodica Ramuri">Metodica Ramuri (10 teste)</option>
-              </select>
-            </div>
-            <div>
-              <label class="focus">Selectează testul (1–30)</label>
-              <select id="sim-select"></select>
-            </div>
-          </div>
-          <div id="sim-status" class="status" style="margin-bottom:12px;"></div>
-          <div id="sim-questions"></div>
-          <h3 style="margin:18px 0 8px;font-size:15px;">Istoric simulări (local)</h3>
-          <div id="sim-history"></div>
-        </section>
-      </main>
     </div>
+    <div class="timers">
+      <div id="read-timer" class="timer-pill read" title="Timp lectură teorie (30 min)">Lectură: 30:00</div>
+      <div id="header-timer" class="timer-pill" title="Cronometru simulare 4 ore">04:00:00</div>
+    </div>
+  </div>
+
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="drawer" class="drawer" aria-label="Cuprins capitole">
+    <div class="drawer-head">
+      <div>
+        <div style="font-weight:700;font-size:15px;">Cuprins</div>
+        <div class="status">Fiecare capitol are pagina lui</div>
+      </div>
+      <button id="drawer-close" class="drawer-close">✕</button>
+    </div>
+    <div class="drawer-search">
+      <input id="drawer-search" type="search" placeholder="Caută capitol sau subcapitol..." />
+    </div>
+    <div id="drawer-list"></div>
+  </aside>
+
+  <div class="wrap">
+    <main class="panel">
+      <div class="page-header">
+        <div>
+          <div class="breadcrumb" id="chapter-breadcrumb">Cuprins</div>
+          <h1 id="chapter-title">Calități motrice</h1>
+          <p class="sub" id="chapter-sub"></p>
+        </div>
+        <button id="open-cuprins-inline" class="dots-btn" style="width:auto;padding:0 14px;font-size:13px;gap:6px;">••• Cuprins</button>
+      </div>
+
+      <div id="subpage-pills" class="subpage-pills"></div>
+
+      <div class="page-nav">
+        <button id="prev-chapter">← Capitolul anterior</button>
+        <button id="next-chapter">Capitolul următor →</button>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="teorie">Teorie (30 min)</button>
+        <button class="tab" data-tab="flash">Flashcarduri</button>
+        <button class="tab" data-tab="cloze">Cuvinte lipsă</button>
+        <button class="tab" data-tab="grila">Grilă (10)</button>
+        <button class="tab" data-tab="ordine">Ordine metodică</button>
+        <button class="tab" data-tab="fisa">Greșeli</button>
+        <button class="tab" data-tab="barem">Barem</button>
+        <button class="tab" data-tab="proiect">Șablon lecție</button>
+        <button class="tab" data-tab="simulare">Simulări 4h (30)</button>
+      </div>
+
+      <section id="tab-teorie">
+        <div class="sim-head">
+          <div class="status">Cronometrul de 30 de minute pornește automat când intri pe Teorie.</div>
+          <div class="actions" style="margin:0;">
+            <button id="read-toggle">Pauză lectură</button>
+            <button id="read-reset">Resetează 30 min</button>
+          </div>
+        </div>
+        <div id="theory-sections" style="margin-top:10px;"></div>
+      </section>
+
+      <section id="tab-flash" class="hidden">
+        <div id="flash-card" class="flash">
+          <div id="flash-side" class="flash-label"></div>
+          <div id="flash-text" class="flash-text"></div>
+        </div>
+        <div class="actions">
+          <button id="flip-flash">Întoarce</button>
+          <button id="prev-flash">Înapoi</button>
+          <button id="next-flash">Următorul</button>
+          <span id="flash-counter" class="status"></span>
+        </div>
+      </section>
+
+      <section id="tab-cloze" class="hidden">
+        <p class="status" style="margin-top:0;">Completează spațiile libere (cu indicii între paranteze) și verifică.</p>
+        <div id="cloze-box" class="cloze-box"></div>
+        <div class="actions">
+          <button class="primary" id="check-cloze">Verifică textul</button>
+          <button id="reveal-cloze">Arată răspunsurile</button>
+          <span id="cloze-result" class="status"></span>
+        </div>
+      </section>
+
+      <section id="tab-grila" class="hidden">
+        <div id="quiz-list"></div>
+        <div class="actions">
+          <button class="primary" id="check-quiz">Corectează grila</button>
+          <button id="reset-quiz">Resetează</button>
+          <span id="quiz-result" class="status"></span>
+        </div>
+      </section>
+
+      <section id="tab-ordine" class="hidden">
+        <p id="order-prompt" style="margin-top:0;color:var(--muted);font-size:13px;"></p>
+        <div id="cards-list"></div>
+        <div class="actions">
+          <button id="check-order">Verifică ordinea</button>
+          <button id="shuffle-order">Amestecă</button>
+          <span id="order-result" class="status"></span>
+        </div>
+      </section>
+
+      <section id="tab-fisa" class="hidden">
+        <h2 style="margin:0 0 8px;font-size:16px;">Greșeli frecvente &amp; corecții</h2>
+        <div id="errors-list"></div>
+      </section>
+
+      <section id="tab-barem" class="hidden">
+        <div id="barem-list"></div>
+        <div id="barem-score" class="status" style="margin-top:8px;"></div>
+      </section>
+
+      <section id="tab-proiect" class="hidden">
+        <div class="grid2">
+          <div><label class="focus">Clasa / Nivelul</label><input id="p-clasa" value="a VI-a" /></div>
+          <div><label class="focus">Veriga lecției</label><input id="p-veriga" value="Dezvoltarea calităților motrice / Învățare" /></div>
+          <div><label class="focus">Durata / Dozarea</label><input id="p-dozare" value="12 min • 3–4 serii x 2–3 execuții" /></div>
+          <div><label class="focus">Formația de lucru</label><input id="p-formatie" value="Pe șiruri / pe echipe" /></div>
+        </div>
+        <div class="actions">
+          <button id="gen-proiect">Generează schița</button>
+          <button id="copy-proiect">Copiază</button>
+          <span id="copy-status" class="status"></span>
+        </div>
+        <div style="margin-top:10px;"><textarea id="p-output" readonly></textarea></div>
+      </section>
+
+      <section id="tab-simulare" class="hidden">
+        <div class="sim-head">
+          <div>
+            <h2 style="margin:0;font-size:17px;">Bancă de 30 simulări cronometrate — 4 ore (240 min)</h2>
+            <div class="status">Alege unul dintre cele 30 de teste. Timpul și redactarea se salvează automat în browser.</div>
+          </div>
+          <div class="actions" style="margin:0;">
+            <button class="primary" id="sim-toggle">Pornește</button>
+            <button id="sim-reset">Resetează 4h</button>
+            <button id="sim-submit">Predă testul</button>
+          </div>
+        </div>
+        <div class="grid2" style="margin-bottom:12px;">
+          <div>
+            <label class="focus">Filtrează după arie</label>
+            <select id="sim-area-filter">
+              <option value="ALL">Toate ariile (30 teste)</option>
+              <option value="TEFS">TEFS (10 teste)</option>
+              <option value="Didactică & Metodică">Didactică &amp; Metodică (10 teste)</option>
+              <option value="Metodica Ramuri">Metodica Ramuri (10 teste)</option>
+            </select>
+          </div>
+          <div>
+            <label class="focus">Selectează testul (1–30)</label>
+            <select id="sim-select"></select>
+          </div>
+        </div>
+        <div id="sim-status" class="status" style="margin-bottom:12px;"></div>
+        <div id="sim-questions"></div>
+        <h3 style="margin:18px 0 8px;font-size:15px;">Istoric simulări (local)</h3>
+        <div id="sim-history"></div>
+      </section>
+    </main>
   </div>
 
   <script>
@@ -261,37 +420,85 @@
     const READ_DURATION_SEC = 30 * 60;
     const SIM_KEY = "itit_sim_30_4h_v1";
     const SIM_TESTS = [{"id": "test-01", "area": "TEFS", "title": "Simulare 01 — Domeniu și subsisteme (TEFS)", "prompt": "Definiți educația fizică, sportul, antrenamentul sportiv și cultura fizică; delimitați actul, acțiunea și activitatea motrică.", "barem": ["Definirea corectă a fiecărui subsistem", "Delimitarea act / acțiune / activitate motrică", "Exemple relevante pentru EFS"]}, {"id": "test-02", "area": "TEFS", "title": "Simulare 02 — Psihomotricitatea (TEFS)", "prompt": "Prezentați componentele psihomotricității și rolul lor în formarea deprinderilor motrice la elevi.", "barem": ["Schema corporală, lateralitate, coordonare", "Organizare și orientare spațio-temporală", "Aplicații în lecția de EFS"]}, {"id": "test-03", "area": "TEFS", "title": "Simulare 03 — Dezvoltarea fizică (TEFS)", "prompt": "Explicați obiectivele dezvoltării fizice armonioase și indicii somatometrici/fiziologici utilizați la școală.", "barem": ["Obiective morfologice și funcționale", "Indici de evaluare și interpretare", "Adaptarea pe niveluri de vârstă"]}, {"id": "test-04", "area": "TEFS", "title": "Simulare 04 — Capacitatea motrică (TEFS)", "prompt": "Analizați structura capacității motrice (generală vs. specifică) și relația cu aptitudinile și performanța.", "barem": ["Structura capacității motrice", "Relația aptitudini — deprinderi — performanță", "Exemple de transfer"]}, {"id": "test-05", "area": "TEFS", "title": "Simulare 05 — Competiția sportivă (TEFS)", "prompt": "Caracterizați competiția sportivă ca subsistem și rolul ei educativ în mediul școlar.", "barem": ["Funcții educative și formative", "Riscuri ale suprasolicitării", "Principii de organizare"]}, {"id": "test-06", "area": "TEFS", "title": "Simulare 06 — Exercițiul fizic (TEFS)", "prompt": "Distingeți conținutul de forma exercițiului fizic și prezentați criteriile de sistematizare.", "barem": ["Conținut (mișcări, efort, relații)", "Formă (durată, intensitate, tempo, poziții)", "Sistematizare metodică"]}, {"id": "test-07", "area": "TEFS", "title": "Simulare 07 — Deprinderi și priceperi motrice (TEFS)", "prompt": "Explicați mecanismele formării deprinderilor motrice și diferența față de priceperile motrice.", "barem": ["Etapele formării deprinderilor", "Transfer și interferență", "Rolul automatizării"]}, {"id": "test-08", "area": "TEFS", "title": "Simulare 08 — Viteza și coordonarea (TEFS)", "prompt": "Prezentați formele de manifestare a vitezei și îndemânării/coordonării și reperele de dezvoltare.", "barem": ["Forme de manifestare (reacție, execuție, repetiție)", "Coordonare spațio-temporală și ritmică", "Dozare și pauze de refacere"]}, {"id": "test-09", "area": "TEFS", "title": "Simulare 09 — Forța, rezistența și mobilitatea (TEFS)", "prompt": "Detaliați regimurile de lucru pentru forță, rezistență și mobilitate și precauțiile la elevi.", "barem": ["Regimuri de efort și sisteme energetice", "Dozare pe cicluri curriculare", "Prevenirea accidentărilor"]}, {"id": "test-10", "area": "TEFS", "title": "Simulare 10 — Efortul fizic și adaptarea (TEFS)", "prompt": "Analizați parametrii efortului fizic, mecanismele de adaptare și dinamica efortului în lecție.", "barem": ["Volum, intensitate, complexitate, densitate, pauze", "Compensare și supracompensare", "Curba efortului în lecție"]}, {"id": "test-11", "area": "Didactică & Metodică", "title": "Simulare 11 — Programe școlare și CDȘ (Didactică)", "prompt": "Prezentați structura programei școlare de EFS și modalitățile de valorificare a CDȘ.", "barem": ["Competențe generale/specifice, conținuturi", "Opționale / CDȘ adaptate bazei materiale", "Corelare cu evaluarea"]}, {"id": "test-12", "area": "Didactică & Metodică", "title": "Simulare 12 — Planificarea calendaristică (Didactică)", "prompt": "Elaborați principiile întocmirii planificării calendaristice și legătura cu unitățile de învățare.", "barem": ["Eșalonare pe intervale de învățare", "Repartizarea orelor pe domenii", "Flexibilitate și actualizare"]}, {"id": "test-13", "area": "Didactică & Metodică", "title": "Simulare 13 — Unitatea de învățare (Didactică)", "prompt": "Definiți unitatea de învățare și prezentați elementele componente ale unui proiect de unitate.", "barem": ["Caracter unitar și tematic", "Resurse materiale și temporale", "Instrumente de evaluare"]}, {"id": "test-14", "area": "Didactică & Metodică", "title": "Simulare 14 — Proiectul de lecție (Didactică)", "prompt": "Structurați un proiect didactic pentru o lecție de EFS, precizând obiectivele operaționale și verigile.", "barem": ["Obiective / competențe vizate", "Verigi, formații, dozare", "Măsuri de securitate"]}, {"id": "test-15", "area": "Didactică & Metodică", "title": "Simulare 15 — Verigile lecției de EFS (Didactică)", "prompt": "Descrieți succesiunea verigilor lecției de EFS și rolul fiecăreia în atingerea scopului.", "barem": ["Organizare, pregătire organism, influențare", "Învățare/consolidare, revenire, aprecieri", "Tranziții eficiente"]}, {"id": "test-16", "area": "Didactică & Metodică", "title": "Simulare 16 — Tipuri și clasificarea lecțiilor (Didactică)", "prompt": "Clasificați lecțiile de EFS după scopul didactic și modul de organizare; dați exemple concrete.", "barem": ["Lecții de transmitere, consolidare, verificare, mixte", "Specificul lecției de antrenament/bilanț", "Adecvarea la programa școlară"]}, {"id": "test-17", "area": "Didactică & Metodică", "title": "Simulare 17 — Densitatea lecției (Didactică)", "prompt": "Definiți densitatea motrică și pedagogică; analizați cauzele densității slabe și soluțiile de remediere.", "barem": ["Formule și interpretare", "Cauze organizatorice și metodice", "Optimizarea formațiilor de lucru"]}, {"id": "test-18", "area": "Didactică & Metodică", "title": "Simulare 18 — Etapele învățării motrice (Didactică)", "prompt": "Prezentați cele trei etape ale învățării motrice și sarcinile cadrului didactic în fiecare etapă.", "barem": ["Inițiere/orientare, aprofundare, perfecționare", "Greșeli tipice pe etape", "Feedback adecvat"]}, {"id": "test-19", "area": "Didactică & Metodică", "title": "Simulare 19 — Principii și metode didactice (Didactică)", "prompt": "Analizați metodele verbale, intuitive și practice în predarea EFS și criteriile de selecție.", "barem": ["Explicație, demonstrație, exersare", "Lucru în grupe/circuite/parcurs", "Adaptare la vârsta elevilor"]}, {"id": "test-20", "area": "Didactică & Metodică", "title": "Simulare 20 — Evaluarea în EFS (Didactică)", "prompt": "Prezentați metodele și instrumentele de evaluare, criteriile și descriptorii/baremele adaptate clasei.", "barem": ["Evaluare inițială, continuă, sumativă", "Probe motrice și criterii de progres", "Obiectivitate și feedback"]}, {"id": "test-21", "area": "Metodica Ramuri", "title": "Simulare 21 — Atletism: Săritura în lungime (1 ½ pași)", "prompt": "Elaborați succesiunea metodică la săritura în lungime cu elan (1 ½ pași), etalonarea și corecția greșelilor.", "barem": ["Aterizare → bătaie → zbor → elan → cuplare", "Etalonare 20–30 m și zbor 30–40 cm", "Corecții la frânare și aterizare"]}, {"id": "test-22", "area": "Metodica Ramuri", "title": "Simulare 22 — Atletism: Alergarea de viteză", "prompt": "Prezentați metodica învățării startului de pe blocstart și a alergării lansate pe distanțe scurte.", "barem": ["Poziții la comandă și reacție", "Frecvență și amplitudine", "Greșeli și exerciții corective"]}, {"id": "test-23", "area": "Metodica Ramuri", "title": "Simulare 23 — Atletism: Alergarea de rezistență", "prompt": "Structurați progresia metodică pentru alergarea de durată și reglarea ritmului respirator.", "barem": ["Dozare progresivă și pacing", "Respirație și postură", "Prevenirea suprasolicitării"]}, {"id": "test-24", "area": "Metodica Ramuri", "title": "Simulare 24 — Atletism: Aruncarea mingii de oină", "prompt": "Detaliați etapele de învățare la aruncarea mingii de oină cu elan și măsurile de securitate.", "barem": ["Priza, zvârlirea, blocajul", "Coordonare segmentară", "Organizarea spațiului de aruncare"]}, {"id": "test-25", "area": "Metodica Ramuri", "title": "Simulare 25 — Gimnastică: Acrobatică de bază", "prompt": "Prezentați structura metodică pentru rostogolirea înainte/înapoi, pod și stând pe mâini cu asigurare.", "barem": ["Poziții de ajutor și priză", "Exerciții pregătitoare", "Corectarea devierilor"]}, {"id": "test-26", "area": "Metodica Ramuri", "title": "Simulare 26 — Gimnastică: Sărituri la aparate", "prompt": "Elaborați metodica săriturilor la ladă/capră (apropiat, depărtat), incluzând trambulina și aterizarea.", "barem": ["Elan, bătaie pe trambulină, respingere", "Asigurare și sprijin", "Amortizare și ținută"]}, {"id": "test-27", "area": "Metodica Ramuri", "title": "Simulare 27 — Gimnastică: Ritmică și dans", "prompt": "Structurați un complex de exerciții libere / dans tematic pe muzică pentru ciclul gimnazial.", "barem": ["Ritmicitate, tempo, expresivitate", "Structuri de mișcare", "Adaptare la colectiv"]}, {"id": "test-28", "area": "Metodica Ramuri", "title": "Simulare 28 — Handbal: Elemente tehnico-tactice", "prompt": "Prezentați metodica pasei, prinderii și aruncării la poartă din alergare, plus tranziția atac-apărare.", "barem": ["Tehnică individuală și în perechi", "Circuite și joc condiționat", "Reguli adaptate școlii"]}, {"id": "test-29", "area": "Metodica Ramuri", "title": "Simulare 29 — Baschet: Dribling și aruncare", "prompt": "Detaliați învățarea driblingului cu schimbare de direcție, pivotării și aruncării la coș din oprire/deplasare.", "barem": ["Controlul mingii și protecția ei", "Mecanică de aruncare", "Sisteme de exerciții"]}, {"id": "test-30", "area": "Metodica Ramuri", "title": "Simulare 30 — Volei / Fotbal: Structuri de joc", "prompt": "Elaborați un sistem de exerciții pentru preluare/pasă și acțiuni tactice de grup, cu trecere spre jocul școală.", "barem": ["Execuții de bază și precizie", "Cooperare și spațiere", "Arbitraj și disciplină de joc"]}];
-    const INDEX_DATA = {"pillars": [{"id": "tefs", "title": "1. TEFS", "chapters": [{"slug": "concepte-legaturi", "title": "Concepte & legături (start)", "status": "draft"}], "subgroups": [{"title": "Cuprins", "chapters": [{"slug": "t2012-notiuni-fundamentale", "title": "1. Noțiuni fundamentale în EFS", "status": "draft"}, {"slug": "t2012-ideal-functii-obiective", "title": "2–4. Ideal, funcții, concepții și obiective", "status": "draft"}, {"slug": "t2012-subsisteme-organizare", "title": "5–6. Subsisteme și forme de organizare", "status": "draft"}, {"slug": "t2012-varste-invatare", "title": "7–8. Vârstele școlare și învățarea motrică", "status": "draft"}, {"slug": "t2012-deprinderi-priceperi", "title": "9–10. Cunoștințe, deprinderi și priceperi", "status": "draft"}, {"slug": "t2012-calitati-motrice", "title": "11. Calități motrice", "status": "ready", "subchapters": [{"slug": "calitati-motrice-general", "title": "11.0 General", "status": "ready"}, {"slug": "cm-viteza", "title": "11.1 Viteza", "status": "ready"}, {"slug": "cm-indemanarea", "title": "11.2 Îndemânarea", "status": "ready"}, {"slug": "cm-rezistenta", "title": "11.3 Rezistența", "status": "ready"}, {"slug": "cm-forta", "title": "11.4 Forța", "status": "ready"}, {"slug": "cm-supletea", "title": "11.5 Suplețea", "status": "ready"}, {"slug": "cm-jocuri-miscare", "title": "Jocuri de mișcare", "status": "ready"}]}, {"slug": "t2012-mijloace-efort", "title": "12–13. Exercițiul fizic, mijloace și efort", "status": "draft"}, {"slug": "t2012-profesor-lectie", "title": "14–15. Profesorul și lecția de EFS", "status": "draft"}, {"slug": "t2012-organizare-principii-metode", "title": "16–17. Organizare, principii și metode", "status": "draft"}, {"slug": "t2012-proiectare-evidenta-evaluare", "title": "18–20. Proiectare, evidență și evaluare", "status": "draft"}, {"slug": "t2012-curriculum-cds", "title": "21–24. Curriculum național și CDS", "status": "draft"}, {"slug": "t2012-metodica-ramuri-2012", "title": "25–34. Metodica ramurilor și gimnastică/atletism", "status": "draft"}]}]}, {"id": "didactica", "title": "2. Didactica & metodica", "chapters": [{"slug": "lectia-efs", "title": "Lecția de educație fizică", "status": "ready"}]}, {"id": "metodica-ramuri", "title": "3. Metodica ramurilor", "subgroups": [{"title": "Discipline sportive", "chapters": [{"slug": "atletism-lungime", "title": "Atletism — Lungime (1 ½ pași)", "status": "ready"}]}]}]};
+    const CUPRINS = [{"slug": "concepte-legaturi", "num": "0", "title": "Concepte & legături", "group": "Start", "status": "ready"}, {"slug": "t2012-notiuni-fundamentale", "num": "1", "title": "Noțiuni fundamentale în EFS", "group": "TEFS", "status": "draft"}, {"slug": "t2012-ideal-functii-obiective", "num": "2–4", "title": "Ideal, funcții, concepții și obiective", "group": "TEFS", "status": "draft"}, {"slug": "t2012-subsisteme-organizare", "num": "5–6", "title": "Subsisteme și forme de organizare", "group": "TEFS", "status": "draft"}, {"slug": "t2012-varste-invatare", "num": "7–8", "title": "Vârstele școlare și învățarea motrică", "group": "TEFS", "status": "draft"}, {"slug": "t2012-deprinderi-priceperi", "num": "9–10", "title": "Cunoștințe, deprinderi și priceperi", "group": "TEFS", "status": "draft"}, {"slug": "t2012-calitati-motrice", "num": "11", "title": "Calități motrice", "group": "TEFS", "status": "ready", "pages": [{"slug": "calitati-motrice-general", "num": "11.0", "title": "Generalități", "status": "ready"}, {"slug": "cm-viteza", "num": "11.1", "title": "Viteza", "status": "ready"}, {"slug": "cm-indemanarea", "num": "11.2", "title": "Îndemânarea", "status": "ready"}, {"slug": "cm-rezistenta", "num": "11.3", "title": "Rezistența", "status": "ready"}, {"slug": "cm-forta", "num": "11.4", "title": "Forța", "status": "ready"}, {"slug": "cm-supletea", "num": "11.5", "title": "Suplețea", "status": "ready"}, {"slug": "cm-jocuri-miscare", "num": "11.6", "title": "Jocuri de mișcare", "status": "ready"}]}, {"slug": "t2012-mijloace-efort", "num": "12–13", "title": "Exercițiul fizic, mijloace și efort", "group": "TEFS", "status": "draft"}, {"slug": "t2012-profesor-lectie", "num": "14–15", "title": "Profesorul și lecția de EFS", "group": "Didactică", "status": "draft"}, {"slug": "lectia-efs", "num": "15+", "title": "Lecția de educație fizică (pagină dedicată)", "group": "Didactică", "status": "ready"}, {"slug": "t2012-organizare-principii-metode", "num": "16–17", "title": "Organizare, principii și metode", "group": "Didactică", "status": "draft"}, {"slug": "t2012-proiectare-evidenta-evaluare", "num": "18–20", "title": "Proiectare, evidență și evaluare", "group": "Didactică", "status": "draft"}, {"slug": "t2012-curriculum-cds", "num": "21–24", "title": "Curriculum național și CDS", "group": "Didactică", "status": "draft"}, {"slug": "t2012-metodica-ramuri-2012", "num": "25–34", "title": "Metodica ramurilor și gimnastică/atletism", "group": "Ramuri", "status": "draft"}, {"slug": "atletism-lungime", "num": "34+", "title": "Atletism — Lungime (1 ½ pași)", "group": "Ramuri", "status": "ready"}];
     const CHAPTERS_MAP = {"calitati-motrice-general": {"slug": "calitati-motrice-general", "title": "Calități motrice — Generalități (Teorie completă)", "sub": "Pilonul 1 • TEFS — Clasificare, delimitări, relația cu acțiunile motrice și harta capitolelor", "theorySections": [{"heading": "1. Clasificarea generală a calităților motrice", "paragraphs": ["Calitățile motrice sunt însușiri ale organismului uman, structurate pe baza interacțiunii dintre factorii genetici (înnăscuți) și cei dobândiți prin exersare sistematică și dirijată.", "În literatura de specialitate din domeniul Educației Fizice și Sportului, calitățile motrice sunt de două feluri: calități motrice de bază (viteza, îndemânarea, rezistența, forța, suplețea) și calități motrice specifice unor ramuri și probe sportive."], "bullets": ["Calități motrice de bază: viteza, îndemânarea, rezistența, forța, suplețea — stau la baza oricărei activități corporale și se regăsesc în toate disciplinele.", "Calități motrice specifice: forme particularizate cerute de regulamentul, biomecanica și specificul energetic al fiecărei ramuri/probe (de ex. detentă specifică, rezistență în regim de viteză, forță explozivă la aruncări)."]}, {"heading": "2. Relația cu acțiunile motrice și formele de manifestare", "paragraphs": ["Acțiunile motrice se efectuează în principal cu prezența calităților motrice de bază și pe seama formelor lor de manifestare.", "În practica școlară și de performanță, calitățile motrice nu se manifestă izolat, ci în combinații (viteză în regim de forță, forță în regim de rezistență, îndemânare în regim de viteză), iar dezvoltarea lor trebuie corelată cu etapele ontogenetice și cu verigile lecției de EFS."]}, {"heading": "3. Paginile dedicate din acest modul", "bullets": ["Viteza — definiții (Cârstea, Zațiorski, Nicu), forme (reacție, execuție, repetiție, deplasare, uniformă/neuniformă, combinată), factori, procedee metodice (tempouri).", "Îndemânarea — definiții (Cârstea, Dragnea), forme, factori (neurologici, senzoriali, cognitivi), procedee (condiții constante, complexe, variabile).", "Rezistența — definiții (Demeter, Cârstea, Dragnea), forme (generală/specifică, aerobă/anaerobă), factori, procedee (volum, intensitate, intervale).", "Forța — definiții (Cârstea, Dragnea), forme (generală/locală, statică/dinamică/mixtă, absolută/relativă), factori, procedee (greutăți, circuite scurte/medii/lungi, izometrie).", "Suplețea — definiție, forme (generală/specifică, activă/pasivă/mixtă), factori de condiționare.", "Jocuri de mișcare — reguli detaliate, organizare, punctaj și variante pentru «Prinde bastonul» și «Comoara ascunsă»."]}], "flashcards": [{"q": "Care sunt cele două categorii de calități motrice?", "a": "Calități motrice de bază (viteza, îndemânarea, rezistența, forța, suplețea) și calități motrice specifice ramurilor/probelor sportive."}, {"q": "Prin ce se realizează în principal acțiunile motrice?", "a": "Cu prezența calităților motrice de bază și pe seama formelor lor de manifestare."}, {"q": "Care sunt cele 5 calități motrice de bază?", "a": "Viteza, îndemânarea, rezistența, forța și suplețea."}], "cloze": {"segments": ["Calitățile motrice sunt de două feluri: calități motrice de", {"answer": "bază", "hint": "5 calități"}, "și calități motrice", {"answer": "specifice", "hint": "ramuri/probe"}, ". Acțiunile motrice se efectuează în principal cu prezența calităților motrice de bază și pe seama", {"answer": "formelor", "hint": "de manifestare"}, "lor."]}, "quiz": [{"q": "1. Care sunt cele două categorii generale de calități motrice?", "opts": ["De bază și specifice", "Aerobe și anaerobe", "Statice și dinamice", "Interne și externe"], "ans": 0}, {"q": "2. Care dintre următoarele NU este calitate motrică de bază?", "opts": ["Viteza", "Forța", "Suplețea", "Strategia de arbitraj"], "ans": 3}, {"q": "3. Pe seama a ce se efectuează acțiunile motrice?", "opts": ["Formelor de manifestare", "Doar echipamentului", "Doar arbitrajului", "Doar pauzelor"], "ans": 0}], "cards": [{"id": "1", "title": "Clasificare: de bază vs. specifice", "focus": "Fundament teoretic"}, {"id": "2", "title": "Viteza & Îndemânarea", "focus": "Rapiditate și adaptare"}, {"id": "3", "title": "Rezistența & Forța", "focus": "Energetică și rezistență"}, {"id": "4", "title": "Suplețea", "focus": "Amplitudine articulară"}, {"id": "5", "title": "Jocuri de mișcare aplicative", "focus": "Transfer în lecția de EFS"}], "errors": [{"err": "Tratarea calităților motrice ca fiind complet independente de formele lor de manifestare", "fix": "Leagă fiecare calitate de bază de formele de manifestare, factorii de condiționare și procedeele metodice."}, {"err": "Ignorarea diferenței dintre calitățile de bază și cele specifice", "fix": "Calitățile de bază sunt comune; cele specifice sunt subordonate ramurii/probei."}], "barem": ["Clasificarea calităților motrice", "Enumerarea celor 5 calități de bază", "Relația cu acțiunile motrice", "Trimiterea la paginile dedicate"]}, "cm-viteza": {"slug": "cm-viteza", "title": "Viteza — Teorie completă", "sub": "Pilonul 1 • TEFS — Definiții, forme de manifestare, factori de condiționare și procedee metodice", "theorySections": [{"heading": "1. Definiții în literatura de specialitate", "bullets": ["Gh. Cârstea: capacitatea organismului de a executa acte și acțiuni motrice cu rapiditate maximă, în funcție de condițiile existente.", "V.M. Zațiorski: capacitatea omului de a efectua acțiuni motrice într-un timp minim.", "A. Nicu: capacitatea de a efectua o mișcare sau o suită de mișcări într-un timp cât mai scurt."]}, {"heading": "2. Forme de manifestare", "bullets": ["Viteza de reacție: timpul scurs de la apariția semnalului până la începutul răspunsului motric. Etape: (1) apariția excitației la receptor, (2) transmiterea pe calea aferentă, (3) analiza semnalului în SNC, (4) transmiterea pe calea eferentă, (5) excitarea mușchilor.", "Viteza de execuție: rapiditatea cu care se desfășoară o acțiune motrică singulară (lovitură, aruncare, desprindere).", "Viteza de repetiție: numărul de execuții ciclice/aciclice realizate într-o unitate de timp.", "Viteza de deplasare: parcurgerea unei distanțe în timp minim (contratimp) sau acoperirea unei distanțe maxime într-un timp prestabilit; poate fi uniformă sau neuniformă (accelerație, decelerație).", "Viteza în regimul altor calități motrice: viteză în regim de forță (detentă/explozie), viteză în regim de îndemânare, viteză în regim de rezistență."]}, {"heading": "3. Factori de condiționare", "bullets": ["Mobilitatea și alternanța proceselor nervoase fundamentale (excitația și inhibiția).", "Viteza de propagare a impulsurilor nervoase și calitatea inervației musculare.", "Viteza de contracție a fibrelor musculare, cu predominanța fibrelor albe (rapide, glicolitice) la actele explozive.", "Sursele energetice imediate (ATP-CP) și capacitatea de mobilizare.", "Forța musculară, elasticitatea și relaxarea neuromusculară (antagoniști/agoniști)."]}, {"heading": "4. Procedee metodice (Gh. Cârstea)", "bullets": ["Exersarea în tempouri maximale: condiții normale, execuții la limită, pauze complete pentru refacerea sistemului nervos și a ATP-CP.", "Exersarea în tempouri supramaximale: condiții ușurate (pante ușoare, tracțiune, distanțe reduse, mingi mai ușoare) pentru depășirea «barierei de viteză».", "Exersarea în tempouri submaximale: condiții ușor îngreunate (teren, vânt, veste/săculeți ușori), fără a altera structura tehnică.", "Exersarea în tempouri alternative: alternarea ritmurilor/vitezelor pe parcursul aceleiași structuri de mișcare."]}], "flashcards": [{"q": "Care sunt cele 5 etape ale vitezei de reacție?", "a": "1) Apariția excitației la receptor, 2) calea aferentă, 3) analiza în SNC, 4) calea eferentă, 5) excitarea mușchilor."}, {"q": "Care sunt cele 4 tempouri metodice la viteză (Gh. Cârstea)?", "a": "Maximale, supramaximale (ușurate), submaximale (îngreunate) și alternative."}, {"q": "Ce tip de fibre musculare favorizează actele rapide?", "a": "Fibrele albe (rapide), alături de forța și elasticitatea musculară."}], "cloze": {"segments": ["Viteza de", {"answer": "reacție", "hint": "semnal → răspuns"}, "parcurge receptorul, calea aferentă, analiza, calea eferentă și mușchiul. Tempourile", {"answer": "supramaximale", "hint": "condiții ușurate"}, "folosesc condiții ușurate, iar cele", {"answer": "submaximale", "hint": "condiții îngreunate"}, "folosesc condiții ușor îngreunate."]}, "quiz": [{"q": "1. Ce este viteza de execuție?", "opts": ["Rapiditatea unei acțiuni singulare", "Numărul de repetiții pe minut", "Timpul de reacție la start", "Rezistența la oboseală"], "ans": 0}, {"q": "2. Ce caracterizează tempourile supramaximale?", "opts": ["Condiții ușurate", "Oboseală maximă", "Pauze incomplete de 5 sec", "Lipsa încălzirii"], "ans": 0}, {"q": "3. Ce este decelerația la viteza de deplasare?", "opts": ["Scăderea vitezei", "Creșterea vitezei", "Menținerea constantă", "Oprirea în afara terenului"], "ans": 0}], "cards": [{"id": "1", "title": "Receptor & apariția excitației", "focus": "Reacție"}, {"id": "2", "title": "Transmitere aferentă & analiză SNC", "focus": "Procesare"}, {"id": "3", "title": "Transmitere eferentă & execuție", "focus": "Contracție"}, {"id": "4", "title": "Repetiție / deplasare cu pauze complete", "focus": "Volum controlat"}, {"id": "5", "title": "Tempouri alternative & transfer în joc", "focus": "Perfecționare"}], "errors": [{"err": "Repetarea exercițiilor de viteză pe fond de oboseală neuromusculară", "fix": "Oprește seria când scade viteza/tehnica; acordă pauze suficiente."}, {"err": "Folosirea îngreunărilor excesive la viteză", "fix": "Îngreunarea prea mare transformă exercițiul în forță și strică ritmul."}], "barem": ["Definiții (Cârstea, Zațiorski, Nicu)", "Forme de manifestare", "Factori de condiționare", "Procedee metodice (tempouri)"]}, "cm-indemanarea": {"slug": "cm-indemanarea", "title": "Îndemânarea — Teorie completă", "sub": "Pilonul 1 • TEFS — Definiții, forme, factori neuro-cognitivi și procedee metodice", "theorySections": [{"heading": "1. Definiții în literatura de specialitate", "bullets": ["Gh. Cârstea: capacitatea de a efectua acte și acțiuni motrice în condiții variate și neobișnuite, cu eficiență maximă și consum minim de energie.", "A. Dragnea: capacitatea de a însuși rapid mișcări noi și de a adapta prompt repertoriul motric la situații schimbătoare."]}, {"heading": "2. Forme de manifestare", "bullets": ["Îndemânarea generală: capacitate largă de coordonare și adaptare în viața cotidiană și în mai multe sporturi.", "Îndemânarea specifică: coordonare fină și tactică adaptată unei ramuri/probe (dribling, pasă, aterizare).", "Îndemânarea în regimul altor calități: îndemânare în regim de viteză, forță sau rezistență."]}, {"heading": "3. Factori de condiționare", "bullets": ["Mobilitatea proceselor corticale și calitatea analizatorilor (vizual, kinestezic, vestibular, auditiv).", "Inervația musculară fină și sincronizarea inter-/intramusculară.", "Resursele energetice și nivelul altor calități motrice (suplețe, forță, viteză).", "Repertoriul de deprinderi motrice acumulate, capacitatea de anticipare și gândirea (convergentă, divergentă, creativă)."]}, {"heading": "4. Procedee metodice", "bullets": ["Exersarea în condiții constante: repetarea multiplă a structurii pentru stabilizarea mecanismului de bază.", "Exersarea în condiții complexe: combinarea elementelor tehnice, schimbarea ritmului sau adăugarea sarcinilor secundare.", "Exersarea în condiții variabile: modificarea spațiului, suprafeței, aparatelor, adversarilor sau prezenței spectatorilor."]}], "flashcards": [{"q": "Ce urmărește îndemânarea conform lui Gh. Cârstea?", "a": "Eficiență maximă și consum minim de energie în condiții variate și neobișnuite."}, {"q": "Care sunt cele 3 categorii de procedee la îndemânare?", "a": "Condiții constante, condiții complexe și condiții variabile."}], "cloze": {"segments": ["Îndemânarea se manifestă în condiții variate cu eficiență maximă și consum", {"answer": "minim", "hint": "de energie"}, ". Procedeele metodice includ condiții constante, complexe și", {"answer": "variabile", "hint": "spațiu/adversari"}, "."]}, "quiz": [{"q": "1. Ce analizator este esențial pentru simțul echilibrului?", "opts": ["Vestibular", "Olfactiv", "Gustativ", "Termic"], "ans": 0}, {"q": "2. Ce reprezintă condițiile complexe?", "opts": ["Combinarea elementelor/sarcinilor", "Repetarea identică", "Lipsa feedback-ului", "Pauză totală"], "ans": 0}], "cards": [{"id": "1", "title": "Condiții constante (bază tehnică)", "focus": "Inițiere"}, {"id": "2", "title": "Activarea analizatorilor & repertoriului", "focus": "Transfer"}, {"id": "3", "title": "Condiții complexe (înlănțuiri)", "focus": "Consolidare"}, {"id": "4", "title": "Condiții variabile (spațiu, adversar)", "focus": "Adaptare"}, {"id": "5", "title": "Soluții creative în joc", "focus": "Perfecționare"}], "errors": [{"err": "Introducerea adversarilor/variabilității înainte de fixarea structurii", "fix": "Consolidează în condiții constante, apoi crește complexitatea și variabilitatea."}], "barem": ["Definiții", "Forme de manifestare", "Factori neuro-cognitivi", "Procedee metodice"]}, "cm-rezistenta": {"slug": "cm-rezistenta", "title": "Rezistența — Teorie completă", "sub": "Pilonul 1 • TEFS — Definiții, forme (generală/specifică, aerobă/anaerobă), factori și procedee", "theorySections": [{"heading": "1. Definiții în literatura de specialitate", "bullets": ["A. Demeter: capacitatea organismului de a susține un efort de durată fără scăderea randamentului, urmată de restabilire rapidă.", "Gh. Cârstea: capacitatea de a efectua acte/acțiuni motrice pe o durată relativ lungă, cu intensitate relativ mare.", "A. Dragnea: capacitatea psiho-fizică a organismului de a rezista la oboseală."]}, {"heading": "2. Forme de manifestare", "bullets": ["După ponderea masei musculare: generală (angrenează ~70% din masa musculară) și specifică (ramură/probă).", "După sursa energetică/durată (în sinteza cursului): anaerobă (45 s–2 min, intensitate 95–100%) și aerobă (>2 min).", "După regimul de intensitate: intensitate constantă sau intensitate variabilă."]}, {"heading": "3. Factori de condiționare", "bullets": ["Stabilitatea proceselor nervoase și rezistența la inhibiția de protecție.", "Capacitatea funcțională a sistemelor cardiovascular, respirator și endocrin.", "Tipologia fibrelor musculare (predominanța fibrelor lente/roșii la efortul aerob) și rezervele energetice.", "Factorii psihici: voința, motivația, toleranța la disconfort."]}, {"heading": "4. Procedee metodice", "bullets": ["Variația volumului: eforturi uniforme (continue) și eforturi repetate.", "Variația intensității: eforturi variabile (fartlek/schimbări de ritm) și eforturi progresive.", "Procedeul cu intervale: alternarea riguroasă a repetițiilor cu pauze normate, controlând volumul și intensitatea."]}], "flashcards": [{"q": "Ce procent din masa musculară angrenează rezistența generală (în sinteză)?", "a": "Aproximativ 70% din masa musculară."}, {"q": "Care sunt cele 3 direcții procedurale la rezistență?", "a": "Variația volumului, variația intensității și procedeul cu intervale."}], "cloze": {"segments": ["Efortul aerob depășește", {"answer": "două", "hint": "minute"}, "minute, iar procedeul cu", {"answer": "intervale", "hint": "pauze normate"}, "controlează efortul pe repetiții."]}, "quiz": [{"q": "1. Ce durată are rezistența anaerobă în sinteza cursului?", "opts": ["45 sec – 2 minute", "5–10 secunde", "Peste 3 ore", "Sub 1 secundă"], "ans": 0}, {"q": "2. Ce este efortul uniform?", "opts": ["Efort continuu fără variații bruște", "Sprinturi de 3 secunde", "Exerciții statice", "Pauze lungi"], "ans": 0}], "cards": [{"id": "1", "title": "Acomodare & efort uniform", "focus": "Bază aerobă"}, {"id": "2", "title": "Variația volumului", "focus": "Durată"}, {"id": "3", "title": "Variația intensității", "focus": "Ritmul efortului"}, {"id": "4", "title": "Procedeul cu intervale", "focus": "Control"}, {"id": "5", "title": "Revenire & refacere", "focus": "Echilibru"}], "errors": [{"err": "Pornirea în ritm prea alert la alergările de durată", "fix": "Stabilește un ritm sustenabil și crește progresiv volumul."}], "barem": ["Definiții", "Forme (generală/specifică, aerobă/anaerobă)", "Factori", "Procedee metodice"]}, "cm-forta": {"slug": "cm-forta", "title": "Forța — Teorie completă", "sub": "Pilonul 1 • TEFS — Definiții, forme, factori biomecanici/neurologici și procedee metodice", "theorySections": [{"heading": "1. Definiții în literatura de specialitate", "bullets": ["Gh. Cârstea: capacitatea de a învinge o rezistență internă sau externă prin intermediul contracției musculare.", "A. Dragnea: capacitatea de a realiza eforturi de învingere, menținere sau cedare față de o rezistență."]}, {"heading": "2. Forme de manifestare", "bullets": ["După întindere: forță generală și forță locală.", "După specificitate: forță generală și forță specifică.", "După regimul contracției: statică (izometrică), dinamică (concentrică/excentrică) și mixtă.", "După raportul cu greutatea corporală: absolută și relativă.", "În regimul altor calități: forță în regim de viteză, rezistență sau îndemânare."]}, {"heading": "3. Factori de condiționare", "bullets": ["Concentrarea proceselor nervoase și recrutarea unităților motorii.", "Diametrul (secțiunea fiziologică) și lungimea mușchiului, unghiul segmentelor articulare.", "Structura osoasă, articulațiile, ligamentele, motivația și durata contracției."]}, {"heading": "4. Procedee metodice", "bullets": ["Exerciții cu greutăți / obiecte (haltere, gantere, mingi medicinale).", "Lucrul în circuit (frontal sau pe grupe): circuit scurt (4–6 exerciții), mediu (8–9 exerciții), lung (10–12 exerciții).", "Izometria, power-training, exerciții izotonice intense/rapide, repetate până la refuz (cu precauții la elevi)."]}], "flashcards": [{"q": "Care este lungimea circuitelor de forță?", "a": "Scurt: 4–6 exerciții; mediu: 8–9 exerciții; lung: 10–12 exerciții."}, {"q": "Care sunt cele 3 regimuri menționate de A. Dragnea?", "a": "Învingere, menținere și cedare."}], "cloze": {"segments": ["Circuitul de forță poate fi scurt (4–6), mediu (", {"answer": "8–9", "hint": "stații"}, ") sau lung (10–12 exerciții), iar lucrul se poate organiza frontal sau pe", {"answer": "grupe", "hint": "formație"}, "."]}, "quiz": [{"q": "1. Câte exerciții are un circuit lung de forță?", "opts": ["10–12", "2–3", "4–5", "20–25"], "ans": 0}, {"q": "2. Ce caracterizează forța statică?", "opts": ["Menținere fără deplasarea segmentelor", "Sprint maxim", "Sărituri repetate", "Înot de durată"], "ans": 0}], "cards": [{"id": "1", "title": "Activare & aliniament articular", "focus": "Siguranță"}, {"id": "2", "title": "Circuit scurt (4–6 stații)", "focus": "Inițiere"}, {"id": "3", "title": "Circuit mediu (8–9 stații)", "focus": "Consolidare"}, {"id": "4", "title": "Circuit lung (10–12 stații)", "focus": "Perfecționare"}, {"id": "5", "title": "Stretching & compensare", "focus": "Refacere"}], "errors": [{"err": "Folosirea încărcăturilor mari la copii/adolescenți fără control postural", "fix": "Folosește greutatea corporală, circuite adaptate și tehnică impecabilă."}], "barem": ["Definiții", "Forme de manifestare", "Factori", "Procedee (inclusiv circuite)"]}, "cm-supletea": {"slug": "cm-supletea", "title": "Suplețea — Teorie completă", "sub": "Pilonul 1 • TEFS — Definiție, forme de manifestare și factori de condiționare", "theorySections": [{"heading": "1. Definiție", "paragraphs": ["Suplețea este capacitatea organismului de a executa mișcări cu mare amplitudine în una sau mai multe articulații, în funcție de structura articulară și elasticitatea țesuturilor moi."]}, {"heading": "2. Forme de manifestare", "bullets": ["Suplețe generală (mobilitate în marile articulații) și specifică (cerințe ale probei/ramurii).", "Suplețe activă (prin contracția musculaturii proprii), pasivă (cu ajutorul unui partener, greutăți, aparate) și mixtă."]}, {"heading": "3. Factori de condiționare", "bullets": ["Tipul articulației și structura capsulei/ligamentelor.", "Masa și tonusul muscular, capacitatea de întindere a musculaturii antagoniste.", "Vârsta, genul (în general, amplitudinea este mai mare la sexul feminin), temperatura ambientală și ritmul diurn."]}], "flashcards": [{"q": "Care sunt formele supleței?", "a": "Generală, specifică, activă, pasivă și mixtă."}, {"q": "Ce factori externi/biologici influențează suplețea?", "a": "Vârsta, genul, temperatura ambientală, ritmul diurn, masa și tonusul muscular."}], "cloze": {"segments": ["Suplețea este capacitatea de a executa mișcări cu mare", {"answer": "amplitudine", "hint": "articulară"}, ", având forme active, pasive și", {"answer": "mixte", "hint": "combinate"}, "."]}, "quiz": [{"q": "1. Ce este suplețea pasivă?", "opts": ["Amplitudine obținută cu ajutor extern", "Amplitudine doar prin sprint", "Forță maximală", "Reacție la fluier"], "ans": 0}], "cards": [{"id": "1", "title": "Încălzire & creșterea temperaturii", "focus": "Pregătire"}, {"id": "2", "title": "Mobilitate activă controlată", "focus": "Control"}, {"id": "3", "title": "Mobilitate pasivă / partener", "focus": "Amplitudine"}, {"id": "4", "title": "Forme mixte în structuri", "focus": "Integrare"}, {"id": "5", "title": "Relaxare post-efort", "focus": "Refacere"}], "errors": [{"err": "Forțarea articulațiilor la începutul lecției fără încălzire", "fix": "Încălzește organismul înainte și evită întinderile bruște/dureroase."}], "barem": ["Definiție", "Forme (generală/specifică, activă/pasivă/mixtă)", "Factori de condiționare"]}, "cm-jocuri-miscare": {"slug": "cm-jocuri-miscare", "title": "Jocuri de mișcare — Teorie completă", "sub": "Pilonul 1 • TEFS — «Prinde bastonul» și «Comoara ascunsă» (organizare, reguli, variante)", "theorySections": [{"heading": "1. Jocul «Prinde bastonul»", "paragraphs": ["Elevii sunt așezați în cerc (distanță de ~1,5 m), fiecare ținând un baston vertical pe sol. La semnalul cadrului didactic (fluier sau numere: 1 = dreapta, 2 = stânga), elevii lasă bastonul și încearcă să îl prindă pe al colegului înainte să cadă.", "Variante: cu eliminare (cei care scapă bastonul ies temporar) sau cu punctaj fără eliminare (menține densitatea motrică pentru toți elevii)."]}, {"heading": "2. Jocul «Comoara ascunsă»", "paragraphs": ["Colectivul se împarte în 3 echipe așezate în șiruri. În spațiul de joc sunt dispuse conuri/obiecte ascunse (de ex. 14 din 20). Jocul se desfășoară sub formă de ștafetă, în 2–3 reprize (2–3 min/repriză), 1 punct pentru fiecare obiect adus corect.", "Se urmăresc regulile de fair-play, ordinea la predarea ștafetei și variantele de deplasare/transport (alergare, pas săltat, transport cu două mâini)."]}], "flashcards": [{"q": "Ce calități dezvoltă «Prinde bastonul»?", "a": "Viteza de reacție, coordonarea și orientarea spațială (stânga–dreapta)."}, {"q": "Care este durata și punctajul la «Comoara ascunsă»?", "a": "2–3 reprize de câte 2–3 minute; 1 punct pentru fiecare obiect descoperit."}], "cloze": {"segments": ["În jocul «Prinde bastonul», elevii stau în cerc la ~1,5 m, iar în «Comoara ascunsă» fiecare obiect valorează", {"answer": "un", "hint": "punct"}, "punct."]}, "quiz": [{"q": "1. Ce variantă menține mai bine densitatea motrică la «Prinde bastonul»?", "opts": ["Punctaj fără eliminare", "Eliminare imediată", "Stat pe bancă", "Fără semnal"], "ans": 0}], "cards": [{"id": "1", "title": "Așezare & distanțe de siguranță", "focus": "Organizare"}, {"id": "2", "title": "Explicarea & demonstrarea regulilor", "focus": "Claritate"}, {"id": "3", "title": "Desfășurare & semnale", "focus": "Execuție"}, {"id": "4", "title": "Variante de deplasare / punctaj", "focus": "Adaptare"}, {"id": "5", "title": "Aprecieri & fair-play", "focus": "Concluzii"}], "errors": [{"err": "Eliminarea timpurie a elevilor slabi motric", "fix": "Folosește varianta cu punctaj fără eliminare pentru incluziune și densitate."}], "barem": ["Organizare & reguli «Prinde bastonul»", "Organizare & reguli «Comoara ascunsă»", "Variante și măsuri de securitate"]}, "lectia-efs": {"slug": "lectia-efs", "title": "Lecția de educație fizică și sport", "sub": "Pilonul 2 • Didactica și metodica predării — Modul complet de studiu (30 min)", "theorySections": [{"heading": "Definiție și rol", "paragraphs": ["Lecția de educație fizică și sport este forma principală de organizare a activității didactice prin care elevii își dezvoltă capacitățile motrice, competențele și atitudinile față de mișcare, de regulă în 2–3 ore pe săptămână conform programei școlare."]}, {"heading": "Verigi permanente", "bullets": ["Organizarea colectivului de elevi.", "Pregătirea organismului pentru efort (încălzirea).", "Influențarea selectivă a aparatului locomotor.", "Liniștirea organismului după efort.", "Aprecieri și recomandări."]}, {"heading": "Verigi variabile", "bullets": ["Dezvoltarea calităților motrice.", "Învățarea, consolidarea sau perfecționarea deprinderilor și priceperilor motrice."]}, {"heading": "Organizare, dozare și evaluare", "bullets": ["Forme: frontală, pe perechi, pe echipe/pe ateliere, individuală.", "Dozare: volum, intensitate, complexitate.", "Densități: motrică, pedagogică, fiziologică; probe S.N.Ș.E."]}], "flashcards": [{"q": "Care sunt verigile permanente?", "a": "Organizarea colectivului, încălzirea, influențarea selectivă, liniștirea organismului, aprecieri și recomandări."}, {"q": "Care sunt cele 3 densități urmărite?", "a": "Motrică, pedagogică și fiziologică."}], "cloze": {"segments": ["Lecția de EFS se desfășoară de regulă în", {"answer": "2–3", "hint": "ore/săptămână"}, "ore/săptămână, iar evaluarea folosește probe din", {"answer": "S.N.Ș.E.", "hint": "acronim"}, "."]}, "quiz": [{"q": "Care este o verigă permanentă?", "opts": ["Influențarea selectivă a aparatului locomotor", "Joc bilateral", "Arbitraj final", "Niciuna"], "ans": 0}], "barem": ["Definiție", "Verigi permanente vs. variabile", "Dozare & densități", "S.N.Ș.E."], "cards": [{"id": "1", "title": "Organizarea colectivului", "focus": "Permanentă"}, {"id": "2", "title": "Pregătirea organismului", "focus": "Permanentă"}, {"id": "3", "title": "Influențarea selectivă", "focus": "Permanentă"}, {"id": "4", "title": "Verigi variabile (temă)", "focus": "Variabilă"}, {"id": "5", "title": "Liniștirea + aprecieri", "focus": "Permanentă"}], "errors": [{"err": "Confundarea verigilor permanente cu cele variabile", "fix": "Încălzirea, influențarea selectivă și liniștirea sunt permanente."}]}, "atletism-lungime": {"slug": "atletism-lungime", "title": "Săritura în lungime cu elan (1 ½ pași)", "sub": "Pilonul 3 • Metodica disciplinelor și ramurilor sportive — Atletism", "theorySections": [{"heading": "Repere tehnico-metodice", "bullets": ["Elan accelerat controlat (etalonare 20–30 m).", "Bătaie-desprindere energică.", "Zbor (1 ½ pași) cu echilibru.", "Aterizare amortizată pe picioare."]}], "flashcards": [{"q": "Care este etalonarea obișnuită a elanului?", "a": "20–30 m."}], "cloze": {"segments": ["Etalonarea elanului se face de regulă pe", {"answer": "20–30", "hint": "metri"}, "m."]}, "quiz": [{"q": "Ce greșeală eviți la aterizare?", "opts": ["Căderea înapoi", "Picioarele înainte", "Amortizarea", "Privirea înainte"], "ans": 0}], "cards": [{"id": "1", "title": "Aterizarea și echilibrul în nisip.", "focus": "Etapa 1", "warn": "Nu crește viteza elanului dacă elevul cade pe spate."}, {"id": "2", "title": "Bătaia-desprinderea după 3–5 pași.", "focus": "Etapa 2"}, {"id": "3", "title": "Zborul după 5–7 pași (obstacole 30–40 cm).", "focus": "Etapa 3"}, {"id": "4", "title": "Elanul și etalonarea (20–30 m).", "focus": "Etapa 4"}, {"id": "5", "title": "Cuplarea integrală.", "focus": "Etapa 5"}], "errors": [{"err": "Frânare înainte de bătaie", "fix": "Menține ritmul și frecvența pe ultimii pași."}], "barem": ["Ordinea metodică", "Etalonarea", "Zborul", "Corecții"]}, "concepte-legaturi": {"slug": "concepte-legaturi", "title": "Concepte & legături (start)", "sub": "Pilonul 1 • TEFS — Punct de plecare și harta calităților motrice", "theorySections": [{"heading": "Clasificare generală și legături", "paragraphs": ["Calitățile motrice se împart în calități motrice de bază (viteza, îndemânarea, rezistența, forța, suplețea) și calități motrice specifice unor ramuri și probe sportive.", "Acțiunile motrice se desfășoară în principal prin prezența calităților motrice de bază și pe seama formelor lor de manifestare."], "bullets": ["Viteza: definiții (Cârstea, Zațiorski, Nicu), reacție, execuție, repetiție, deplasare, factori, tempouri.", "Îndemânarea: definiții, forme, analizatori/factori, condiții constante/complexe/variabile.", "Rezistența: definiții, generală (~70% masă musculară)/specifică, aerobă/anaerobă, variații și intervale.", "Forța: definiții, forme, factori, circuite (scurt 4–6, mediu 8–9, lung 10–12) și procedee.", "Suplețea: definiție, forme, factori biologici și de mediu.", "Jocuri de mișcare: «Prinde bastonul» și «Comoara ascunsă»."]}], "flashcards": [{"q": "Care sunt cele două categorii de calități motrice?", "a": "Calități motrice de bază (viteza, îndemânarea, rezistența, forța, suplețea) și calități motrice specifice ramurilor/probelor sportive."}, {"q": "Prin ce se realizează în principal acțiunile motrice?", "a": "Cu prezența calităților motrice de bază și pe seama formelor lor de manifestare."}, {"q": "Care sunt cele 5 calități motrice de bază?", "a": "Viteza, îndemânarea, rezistența, forța și suplețea."}], "cloze": {"segments": ["Calitățile motrice sunt de două feluri: calități motrice de", {"answer": "bază", "hint": "5 calități"}, "și calități motrice", {"answer": "specifice", "hint": "ramuri/probe"}, ". Acțiunile motrice se efectuează în principal cu prezența calităților motrice de bază și pe seama", {"answer": "formelor", "hint": "de manifestare"}, "lor."]}, "quiz": [{"q": "1. Care sunt cele două categorii generale de calități motrice?", "opts": ["De bază și specifice", "Aerobe și anaerobe", "Statice și dinamice", "Interne și externe"], "ans": 0}, {"q": "2. Care dintre următoarele NU este calitate motrică de bază?", "opts": ["Viteza", "Forța", "Suplețea", "Strategia de arbitraj"], "ans": 3}, {"q": "3. Pe seama a ce se efectuează acțiunile motrice?", "opts": ["Formelor de manifestare", "Doar echipamentului", "Doar arbitrajului", "Doar pauzelor"], "ans": 0}], "cards": [{"id": "1", "title": "Clasificare: de bază vs. specifice", "focus": "Fundament teoretic"}, {"id": "2", "title": "Viteza & Îndemânarea", "focus": "Rapiditate și adaptare"}, {"id": "3", "title": "Rezistența & Forța", "focus": "Energetică și rezistență"}, {"id": "4", "title": "Suplețea", "focus": "Amplitudine articulară"}, {"id": "5", "title": "Jocuri de mișcare aplicative", "focus": "Transfer în lecția de EFS"}], "errors": [{"err": "Tratarea calităților motrice ca fiind complet independente de formele lor de manifestare", "fix": "Leagă fiecare calitate de bază de formele de manifestare, factorii de condiționare și procedeele metodice."}, {"err": "Ignorarea diferenței dintre calitățile de bază și cele specifice", "fix": "Calitățile de bază sunt comune; cele specifice sunt subordonate ramurii/probei."}], "barem": ["Clasificarea calităților motrice", "Enumerarea celor 5 calități de bază", "Relația cu acțiunile motrice", "Trimiterea la paginile dedicate"]}, "t2012-notiuni-fundamentale": {"slug": "t2012-notiuni-fundamentale", "title": "1. Noțiuni fundamentale în EFS", "sub": "1.1 Educația fizică, 1.2 Sportul, 1.3 Antrenamentul, 1.4 Dezvoltarea fizică, 1.5–1.22 Concepte", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "1. Noțiuni fundamentale în EFS", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-ideal-functii-obiective": {"slug": "t2012-ideal-functii-obiective", "title": "2–4. Ideal, funcții, concepții și obiective", "sub": "Idealul, funcțiile, școlile de gândire, concepții actuale, obiective generale/specifice/operaționale", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "2–4. Ideal, funcții, concepții și obiective", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-subsisteme-organizare": {"slug": "t2012-subsisteme-organizare", "title": "5–6. Subsisteme și forme de organizare", "sub": "Subsistemele educației fizice; forme de organizare în ciclul primar, gimnazial și liceal", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "5–6. Subsisteme și forme de organizare", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-varste-invatare": {"slug": "t2012-varste-invatare", "title": "7–8. Vârstele școlare și învățarea motrică", "sub": "Antepubertară, pubertară, postpubertară; etapele formării deprinderilor, transfer și interferență", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "7–8. Vârstele școlare și învățarea motrică", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-deprinderi-priceperi": {"slug": "t2012-deprinderi-priceperi", "title": "9–10. Cunoștințe, deprinderi și priceperi", "sub": "Deprinderi motrice de bază, aplicativ-utilitare, parcursuri, priceperi motrice", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "9–10. Cunoștințe, deprinderi și priceperi", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-calitati-motrice": {"slug": "t2012-calitati-motrice", "title": "11. Calități motrice", "sub": "11.1 Viteza • 11.2 Îndemânarea • 11.3 Forța • 11.4 Rezistența • 11.5 Suplețea", "theorySections": [{"heading": "1. Clasificarea generală a calităților motrice", "paragraphs": ["Calitățile motrice sunt însușiri ale organismului uman, structurate pe baza interacțiunii dintre factorii genetici (înnăscuți) și cei dobândiți prin exersare sistematică și dirijată.", "În literatura de specialitate din domeniul Educației Fizice și Sportului, calitățile motrice sunt de două feluri: calități motrice de bază (viteza, îndemânarea, rezistența, forța, suplețea) și calități motrice specifice unor ramuri și probe sportive."], "bullets": ["Calități motrice de bază: viteza, îndemânarea, rezistența, forța, suplețea — stau la baza oricărei activități corporale și se regăsesc în toate disciplinele.", "Calități motrice specifice: forme particularizate cerute de regulamentul, biomecanica și specificul energetic al fiecărei ramuri/probe (de ex. detentă specifică, rezistență în regim de viteză, forță explozivă la aruncări)."]}, {"heading": "2. Relația cu acțiunile motrice și formele de manifestare", "paragraphs": ["Acțiunile motrice se efectuează în principal cu prezența calităților motrice de bază și pe seama formelor lor de manifestare.", "În practica școlară și de performanță, calitățile motrice nu se manifestă izolat, ci în combinații (viteză în regim de forță, forță în regim de rezistență, îndemânare în regim de viteză), iar dezvoltarea lor trebuie corelată cu etapele ontogenetice și cu verigile lecției de EFS."]}, {"heading": "3. Paginile dedicate din acest modul", "bullets": ["Viteza — definiții (Cârstea, Zațiorski, Nicu), forme (reacție, execuție, repetiție, deplasare, uniformă/neuniformă, combinată), factori, procedee metodice (tempouri).", "Îndemânarea — definiții (Cârstea, Dragnea), forme, factori (neurologici, senzoriali, cognitivi), procedee (condiții constante, complexe, variabile).", "Rezistența — definiții (Demeter, Cârstea, Dragnea), forme (generală/specifică, aerobă/anaerobă), factori, procedee (volum, intensitate, intervale).", "Forța — definiții (Cârstea, Dragnea), forme (generală/locală, statică/dinamică/mixtă, absolută/relativă), factori, procedee (greutăți, circuite scurte/medii/lungi, izometrie).", "Suplețea — definiție, forme (generală/specifică, activă/pasivă/mixtă), factori de condiționare.", "Jocuri de mișcare — reguli detaliate, organizare, punctaj și variante pentru «Prinde bastonul» și «Comoara ascunsă»."]}, {"heading": "1. Definiții în literatura de specialitate", "bullets": ["Gh. Cârstea: capacitatea organismului de a executa acte și acțiuni motrice cu rapiditate maximă, în funcție de condițiile existente.", "V.M. Zațiorski: capacitatea omului de a efectua acțiuni motrice într-un timp minim.", "A. Nicu: capacitatea de a efectua o mișcare sau o suită de mișcări într-un timp cât mai scurt."]}, {"heading": "2. Forme de manifestare", "bullets": ["Viteza de reacție: timpul scurs de la apariția semnalului până la începutul răspunsului motric. Etape: (1) apariția excitației la receptor, (2) transmiterea pe calea aferentă, (3) analiza semnalului în SNC, (4) transmiterea pe calea eferentă, (5) excitarea mușchilor.", "Viteza de execuție: rapiditatea cu care se desfășoară o acțiune motrică singulară (lovitură, aruncare, desprindere).", "Viteza de repetiție: numărul de execuții ciclice/aciclice realizate într-o unitate de timp.", "Viteza de deplasare: parcurgerea unei distanțe în timp minim (contratimp) sau acoperirea unei distanțe maxime într-un timp prestabilit; poate fi uniformă sau neuniformă (accelerație, decelerație).", "Viteza în regimul altor calități motrice: viteză în regim de forță (detentă/explozie), viteză în regim de îndemânare, viteză în regim de rezistență."]}, {"heading": "3. Factori de condiționare", "bullets": ["Mobilitatea și alternanța proceselor nervoase fundamentale (excitația și inhibiția).", "Viteza de propagare a impulsurilor nervoase și calitatea inervației musculare.", "Viteza de contracție a fibrelor musculare, cu predominanța fibrelor albe (rapide, glicolitice) la actele explozive.", "Sursele energetice imediate (ATP-CP) și capacitatea de mobilizare.", "Forța musculară, elasticitatea și relaxarea neuromusculară (antagoniști/agoniști)."]}, {"heading": "4. Procedee metodice (Gh. Cârstea)", "bullets": ["Exersarea în tempouri maximale: condiții normale, execuții la limită, pauze complete pentru refacerea sistemului nervos și a ATP-CP.", "Exersarea în tempouri supramaximale: condiții ușurate (pante ușoare, tracțiune, distanțe reduse, mingi mai ușoare) pentru depășirea «barierei de viteză».", "Exersarea în tempouri submaximale: condiții ușor îngreunate (teren, vânt, veste/săculeți ușori), fără a altera structura tehnică.", "Exersarea în tempouri alternative: alternarea ritmurilor/vitezelor pe parcursul aceleiași structuri de mișcare."]}, {"heading": "1. Definiții în literatura de specialitate", "bullets": ["Gh. Cârstea: capacitatea de a efectua acte și acțiuni motrice în condiții variate și neobișnuite, cu eficiență maximă și consum minim de energie.", "A. Dragnea: capacitatea de a însuși rapid mișcări noi și de a adapta prompt repertoriul motric la situații schimbătoare."]}, {"heading": "2. Forme de manifestare", "bullets": ["Îndemânarea generală: capacitate largă de coordonare și adaptare în viața cotidiană și în mai multe sporturi.", "Îndemânarea specifică: coordonare fină și tactică adaptată unei ramuri/probe (dribling, pasă, aterizare).", "Îndemânarea în regimul altor calități: îndemânare în regim de viteză, forță sau rezistență."]}, {"heading": "3. Factori de condiționare", "bullets": ["Mobilitatea proceselor corticale și calitatea analizatorilor (vizual, kinestezic, vestibular, auditiv).", "Inervația musculară fină și sincronizarea inter-/intramusculară.", "Resursele energetice și nivelul altor calități motrice (suplețe, forță, viteză).", "Repertoriul de deprinderi motrice acumulate, capacitatea de anticipare și gândirea (convergentă, divergentă, creativă)."]}, {"heading": "4. Procedee metodice", "bullets": ["Exersarea în condiții constante: repetarea multiplă a structurii pentru stabilizarea mecanismului de bază.", "Exersarea în condiții complexe: combinarea elementelor tehnice, schimbarea ritmului sau adăugarea sarcinilor secundare.", "Exersarea în condiții variabile: modificarea spațiului, suprafeței, aparatelor, adversarilor sau prezenței spectatorilor."]}, {"heading": "1. Definiții în literatura de specialitate", "bullets": ["Gh. Cârstea: capacitatea de a învinge o rezistență internă sau externă prin intermediul contracției musculare.", "A. Dragnea: capacitatea de a realiza eforturi de învingere, menținere sau cedare față de o rezistență."]}, {"heading": "2. Forme de manifestare", "bullets": ["După întindere: forță generală și forță locală.", "După specificitate: forță generală și forță specifică.", "După regimul contracției: statică (izometrică), dinamică (concentrică/excentrică) și mixtă.", "După raportul cu greutatea corporală: absolută și relativă.", "În regimul altor calități: forță în regim de viteză, rezistență sau îndemânare."]}, {"heading": "3. Factori de condiționare", "bullets": ["Concentrarea proceselor nervoase și recrutarea unităților motorii.", "Diametrul (secțiunea fiziologică) și lungimea mușchiului, unghiul segmentelor articulare.", "Structura osoasă, articulațiile, ligamentele, motivația și durata contracției."]}, {"heading": "4. Procedee metodice", "bullets": ["Exerciții cu greutăți / obiecte (haltere, gantere, mingi medicinale).", "Lucrul în circuit (frontal sau pe grupe): circuit scurt (4–6 exerciții), mediu (8–9 exerciții), lung (10–12 exerciții).", "Izometria, power-training, exerciții izotonice intense/rapide, repetate până la refuz (cu precauții la elevi)."]}, {"heading": "1. Definiții în literatura de specialitate", "bullets": ["A. Demeter: capacitatea organismului de a susține un efort de durată fără scăderea randamentului, urmată de restabilire rapidă.", "Gh. Cârstea: capacitatea de a efectua acte/acțiuni motrice pe o durată relativ lungă, cu intensitate relativ mare.", "A. Dragnea: capacitatea psiho-fizică a organismului de a rezista la oboseală."]}, {"heading": "2. Forme de manifestare", "bullets": ["După ponderea masei musculare: generală (angrenează ~70% din masa musculară) și specifică (ramură/probă).", "După sursa energetică/durată (în sinteza cursului): anaerobă (45 s–2 min, intensitate 95–100%) și aerobă (>2 min).", "După regimul de intensitate: intensitate constantă sau intensitate variabilă."]}, {"heading": "3. Factori de condiționare", "bullets": ["Stabilitatea proceselor nervoase și rezistența la inhibiția de protecție.", "Capacitatea funcțională a sistemelor cardiovascular, respirator și endocrin.", "Tipologia fibrelor musculare (predominanța fibrelor lente/roșii la efortul aerob) și rezervele energetice.", "Factorii psihici: voința, motivația, toleranța la disconfort."]}, {"heading": "4. Procedee metodice", "bullets": ["Variația volumului: eforturi uniforme (continue) și eforturi repetate.", "Variația intensității: eforturi variabile (fartlek/schimbări de ritm) și eforturi progresive.", "Procedeul cu intervale: alternarea riguroasă a repetițiilor cu pauze normate, controlând volumul și intensitatea."]}, {"heading": "1. Definiție", "paragraphs": ["Suplețea este capacitatea organismului de a executa mișcări cu mare amplitudine în una sau mai multe articulații, în funcție de structura articulară și elasticitatea țesuturilor moi."]}, {"heading": "2. Forme de manifestare", "bullets": ["Suplețe generală (mobilitate în marile articulații) și specifică (cerințe ale probei/ramurii).", "Suplețe activă (prin contracția musculaturii proprii), pasivă (cu ajutorul unui partener, greutăți, aparate) și mixtă."]}, {"heading": "3. Factori de condiționare", "bullets": ["Tipul articulației și structura capsulei/ligamentelor.", "Masa și tonusul muscular, capacitatea de întindere a musculaturii antagoniste.", "Vârsta, genul (în general, amplitudinea este mai mare la sexul feminin), temperatura ambientală și ritmul diurn."]}], "flashcards": [{"q": "Care sunt cele două categorii de calități motrice?", "a": "Calități motrice de bază (viteza, îndemânarea, rezistența, forța, suplețea) și calități motrice specifice ramurilor/probelor sportive."}, {"q": "Prin ce se realizează în principal acțiunile motrice?", "a": "Cu prezența calităților motrice de bază și pe seama formelor lor de manifestare."}, {"q": "Care sunt cele 5 calități motrice de bază?", "a": "Viteza, îndemânarea, rezistența, forța și suplețea."}, {"q": "Care sunt cele 5 etape ale vitezei de reacție?", "a": "1) Apariția excitației la receptor, 2) calea aferentă, 3) analiza în SNC, 4) calea eferentă, 5) excitarea mușchilor."}, {"q": "Care sunt cele 4 tempouri metodice la viteză (Gh. Cârstea)?", "a": "Maximale, supramaximale (ușurate), submaximale (îngreunate) și alternative."}, {"q": "Ce tip de fibre musculare favorizează actele rapide?", "a": "Fibrele albe (rapide), alături de forța și elasticitatea musculară."}, {"q": "Ce urmărește îndemânarea conform lui Gh. Cârstea?", "a": "Eficiență maximă și consum minim de energie în condiții variate și neobișnuite."}, {"q": "Care sunt cele 3 categorii de procedee la îndemânare?", "a": "Condiții constante, condiții complexe și condiții variabile."}, {"q": "Care este lungimea circuitelor de forță?", "a": "Scurt: 4–6 exerciții; mediu: 8–9 exerciții; lung: 10–12 exerciții."}, {"q": "Care sunt cele 3 regimuri menționate de A. Dragnea?", "a": "Învingere, menținere și cedare."}, {"q": "Ce procent din masa musculară angrenează rezistența generală (în sinteză)?", "a": "Aproximativ 70% din masa musculară."}, {"q": "Care sunt cele 3 direcții procedurale la rezistență?", "a": "Variația volumului, variația intensității și procedeul cu intervale."}, {"q": "Care sunt formele supleței?", "a": "Generală, specifică, activă, pasivă și mixtă."}, {"q": "Ce factori externi/biologici influențează suplețea?", "a": "Vârsta, genul, temperatura ambientală, ritmul diurn, masa și tonusul muscular."}], "cloze": {"segments": ["Calitățile motrice sunt de două feluri: calități motrice de", {"answer": "bază", "hint": "5 calități"}, "și calități motrice", {"answer": "specifice", "hint": "ramuri/probe"}, ". Acțiunile motrice se efectuează în principal cu prezența calităților motrice de bază și pe seama", {"answer": "formelor", "hint": "de manifestare"}, "lor."]}, "quiz": [{"q": "1. Ce este viteza de execuție?", "opts": ["Rapiditatea unei acțiuni singulare", "Numărul de repetiții pe minut", "Timpul de reacție la start", "Rezistența la oboseală"], "ans": 0}, {"q": "2. Ce caracterizează tempourile supramaximale?", "opts": ["Condiții ușurate", "Oboseală maximă", "Pauze incomplete de 5 sec", "Lipsa încălzirii"], "ans": 0}, {"q": "3. Ce este decelerația la viteza de deplasare?", "opts": ["Scăderea vitezei", "Creșterea vitezei", "Menținerea constantă", "Oprirea în afara terenului"], "ans": 0}, {"q": "1. Ce analizator este esențial pentru simțul echilibrului?", "opts": ["Vestibular", "Olfactiv", "Gustativ", "Termic"], "ans": 0}, {"q": "2. Ce reprezintă condițiile complexe?", "opts": ["Combinarea elementelor/sarcinilor", "Repetarea identică", "Lipsa feedback-ului", "Pauză totală"], "ans": 0}, {"q": "1. Ce durată are rezistența anaerobă în sinteza cursului?", "opts": ["45 sec – 2 minute", "5–10 secunde", "Peste 3 ore", "Sub 1 secundă"], "ans": 0}, {"q": "2. Ce este efortul uniform?", "opts": ["Efort continuu fără variații bruște", "Sprinturi de 3 secunde", "Exerciții statice", "Pauze lungi"], "ans": 0}, {"q": "1. Câte exerciții are un circuit lung de forță?", "opts": ["10–12", "2–3", "4–5", "20–25"], "ans": 0}, {"q": "2. Ce caracterizează forța statică?", "opts": ["Menținere fără deplasarea segmentelor", "Sprint maxim", "Sărituri repetate", "Înot de durată"], "ans": 0}, {"q": "1. Ce este suplețea pasivă?", "opts": ["Amplitudine obținută cu ajutor extern", "Amplitudine doar prin sprint", "Forță maximală", "Reacție la fluier"], "ans": 0}], "cards": [{"id": "1", "title": "11. Aptitudinile / Calitățile motrice — Definiție și rol", "focus": "Cap. 11"}, {"id": "2", "title": "11.1 Viteza", "focus": "Reacție, execuție, repetiție, deplasare"}, {"id": "3", "title": "11.2 Capacitățile coordinative (Îndemânarea)", "focus": "Constante, complexe, variabile"}, {"id": "4", "title": "11.3 Forța", "focus": "Circuite scurte/medii/lungi, procedee"}, {"id": "5", "title": "11.4 Rezistența & 11.5 Suplețea", "focus": "Aerob/anaerob, amplitudine articulară"}], "errors": [{"err": "Repetarea exercițiilor de viteză pe fond de oboseală neuromusculară", "fix": "Oprește seria când scade viteza/tehnica; acordă pauze suficiente."}, {"err": "Folosirea îngreunărilor excesive la viteză", "fix": "Îngreunarea prea mare transformă exercițiul în forță și strică ritmul."}, {"err": "Introducerea adversarilor/variabilității înainte de fixarea structurii", "fix": "Consolidează în condiții constante, apoi crește complexitatea și variabilitatea."}, {"err": "Pornirea în ritm prea alert la alergările de durată", "fix": "Stabilește un ritm sustenabil și crește progresiv volumul."}, {"err": "Folosirea încărcăturilor mari la copii/adolescenți fără control postural", "fix": "Folosește greutatea corporală, circuite adaptate și tehnică impecabilă."}, {"err": "Forțarea articulațiilor la începutul lecției fără încălzire", "fix": "Încălzește organismul înainte și evită întinderile bruște/dureroase."}], "barem": ["11. Definiție și rolul dezvoltării calităților motrice", "11.1 Viteza (definiții, forme, factori, tempouri)", "11.2 Îndemânarea (definiții, forme, analizatori, procedee)", "11.3 Forța (definiții, forme, factori, circuite și procedee)", "11.4 Rezistența (definiții, forme, factori, intervale)", "11.5 Suplețea (definiție, forme, factori)"]}, "t2012-mijloace-efort": {"slug": "t2012-mijloace-efort", "title": "12–13. Exercițiul fizic, mijloace și efort", "sub": "Mijloace specifice/nespecifice, parametrii și dirijarea efortului, densitatea, oboseala, odihna", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "12–13. Exercițiul fizic, mijloace și efort", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-profesor-lectie": {"slug": "t2012-profesor-lectie", "title": "14–15. Profesorul și lecția de EFS", "sub": "Competențe, tipologie, structura și verigile lecției de educație fizică și sport", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "14–15. Profesorul și lecția de EFS", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-organizare-principii-metode": {"slug": "t2012-organizare-principii-metode", "title": "16–17. Organizare, principii și metode", "sub": "Metode de organizare, conducerea clasei, principii didactice, metode verbale/intuitive/practice", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "16–17. Organizare, principii și metode", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-proiectare-evidenta-evaluare": {"slug": "t2012-proiectare-evidenta-evaluare", "title": "18–20. Proiectare, evidență și evaluare", "sub": "Plan anual, calendaristic, unitate de învățare, proiect didactic, S.N.Ș.E., factori perturbatori", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "18–20. Proiectare, evidență și evaluare", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-curriculum-cds": {"slug": "t2012-curriculum-cds", "title": "21–24. Curriculum național și CDS", "sub": "Planuri-cadru, programe școlare, cicluri curriculare, tipuri de CDS și opționale", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "21–24. Curriculum național și CDS", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}, "t2012-metodica-ramuri-2012": {"slug": "t2012-metodica-ramuri-2012", "title": "25–34. Metodica ramurilor și gimnastică/atletism", "sub": "Volei, lungime 1 ½ pași, capră, oină, îndemânare, scară fixă, gimnastică, atletism", "theorySections": [{"heading": "Cuprins din sursă", "paragraphs": ["Secțiune indexată conform cuprinsului încărcat. Trimite textul/conținutul acestui capitol pentru a completa teoria integrală, flashcardurile, cuvintele lipsă și grila."], "bullets": ["Capitol pregătit în indexul aplicației.", "Păstrează baremul și șablonul de lecție."]}], "flashcards": [{"q": "25–34. Metodica ramurilor și gimnastică/atletism", "a": "Capitol în curs de redactare completă."}], "cloze": {"segments": ["Capitolul", {"answer": "Titularizare", "hint": "examen"}, "este în curs de completare."]}, "quiz": [{"q": "1. Statusul capitolului este:", "opts": ["În curs de completare", "Finalizat 100%", "Eliminat din programă", "Opțional"], "ans": 0}], "cards": [{"id": "1", "title": "Definire și delimitare conceptuală", "focus": "Etapa 1"}, {"id": "2", "title": "Clasificare și caracteristici", "focus": "Etapa 2"}, {"id": "3", "title": "Aplicații metodice în lecția de EFS", "focus": "Etapa 3"}], "errors": [{"err": "Reproducerea mecanică fără delimitări conceptuale", "fix": "Leagă definițiile de cerințele programei și de practica la clasă."}], "barem": ["Definire și încadrare", "Structură / clasificare", "Aplicații în EFS"]}};
+
+    const FLAT_PAGES = [];
+    CUPRINS.forEach(ch => {
+      FLAT_PAGES.push({ slug: ch.slug, num: ch.num, title: ch.title, group: ch.group, parentTitle: null, pages: ch.pages || [] });
+      if (Array.isArray(ch.pages)) {
+        ch.pages.forEach(p => FLAT_PAGES.push({ slug: p.slug, num: p.num, title: p.title, group: ch.group, parentTitle: ch.title, pages: ch.pages }));
+      }
+    });
 
     const FALLBACK_CHAPTER = {
       title: "Capitol în pregătire",
-      sub: "Structura iTitularizare",
-      theorySections: [{ heading: "Notă", paragraphs: ["Acest capitol este în curs de completare. Folosește capitolele marcate «gata» sau tab-ul Simulări 4h (30)."] }],
-      flashcards: [],
-      cloze: { segments: [] },
-      quiz: [],
-      cards: [],
-      errors: [],
-      barem: ["Respectă programa de Titularizare EFS."]
+      sub: "Pagină dedicată capitolului",
+      theorySections: [{ heading: "Notă", paragraphs: ["Acest capitol este în curs de redactare completă. Poți folosi tab-urile Barem, Șablon lecție sau Simulări 4h (30)."] }],
+      flashcards: [], cloze: { segments: [] }, quiz: [], cards: [], errors: [],
+      barem: ["Definire și încadrare", "Structură / clasificare", "Aplicații metodice în lecția de EFS"]
     };
 
-    let activeSlug = "calitati-motrice-general";
-    let activeChapter = CHAPTERS_MAP[activeSlug];
-    let orderState = [], checkMarks = {}, flashIdx = 0, flashFlipped = false, baremChecked = [];
-    let quizSelected = {};
+    let activeSlug = "t2012-calitati-motrice";
+    let activeChapter = CHAPTERS_MAP[activeSlug] || FALLBACK_CHAPTER;
+    let orderState = [], checkMarks = {}, flashIdx = 0, flashFlipped = false, baremChecked = [], quizSelected = {};
+    let drawerFilter = "";
 
-    let readRemaining = READ_DURATION_SEC;
-    let readRunning = true;
-    let readInterval = null;
-
-    function fmtMS(sec) {
-      const s = Math.max(0, sec);
-      return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+    function openDrawer() {
+      document.getElementById("drawer").classList.add("open");
+      document.getElementById("drawer-backdrop").classList.add("open");
+      renderDrawer();
     }
+    function closeDrawer() {
+      document.getElementById("drawer").classList.remove("open");
+      document.getElementById("drawer-backdrop").classList.remove("open");
+    }
+
+    function renderDrawer() {
+      const q = drawerFilter.trim().toLowerCase();
+      const groups = ["Start", "TEFS", "Didactică", "Ramuri"];
+      const box = document.getElementById("drawer-list");
+      box.innerHTML = "";
+      groups.forEach(grp => {
+        const items = CUPRINS.filter(ch => {
+          if (ch.group !== grp) return false;
+          if (!q) return true;
+          const matchMain = `${ch.num} ${ch.title}`.toLowerCase().includes(q);
+          const matchSub = (ch.pages || []).some(p => `${p.num} ${p.title}`.toLowerCase().includes(q));
+          return matchMain || matchSub;
+        });
+        if (!items.length) return;
+        const gEl = document.createElement("div");
+        gEl.className = "drawer-group";
+        gEl.innerHTML = `<div class="drawer-group-title">${grp}</div>`;
+        items.forEach(ch => {
+          const btn = document.createElement("button");
+          btn.className = "chap-item" + (ch.slug === activeSlug ? " active" : "");
+          btn.innerHTML = `<span class="chap-left"><span class="chap-num">${ch.num}</span><span>${ch.title}</span></span><span class="badge ${ch.status === "ready" ? "ready" : ""}">${ch.status === "ready" ? "gata" : "draft"}</span>`;
+          btn.addEventListener("click", () => { selectChapter(ch.slug); closeDrawer(); });
+          gEl.appendChild(btn);
+          if (Array.isArray(ch.pages) && ch.pages.length) {
+            const subWrap = document.createElement("div");
+            subWrap.className = "subpages";
+            ch.pages.forEach(p => {
+              const sbtn = document.createElement("button");
+              sbtn.className = "chap-item" + (p.slug === activeSlug ? " active" : "");
+              sbtn.innerHTML = `<span class="chap-left"><span class="chap-num">${p.num}</span><span>${p.title}</span></span><span class="badge ${p.status === "ready" ? "ready" : ""}">${p.status === "ready" ? "gata" : "draft"}</span>`;
+              sbtn.addEventListener("click", () => { selectChapter(p.slug); closeDrawer(); });
+              subWrap.appendChild(sbtn);
+            });
+            gEl.appendChild(subWrap);
+          }
+        });
+        box.appendChild(gEl);
+      });
+    }
+
+    // Timere
+    let readRemaining = READ_DURATION_SEC, readRunning = true, readInterval = null;
+    const fmtMS = (s) => `${String(Math.floor(Math.max(0,s)/60)).padStart(2,"0")}:${String(Math.max(0,s)%60).padStart(2,"0")}`;
     function renderReadTimer() {
-      const el = document.getElementById("read-timer");
-      el.textContent = `Lectură: ${fmtMS(readRemaining)}`;
+      document.getElementById("read-timer").textContent = `Lectură: ${fmtMS(readRemaining)}`;
       document.getElementById("read-toggle").textContent = readRunning ? "Pauză lectură" : "Reia lectura";
     }
     function startReadTimer() {
@@ -315,7 +522,7 @@
     function saveSim() { localStorage.setItem(SIM_KEY, JSON.stringify({ remaining: sim.remaining, answers: sim.answers, checks: sim.checks, history: sim.history })); }
     function fmtHMS(sec) {
       const s = Math.max(0, sec);
-      return `${String(Math.floor(s / 3600)).padStart(2, "0")}:${String(Math.floor((s % 3600) / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+      return `${String(Math.floor(s/3600)).padStart(2,"0")}:${String(Math.floor((s%3600)/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
     }
     function renderTimer() {
       const el = document.getElementById("header-timer");
@@ -369,36 +576,7 @@
     }
 
     const shuffle = (arr) => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-    function renderSidebar() {
-      const sb = document.getElementById("sidebar"); sb.innerHTML = "";
-      INDEX_DATA.pillars.forEach(p => {
-        const pDiv = document.createElement("div"); pDiv.className = "pillar";
-        pDiv.innerHTML = `<div class="pillar-title">${p.title}</div>`;
-        (p.subgroups || [{ title: null, chapters: p.chapters || [] }]).forEach(g => {
-          if (g.title) pDiv.innerHTML += `<div class="subgroup-title">${g.title}</div>`;
-          g.chapters.forEach(ch => {
-            const btn = document.createElement("button");
-            btn.className = "nav-btn" + (ch.slug === activeSlug ? " active" : "");
-            btn.innerHTML = `<span>${ch.title}</span><span class="badge ${ch.status === "ready" ? "ready" : ""}">${ch.status === "ready" ? "gata" : "draft"}</span>`;
-            btn.addEventListener("click", () => selectChapter(ch.slug));
-            pDiv.appendChild(btn);
-            if (Array.isArray(ch.subchapters) && ch.subchapters.length) {
-              const wrap = document.createElement("div");
-              wrap.className = "subnav-wrap";
-              ch.subchapters.forEach(sub => {
-                const sbtn = document.createElement("button");
-                sbtn.className = "nav-btn sub" + (sub.slug === activeSlug ? " active" : "");
-                sbtn.innerHTML = `<span>${sub.title}</span><span class="badge ${sub.status === "ready" ? "ready" : ""}">${sub.status === "ready" ? "gata" : "draft"}</span>`;
-                sbtn.addEventListener("click", () => selectChapter(sub.slug));
-                wrap.appendChild(sbtn);
-              });
-              pDiv.appendChild(wrap);
-            }
-          });
-        });
-        sb.appendChild(pDiv);
-      });
-    }
+
     function selectChapter(slug) {
       activeSlug = slug;
       activeChapter = CHAPTERS_MAP[slug] || { ...FALLBACK_CHAPTER, title: slug };
@@ -406,23 +584,74 @@
       orderState = (activeChapter.cards || []).length ? shuffle(activeChapter.cards.map(c => c.id)) : [];
       try { baremChecked = JSON.parse(localStorage.getItem("itit_" + slug) || "null")?.barem || []; } catch (_) { baremChecked = []; }
       readRemaining = READ_DURATION_SEC; readRunning = true; startReadTimer(); renderReadTimer();
-      renderSidebar(); renderAll();
+      renderPage();
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
-    function renderTheory() {
+
+    function renderPage() {
+      const meta = FLAT_PAGES.find(p => p.slug === activeSlug) || { num: "", title: activeChapter.title, group: "Cuprins", parentTitle: null, pages: [] };
+      document.getElementById("top-title").textContent = `${meta.num ? meta.num + ". " : ""}${activeChapter.title}`;
+      document.getElementById("top-sub").textContent = `${meta.group} • Pagină dedicată`;
+      document.getElementById("chapter-breadcrumb").textContent = meta.parentTitle ? `Cuprins / ${meta.group} / ${meta.parentTitle}` : `Cuprins / ${meta.group}`;
+      document.getElementById("chapter-title").textContent = activeChapter.title;
+      document.getElementById("chapter-sub").textContent = activeChapter.sub || "";
+
+      // Subpagini dedicate (ex. pentru Calități motrice)
+      const pills = document.getElementById("subpage-pills");
+      if (meta.pages && meta.pages.length) {
+        pills.innerHTML = meta.pages.map(p => `<button class="pill-btn ${p.slug === activeSlug ? "active" : ""}" data-pill="${p.slug}">${p.num} ${p.title}</button>`).join("");
+        pills.querySelectorAll("[data-pill]").forEach(b => b.addEventListener("click", () => selectChapter(b.dataset.pill)));
+      } else {
+        pills.innerHTML = "";
+      }
+
+      // Prev / Next în cuprins
+      const idx = FLAT_PAGES.findIndex(p => p.slug === activeSlug);
+      const prevBtn = document.getElementById("prev-chapter");
+      const nextBtn = document.getElementById("next-chapter");
+      prevBtn.disabled = idx <= 0;
+      nextBtn.disabled = idx < 0 || idx >= FLAT_PAGES.length - 1;
+      prevBtn.onclick = () => { if (idx > 0) selectChapter(FLAT_PAGES[idx - 1].slug); };
+      nextBtn.onclick = () => { if (idx < FLAT_PAGES.length - 1) selectChapter(FLAT_PAGES[idx + 1].slug); };
+
+      // Teorie
       document.getElementById("theory-sections").innerHTML = (activeChapter.theorySections || []).map(sec => `
         <div class="theory-sec">
           <h3>${sec.heading}</h3>
           ${(sec.paragraphs || []).map(p => `<p>${p}</p>`).join("")}
           ${sec.bullets ? `<ul>${sec.bullets.map(b => `<li>${b}</li>`).join("")}</ul>` : ""}
         </div>`).join("");
+
+      renderCloze(); renderQuiz(); renderFlash(); renderBarem();
+
+      const list = document.getElementById("cards-list"); list.innerHTML = "";
+      document.getElementById("order-prompt").textContent = "Așază verigile/etapele în ordinea corectă.";
+      if (!orderState.length) {
+        list.innerHTML = `<div class="status">Fără casete de ordonat la acest capitol.</div>`;
+      } else {
+        orderState.forEach((id, i) => {
+          const card = activeChapter.cards.find(c => c.id === id);
+          const mark = checkMarks[id];
+          const el = document.createElement("div");
+          el.className = "card" + (mark === true ? " ok" : mark === false ? " bad" : "");
+          el.innerHTML = `<div style="display:flex;gap:10px;"><div class="pos">${i + 1}</div><div><div class="title">${card.title}</div><div class="focus">${card.focus || ""}</div>${card.warn ? `<div class="warn">⚠ ${card.warn}</div>` : ""}</div></div>
+            <div class="controls"><button ${i === 0 ? "disabled" : ""} onclick="moveCard(${i},-1)">↑</button><button ${i === orderState.length - 1 ? "disabled" : ""} onclick="moveCard(${i},1)">↓</button></div>`;
+          list.appendChild(el);
+        });
+      }
+      const errs = activeChapter.errors || [];
+      document.getElementById("errors-list").innerHTML = errs.length
+        ? errs.map(e => `<div class="err-item"><div><strong>${e.err}</strong></div><div class="err-fix">Corecție: ${e.fix}</div></div>`).join("")
+        : `<div class="status">Fără greșeli adăugate la acest capitol.</div>`;
     }
+
+    window.moveCard = (idx, d) => { const t = idx + d; if (t < 0 || t >= orderState.length) return; [orderState[idx], orderState[t]] = [orderState[t], orderState[idx]]; checkMarks = {}; renderPage(); };
+
     function renderCloze() {
       const box = document.getElementById("cloze-box");
       const segs = activeChapter.cloze?.segments || [];
       if (!segs.length) { box.innerHTML = `<span class="status">Fără exercițiu de completare la acest capitol.</span>`; return; }
-      box.innerHTML = segs.map((seg, i) => typeof seg === "string"
-        ? seg
-        : `<input class="cloze-inp" data-cloze="${i}" placeholder="${seg.hint || "..."}" />`).join("");
+      box.innerHTML = segs.map((seg, i) => typeof seg === "string" ? seg : `<input class="cloze-inp" data-cloze="${i}" placeholder="${seg.hint || "..."}" />`).join("");
       document.getElementById("cloze-result").textContent = "";
     }
     function renderQuiz() {
@@ -436,37 +665,9 @@
               <input type="radio" name="q_${qi}" value="${oi}" ${quizSelected[qi] === oi ? "checked" : ""} /> ${opt}
             </label>`).join("")}
         </div>`).join("");
-      document.querySelectorAll('input[type="radio"]').forEach(r => r.addEventListener("change", (e) => {
-        const qi = Number(e.target.name.split("_")[1]);
-        quizSelected[qi] = Number(e.target.value);
-      }));
+      document.querySelectorAll('input[type="radio"]').forEach(r => r.addEventListener("change", (e) => { quizSelected[Number(e.target.name.split("_")[1])] = Number(e.target.value); }));
       document.getElementById("quiz-result").textContent = "";
     }
-    function renderAll() {
-      document.getElementById("chapter-title").textContent = activeChapter.title;
-      document.getElementById("chapter-sub").textContent = activeChapter.sub || "";
-      renderTheory(); renderCloze(); renderQuiz(); renderFlash(); renderBarem();
-      const list = document.getElementById("cards-list"); list.innerHTML = "";
-      document.getElementById("order-prompt").textContent = "Așază verigile/etapele în ordinea corectă.";
-      if (!orderState.length) {
-        list.innerHTML = `<div class="status">Fără casete de ordonat la acest capitol.</div>`;
-      } else {
-        orderState.forEach((id, idx) => {
-          const card = activeChapter.cards.find(c => c.id === id);
-          const mark = checkMarks[id];
-          const el = document.createElement("div");
-          el.className = "card" + (mark === true ? " ok" : mark === false ? " bad" : "");
-          el.innerHTML = `<div style="display:flex;gap:10px;"><div class="pos">${idx + 1}</div><div><div class="title">${card.title}</div><div class="focus">${card.focus || ""}</div>${card.warn ? `<div class="warn">⚠ ${card.warn}</div>` : ""}</div></div>
-            <div class="controls"><button ${idx === 0 ? "disabled" : ""} onclick="moveCard(${idx},-1)">↑</button><button ${idx === orderState.length - 1 ? "disabled" : ""} onclick="moveCard(${idx},1)">↓</button></div>`;
-          list.appendChild(el);
-        });
-      }
-      const errs = activeChapter.errors || [];
-      document.getElementById("errors-list").innerHTML = errs.length
-        ? errs.map(e => `<div class="err-item"><div><strong>${e.err}</strong></div><div class="err-fix">Corecție: ${e.fix}</div></div>`).join("")
-        : `<div class="status">Fără greșeli adăugate la acest capitol.</div>`;
-    }
-    window.moveCard = (idx, d) => { const t = idx + d; if (t < 0 || t >= orderState.length) return; [orderState[idx], orderState[t]] = [orderState[t], orderState[idx]]; checkMarks = {}; renderAll(); };
     function renderFlash() {
       const fc = activeChapter.flashcards || [];
       if (!fc.length) {
@@ -496,6 +697,13 @@
       });
       document.getElementById("barem-score").textContent = `Bifate: ${baremChecked.length} / ${b.length}`;
     }
+
+    // Evenimente UI
+    document.getElementById("drawer-toggle").addEventListener("click", openDrawer);
+    document.getElementById("open-cuprins-inline").addEventListener("click", openDrawer);
+    document.getElementById("drawer-close").addEventListener("click", closeDrawer);
+    document.getElementById("drawer-backdrop").addEventListener("click", closeDrawer);
+    document.getElementById("drawer-search").addEventListener("input", (e) => { drawerFilter = e.target.value; renderDrawer(); });
 
     document.querySelectorAll("button.tab").forEach(btn => btn.addEventListener("click", () => {
       document.querySelectorAll("button.tab").forEach(b => b.classList.remove("active"));
@@ -546,9 +754,9 @@
       if (!orderState.length) return;
       let ok = 0; checkMarks = {};
       orderState.forEach((id, i) => { const good = String(i + 1) === id; checkMarks[id] = good; if (good) ok++; });
-      renderAll(); document.getElementById("order-result").textContent = `Corecte: ${ok} / ${orderState.length}`;
+      renderPage(); document.getElementById("order-result").textContent = `Corecte: ${ok} / ${orderState.length}`;
     });
-    document.getElementById("shuffle-order").addEventListener("click", () => { if (!orderState.length) return; orderState = shuffle(orderState); checkMarks = {}; renderAll(); });
+    document.getElementById("shuffle-order").addEventListener("click", () => { if (!orderState.length) return; orderState = shuffle(orderState); checkMarks = {}; renderPage(); });
     document.getElementById("flash-card").addEventListener("click", () => { flashFlipped = !flashFlipped; renderFlash(); });
     document.getElementById("flip-flash").addEventListener("click", () => { flashFlipped = !flashFlipped; renderFlash(); });
     document.getElementById("prev-flash").addEventListener("click", () => { flashIdx = Math.max(0, flashIdx - 1); flashFlipped = false; renderFlash(); });
@@ -578,7 +786,7 @@
       try { await navigator.clipboard.writeText(txt); document.getElementById("copy-status").textContent = "Copiat."; } catch (_) {}
     });
 
-    selectChapter("lectia-efs");
+    selectChapter("t2012-calitati-motrice");
     renderTimer();
   </script>
 </body>
