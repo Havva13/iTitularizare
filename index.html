@@ -6,36 +6,54 @@
   <meta name="google-site-verification" content="tDRSDpcdX7XlaM0gk0HP_WqXz6Djy2GSs0kSQH5nsHc" />
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-128QWF1NE5"></script>
+
+  <div id="vip-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="vip-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="vip-title" style="margin:0;font-size:18px;">Acces anual complet — iTitularizare</h3>
+        <button id="vip-close-btn" class="btn" style="padding:4px 9px;">✕</button>
+      </div>
+      <p style="margin:0;color:var(--muted);font-size:13.5px;">Deblochezi toate simulările cronometrate de 4 ore, baremele detaliate și actualizările din sezonul curent.</p>
+      <div class="price-tag">200 EUR / an</div>
+      <p style="margin:0 0 8px;font-size:13px;color:#cbd5e1;">Activarea accesului se face automat după confirmarea plății.</p>
+      <button class="pay-btn pay-paypal" onclick="alert('Continuă către PayPal pentru abonamentul anual iTitularizare.')">PayPal — Abonează-te</button>
+      <button class="pay-btn pay-card" onclick="alert('Continuă cu cardul de debit sau credit.')">Card de debit și de credit</button>
+    </div>
+  </div>
+
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-128QWF1NE5');
   </script>
-  <title>iTitularizare — Educație Fizică și Sport</title>
+  <title>iTitularizare — Pagina de start • Educație Fizică și Sport</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --panel: #1e293b;
-      --card: #0b1220;
-      --text: #f8fafc;
+      --bg: #0b1120;
+      --surface: #111827;
+      --card: #0f172a;
+      --text: #f1f5f9;
       --muted: #94a3b8;
       --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
       --ok: #22c55e;
       --warn: #f59e0b;
       --bad: #ef4444;
-      --border: #334155;
+      --border: rgba(148, 163, 184, 0.18);
+      --radius: 16px;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top right, rgba(56,189,248,0.08), transparent 45%), var(--bg);
       color: var(--text);
-      line-height: 1.55;
+      line-height: 1.65;
     }
 
-    /* Top bar cu buton lateral "..." */
+    /* Topbar */
     .topbar {
       position: sticky;
       top: 0;
@@ -44,363 +62,290 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 12px 16px;
-      background: rgba(15, 23, 42, 0.92);
-      backdrop-filter: blur(10px);
+      padding: 12px 18px;
+      background: rgba(11, 17, 32, 0.86);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
-    .topbar-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
-    .dots-btn {
-      min-height: 40px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--panel);
-      color: var(--text);
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      padding: 0 12px;
+    .topbar-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, #38bdf8, #0284c7);
+      color: #04101c; font-weight: 800; display: grid; place-items: center; font-size: 15px;
       flex-shrink: 0;
     }
-    .dots-btn.icon-only { width: 42px; height: 42px; padding: 0; font-size: 20px; letter-spacing: 1px; }
-    .dots-btn:hover { border-color: var(--accent); color: var(--accent); }
     .brand-title { font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .brand-sub { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .topbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+    .topbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color .15s, background .15s;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn.primary { background: var(--accent); color: #04101c; border-color: var(--accent); }
+    .btn.mobile-only { display: none; }
+
     .timers { display: flex; gap: 8px; flex-wrap: wrap; }
     .timer-pill {
-      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
       padding: 6px 10px; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 12.5px; color: var(--accent);
     }
-    .timer-pill.read { color: var(--ok); border-color: rgba(34,197,94,.45); }
+    .timer-pill.read { color: var(--ok); border-color: rgba(34,197,94,.35); }
     .timer-pill.warn { color: var(--warn); border-color: var(--warn); }
     .timer-pill.bad { color: var(--bad); border-color: var(--bad); }
 
-    .vip-pill {
-      border-radius: 999px;
-      padding: 6px 11px;
-      font-size: 12px;
-      font-weight: 700;
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--muted);
-      cursor: pointer;
-    }
-    .vip-pill.active {
-      color: #062814;
-      background: var(--ok);
-      border-color: var(--ok);
+    /* App Layout */
+    .layout {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 300px minmax(0, 1fr);
+      gap: 20px;
+      padding: 20px 18px 64px;
+      align-items: start;
     }
 
-    /* Drawer lateral "..." */
-    .drawer-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 6, 23, 0.65);
-      z-index: 50;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity .2s ease;
-    }
-    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
-    .drawer {
-      position: fixed;
-      top: 0;
-      left: 0;
-      bottom: 0;
-      width: min(360px, 90vw);
-      background: var(--panel);
-      border-right: 1px solid var(--border);
-      z-index: 60;
-      transform: translateX(-100%);
-      transition: transform .22s ease;
-      display: flex;
-      flex-direction: column;
-      padding: 16px;
+    /* Sidebar */
+    .sidebar {
+      position: sticky;
+      top: 74px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      max-height: calc(100vh - 94px);
       overflow-y: auto;
     }
-    .drawer.open { transform: translateX(0); }
-    .drawer-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 12px;
-    }
-    .drawer-close {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 6px 10px;
-      cursor: pointer;
-      font-size: 13px;
-    }
-    .drawer-search { margin-bottom: 12px; }
-    .drawer-group { margin-bottom: 14px; }
-    .drawer-group-title {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: .05em;
-      margin: 10px 0 6px;
-    }
+    .sidebar-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .sidebar-title { font-size: 13px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--muted); }
+    .progress-chip { font-size: 11.5px; color: var(--ok); background: rgba(34,197,94,.12); border: 1px solid rgba(34,197,94,.3); padding: 2px 8px; border-radius: 999px; font-weight: 700; }
+    .drawer-group { margin-bottom: 12px; }
+    .drawer-group-title { font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; margin: 10px 0 6px; }
     .chap-item {
-      width: 100%;
-      text-align: left;
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 9px 11px;
-      font-size: 13px;
-      cursor: pointer;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
+      width: 100%; text-align: left; background: var(--card); color: var(--text);
+      border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; font-size: 13px;
+      cursor: pointer; margin-bottom: 5px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
     }
-    .chap-item.active { border-color: var(--accent); background: rgba(56,189,248,.14); }
+    .chap-item:hover { border-color: rgba(56,189,248,.5); }
+    .chap-item.active { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; }
     .chap-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
-    .chap-num {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--panel);
-      border-radius: 6px;
-      padding: 2px 6px;
-      flex-shrink: 0;
-    }
-    .subpages {
-      margin: -2px 0 8px 14px;
-      padding-left: 10px;
-      border-left: 1px solid var(--border);
-    }
-    .subpages .chap-item { padding: 7px 10px; font-size: 12.5px; margin-bottom: 5px; }
-    .badge { font-size: 10px; padding: 2px 7px; border-radius: 999px; background: var(--panel); color: var(--muted); flex-shrink: 0; border: 1px solid transparent; }
-    .badge.ready { color: var(--ok); border-color: rgba(34,197,94,.4); }
-    .badge.vip { color: #fde68a; border-color: rgba(245,158,11,.45); background: rgba(245,158,11,.12); }
+    .chap-num { font-size: 11px; font-weight: 700; color: var(--accent); background: var(--surface); border-radius: 6px; padding: 2px 6px; flex-shrink: 0; }
+    .subpages { margin: -2px 0 8px 12px; padding-left: 10px; border-left: 1px solid var(--border); }
+    .subpages .chap-item { padding: 6px 9px; font-size: 12.5px; }
+    .badge { font-size: 10px; padding: 2px 7px; border-radius: 999px; background: var(--surface); color: var(--muted); flex-shrink: 0; }
+    .badge.ready { color: var(--ok); }
 
-    /* Pagină dedicată capitolului */
-    .wrap { max-width: 980px; margin: 0 auto; padding: 22px 16px 64px; }
-    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
-    .page-header {
+    /* Mobile Drawer */
+    .drawer-backdrop { position: fixed; inset: 0; background: rgba(2,6,23,.68); z-index: 50; display: none; }
+    .drawer-backdrop.open { display: block; }
+    .drawer-mobile {
+      position: fixed; top: 0; left: 0; bottom: 0; width: min(340px, 88vw);
+      background: var(--surface); border-right: 1px solid var(--border); z-index: 60;
+      transform: translateX(-100%); transition: transform .2s ease; padding: 14px; overflow-y: auto;
+    }
+    .drawer-mobile.open { transform: translateX(0); }
+
+    /* Main Content */
+    .main-col { min-width: 0; }
+    .hero {
+      background: linear-gradient(135deg, rgba(56,189,248,0.12), rgba(15,23,42,0.9));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 16px;
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
+      gap: 16px;
       flex-wrap: wrap;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
+      align-items: center;
     }
-    .breadcrumb { font-size: 12px; color: var(--accent); margin-bottom: 6px; }
-    h1 { margin: 0 0 6px; font-size: 24px; }
-    .sub { color: var(--muted); font-size: 14px; margin: 0; }
-    .page-nav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
-    .subpage-pills { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
-    .pill-btn {
-      background: var(--card); color: var(--text); border: 1px solid var(--border);
-      border-radius: 999px; padding: 5px 12px; font-size: 12px; cursor: pointer;
-    }
-    .pill-btn.active { border-color: var(--accent); background: rgba(56,189,248,.16); color: var(--accent); font-weight: 600; }
+    .hero h1 { margin: 4px 0 6px; font-size: clamp(22px, 3vw, 30px); letter-spacing: -0.02em; }
+    .hero p { margin: 0; color: var(--muted); max-width: 62ch; font-size: 14px; }
+    .breadcrumb { font-size: 12px; color: var(--accent); font-weight: 600; }
+    .hero-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 
-    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
-    button.tab {
-      background: var(--card); color: var(--text); border: 1px solid var(--border);
-      border-radius: 10px; padding: 8px 12px; font-size: 13px; cursor: pointer;
-    }
-    button.tab.active { background: var(--accent); color: #06131f; font-weight: 700; border-color: var(--accent); }
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+    .subpage-pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+    .pill-btn { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; font-size: 12px; cursor: pointer; }
+    .pill-btn.active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0 18px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    button.tab { background: transparent; color: var(--muted); border: 1px solid transparent; border-radius: 9px; padding: 7px 12px; font-size: 13px; cursor: pointer; font-weight: 600; }
+    button.tab:hover { color: var(--text); background: var(--card); }
+    button.tab.active { background: var(--accent); color: #04101c; }
+
     .hidden { display: none; }
-    .theory-sec { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
-    .theory-sec h3 { margin: 0 0 8px; font-size: 15px; color: var(--accent); }
-    .theory-sec p { margin: 0 0 8px; font-size: 14px; }
-    .theory-sec ul { margin: 0; padding-left: 18px; }
-    .theory-sec li { margin-bottom: 5px; font-size: 14px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 10px; display: flex; gap: 12px; justify-content: space-between; }
+    .theory-sec { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; max-width: 78ch; }
+    .theory-sec h3 { margin: 0 0 8px; font-size: 16px; color: var(--accent); }
+    .theory-sec p { margin: 0 0 10px; font-size: 15px; color: #e2e8f0; }
+    .theory-sec ul { margin: 0; padding-left: 20px; }
+    .theory-sec li { margin-bottom: 6px; font-size: 14.5px; color: #e2e8f0; }
+
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; display: flex; gap: 12px; justify-content: space-between; }
     .card.ok { border-color: var(--ok); }
     .card.bad { border-color: var(--bad); }
-    .pos { min-width: 28px; height: 28px; border-radius: 8px; background: var(--panel); display: grid; place-items: center; font-weight: 700; font-size: 13px; color: var(--accent); }
+    .pos { min-width: 28px; height: 28px; border-radius: 8px; background: var(--surface); display: grid; place-items: center; font-weight: 700; font-size: 13px; color: var(--accent); }
     .title { font-weight: 600; font-size: 14px; }
-    .focus { color: var(--muted); font-size: 12px; margin-top: 4px; }
+    .focus { color: var(--muted); font-size: 12px; margin-top: 3px; }
     .warn { color: var(--warn); font-size: 12px; margin-top: 6px; }
     .controls { display: flex; flex-direction: column; gap: 4px; }
-    .controls button, .actions button, .page-nav button {
-      background: var(--panel); color: var(--text); border: 1px solid var(--border);
-      border-radius: 8px; padding: 6px 11px; font-size: 12.5px; cursor: pointer;
-    }
-    .actions button.primary { background: var(--accent); color: #06131f; font-weight: 700; border-color: var(--accent); }
+    .controls button, .actions button, .page-nav button { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 7px 12px; font-size: 12.5px; cursor: pointer; font-weight: 600; }
+    .controls button:hover, .actions button:hover, .page-nav button:hover { border-color: var(--accent); }
+    .actions button.primary { background: var(--accent); color: #04101c; border-color: var(--accent); }
     .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
     .status { font-size: 13px; color: var(--muted); }
-    .flash { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; cursor: pointer; }
-    .flash-label { font-size: 11px; color: var(--accent); text-transform: uppercase; }
-    .flash-text { font-size: 16px; margin-top: 8px; }
-    .cloze-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; font-size: 15px; line-height: 2.1; }
-    .cloze-inp {
-      display: inline-block; width: 155px; background: var(--panel); color: var(--text);
-      border: 1px solid var(--accent); border-radius: 6px; padding: 3px 8px; font-size: 14px; margin: 0 4px;
-    }
+
+    .flash { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; cursor: pointer; }
+    .flash-label { font-size: 11px; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+    .flash-text { font-size: 17px; margin-top: 8px; }
+    .cloze-box { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; font-size: 15px; line-height: 2.1; }
+    .cloze-inp { display: inline-block; width: 155px; background: var(--surface); color: var(--text); border: 1px solid var(--accent); border-radius: 6px; padding: 3px 8px; font-size: 14px; margin: 0 4px; }
     .cloze-inp.ok { border-color: var(--ok); background: rgba(34,197,94,.14); }
     .cloze-inp.bad { border-color: var(--bad); background: rgba(239,68,68,.14); }
     .quiz-item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 10px; }
-    .quiz-opt { display: block; padding: 6px 8px; border-radius: 8px; cursor: pointer; font-size: 13px; }
+    .quiz-opt { display: block; padding: 6px 8px; border-radius: 8px; cursor: pointer; font-size: 13.5px; }
     .quiz-opt.ok { background: rgba(34,197,94,.16); color: #bbf7d0; }
     .quiz-opt.bad { background: rgba(239,68,68,.16); color: #fecaca; }
     label.check { display: flex; align-items: center; gap: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; cursor: pointer; font-size: 14px; }
     label.check input[type="checkbox"] { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--accent); margin: 0; }
-    label.check span { flex: 1; }
-    .err-item { background: var(--card); border-left: 3px solid var(--warn); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; }
-    .err-fix { color: var(--muted); font-size: 12px; margin-top: 4px; }
+    .err-item { background: var(--card); border-left: 3px solid var(--warn); border-radius: 8px; padding: 12px 14px; margin-bottom: 8px; }
+    .err-fix { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
     .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    @media (max-width: 600px) { .grid2 { grid-template-columns: 1fr; } }
-    input, textarea, select {
-      width: 100%; background: var(--card); color: var(--text); border: 1px solid var(--border);
-      border-radius: 8px; padding: 8px 10px; font-size: 13px; font-family: inherit;
-    }
+    input, textarea, select { width: 100%; background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 9px; padding: 9px 11px; font-size: 13px; font-family: inherit; }
     textarea { min-height: 140px; }
-    .sim-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
-    .sim-head { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .sim-box { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-bottom: 12px; }
+    .sim-head { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; align-items: center; }
     .history-item { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; font-size: 13px; }
+    .page-nav { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--border); }
 
-    /* Paywall / VIP / Cont Supabase */
-    .paywall-card {
-      background: var(--card);
-      border: 1px solid rgba(245,158,11,.45);
-      border-radius: 14px;
-      padding: 18px;
-      margin-top: 12px;
+    @media (max-width: 920px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+      .btn.mobile-only { display: inline-flex; align-items: center; gap: 6px; }
     }
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 6, 23, 0.78);
-      z-index: 80;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
+    @media (max-width: 600px) { .grid2 { grid-template-columns: 1fr; } }
+  
+    .home-view { display: block; }
+    .home-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 20px; }
+    .pillar-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+    .pillar-card h3 { margin: 4px 0 6px; font-size: 16px; color: var(--accent); }
+    .pillar-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(2,6,23,.72); z-index: 80; display: none; align-items: center; justify-content: center; padding: 16px; }
     .modal-backdrop.open { display: flex; }
-    .modal {
-      width: min(560px, 100%);
-      max-height: 90vh;
-      overflow-y: auto;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px;
-    }
-    .modal-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 10px;
-      margin-bottom: 14px;
-    }
-    .notice {
-      padding: 10px 12px;
-      border-radius: 10px;
-      font-size: 13px;
-      margin-top: 10px;
-      border: 1px solid var(--border);
-      background: var(--card);
-    }
-    .notice.ok { border-color: rgba(34,197,94,.5); color: #bbf7d0; }
-    .notice.bad { border-color: rgba(239,68,68,.5); color: #fecaca; }
-    .notice.warn { border-color: rgba(245,158,11,.5); color: #fde68a; }
-    .cfg-box {
-      background: var(--card);
-      border: 1px dashed var(--border);
-      border-radius: 12px;
-      padding: 12px;
-      margin-top: 12px;
-    }
+    .modal-card { width: min(480px, 100%); background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .price-tag { font-size: 24px; font-weight: 800; color: var(--accent); margin: 8px 0; }
+    .pay-btn { width: 100%; border: 0; border-radius: 10px; padding: 11px 14px; font-weight: 700; font-size: 14px; cursor: pointer; margin-top: 8px; }
+    .pay-paypal { background: #fbbf24; color: #111827; }
+    .pay-card { background: #1e293b; color: #f8fafc; border: 1px solid var(--border); }
+    @media (max-width: 900px) { .home-grid { grid-template-columns: 1fr; } }
+
   </style>
-  <!-- Supabase JS v2 -->
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
-  <div class="topbar">
+  <header class="topbar">
     <div class="topbar-left">
-      <button id="drawer-toggle" class="dots-btn icon-only" aria-label="Deschide cuprinsul" title="Cuprins">•••</button>
+      <button id="mobile-menu-btn" class="btn mobile-only" aria-label="Deschide cuprinsul">☰ Cuprins</button>
+      <div class="brand-mark">iT</div>
       <div style="min-width:0;">
-        <div class="brand-title" id="top-title">Cuprins • Educație Fizică și Sport</div>
-        <div class="brand-sub" id="top-sub">Apasă „•••” pentru a deschide capitolele</div>
+        <div class="brand-title">iTitularizare</div>
+        <div class="brand-sub" id="top-sub">Educație Fizică și Sport • Mod studiu</div>
       </div>
     </div>
     <div class="topbar-right">
-      <button id="account-btn" class="dots-btn">Cont / VIP</button>
-      <span id="vip-status-pill" class="vip-pill">FREE</span>
+      <button id="home-btn" class="btn">Acasă</button>
+      <button id="vip-open-btn" class="btn">Acces VIP</button>
       <div class="timers">
         <div id="read-timer" class="timer-pill read" title="Timp lectură teorie (30 min)">Lectură: 30:00</div>
         <div id="header-timer" class="timer-pill" title="Cronometru simulare 4 ore">04:00:00</div>
       </div>
     </div>
-  </div>
+  </header>
 
   <div id="drawer-backdrop" class="drawer-backdrop"></div>
-  <aside id="drawer" class="drawer" aria-label="Cuprins capitole">
-    <div class="drawer-head">
-      <div>
-        <div style="font-weight:700;font-size:15px;">Cuprins</div>
-        <div class="status">Toate capitolele + acces VIP</div>
-      </div>
-      <button id="drawer-close" class="drawer-close">✕</button>
+  <aside id="drawer-mobile" class="drawer-mobile" aria-label="Cuprins mobil">
+    <div class="sidebar-head">
+      <span class="sidebar-title">Cuprins</span>
+      <button id="drawer-close" class="btn" style="padding:4px 9px;">✕</button>
     </div>
-    <div class="drawer-search">
-      <input id="drawer-search" type="search" placeholder="Caută capitol sau subcapitol..." />
-    </div>
-    <div id="drawer-list"></div>
+    <input id="drawer-search-mobile" type="search" placeholder="Caută capitol..." style="margin-bottom:10px;" />
+    <div id="drawer-list-mobile"></div>
   </aside>
 
-  <div class="wrap">
-    <main class="panel">
-      <div class="page-header">
+  <div class="layout">
+    <aside class="sidebar" aria-label="Cuprins capitole">
+      <div class="sidebar-head">
+        <span class="sidebar-title">Cuprins</span>
+        <span id="progress-chip" class="progress-chip">0/0 citite</span>
+      </div>
+      <input id="drawer-search-desktop" type="search" placeholder="Caută capitol..." style="margin-bottom:10px;" />
+      <div id="drawer-list-desktop"></div>
+    </aside>
+
+    <main class="main-col">
+      <section class="hero">
         <div>
           <div class="breadcrumb" id="chapter-breadcrumb">Cuprins</div>
           <h1 id="chapter-title">Calități motrice</h1>
-          <p class="sub" id="chapter-sub"></p>
+          <p id="chapter-sub"></p>
         </div>
-        <div class="actions" style="margin:0;">
-          <button id="open-cuprins-inline" class="dots-btn">••• Cuprins</button>
-          <button id="open-vip-inline" class="dots-btn">Deblochează VIP</button>
+        <div class="hero-actions">
+          <button id="continue-btn" class="btn primary">Continuă studiul</button>
+          <button id="mark-read-btn" class="btn">Marchează citit</button>
         </div>
-      </div>
+      </section>
 
-      <div id="subpage-pills" class="subpage-pills"></div>
-
-      <div class="page-nav">
-        <button id="prev-chapter">← Capitolul anterior</button>
-        <button id="next-chapter">Capitolul următor →</button>
-      </div>
-
-      <div id="paywall-banner" class="paywall-card hidden">
-        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;">
-          <div>
-            <div class="badge vip" style="display:inline-block;margin-bottom:6px;">CONȚINUT VIP</div>
-            <h2 style="margin:0 0 4px;font-size:18px;">Acest capitol / modul necesită abonament VIP</h2>
-            <div class="status">Modulele gratuite rămân deschise; pentru restul cuprinsului și sincronizarea în cloud activează abonamentul anual VIP (200 EUR/an) prin PayPal.</div>
+      <section id="home-section" class="home-view panel" style="margin-bottom:16px;">
+        <div class="breadcrumb">Bine ai venit pe iTitularizare</div>
+        <h2 style="margin:6px 0 6px;font-size:22px;">Pregătire clară pentru examenul de Titularizare (EFS)</h2>
+        <p style="margin:0;color:var(--muted);font-size:14px;">Teorie structurată, grile, bareme, fișe de lecție și 30 de simulări cronometrate de 4 ore — fără zgomot tehnic.</p>
+        <div class="home-grid">
+          <div class="pillar-card">
+            <div>
+              <div class="badge ready">Pilonul 1</div>
+              <h3>TEFS</h3>
+              <p>Calități motrice, noțiuni fundamentale, efort fizic și bazele teoretice.</p>
+            </div>
+            <button class="btn" onclick="openFromHome('t2012-calitati-motrice')">Deschide TEFS</button>
           </div>
-          <div class="actions" style="margin:0;">
-            <button class="primary" id="paywall-open-modal">Activează VIP (PayPal Live)</button>
-            <button id="paywall-open-auth">Autentificare Supabase</button>
+          <div class="pillar-card">
+            <div>
+              <div class="badge ready">Pilonul 2</div>
+              <h3>Didactică &amp; Metodică</h3>
+              <p>Lecția de EFS, verigi, proiectare didactică, evaluare și curriculum.</p>
+            </div>
+            <button class="btn" onclick="openFromHome('lectia-efs')">Deschide Didactica</button>
+          </div>
+          <div class="pillar-card">
+            <div>
+              <div class="badge ready">Pilonul 3</div>
+              <h3>Metodica Ramurilor</h3>
+              <p>Atletism (săritura în lungime), gimnastică și sporturi de echipă.</p>
+            </div>
+            <button class="btn" onclick="openFromHome('atletism-lungime')">Deschide Ramurile</button>
           </div>
         </div>
-      </div>
+        <div class="actions">
+          <button class="btn primary" onclick="openFromHome(null, 'simulare')">Începe simularea de 4 ore</button>
+          <button class="btn" onclick="hideHome()">Intră în capitole</button>
+        </div>
+      </section>
 
-      <div id="chapter-content">
+      <section class="panel">
+        <div id="subpage-pills" class="subpage-pills"></div>
+
         <div class="tabs">
-          <button class="tab active" data-tab="teorie">Teorie (30 min)</button>
+          <button class="tab active" data-tab="teorie">Teorie</button>
           <button class="tab" data-tab="flash">Flashcarduri</button>
           <button class="tab" data-tab="cloze">Cuvinte lipsă</button>
-          <button class="tab" data-tab="grila">Grilă (10)</button>
+          <button class="tab" data-tab="grila">Grilă</button>
           <button class="tab" data-tab="ordine">Ordine metodică</button>
           <button class="tab" data-tab="fisa">Greșeli</button>
           <button class="tab" data-tab="barem">Barem</button>
@@ -410,10 +355,10 @@
 
         <section id="tab-teorie">
           <div class="sim-head">
-            <div class="status">Cronometrul de 30 de minute pornește automat când intri pe Teorie.</div>
+            <div class="status">Cronometrul de 30 min rulează automat când citești teoria.</div>
             <div class="actions" style="margin:0;">
-              <button id="read-toggle">Pauză lectură</button>
-              <button id="read-reset">Resetează 30 min</button>
+              <button id="read-toggle">Pauză</button>
+              <button id="read-reset">Reset 30m</button>
             </div>
           </div>
           <div id="theory-sections" style="margin-top:10px;"></div>
@@ -433,10 +378,9 @@
         </section>
 
         <section id="tab-cloze" class="hidden">
-          <p class="status" style="margin-top:0;">Completează spațiile libere (cu indicii între paranteze) și verifică.</p>
           <div id="cloze-box" class="cloze-box"></div>
           <div class="actions">
-            <button class="primary" id="check-cloze">Verifică textul</button>
+            <button class="primary" id="check-cloze">Verifică</button>
             <button id="reveal-cloze">Arată răspunsurile</button>
             <span id="cloze-result" class="status"></span>
           </div>
@@ -445,14 +389,14 @@
         <section id="tab-grila" class="hidden">
           <div id="quiz-list"></div>
           <div class="actions">
-            <button class="primary" id="check-quiz">Corectează grila</button>
+            <button class="primary" id="check-quiz">Corectează</button>
             <button id="reset-quiz">Resetează</button>
             <span id="quiz-result" class="status"></span>
           </div>
         </section>
 
         <section id="tab-ordine" class="hidden">
-          <p id="order-prompt" style="margin-top:0;color:var(--muted);font-size:13px;"></p>
+          <p id="order-prompt" class="status" style="margin-top:0;"></p>
           <div id="cards-list"></div>
           <div class="actions">
             <button id="check-order">Verifică ordinea</button>
@@ -462,13 +406,12 @@
         </section>
 
         <section id="tab-fisa" class="hidden">
-          <h2 style="margin:0 0 8px;font-size:16px;">Greșeli frecvente &amp; corecții</h2>
           <div id="errors-list"></div>
         </section>
 
         <section id="tab-barem" class="hidden">
           <div id="barem-list"></div>
-          <div id="barem-score" class="status" style="margin-top:8px;"></div>
+          <div id="barem-score" class="status"></div>
         </section>
 
         <section id="tab-proiect" class="hidden">
@@ -479,7 +422,7 @@
             <div><label class="focus">Formația de lucru</label><input id="p-formatie" value="Pe șiruri / pe echipe" /></div>
           </div>
           <div class="actions">
-            <button id="gen-proiect">Generează schița</button>
+            <button class="primary" id="gen-proiect">Generează schița</button>
             <button id="copy-proiect">Copiază</button>
             <span id="copy-status" class="status"></span>
           </div>
@@ -489,8 +432,8 @@
         <section id="tab-simulare" class="hidden">
           <div class="sim-head">
             <div>
-              <h2 style="margin:0;font-size:17px;">Bancă de 30 simulări cronometrate — 4 ore (240 min)</h2>
-              <div class="status">Alege unul dintre cele 30 de teste. Timpul și redactarea se salvează local și (opțional) în Supabase.</div>
+              <h2 style="margin:0;font-size:17px;">30 simulări cronometrate — 4 ore</h2>
+              <div class="status">Progresul și redactările se salvează local în browser.</div>
             </div>
             <div class="actions" style="margin:0;">
               <button class="primary" id="sim-toggle">Pornește</button>
@@ -500,7 +443,7 @@
           </div>
           <div class="grid2" style="margin-bottom:12px;">
             <div>
-              <label class="focus">Filtrează după arie</label>
+              <label class="focus">Arie</label>
               <select id="sim-area-filter">
                 <option value="ALL">Toate ariile (30 teste)</option>
                 <option value="TEFS">TEFS (10 teste)</option>
@@ -509,81 +452,36 @@
               </select>
             </div>
             <div>
-              <label class="focus">Selectează testul (1–30)</label>
+              <label class="focus">Test</label>
               <select id="sim-select"></select>
             </div>
           </div>
           <div id="sim-status" class="status" style="margin-bottom:12px;"></div>
           <div id="sim-questions"></div>
-          <h3 style="margin:18px 0 8px;font-size:15px;">Istoric simulări (local + cloud)</h3>
+          <h3 style="margin:18px 0 8px;font-size:15px;">Istoric simulări</h3>
           <div id="sim-history"></div>
         </section>
-      </div>
+
+        <div class="page-nav">
+          <button id="prev-chapter">← Capitolul anterior</button>
+          <button id="next-chapter">Capitolul următor →</button>
+        </div>
+      </section>
     </main>
   </div>
 
-  <!-- Modal Cont / Supabase / PayPal VIP -->
-  <div id="account-modal-backdrop" class="modal-backdrop">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+
+  <div id="vip-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="vip-title">
+    <div class="modal-card">
       <div class="modal-head">
-        <div>
-          <div id="modal-title" style="font-weight:700;font-size:16px;">Cont Supabase &amp; Abonament VIP (PayPal Live)</div>
-          <div class="status" id="auth-user-label">Neautentificat (mod local)</div>
-        </div>
-        <button id="close-account-modal" class="drawer-close">✕</button>
+        <h3 id="vip-title" style="margin:0;font-size:18px;">Acces anual complet — iTitularizare</h3>
+        <button id="vip-close-btn" class="btn" style="padding:4px 9px;">✕</button>
       </div>
-
-      <div class="tabs" style="margin:0 0 12px;">
-        <button class="tab active" data-mtab="vip">VIP &amp; PayPal</button>
-        <button class="tab" data-mtab="auth">Cont Supabase</button>
-        <button class="tab" data-mtab="cfg">Configurare</button>
-      </div>
-
-      <div id="mtab-vip">
-        <div class="theory-sec">
-          <h3>Status curent</h3>
-          <p id="vip-detail-text">Acces FREE activ. Capitolele gratuite sunt deblocate; modulele VIP sunt blocate până la confirmarea plății.</p>
-          <div class="actions">
-            <button id="refresh-vip-btn">Verifică status VIP (Supabase)</button>
-            <button id="sync-cloud-btn">Sincronizează progresul cu Supabase</button>
-          </div>
-        </div>
-
-        <div class="theory-sec">
-          <h3>Abonament anual PayPal Live (200 EUR / an)</h3>
-          <p class="status">Plan: <code>P-8C4006598W3929547NMZZIBQ</code> • Activarea <code>is_vip</code> în <code>profiles</code> se confirmă prin webhook-ul PayPal (<code>paypal-webhook</code>) sau la reîncărcarea profilului din Supabase.</p>
-          <div id="paypal-button-container" style="margin-top:10px;"></div>
-          <div id="vip-notice" class="notice hidden"></div>
-        </div>
-      </div>
-
-      <div id="mtab-auth" class="hidden">
-        <div class="grid2">
-          <div><label class="focus">Email</label><input id="auth-email" type="email" placeholder="profesor@exemplu.ro" /></div>
-          <div><label class="focus">Parolă</label><input id="auth-password" type="password" placeholder="••••••••" /></div>
-        </div>
-        <div class="actions">
-          <button class="primary" id="auth-signin">Autentificare</button>
-          <button id="auth-signup">Creează cont</button>
-          <button id="auth-signout">Deconectare</button>
-        </div>
-        <div id="auth-notice" class="notice hidden"></div>
-      </div>
-
-      <div id="mtab-cfg" class="hidden">
-        <div class="cfg-box">
-          <div class="focus" style="margin-bottom:8px;">Configurare LIVE pre-încărcată (poți suprascrie local dacă dorești).</div>
-          <div style="margin-bottom:8px;"><label class="focus">Supabase URL</label><input id="cfg-sb-url" placeholder="https://xxxx.supabase.co" /></div>
-          <div style="margin-bottom:8px;"><label class="focus">Supabase Publishable / Anon Key</label><input id="cfg-sb-key" placeholder="sb_publishable_... sau eyJ..." /></div>
-          <div style="margin-bottom:8px;"><label class="focus">PayPal Live Client ID</label><input id="cfg-pp-id" placeholder="Client ID live" /></div>
-          <div style="margin-bottom:8px;"><label class="focus">PayPal Plan ID</label><input id="cfg-pp-plan" placeholder="P-..." /></div>
-          <div class="actions">
-            <button class="primary" id="cfg-save">Salvează și reîncarcă PayPal Live</button>
-            <button id="cfg-clear">Revino la valorile LIVE implicite</button>
-          </div>
-        </div>
-        <div id="cfg-notice" class="notice hidden"></div>
-      </div>
+      <p style="margin:0;color:var(--muted);font-size:13.5px;">Deblochezi toate simulările cronometrate de 4 ore, baremele detaliate și actualizările din sezonul curent.</p>
+      <div class="price-tag">200 EUR / an</div>
+      <p style="margin:0 0 8px;font-size:13px;color:#cbd5e1;">Activarea accesului se face automat după confirmarea plății.</p>
+      <button class="pay-btn pay-paypal" onclick="alert('Continuă către PayPal pentru abonamentul anual iTitularizare.')">PayPal — Abonează-te</button>
+      <button class="pay-btn pay-card" onclick="alert('Continuă cu cardul de debit sau credit.')">Card de debit și de credit</button>
     </div>
   </div>
 
@@ -591,32 +489,10 @@
     const EXAM_DURATION_SEC = 4 * 60 * 60;
     const READ_DURATION_SEC = 30 * 60;
     const SIM_KEY = "itit_sim_30_4h_v1";
-    const CFG_KEY = "itit_cloud_cfg_live_v1";
-
-    // Configurație LIVE (fără sandbox / fără activare VIP din browser)
-    const DEFAULT_CONFIG = {
-      supabaseUrl: "https://xtwpjebcjozmeiblslqg.supabase.co",
-      supabaseAnonKey: "sb_publishable_J0f2sqUScruEQmcnPqWAXA_ZjW_pVID",
-      paypalClientId: "BAAscZxwUAo2UC7iDcDk-iYvz3RRPmF0bHTwFBQI-pLgLaddEu8az46uNlUJtEQvM_i5dwMqZ_LJm4Zax8",
-      paypalPlanId: "P-8C4006598W3929547NMZZIBQ",
-      currency: "EUR"
-    };
-
-    const FREE_SLUGS = new Set([
-      "concepte-legaturi",
-      "t2012-calitati-motrice",
-      "calitati-motrice-general",
-      "cm-viteza",
-      "cm-indemanarea",
-      "cm-rezistenta",
-      "cm-forta",
-      "cm-supletea",
-      "cm-jocuri-miscare",
-      "lectia-efs"
-    ]);
+    const PROGRESS_KEY = "itit_read_progress_v1";
+    const LAST_SLUG_KEY = "itit_last_slug_v1";
 
     const SIM_TESTS = [{"id": "test-01", "area": "TEFS", "title": "Simulare 01 — Domeniu și subsisteme (TEFS)", "prompt": "Definiți educația fizică, sportul, antrenamentul sportiv și cultura fizică; delimitați actul, acțiunea și activitatea motrică.", "barem": ["Definirea corectă a fiecărui subsistem", "Delimitarea act / acțiune / activitate motrică", "Exemple relevante pentru EFS"]}, {"id": "test-02", "area": "TEFS", "title": "Simulare 02 — Psihomotricitatea (TEFS)", "prompt": "Prezentați componentele psihomotricității și rolul lor în formarea deprinderilor motrice la elevi.", "barem": ["Schema corporală, lateralitate, coordonare", "Organizare și orientare spațio-temporală", "Aplicații în lecția de EFS"]}, {"id": "test-03", "area": "TEFS", "title": "Simulare 03 — Dezvoltarea fizică (TEFS)", "prompt": "Explicați obiectivele dezvoltării fizice armonioase și indicii somatometrici/fiziologici utilizați la școală.", "barem": ["Obiective morfologice și funcționale", "Indici de evaluare și interpretare", "Adaptarea pe niveluri de vârstă"]}, {"id": "test-04", "area": "TEFS", "title": "Simulare 04 — Capacitatea motrică (TEFS)", "prompt": "Analizați structura capacității motrice (generală vs. specifică) și relația cu aptitudinile și performanța.", "barem": ["Structura capacității motrice", "Relația aptitudini — deprinderi — performanță", "Exemple de transfer"]}, {"id": "test-05", "area": "TEFS", "title": "Simulare 05 — Competiția sportivă (TEFS)", "prompt": "Caracterizați competiția sportivă ca subsistem și rolul ei educativ în mediul școlar.", "barem": ["Funcții educative și formative", "Riscuri ale suprasolicitării", "Principii de organizare"]}, {"id": "test-06", "area": "TEFS", "title": "Simulare 06 — Exercițiul fizic (TEFS)", "prompt": "Distingeți conținutul de forma exercițiului fizic și prezentați criteriile de sistematizare.", "barem": ["Conținut (mișcări, efort, relații)", "Formă (durată, intensitate, tempo, poziții)", "Sistematizare metodică"]}, {"id": "test-07", "area": "TEFS", "title": "Simulare 07 — Deprinderi și priceperi motrice (TEFS)", "prompt": "Explicați mecanismele formării deprinderilor motrice și diferența față de priceperile motrice.", "barem": ["Etapele formării deprinderilor", "Transfer și interferență", "Rolul automatizării"]}, {"id": "test-08", "area": "TEFS", "title": "Simulare 08 — Viteza și coordonarea (TEFS)", "prompt": "Prezentați formele de manifestare a vitezei și îndemânării/coordonării și reperele de dezvoltare.", "barem": ["Forme de manifestare (reacție, execuție, repetiție)", "Coordonare spațio-temporală și ritmică", "Dozare și pauze de refacere"]}, {"id": "test-09", "area": "TEFS", "title": "Simulare 09 — Forța, rezistența și mobilitatea (TEFS)", "prompt": "Detaliați regimurile de lucru pentru forță, rezistență și mobilitate și precauțiile la elevi.", "barem": ["Regimuri de efort și sisteme energetice", "Dozare pe cicluri curriculare", "Prevenirea accidentărilor"]}, {"id": "test-10", "area": "TEFS", "title": "Simulare 10 — Efortul fizic și adaptarea (TEFS)", "prompt": "Analizați parametrii efortului fizic, mecanismele de adaptare și dinamica efortului în lecție.", "barem": ["Volum, intensitate, complexitate, densitate, pauze", "Compensare și supracompensare", "Curba efortului în lecție"]}, {"id": "test-11", "area": "Didactică & Metodică", "title": "Simulare 11 — Programe școlare și CDȘ (Didactică)", "prompt": "Prezentați structura programei școlare de EFS și modalitățile de valorificare a CDȘ.", "barem": ["Competențe generale/specifice, conținuturi", "Opționale / CDȘ adaptate bazei materiale", "Corelare cu evaluarea"]}, {"id": "test-12", "area": "Didactică & Metodică", "title": "Simulare 12 — Planificarea calendaristică (Didactică)", "prompt": "Elaborați principiile întocmirii planificării calendaristice și legătura cu unitățile de învățare.", "barem": ["Eșalonare pe intervale de învățare", "Repartizarea orelor pe domenii", "Flexibilitate și actualizare"]}, {"id": "test-13", "area": "Didactică & Metodică", "title": "Simulare 13 — Unitatea de învățare (Didactică)", "prompt": "Definiți unitatea de învățare și prezentați elementele componente ale unui proiect de unitate.", "barem": ["Caracter unitar și tematic", "Resurse materiale și temporale", "Instrumente de evaluare"]}, {"id": "test-14", "area": "Didactică & Metodică", "title": "Simulare 14 — Proiectul de lecție (Didactică)", "prompt": "Structurați un proiect didactic pentru o lecție de EFS, precizând obiectivele operaționale și verigile.", "barem": ["Obiective / competențe vizate", "Verigi, formații, dozare", "Măsuri de securitate"]}, {"id": "test-15", "area": "Didactică & Metodică", "title": "Simulare 15 — Verigile lecției de EFS (Didactică)", "prompt": "Descrieți succesiunea verigilor lecției de EFS și rolul fiecăreia în atingerea scopului.", "barem": ["Organizare, pregătire organism, influențare", "Învățare/consolidare, revenire, aprecieri", "Tranziții eficiente"]}, {"id": "test-16", "area": "Didactică & Metodică", "title": "Simulare 16 — Tipuri și clasificarea lecțiilor (Didactică)", "prompt": "Clasificați lecțiile de EFS după scopul didactic și modul de organizare; dați exemple concrete.", "barem": ["Lecții de transmitere, consolidare, verificare, mixte", "Specificul lecției de antrenament/bilanț", "Adecvarea la programa școlară"]}, {"id": "test-17", "area": "Didactică & Metodică", "title": "Simulare 17 — Densitatea lecției (Didactică)", "prompt": "Definiți densitatea motrică și pedagogică; analizați cauzele densității slabe și soluțiile de remediere.", "barem": ["Formule și interpretare", "Cauze organizatorice și metodice", "Optimizarea formațiilor de lucru"]}, {"id": "test-18", "area": "Didactică & Metodică", "title": "Simulare 18 — Etapele învățării motrice (Didactică)", "prompt": "Prezentați cele trei etape ale învățării motrice și sarcinile cadrului didactic în fiecare etapă.", "barem": ["Inițiere/orientare, aprofundare, perfecționare", "Greșeli tipice pe etape", "Feedback adecvat"]}, {"id": "test-19", "area": "Didactică & Metodică", "title": "Simulare 19 — Principii și metode didactice (Didactică)", "prompt": "Analizați metodele verbale, intuitive și practice în predarea EFS și criteriile de selecție.", "barem": ["Explicație, demonstrație, exersare", "Lucru în grupe/circuite/parcurs", "Adaptare la vârsta elevilor"]}, {"id": "test-20", "area": "Didactică & Metodică", "title": "Simulare 20 — Evaluarea în EFS (Didactică)", "prompt": "Prezentați metodele și instrumentele de evaluare, criteriile și descriptorii/baremele adaptate clasei.", "barem": ["Evaluare inițială, continuă, sumativă", "Probe motrice și criterii de progres", "Obiectivitate și feedback"]}, {"id": "test-21", "area": "Metodica Ramuri", "title": "Simulare 21 — Atletism: Săritura în lungime (1 ½ pași)", "prompt": "Elaborați succesiunea metodică la săritura în lungime cu elan (1 ½ pași), etalonarea și corecția greșelilor.", "barem": ["Aterizare → bătaie → zbor → elan → cuplare", "Etalonare 20–30 m și zbor 30–40 cm", "Corecții la frânare și aterizare"]}, {"id": "test-22", "area": "Metodica Ramuri", "title": "Simulare 22 — Atletism: Alergarea de viteză", "prompt": "Prezentați metodica învățării startului de pe blocstart și a alergării lansate pe distanțe scurte.", "barem": ["Poziții la comandă și reacție", "Frecvență și amplitudine", "Greșeli și exerciții corective"]}, {"id": "test-23", "area": "Metodica Ramuri", "title": "Simulare 23 — Atletism: Alergarea de rezistență", "prompt": "Structurați progresia metodică pentru alergarea de durată și reglarea ritmului respirator.", "barem": ["Dozare progresivă și pacing", "Respirație și postură", "Prevenirea suprasolicitării"]}, {"id": "test-24", "area": "Metodica Ramuri", "title": "Simulare 24 — Atletism: Aruncarea mingii de oină", "prompt": "Detaliați etapele de învățare la aruncarea mingii de oină cu elan și măsurile de securitate.", "barem": ["Priza, zvârlirea, blocajul", "Coordonare segmentară", "Organizarea spațiului de aruncare"]}, {"id": "test-25", "area": "Metodica Ramuri", "title": "Simulare 25 — Gimnastică: Acrobatică de bază", "prompt": "Prezentați structura metodică pentru rostogolirea înainte/înapoi, pod și stând pe mâini cu asigurare.", "barem": ["Poziții de ajutor și priză", "Exerciții pregătitoare", "Corectarea devierilor"]}, {"id": "test-26", "area": "Metodica Ramuri", "title": "Simulare 26 — Gimnastică: Sărituri la aparate", "prompt": "Elaborați metodica săriturilor la ladă/capră (apropiat, depărtat), incluzând trambulina și aterizarea.", "barem": ["Elan, bătaie pe trambulină, respingere", "Asigurare și sprijin", "Amortizare și ținută"]}, {"id": "test-27", "area": "Metodica Ramuri", "title": "Simulare 27 — Gimnastică: Ritmică și dans", "prompt": "Structurați un complex de exerciții libere / dans tematic pe muzică pentru ciclul gimnazial.", "barem": ["Ritmicitate, tempo, expresivitate", "Structuri de mișcare", "Adaptare la colectiv"]}, {"id": "test-28", "area": "Metodica Ramuri", "title": "Simulare 28 — Handbal: Elemente tehnico-tactice", "prompt": "Prezentați metodica pasei, prinderii și aruncării la poartă din alergare, plus tranziția atac-apărare.", "barem": ["Tehnică individuală și în perechi", "Circuite și joc condiționat", "Reguli adaptate școlii"]}, {"id": "test-29", "area": "Metodica Ramuri", "title": "Simulare 29 — Baschet: Dribling și aruncare", "prompt": "Detaliați învățarea driblingului cu schimbare de direcție, pivotării și aruncării la coș din oprire/deplasare.", "barem": ["Controlul mingii și protecția ei", "Mecanică de aruncare", "Sisteme de exerciții"]}, {"id": "test-30", "area": "Metodica Ramuri", "title": "Simulare 30 — Volei / Fotbal: Structuri de joc", "prompt": "Elaborați un sistem de exerciții pentru preluare/pasă și acțiuni tactice de grup, cu trecere spre jocul școală.", "barem": ["Execuții de bază și precizie", "Cooperare și spațiere", "Arbitraj și disciplină de joc"]}];
-
     const CUPRINS = [
       {"slug": "concepte-legaturi", "num": "0", "title": "Concepte & legături", "group": "Start", "status": "ready"},
       {"slug": "t2012-notiuni-fundamentale", "num": "1", "title": "Noțiuni fundamentale în EFS", "group": "TEFS", "status": "draft"},
@@ -642,7 +518,6 @@
       {"slug": "t2012-metodica-ramuri-2012", "num": "25–34", "title": "Metodica ramurilor și gimnastică/atletism", "group": "Ramuri", "status": "draft"},
       {"slug": "atletism-lungime", "num": "34+", "title": "Atletism — Lungime (1 ½ pași)", "group": "Ramuri", "status": "ready"}
     ];
-
     const CHAPTERS_MAP = {
       "calitati-motrice-general": {
         slug: "calitati-motrice-general",
@@ -804,7 +679,6 @@
         barem: ["Structură generală"]
       }
     };
-
     const FALLBACK_CHAPTER = {
       title: "Capitol în pregătire",
       sub: "Pagină dedicată capitolului (VIP)",
@@ -821,213 +695,82 @@
       }
     });
 
-    function loadConfig() {
-      try {
-        const saved = JSON.parse(localStorage.getItem(CFG_KEY) || "null");
-        return { ...DEFAULT_CONFIG, ...(saved || {}) };
-      } catch (_) { return { ...DEFAULT_CONFIG }; }
+    function loadReadProgress() {
+      try { return new Set(JSON.parse(localStorage.getItem(PROGRESS_KEY) || "[]")); } catch (_) { return new Set(); }
     }
-    let appConfig = loadConfig();
-    let supabaseClient = null;
-    let currentUser = null;
-    let cloudVip = false;
-
-    function isVipUnlocked() {
-      return Boolean(cloudVip);
+    let readSet = loadReadProgress();
+    function saveReadProgress() {
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify([...readSet]));
+      renderProgressChip();
     }
-    function isSlugLocked(slug) {
-      if (FREE_SLUGS.has(slug)) return false;
-      return !isVipUnlocked();
+    function renderProgressChip() {
+      document.getElementById("progress-chip").textContent = `${readSet.size}/${FLAT_PAGES.length} citite`;
     }
 
-    function initSupabase() {
-      if (!window.supabase || !appConfig.supabaseUrl || !appConfig.supabaseAnonKey) {
-        supabaseClient = null;
-        return;
-      }
-      try {
-        supabaseClient = window.supabase.createClient(appConfig.supabaseUrl, appConfig.supabaseAnonKey);
-        supabaseClient.auth.getSession().then(({ data }) => {
-          currentUser = data?.session?.user || null;
-          refreshAuthUI();
-          if (currentUser) fetchProfileAndSync(false);
-        });
-        supabaseClient.auth.onAuthStateChange((_event, session) => {
-          currentUser = session?.user || null;
-          refreshAuthUI();
-          if (currentUser) fetchProfileAndSync(false);
-          else { cloudVip = false; renderVipUI(); renderDrawer(); renderPage(); }
-        });
-      } catch (e) {
-        console.warn("Supabase init error:", e);
-        supabaseClient = null;
-      }
-    }
-
-    async function fetchProfileAndSync(pushLocal = true) {
-      if (!supabaseClient || !currentUser) return;
-      try {
-        const { data, error } = await supabaseClient
-          .from("profiles")
-          .select("is_vip, progress_json")
-          .eq("id", currentUser.id)
-          .maybeSingle();
-        if (!error && data) {
-          cloudVip = Boolean(data.is_vip);
-          if (data.progress_json && typeof data.progress_json === "object" && data.progress_json.sim) {
-            localStorage.setItem(SIM_KEY, JSON.stringify(data.progress_json.sim));
-          }
-        }
-        if (pushLocal) {
-          const simRaw = JSON.parse(localStorage.getItem(SIM_KEY) || "null");
-          await supabaseClient.from("profiles").upsert({
-            id: currentUser.id,
-            email: currentUser.email,
-            progress_json: { sim: simRaw, updatedAt: new Date().toISOString() }
-          }, { onConflict: "id" });
-          showNotice("vip-notice", "Sincronizare cu Supabase reușită.", "ok");
-        }
-      } catch (e) {
-        showNotice("vip-notice", "Nu s-a putut sincroniza cu Supabase (verifică tabelul profiles și RLS).", "warn");
-      }
-      renderVipUI();
-      renderDrawer();
-      renderPage();
-    }
-
-    function loadPayPalSdk() {
-      const container = document.getElementById("paypal-button-container");
-      container.innerHTML = "";
-      if (!appConfig.paypalClientId || !appConfig.paypalPlanId) {
-        container.innerHTML = `<div class="notice warn">Lipsesc Client ID sau Plan ID PayPal Live.</div>`;
-        return;
-      }
-      const existing = document.getElementById("paypal-sdk-script");
-      if (existing) existing.remove();
-      const script = document.createElement("script");
-      script.id = "paypal-sdk-script";
-      script.src = `https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(appConfig.paypalClientId)}&vault=true&intent=subscription&currency=${encodeURIComponent(appConfig.currency || "EUR")}`;
-      script.onload = () => {
-        if (!window.paypal) return;
-        window.paypal.Buttons({
-          style: { shape: "rect", color: "gold", layout: "vertical", label: "subscribe" },
-          createSubscription: (_data, actions) => actions.subscription.create({
-            plan_id: appConfig.paypalPlanId
-          }),
-          onApprove: async (data) => {
-            showNotice("vip-notice", `Abonament aprobat (${data.subscriptionID}). Se verifică activarea VIP în Supabase...`, "ok");
-            if (supabaseClient && currentUser) {
-              try {
-                await supabaseClient.from("profiles").upsert({
-                  id: currentUser.id,
-                  email: currentUser.email,
-                  paypal_subscription_id: data.subscriptionID,
-                  plan_status: "PENDING_WEBHOOK"
-                }, { onConflict: "id" });
-              } catch (_) {}
-              setTimeout(() => fetchProfileAndSync(false), 2500);
-            }
-          },
-          onError: () => showNotice("vip-notice", "Eroare la inițializarea/plata abonamentului PayPal Live.", "bad")
-        }).render("#paypal-button-container");
-      };
-      script.onerror = () => showNotice("vip-notice", "Nu s-a putut încărca SDK-ul PayPal Live.", "bad");
-      document.head.appendChild(script);
-    }
-
-    function showNotice(id, msg, type = "ok") {
-      const el = document.getElementById(id);
-      if (!el) return;
-      el.textContent = msg;
-      el.className = `notice ${type}`;
-      el.classList.remove("hidden");
-    }
-
-    function refreshAuthUI() {
-      const lbl = document.getElementById("auth-user-label");
-      lbl.textContent = currentUser ? `Autentificat: ${currentUser.email}` : "Neautentificat (autentifică-te pentru VIP)";
-    }
-
-    function renderVipUI() {
-      const pill = document.getElementById("vip-status-pill");
-      const unlocked = isVipUnlocked();
-      pill.textContent = unlocked ? "VIP ACTIV" : "FREE";
-      pill.classList.toggle("active", unlocked);
-      document.getElementById("vip-detail-text").textContent = unlocked
-        ? "Abonament VIP activ (confirmat în Supabase) — toate capitolele sunt deblocate."
-        : currentUser
-          ? "Autentificat, dar is_vip este false în Supabase. Finalizează abonamentul PayPal Live (200 EUR/an) și așteaptă webhook-ul."
-          : "Acces FREE activ. Autentifică-te în Cont Supabase și activează abonamentul PayPal Live.";
-    }
-
-    let activeSlug = "t2012-calitati-motrice";
+    let activeSlug = localStorage.getItem(LAST_SLUG_KEY) || "t2012-calitati-motrice";
+    if (!FLAT_PAGES.some(p => p.slug === activeSlug)) activeSlug = "t2012-calitati-motrice";
     let activeChapter = CHAPTERS_MAP[activeSlug] || FALLBACK_CHAPTER;
     let orderState = [], checkMarks = {}, flashIdx = 0, flashFlipped = false, baremChecked = [], quizSelected = {};
     let drawerFilter = "";
 
     function openDrawer() {
-      document.getElementById("drawer").classList.add("open");
+      document.getElementById("drawer-mobile").classList.add("open");
       document.getElementById("drawer-backdrop").classList.add("open");
-      renderDrawer();
+      renderLists();
     }
     function closeDrawer() {
-      document.getElementById("drawer").classList.remove("open");
+      document.getElementById("drawer-mobile").classList.remove("open");
       document.getElementById("drawer-backdrop").classList.remove("open");
     }
 
-    function renderDrawer() {
+    function buildListInto(container) {
       const q = drawerFilter.trim().toLowerCase();
       const groups = ["Start", "TEFS", "Didactică", "Ramuri"];
-      const box = document.getElementById("drawer-list");
-      box.innerHTML = "";
+      container.innerHTML = "";
       groups.forEach(grp => {
         const items = CUPRINS.filter(ch => {
           if (ch.group !== grp) return false;
           if (!q) return true;
-          const matchMain = `${ch.num} ${ch.title}`.toLowerCase().includes(q);
-          const matchSub = (ch.pages || []).some(p => `${p.num} ${p.title}`.toLowerCase().includes(q));
-          return matchMain || matchSub;
+          return `${ch.num} ${ch.title}`.toLowerCase().includes(q) || (ch.pages || []).some(p => `${p.num} ${p.title}`.toLowerCase().includes(q));
         });
         if (!items.length) return;
         const gEl = document.createElement("div");
         gEl.className = "drawer-group";
         gEl.innerHTML = `<div class="drawer-group-title">${grp}</div>`;
         items.forEach(ch => {
-          const locked = isSlugLocked(ch.slug);
           const btn = document.createElement("button");
           btn.className = "chap-item" + (ch.slug === activeSlug ? " active" : "");
-          const badgeHtml = locked
-            ? `<span class="badge vip">VIP</span>`
-            : `<span class="badge ${ch.status === "ready" ? "ready" : ""}">${ch.status === "ready" ? "free" : "draft"}</span>`;
-          btn.innerHTML = `<span class="chap-left"><span class="chap-num">${ch.num}</span><span>${ch.title}</span></span>${badgeHtml}`;
+          const isRead = readSet.has(ch.slug);
+          btn.innerHTML = `<span class="chap-left"><span class="chap-num">${ch.num}</span><span>${ch.title}</span></span><span class="badge ${isRead ? "ready" : ""}">${isRead ? "✓" : ch.status === "ready" ? "gata" : ""}</span>`;
           btn.addEventListener("click", () => { selectChapter(ch.slug); closeDrawer(); });
           gEl.appendChild(btn);
           if (Array.isArray(ch.pages) && ch.pages.length) {
             const subWrap = document.createElement("div");
             subWrap.className = "subpages";
             ch.pages.forEach(p => {
-              const pLocked = isSlugLocked(p.slug);
               const sbtn = document.createElement("button");
               sbtn.className = "chap-item" + (p.slug === activeSlug ? " active" : "");
-              const sBadge = pLocked
-                ? `<span class="badge vip">VIP</span>`
-                : `<span class="badge ${p.status === "ready" ? "ready" : ""}">${p.status === "ready" ? "free" : "draft"}</span>`;
-              sbtn.innerHTML = `<span class="chap-left"><span class="chap-num">${p.num}</span><span>${p.title}</span></span>${sBadge}`;
+              const pRead = readSet.has(p.slug);
+              sbtn.innerHTML = `<span class="chap-left"><span class="chap-num">${p.num}</span><span>${p.title}</span></span><span class="badge ${pRead ? "ready" : ""}">${pRead ? "✓" : ""}</span>`;
               sbtn.addEventListener("click", () => { selectChapter(p.slug); closeDrawer(); });
               subWrap.appendChild(sbtn);
             });
             gEl.appendChild(subWrap);
           }
         });
-        box.appendChild(gEl);
+        container.appendChild(gEl);
       });
+    }
+    function renderLists() {
+      buildListInto(document.getElementById("drawer-list-desktop"));
+      buildListInto(document.getElementById("drawer-list-mobile"));
     }
 
     let readRemaining = READ_DURATION_SEC, readRunning = true, readInterval = null;
     const fmtMS = (s) => `${String(Math.floor(Math.max(0,s)/60)).padStart(2,"0")}:${String(Math.max(0,s)%60).padStart(2,"0")}`;
     function renderReadTimer() {
       document.getElementById("read-timer").textContent = `Lectură: ${fmtMS(readRemaining)}`;
-      document.getElementById("read-toggle").textContent = readRunning ? "Pauză lectură" : "Reia lectura";
+      document.getElementById("read-toggle").textContent = readRunning ? "Pauză" : "Reia";
     }
     function startReadTimer() {
       clearInterval(readInterval);
@@ -1047,9 +790,7 @@
       } catch (_) {}
       return { remaining: EXAM_DURATION_SEC, running: false, answers: {}, checks: {}, history: [] };
     }
-    function saveSim() {
-      localStorage.setItem(SIM_KEY, JSON.stringify({ remaining: sim.remaining, answers: sim.answers, checks: sim.checks, history: sim.history }));
-    }
+    function saveSim() { localStorage.setItem(SIM_KEY, JSON.stringify({ remaining: sim.remaining, answers: sim.answers, checks: sim.checks, history: sim.history })); }
     function fmtHMS(sec) {
       const s = Math.max(0, sec);
       return `${String(Math.floor(s/3600)).padStart(2,"0")}:${String(Math.floor((s%3600)/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;
@@ -1061,7 +802,7 @@
       if (sim.remaining <= 300) el.classList.add("bad");
       else if (sim.remaining <= 900) el.classList.add("warn");
       document.getElementById("sim-toggle").textContent = sim.running ? "Pauză" : "Pornește";
-      document.getElementById("sim-status").textContent = sim.remaining === 0 ? "Timpul de 4 ore a expirat." : sim.running ? "Cronometrul rulează..." : "Cronometrul este pe pauză.";
+      document.getElementById("sim-status").textContent = sim.remaining === 0 ? "Timpul a expirat." : sim.running ? "Cronometrul rulează..." : "Pe pauză.";
     }
     function setRunning(run) {
       sim.running = run; clearInterval(simInterval);
@@ -1086,7 +827,7 @@
       document.getElementById("sim-questions").innerHTML = `
         <div class="sim-box">
           <div class="sim-head"><strong>${test.title}</strong><span class="status">${test.area} • ${words} cuvinte</span></div>
-          <p style="margin:0 0 10px;font-size:13px;color:var(--muted);">${test.prompt}</p>
+          <p style="margin:0 0 10px;font-size:13.5px;color:var(--muted);">${test.prompt}</p>
           <textarea id="sim-ans" placeholder="Redactează aici răspunsul...">${text}</textarea>
           <div style="margin-top:8px;">${test.barem.map((b, i) => `
             <label class="check" style="margin-bottom:6px;padding:8px;">
@@ -1109,26 +850,27 @@
 
     function selectChapter(slug) {
       activeSlug = slug;
+      localStorage.setItem(LAST_SLUG_KEY, slug);
       activeChapter = CHAPTERS_MAP[slug] || { ...FALLBACK_CHAPTER, title: slug };
       checkMarks = {}; flashIdx = 0; flashFlipped = false; quizSelected = {};
       orderState = (activeChapter.cards || []).length ? shuffle(activeChapter.cards.map(c => c.id)) : [];
       try { baremChecked = JSON.parse(localStorage.getItem("itit_" + slug) || "null")?.barem || []; } catch (_) { baremChecked = []; }
       readRemaining = READ_DURATION_SEC; readRunning = true; startReadTimer(); renderReadTimer();
+      renderLists();
       renderPage();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
     function renderPage() {
       const meta = FLAT_PAGES.find(p => p.slug === activeSlug) || { num: "", title: activeChapter.title, group: "Cuprins", parentTitle: null, pages: [] };
-      document.getElementById("top-title").textContent = `${meta.num ? meta.num + ". " : ""}${activeChapter.title}`;
-      document.getElementById("top-sub").textContent = `${meta.group} • ${isSlugLocked(activeSlug) ? "VIP" : "Acces liber"}`;
+      document.getElementById("top-sub").textContent = `${meta.num ? meta.num + ". " : ""}${activeChapter.title}`;
       document.getElementById("chapter-breadcrumb").textContent = meta.parentTitle ? `Cuprins / ${meta.group} / ${meta.parentTitle}` : `Cuprins / ${meta.group}`;
       document.getElementById("chapter-title").textContent = activeChapter.title;
       document.getElementById("chapter-sub").textContent = activeChapter.sub || "";
 
-      const locked = isSlugLocked(activeSlug);
-      document.getElementById("paywall-banner").classList.toggle("hidden", !locked);
-      document.getElementById("chapter-content").classList.toggle("hidden", locked);
+      const markBtn = document.getElementById("mark-read-btn");
+      const isRead = readSet.has(activeSlug);
+      markBtn.textContent = isRead ? "✓ Citit" : "Marchează citit";
 
       const pills = document.getElementById("subpage-pills");
       if (meta.pages && meta.pages.length) {
@@ -1145,8 +887,6 @@
       nextBtn.disabled = idx < 0 || idx >= FLAT_PAGES.length - 1;
       prevBtn.onclick = () => { if (idx > 0) selectChapter(FLAT_PAGES[idx - 1].slug); };
       nextBtn.onclick = () => { if (idx < FLAT_PAGES.length - 1) selectChapter(FLAT_PAGES[idx + 1].slug); };
-
-      if (locked) return;
 
       document.getElementById("theory-sections").innerHTML = (activeChapter.theorySections || []).map(sec => `
         <div class="theory-sec">
@@ -1231,93 +971,29 @@
       document.getElementById("barem-score").textContent = `Bifate: ${baremChecked.length} / ${b.length}`;
     }
 
-    function openAccountModal(tab = "vip") {
-      document.getElementById("account-modal-backdrop").classList.add("open");
-      switchModalTab(tab);
-      loadPayPalSdk();
-    }
-    function closeAccountModal() {
-      document.getElementById("account-modal-backdrop").classList.remove("open");
-    }
-    function switchModalTab(tab) {
-      document.querySelectorAll("[data-mtab]").forEach(b => b.classList.toggle("active", b.dataset.mtab === tab));
-      ["vip", "auth", "cfg"].forEach(id => document.getElementById("mtab-" + id).classList.toggle("hidden", id !== tab));
-    }
-
-    document.getElementById("drawer-toggle").addEventListener("click", openDrawer);
-    document.getElementById("open-cuprins-inline").addEventListener("click", openDrawer);
+    document.getElementById("mobile-menu-btn").addEventListener("click", openDrawer);
     document.getElementById("drawer-close").addEventListener("click", closeDrawer);
     document.getElementById("drawer-backdrop").addEventListener("click", closeDrawer);
-    document.getElementById("drawer-search").addEventListener("input", (e) => { drawerFilter = e.target.value; renderDrawer(); });
+    document.getElementById("drawer-search-desktop").addEventListener("input", (e) => { drawerFilter = e.target.value; renderLists(); });
+    document.getElementById("drawer-search-mobile").addEventListener("input", (e) => { drawerFilter = e.target.value; renderLists(); });
 
-    document.getElementById("account-btn").addEventListener("click", () => openAccountModal("vip"));
-    document.getElementById("vip-status-pill").addEventListener("click", () => openAccountModal("vip"));
-    document.getElementById("open-vip-inline").addEventListener("click", () => openAccountModal("vip"));
-    document.getElementById("paywall-open-modal").addEventListener("click", () => openAccountModal("vip"));
-    document.getElementById("paywall-open-auth").addEventListener("click", () => openAccountModal("auth"));
-    document.getElementById("close-account-modal").addEventListener("click", closeAccountModal);
-    document.getElementById("account-modal-backdrop").addEventListener("click", (e) => { if (e.target.id === "account-modal-backdrop") closeAccountModal(); });
-    document.querySelectorAll("[data-mtab]").forEach(b => b.addEventListener("click", () => switchModalTab(b.dataset.mtab)));
-
-    document.getElementById("refresh-vip-btn").addEventListener("click", () => {
-      if (!supabaseClient || !currentUser) return showNotice("vip-notice", "Autentifică-te în tab-ul Cont Supabase.", "warn");
-      fetchProfileAndSync(false);
+    document.getElementById("mark-read-btn").addEventListener("click", () => {
+      if (readSet.has(activeSlug)) readSet.delete(activeSlug);
+      else readSet.add(activeSlug);
+      saveReadProgress();
+      renderLists();
+      renderPage();
     });
-    document.getElementById("sync-cloud-btn").addEventListener("click", () => {
-      if (!supabaseClient || !currentUser) return showNotice("vip-notice", "Autentifică-te în tab-ul Cont Supabase pentru sincronizare.", "warn");
-      fetchProfileAndSync(true);
-    });
-
-    document.getElementById("auth-signin").addEventListener("click", async () => {
-      if (!supabaseClient) return showNotice("auth-notice", "Supabase nu este inițializat.", "bad");
-      const email = document.getElementById("auth-email").value.trim();
-      const password = document.getElementById("auth-password").value;
-      const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
-      showNotice("auth-notice", error ? error.message : "Autentificat cu succes.", error ? "bad" : "ok");
-    });
-    document.getElementById("auth-signup").addEventListener("click", async () => {
-      if (!supabaseClient) return showNotice("auth-notice", "Supabase nu este inițializat.", "bad");
-      const email = document.getElementById("auth-email").value.trim();
-      const password = document.getElementById("auth-password").value;
-      const { error } = await supabaseClient.auth.signUp({ email, password });
-      showNotice("auth-notice", error ? error.message : "Cont creat. Verifică emailul dacă este activată confirmarea.", error ? "bad" : "ok");
-    });
-    document.getElementById("auth-signout").addEventListener("click", async () => {
-      if (!supabaseClient) return;
-      await supabaseClient.auth.signOut();
-      showNotice("auth-notice", "Deconectat.", "warn");
-    });
-
-    document.getElementById("cfg-save").addEventListener("click", () => {
-      appConfig = {
-        ...appConfig,
-        supabaseUrl: document.getElementById("cfg-sb-url").value.trim(),
-        supabaseAnonKey: document.getElementById("cfg-sb-key").value.trim(),
-        paypalClientId: document.getElementById("cfg-pp-id").value.trim(),
-        paypalPlanId: document.getElementById("cfg-pp-plan").value.trim()
-      };
-      localStorage.setItem(CFG_KEY, JSON.stringify(appConfig));
-      initSupabase();
-      loadPayPalSdk();
-      showNotice("cfg-notice", "Configurație LIVE salvată.", "ok");
-    });
-    document.getElementById("cfg-clear").addEventListener("click", () => {
-      localStorage.removeItem(CFG_KEY);
-      appConfig = { ...DEFAULT_CONFIG };
-      document.getElementById("cfg-sb-url").value = appConfig.supabaseUrl;
-      document.getElementById("cfg-sb-key").value = appConfig.supabaseAnonKey;
-      document.getElementById("cfg-pp-id").value = appConfig.paypalClientId;
-      document.getElementById("cfg-pp-plan").value = appConfig.paypalPlanId;
-      initSupabase();
-      loadPayPalSdk();
-      showNotice("cfg-notice", "Revenit la valorile LIVE implicite.", "ok");
+    document.getElementById("continue-btn").addEventListener("click", () => {
+      const nextUnread = FLAT_PAGES.find(p => !readSet.has(p.slug));
+      selectChapter(nextUnread ? nextUnread.slug : activeSlug);
     });
 
     document.querySelectorAll("button.tab").forEach(btn => btn.addEventListener("click", () => {
       document.querySelectorAll("button.tab").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       const t = btn.dataset.tab;
-      document.querySelectorAll("#chapter-content > section").forEach(sec => sec.classList.toggle("hidden", sec.id !== "tab-" + t));
+      document.querySelectorAll(".panel > section").forEach(sec => sec.classList.toggle("hidden", sec.id !== "tab-" + t));
       if (t === "simulare") renderSim();
     }));
 
@@ -1382,7 +1058,6 @@
       const words = t ? t.split(/\s+/).length : 0;
       sim.history.unshift({ testTitle: test.title, date: new Date().toLocaleString("ro-RO"), used: fmtHMS(EXAM_DURATION_SEC - sim.remaining), pct, words });
       sim.history = sim.history.slice(0, 20); saveSim(); renderSim();
-      if (supabaseClient && currentUser) fetchProfileAndSync(true);
     });
 
     document.getElementById("gen-proiect").addEventListener("click", () => {
@@ -1395,13 +1070,32 @@
       try { await navigator.clipboard.writeText(txt); document.getElementById("copy-status").textContent = "Copiat."; } catch (_) {}
     });
 
-    document.getElementById("cfg-sb-url").value = appConfig.supabaseUrl || "";
-    document.getElementById("cfg-sb-key").value = appConfig.supabaseAnonKey || "";
-    document.getElementById("cfg-pp-id").value = appConfig.paypalClientId || "";
-    document.getElementById("cfg-pp-plan").value = appConfig.paypalPlanId || "";
-    initSupabase();
-    renderVipUI();
-    selectChapter("t2012-calitati-motrice");
+    renderProgressChip();
+    selectChapter(activeSlug);
+    showHome();
+
+    function showHome() {
+      document.getElementById("home-section").classList.remove("hidden");
+      document.querySelector(".main-col > .panel").classList.add("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    function hideHome() {
+      document.getElementById("home-section").classList.add("hidden");
+      document.querySelector(".main-col > .panel").classList.remove("hidden");
+    }
+    window.openFromHome = (slug, tabName) => {
+      hideHome();
+      if (slug) selectChapter(slug);
+      if (tabName) {
+        const tabBtn = document.querySelector(`button.tab[data-tab="${tabName}"]`);
+        if (tabBtn) tabBtn.click();
+      }
+    };
+    document.getElementById("home-btn").addEventListener("click", showHome);
+    document.getElementById("vip-open-btn").addEventListener("click", () => document.getElementById("vip-modal").classList.add("open"));
+    document.getElementById("vip-close-btn").addEventListener("click", () => document.getElementById("vip-modal").classList.remove("open"));
+    document.getElementById("vip-modal").addEventListener("click", (e) => { if (e.target.id === "vip-modal") e.currentTarget.classList.remove("open"); });
+
     renderTimer();
   </script>
 </body>
