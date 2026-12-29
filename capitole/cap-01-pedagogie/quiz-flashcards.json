@@ -1,0 +1,20 @@
+{
+  "chapter": "cap-01-pedagogie",
+  "flashcards": [
+    {
+      "q": "Ce este curriculumul ascuns?",
+      "a": "Totalitatea achizițiilor implicite, valorilor și atitudinilor transmise prin cultura și rutina școlii."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Ce evaluare urmărește reglarea din mers a învățării?",
+      "options": [
+        "Inițială",
+        "Formativă",
+        "Sumativă"
+      ],
+      "answer": 1
+    }
+  ]
+}
