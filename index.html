@@ -227,7 +227,6 @@
       border-radius: 8px; padding: 6px 11px; font-size: 12.5px; cursor: pointer;
     }
     .actions button.primary { background: var(--accent); color: #06131f; font-weight: 700; border-color: var(--accent); }
-    .actions button.ok-btn { background: var(--ok); color: #052010; font-weight: 700; border-color: var(--ok); }
     .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
     .status { font-size: 13px; color: var(--muted); }
     .flash { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; cursor: pointer; }
@@ -315,7 +314,7 @@
       margin-top: 12px;
     }
   </style>
-  <!-- Supabase JS v2 (opțional, activat automat când URL + anon key sunt configurate) -->
+  <!-- Supabase JS v2 -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
@@ -378,10 +377,10 @@
           <div>
             <div class="badge vip" style="display:inline-block;margin-bottom:6px;">CONȚINUT VIP</div>
             <h2 style="margin:0 0 4px;font-size:18px;">Acest capitol / modul necesită abonament VIP</h2>
-            <div class="status">Modulele gratuite rămân deschise; pentru restul cuprinsului și sincronizarea în cloud activează VIP prin PayPal + Supabase.</div>
+            <div class="status">Modulele gratuite rămân deschise; pentru restul cuprinsului și sincronizarea în cloud activează abonamentul anual VIP (200 EUR/an) prin PayPal.</div>
           </div>
           <div class="actions" style="margin:0;">
-            <button class="primary" id="paywall-open-modal">Activează VIP (PayPal)</button>
+            <button class="primary" id="paywall-open-modal">Activează VIP (PayPal Live)</button>
             <button id="paywall-open-auth">Autentificare Supabase</button>
           </div>
         </div>
@@ -519,7 +518,7 @@
     <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <div class="modal-head">
         <div>
-          <div id="modal-title" style="font-weight:700;font-size:16px;">Cont Supabase &amp; Abonament VIP (PayPal)</div>
+          <div id="modal-title" style="font-weight:700;font-size:16px;">Cont Supabase &amp; Abonament VIP (PayPal Live)</div>
           <div class="status" id="auth-user-label">Neautentificat (mod local)</div>
         </div>
         <button id="close-account-modal" class="drawer-close">✕</button>
@@ -536,18 +535,15 @@
           <h3>Status curent</h3>
           <p id="vip-detail-text">Acces FREE activ. Capitolele gratuite sunt deblocate; modulele VIP sunt blocate până la confirmarea plății.</p>
           <div class="actions">
+            <button id="refresh-vip-btn">Verifică status VIP (Supabase)</button>
             <button id="sync-cloud-btn">Sincronizează progresul cu Supabase</button>
-            <button id="revoke-local-vip-btn">Resetează VIP local</button>
           </div>
         </div>
 
         <div class="theory-sec">
-          <h3>Plată PayPal (SDK oficial + verificare server-side recomandată)</h3>
-          <p class="status">În producție, validarea tranzacției PayPal și setarea <code>is_vip = true</code> în tabelul <code>profiles</code> din Supabase trebuie făcute printr-un Supabase Edge Function / webhook (nu doar din browser).</p>
+          <h3>Abonament anual PayPal Live (200 EUR / an)</h3>
+          <p class="status">Plan: <code>P-8C4006598W3929547NMZZIBQ</code> • Activarea <code>is_vip</code> în <code>profiles</code> se confirmă prin webhook-ul PayPal (<code>paypal-webhook</code>) sau la reîncărcarea profilului din Supabase.</p>
           <div id="paypal-button-container" style="margin-top:10px;"></div>
-          <div id="paypal-fallback-box" class="actions">
-            <button class="ok-btn" id="paypal-sim-approve">Confirmă plată PayPal (test / sandbox local)</button>
-          </div>
           <div id="vip-notice" class="notice hidden"></div>
         </div>
       </div>
@@ -567,13 +563,14 @@
 
       <div id="mtab-cfg" class="hidden">
         <div class="cfg-box">
-          <div class="focus" style="margin-bottom:8px;">Cheile sunt salvate în <code>localStorage</code> pentru testare rapidă (sau le poți pre-completa în <code>APP_CONFIG</code> din cod).</div>
+          <div class="focus" style="margin-bottom:8px;">Configurare LIVE pre-încărcată (poți suprascrie local dacă dorești).</div>
           <div style="margin-bottom:8px;"><label class="focus">Supabase URL</label><input id="cfg-sb-url" placeholder="https://xxxx.supabase.co" /></div>
-          <div style="margin-bottom:8px;"><label class="focus">Supabase Anon Key</label><input id="cfg-sb-key" placeholder="eyJ..." /></div>
-          <div style="margin-bottom:8px;"><label class="focus">PayPal Client ID</label><input id="cfg-pp-id" placeholder="sb-... sau live client id" /></div>
+          <div style="margin-bottom:8px;"><label class="focus">Supabase Publishable / Anon Key</label><input id="cfg-sb-key" placeholder="sb_publishable_... sau eyJ..." /></div>
+          <div style="margin-bottom:8px;"><label class="focus">PayPal Live Client ID</label><input id="cfg-pp-id" placeholder="Client ID live" /></div>
+          <div style="margin-bottom:8px;"><label class="focus">PayPal Plan ID</label><input id="cfg-pp-plan" placeholder="P-..." /></div>
           <div class="actions">
-            <button class="primary" id="cfg-save">Salvează și reîncarcă SDK-urile</button>
-            <button id="cfg-clear">Șterge configurarea</button>
+            <button class="primary" id="cfg-save">Salvează și reîncarcă PayPal Live</button>
+            <button id="cfg-clear">Revino la valorile LIVE implicite</button>
           </div>
         </div>
         <div id="cfg-notice" class="notice hidden"></div>
@@ -585,15 +582,15 @@
     const EXAM_DURATION_SEC = 4 * 60 * 60;
     const READ_DURATION_SEC = 30 * 60;
     const SIM_KEY = "itit_sim_30_4h_v1";
-    const CFG_KEY = "itit_cloud_cfg_v1";
-    const LOCAL_VIP_KEY = "itit_local_vip_v1";
+    const CFG_KEY = "itit_cloud_cfg_live_v1";
 
-    // Configurație implicită (poți completa direct aici pentru GitHub Pages)
+    // Configurație LIVE (fără sandbox / fără activare VIP din browser)
     const DEFAULT_CONFIG = {
-      supabaseUrl: "",
-      supabaseAnonKey: "",
-      paypalClientId: "",
-      vipPriceEur: "19.00"
+      supabaseUrl: "https://xtwpjebcjozmeiblslqg.supabase.co",
+      supabaseAnonKey: "sb_publishable_J0f2sqUScruEQmcnPqWAXA_ZjW_pVID",
+      paypalClientId: "BAAscZxwUAo2UC7iDcDk-iYvz3RRPmF0bHTwFBQI-pLgLaddEu8az46uNlUJtEQvM_i5dwMqZ_LJm4Zax8",
+      paypalPlanId: "P-8C4006598W3929547NMZZIBQ",
+      currency: "EUR"
     };
 
     const FREE_SLUGS = new Set([
@@ -815,7 +812,6 @@
       }
     });
 
-    // Configurare Supabase & PayPal
     function loadConfig() {
       try {
         const saved = JSON.parse(localStorage.getItem(CFG_KEY) || "null");
@@ -826,10 +822,9 @@
     let supabaseClient = null;
     let currentUser = null;
     let cloudVip = false;
-    let localVip = localStorage.getItem(LOCAL_VIP_KEY) === "1";
 
     function isVipUnlocked() {
-      return Boolean(cloudVip || localVip);
+      return Boolean(cloudVip);
     }
     function isSlugLocked(slug) {
       if (FREE_SLUGS.has(slug)) return false;
@@ -852,7 +847,7 @@
           currentUser = session?.user || null;
           refreshAuthUI();
           if (currentUser) fetchProfileAndSync(false);
-          else { cloudVip = false; renderVipUI(); renderPage(); }
+          else { cloudVip = false; renderVipUI(); renderDrawer(); renderPage(); }
         });
       } catch (e) {
         console.warn("Supabase init error:", e);
@@ -870,10 +865,8 @@
           .maybeSingle();
         if (!error && data) {
           cloudVip = Boolean(data.is_vip);
-          if (data.progress_json && typeof data.progress_json === "object") {
-            if (data.progress_json.sim) {
-              localStorage.setItem(SIM_KEY, JSON.stringify(data.progress_json.sim));
-            }
+          if (data.progress_json && typeof data.progress_json === "object" && data.progress_json.sim) {
+            localStorage.setItem(SIM_KEY, JSON.stringify(data.progress_json.sim));
           }
         }
         if (pushLocal) {
@@ -889,57 +882,48 @@
         showNotice("vip-notice", "Nu s-a putut sincroniza cu Supabase (verifică tabelul profiles și RLS).", "warn");
       }
       renderVipUI();
+      renderDrawer();
       renderPage();
     }
 
     function loadPayPalSdk() {
       const container = document.getElementById("paypal-button-container");
       container.innerHTML = "";
-      if (!appConfig.paypalClientId) {
-        container.innerHTML = `<div class="notice warn">PayPal Client ID nu este configurat încă. Poți folosi butonul de test de mai jos sau seta Client ID în tab-ul <strong>Configurare</strong>.</div>`;
+      if (!appConfig.paypalClientId || !appConfig.paypalPlanId) {
+        container.innerHTML = `<div class="notice warn">Lipsesc Client ID sau Plan ID PayPal Live.</div>`;
         return;
       }
       const existing = document.getElementById("paypal-sdk-script");
       if (existing) existing.remove();
       const script = document.createElement("script");
       script.id = "paypal-sdk-script";
-      script.src = `https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(appConfig.paypalClientId)}&currency=EUR`;
+      script.src = `https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(appConfig.paypalClientId)}&vault=true&intent=subscription&currency=${encodeURIComponent(appConfig.currency || "EUR")}`;
       script.onload = () => {
         if (!window.paypal) return;
         window.paypal.Buttons({
-          createOrder: (_data, actions) => actions.order.create({
-            purchase_units: [{ amount: { value: appConfig.vipPriceEur || "19.00", currency_code: "EUR" }, description: "iTitularizare EFS — Acces VIP" }]
+          style: { shape: "rect", color: "gold", layout: "vertical", label: "subscribe" },
+          createSubscription: (_data, actions) => actions.subscription.create({
+            plan_id: appConfig.paypalPlanId
           }),
-          onApprove: async (_data, actions) => {
-            const details = await actions.order.capture();
-            await activateVipAfterPayment(details?.id || "paypal_order");
+          onApprove: async (data) => {
+            showNotice("vip-notice", `Abonament aprobat (${data.subscriptionID}). Se verifică activarea VIP în Supabase...`, "ok");
+            if (supabaseClient && currentUser) {
+              try {
+                await supabaseClient.from("profiles").upsert({
+                  id: currentUser.id,
+                  email: currentUser.email,
+                  paypal_subscription_id: data.subscriptionID,
+                  plan_status: "PENDING_WEBHOOK"
+                }, { onConflict: "id" });
+              } catch (_) {}
+              setTimeout(() => fetchProfileAndSync(false), 2500);
+            }
           },
-          onError: () => showNotice("vip-notice", "Eroare la inițializarea/plata PayPal.", "bad")
+          onError: () => showNotice("vip-notice", "Eroare la inițializarea/plata abonamentului PayPal Live.", "bad")
         }).render("#paypal-button-container");
       };
-      script.onerror = () => showNotice("vip-notice", "Nu s-a putut încărca SDK-ul PayPal.", "bad");
+      script.onerror = () => showNotice("vip-notice", "Nu s-a putut încărca SDK-ul PayPal Live.", "bad");
       document.head.appendChild(script);
-    }
-
-    async function activateVipAfterPayment(orderId) {
-      localVip = true;
-      localStorage.setItem(LOCAL_VIP_KEY, "1");
-      if (supabaseClient && currentUser) {
-        try {
-          await supabaseClient.from("profiles").upsert({
-            id: currentUser.id,
-            email: currentUser.email,
-            is_vip: true,
-            paypal_order_id: orderId,
-            vip_activated_at: new Date().toISOString()
-          }, { onConflict: "id" });
-          cloudVip = true;
-        } catch (_) {}
-      }
-      showNotice("vip-notice", `VIP activat! Tranzacție: ${orderId}.`, "ok");
-      renderVipUI();
-      renderDrawer();
-      renderPage();
     }
 
     function showNotice(id, msg, type = "ok") {
@@ -952,7 +936,7 @@
 
     function refreshAuthUI() {
       const lbl = document.getElementById("auth-user-label");
-      lbl.textContent = currentUser ? `Autentificat: ${currentUser.email}` : "Neautentificat (mod local)";
+      lbl.textContent = currentUser ? `Autentificat: ${currentUser.email}` : "Neautentificat (autentifică-te pentru VIP)";
     }
 
     function renderVipUI() {
@@ -961,12 +945,12 @@
       pill.textContent = unlocked ? "VIP ACTIV" : "FREE";
       pill.classList.toggle("active", unlocked);
       document.getElementById("vip-detail-text").textContent = unlocked
-        ? "Abonament VIP activ — toate capitolele și modulele sunt deblocate."
-        : "Acces FREE activ. Capitolele gratuite sunt deschise; restul cuprinsului necesită VIP.";
+        ? "Abonament VIP activ (confirmat în Supabase) — toate capitolele sunt deblocate."
+        : currentUser
+          ? "Autentificat, dar is_vip este false în Supabase. Finalizează abonamentul PayPal Live (200 EUR/an) și așteaptă webhook-ul."
+          : "Acces FREE activ. Autentifică-te în Cont Supabase și activează abonamentul PayPal Live.";
     }
 
-    // Stare aplicație
-    const EXAM_KEY_DUMMY = 0;
     let activeSlug = "t2012-calitati-motrice";
     let activeChapter = CHAPTERS_MAP[activeSlug] || FALLBACK_CHAPTER;
     let orderState = [], checkMarks = {}, flashIdx = 0, flashFlipped = false, baremChecked = [], quizSelected = {};
@@ -1030,7 +1014,6 @@
       });
     }
 
-    // Timere
     let readRemaining = READ_DURATION_SEC, readRunning = true, readInterval = null;
     const fmtMS = (s) => `${String(Math.floor(Math.max(0,s)/60)).padStart(2,"0")}:${String(Math.max(0,s)%60).padStart(2,"0")}`;
     function renderReadTimer() {
@@ -1239,7 +1222,6 @@
       document.getElementById("barem-score").textContent = `Bifate: ${baremChecked.length} / ${b.length}`;
     }
 
-    // Modal Cont / VIP
     function openAccountModal(tab = "vip") {
       document.getElementById("account-modal-backdrop").classList.add("open");
       switchModalTab(tab);
@@ -1253,7 +1235,6 @@
       ["vip", "auth", "cfg"].forEach(id => document.getElementById("mtab-" + id).classList.toggle("hidden", id !== tab));
     }
 
-    // Evenimente UI
     document.getElementById("drawer-toggle").addEventListener("click", openDrawer);
     document.getElementById("open-cuprins-inline").addEventListener("click", openDrawer);
     document.getElementById("drawer-close").addEventListener("click", closeDrawer);
@@ -1269,27 +1250,24 @@
     document.getElementById("account-modal-backdrop").addEventListener("click", (e) => { if (e.target.id === "account-modal-backdrop") closeAccountModal(); });
     document.querySelectorAll("[data-mtab]").forEach(b => b.addEventListener("click", () => switchModalTab(b.dataset.mtab)));
 
-    document.getElementById("paypal-sim-approve").addEventListener("click", () => activateVipAfterPayment("LOCAL_SANDBOX_" + Date.now()));
+    document.getElementById("refresh-vip-btn").addEventListener("click", () => {
+      if (!supabaseClient || !currentUser) return showNotice("vip-notice", "Autentifică-te în tab-ul Cont Supabase.", "warn");
+      fetchProfileAndSync(false);
+    });
     document.getElementById("sync-cloud-btn").addEventListener("click", () => {
       if (!supabaseClient || !currentUser) return showNotice("vip-notice", "Autentifică-te în tab-ul Cont Supabase pentru sincronizare.", "warn");
       fetchProfileAndSync(true);
     });
-    document.getElementById("revoke-local-vip-btn").addEventListener("click", () => {
-      localVip = false;
-      localStorage.removeItem(LOCAL_VIP_KEY);
-      renderVipUI(); renderDrawer(); renderPage();
-      showNotice("vip-notice", "VIP local resetat.", "warn");
-    });
 
     document.getElementById("auth-signin").addEventListener("click", async () => {
-      if (!supabaseClient) return showNotice("auth-notice", "Configurează mai întâi Supabase URL și Anon Key.", "bad");
+      if (!supabaseClient) return showNotice("auth-notice", "Supabase nu este inițializat.", "bad");
       const email = document.getElementById("auth-email").value.trim();
       const password = document.getElementById("auth-password").value;
       const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
       showNotice("auth-notice", error ? error.message : "Autentificat cu succes.", error ? "bad" : "ok");
     });
     document.getElementById("auth-signup").addEventListener("click", async () => {
-      if (!supabaseClient) return showNotice("auth-notice", "Configurează mai întâi Supabase URL și Anon Key.", "bad");
+      if (!supabaseClient) return showNotice("auth-notice", "Supabase nu este inițializat.", "bad");
       const email = document.getElementById("auth-email").value.trim();
       const password = document.getElementById("auth-password").value;
       const { error } = await supabaseClient.auth.signUp({ email, password });
@@ -1306,22 +1284,24 @@
         ...appConfig,
         supabaseUrl: document.getElementById("cfg-sb-url").value.trim(),
         supabaseAnonKey: document.getElementById("cfg-sb-key").value.trim(),
-        paypalClientId: document.getElementById("cfg-pp-id").value.trim()
+        paypalClientId: document.getElementById("cfg-pp-id").value.trim(),
+        paypalPlanId: document.getElementById("cfg-pp-plan").value.trim()
       };
       localStorage.setItem(CFG_KEY, JSON.stringify(appConfig));
       initSupabase();
       loadPayPalSdk();
-      showNotice("cfg-notice", "Configurație salvată.", "ok");
+      showNotice("cfg-notice", "Configurație LIVE salvată.", "ok");
     });
     document.getElementById("cfg-clear").addEventListener("click", () => {
       localStorage.removeItem(CFG_KEY);
       appConfig = { ...DEFAULT_CONFIG };
-      document.getElementById("cfg-sb-url").value = "";
-      document.getElementById("cfg-sb-key").value = "";
-      document.getElementById("cfg-pp-id").value = "";
+      document.getElementById("cfg-sb-url").value = appConfig.supabaseUrl;
+      document.getElementById("cfg-sb-key").value = appConfig.supabaseAnonKey;
+      document.getElementById("cfg-pp-id").value = appConfig.paypalClientId;
+      document.getElementById("cfg-pp-plan").value = appConfig.paypalPlanId;
       initSupabase();
       loadPayPalSdk();
-      showNotice("cfg-notice", "Configurație ștearsă.", "warn");
+      showNotice("cfg-notice", "Revenit la valorile LIVE implicite.", "ok");
     });
 
     document.querySelectorAll("button.tab").forEach(btn => btn.addEventListener("click", () => {
@@ -1406,10 +1386,10 @@
       try { await navigator.clipboard.writeText(txt); document.getElementById("copy-status").textContent = "Copiat."; } catch (_) {}
     });
 
-    // Inițializare
     document.getElementById("cfg-sb-url").value = appConfig.supabaseUrl || "";
     document.getElementById("cfg-sb-key").value = appConfig.supabaseAnonKey || "";
     document.getElementById("cfg-pp-id").value = appConfig.paypalClientId || "";
+    document.getElementById("cfg-pp-plan").value = appConfig.paypalPlanId || "";
     initSupabase();
     renderVipUI();
     selectChapter("t2012-calitati-motrice");
