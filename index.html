@@ -241,6 +241,8 @@
     .sim-head { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
     .history-item { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; font-size: 13px; }
   </style>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://www.paypal.com/sdk/js?client-id=PAYPAL_CLIENT_ID_PUBLIC&vault=true&intent=subscription"></script>
 </head>
 <body>
   <div class="topbar">
@@ -252,6 +254,7 @@
       </div>
     </div>
     <div class="timers">
+      <button id="account-pill" class="timer-pill" style="cursor:pointer;background:var(--panel);" title="Cont / Acces">Cont: Preview</button>
       <div id="read-timer" class="timer-pill read" title="Timp lectură teorie (30 min)">Lectură: 30:00</div>
       <div id="header-timer" class="timer-pill" title="Cronometru simulare 4 ore">04:00:00</div>
     </div>
@@ -290,6 +293,7 @@
         <button id="next-chapter">Capitolul următor →</button>
       </div>
 
+      <div id="account-gate" style="margin-top:14px;"></div>
       <div class="tabs">
         <button class="tab active" data-tab="teorie">Teorie (30 min)</button>
         <button class="tab" data-tab="flash">Flashcarduri</button>
@@ -788,6 +792,189 @@
 
     selectChapter("t2012-calitati-motrice");
     renderTimer();
+
+    // === Auth Supabase + PayPal 40 EUR + VIP (onisss03@gmail.com) ===
+    const SUPABASE_URL = "https://PROJECT_REF.supabase.co";
+    const SUPABASE_ANON_KEY = "PUBLISHABLE_OR_ANON_KEY";
+    const PAYPAL_PLAN_ID_40EUR = "P-XXXXXXXXXXXX";
+    const VIP_EMAIL = "onisss03@gmail.com";
+    const FREE_SLUGS = new Set(["concepte-legaturi", "calitati-motrice-general", "cm-viteza"]);
+
+    let sbClient = null;
+    let authState = { user: null, profile: null, hasFullAccess: false, configured: false };
+
+    function isSupabaseConfigured() {
+      return !SUPABASE_URL.includes("PROJECT_REF") && !SUPABASE_ANON_KEY.includes("PUBLISHABLE_OR_ANON_KEY");
+    }
+
+    function computeFullAccess(user, profile) {
+      if (!user) return false;
+      if ((user.email || "").toLowerCase() === VIP_EMAIL) return true;
+      if (!profile) return false;
+      if (profile.plan_status === "vip") return true;
+      if (profile.plan_status === "active") {
+        if (!profile.paid_until) return true;
+        return new Date(profile.paid_until).getTime() > Date.now();
+      }
+      return false;
+    }
+
+    function updateAccountPill() {
+      const pill = document.getElementById("account-pill");
+      if (!pill) return;
+      if (!authState.user) {
+        pill.textContent = "Cont: Preview";
+        return;
+      }
+      const isVip = (authState.user.email || "").toLowerCase() === VIP_EMAIL || authState.profile?.plan_status === "vip";
+      if (isVip) pill.textContent = "VIP: Activ";
+      else if (authState.hasFullAccess) pill.textContent = "Abonament: Activ";
+      else pill.textContent = "Cont: Free";
+    }
+
+    function canOpenChapterGate(slug) {
+      return authState.hasFullAccess || FREE_SLUGS.has(slug);
+    }
+
+    function renderAccountGate() {
+      const gate = document.getElementById("account-gate");
+      if (!gate) return;
+      updateAccountPill();
+
+      const lockedBySlug = !canOpenChapterGate(activeSlug);
+
+      if (authState.user && authState.hasFullAccess) {
+        const badge = ((authState.user.email || "").toLowerCase() === VIP_EMAIL || authState.profile?.plan_status === "vip")
+          ? "VIP (gratuit)" : "Activ (40 €)";
+        gate.innerHTML = `
+          <div class="theory-sec" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+            <div><strong>Cont conectat:</strong> ${authState.user.email} <span class="badge ready">${badge}</span></div>
+            <button id="auth-logout-btn" class="drawer-close">Ieșire</button>
+          </div>`;
+        document.getElementById("auth-logout-btn")?.addEventListener("click", async () => {
+          if (sbClient) await sbClient.auth.signOut();
+          authState.user = null; authState.profile = null; authState.hasFullAccess = false;
+          renderAccountGate();
+        });
+        return;
+      }
+
+      gate.innerHTML = `
+        <div class="theory-sec">
+          <h3>${lockedBySlug ? "Capitol blocat — Acces complet 40 €" : "Cont & Abonament (40 €)"}</h3>
+          <p class="status" style="margin-bottom:10px;">
+            ${authState.configured
+              ? "Autentifică-te sau creează cont. Contul VIP (onisss03@gmail.com) are acces gratuit; restul pot activa abonamentul de 40 € prin PayPal."
+              : "Notă: completează SUPABASE_URL, SUPABASE_ANON_KEY și PAYPAL_PLAN_ID_40EUR în index.html pentru autentificare și webhook live."}
+          </p>
+          <div class="grid2" style="margin-bottom:8px;">
+            <input id="gate-email" type="email" placeholder="Email cont" value="${authState.user?.email || ""}" />
+            <input id="gate-pass" type="password" placeholder="Parolă (min. 6 caractere)" />
+          </div>
+          <div class="actions">
+            <button class="primary" id="gate-login">Autentificare</button>
+            <button id="gate-register">Creează cont</button>
+            <button id="gate-refresh">Verifică plata</button>
+            ${authState.user ? '<button id="gate-logout">Ieșire</button>' : ''}
+          </div>
+          <div id="gate-paypal" style="margin-top:12px;"></div>
+          <div id="gate-msg" class="status" style="margin-top:6px;"></div>
+        </div>`;
+
+      const msgEl = document.getElementById("gate-msg");
+      document.getElementById("gate-login")?.addEventListener("click", async () => {
+        if (!sbClient) { msgEl.textContent = "Configurează mai întâi cheile Supabase."; return; }
+        const email = document.getElementById("gate-email").value.trim();
+        const password = document.getElementById("gate-pass").value;
+        const { error } = await sbClient.auth.signInWithPassword({ email, password });
+        msgEl.textContent = error ? error.message : "Autentificat.";
+        await refreshSupabaseAuth();
+      });
+      document.getElementById("gate-register")?.addEventListener("click", async () => {
+        if (!sbClient) { msgEl.textContent = "Configurează mai întâi cheile Supabase."; return; }
+        const email = document.getElementById("gate-email").value.trim();
+        const password = document.getElementById("gate-pass").value;
+        const { error } = await sbClient.auth.signUp({ email, password });
+        msgEl.textContent = error ? error.message : "Cont creat. Verifică emailul dacă e activată confirmarea.";
+        await refreshSupabaseAuth();
+      });
+      document.getElementById("gate-refresh")?.addEventListener("click", refreshSupabaseAuth);
+      document.getElementById("gate-logout")?.addEventListener("click", async () => {
+        if (sbClient) await sbClient.auth.signOut();
+        authState.user = null; authState.profile = null; authState.hasFullAccess = false;
+        renderAccountGate();
+      });
+
+      if (authState.user && window.paypal?.Buttons && !PAYPAL_PLAN_ID_40EUR.includes("XXXXXXXX")) {
+        const ppBox = document.getElementById("gate-paypal");
+        ppBox.innerHTML = "";
+        window.paypal.Buttons({
+          style: { shape: "rect", color: "gold", layout: "vertical", label: "subscribe" },
+          createSubscription: (_data, actions) => actions.subscription.create({
+            plan_id: PAYPAL_PLAN_ID_40EUR,
+            custom_id: authState.user.id
+          }),
+          onApprove: () => {
+            msgEl.textContent = "Plata a fost aprobată. Se verifică activarea prin webhook...";
+            setTimeout(refreshSupabaseAuth, 3500);
+          }
+        }).render("#gate-paypal");
+      }
+    }
+
+    async function refreshSupabaseAuth() {
+      if (!sbClient) { renderAccountGate(); return; }
+      const { data: { session } } = await sbClient.auth.getSession();
+      authState.user = session?.user || null;
+      authState.profile = null;
+      if (authState.user) {
+        const { data } = await sbClient
+          .from("profiles")
+          .select("email, plan_status, paid_until")
+          .eq("id", authState.user.id)
+          .maybeSingle();
+        authState.profile = data || null;
+      }
+      authState.hasFullAccess = computeFullAccess(authState.user, authState.profile);
+      renderAccountGate();
+      applyContentGateUI();
+    }
+
+    function applyContentGateUI() {
+      const locked = !canOpenChapterGate(activeSlug);
+      const theorySec = document.getElementById("theory-sections");
+      if (theorySec) {
+        theorySec.style.display = locked ? "none" : "";
+      }
+      // Lock non-demo simulations in Simulare tab
+      const simBox = document.getElementById("sim-questions");
+      if (simBox && !authState.hasFullAccess && selectedTestId !== "test-01") {
+        simBox.innerHTML = `<div class="theory-sec"><h3>Simularea este disponibilă în abonamentul complet (40 €)</h3><p class="status">În modul gratuit este deschisă Simulare 01. Autentifică-te sau activează abonamentul PayPal.</p></div>`;
+      }
+    }
+
+    // Hook into selectChapter & account pill
+    const _origSelectChapter = selectChapter;
+    selectChapter = function(slug) {
+      _origSelectChapter(slug);
+      renderAccountGate();
+      applyContentGateUI();
+    };
+
+    document.getElementById("account-pill")?.addEventListener("click", () => {
+      document.getElementById("account-gate")?.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+
+    authState.configured = isSupabaseConfigured();
+    if (authState.configured && window.supabase?.createClient) {
+      sbClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+      sbClient.auth.onAuthStateChange(() => { refreshSupabaseAuth(); });
+      refreshSupabaseAuth();
+    } else {
+      renderAccountGate();
+      applyContentGateUI();
+    }
+
   </script>
 </body>
 </html>
