@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Titularizare EFS — Săritura în lungime (1 ½ pași)</title>
+  <title>iTitularizare — Educație Fizică și Sport</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -23,355 +23,581 @@
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.55;
     }
-    .wrap { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
-    header { margin-bottom: 20px; }
-    .tag {
-      display: inline-block;
-      font-size: 12px;
-      color: var(--accent);
-      border: 1px solid rgba(56,189,248,.4);
-      padding: 2px 10px;
-      border-radius: 999px;
-      margin-bottom: 8px;
-    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 24px 16px 64px; }
+    .layout { display: grid; grid-template-columns: 265px 1fr; gap: 16px; align-items: start; }
+    @media (max-width: 780px) { .layout { grid-template-columns: 1fr; } }
+    header { margin-bottom: 18px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+    .tag { display: inline-block; font-size: 12px; color: var(--accent); border: 1px solid rgba(56,189,248,.4); padding: 2px 10px; border-radius: 999px; margin-bottom: 8px; }
     h1 { margin: 0 0 6px; font-size: 24px; }
     .sub { color: var(--muted); font-size: 14px; margin: 0; }
-    .tabs {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin: 18px 0;
+    .timers { display: flex; gap: 8px; flex-wrap: wrap; }
+    .timer-pill {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 8px 12px; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 14px; color: var(--accent);
     }
-    button {
-      background: var(--panel);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 8px 14px;
-      font-size: 14px;
-      cursor: pointer;
+    .timer-pill.read { color: var(--ok); border-color: rgba(34,197,94,.45); }
+    .timer-pill.warn { color: var(--warn); border-color: var(--warn); }
+    .timer-pill.bad { color: var(--bad); border-color: var(--bad); }
+    .sidebar, .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+    .pillar { margin-bottom: 14px; }
+    .pillar-title { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
+    .subgroup-title { font-size: 11px; color: var(--muted); margin: 8px 0 4px 6px; }
+    .nav-btn {
+      width: 100%; text-align: left; background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 9px; padding: 7px 10px; font-size: 13px; cursor: pointer; margin-bottom: 5px;
+      display: flex; justify-content: space-between; gap: 6px;
     }
-    button:hover { border-color: var(--accent); }
-    button.active { background: var(--accent); color: #06131f; font-weight: 600; border-color: var(--accent); }
-    .panel {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
+    .nav-btn.active { border-color: var(--accent); background: rgba(56,189,248,.14); }
+    .badge { font-size: 10px; padding: 1px 6px; border-radius: 999px; background: var(--panel); color: var(--muted); }
+    .badge.ready { color: var(--ok); border: 1px solid rgba(34,197,94,.4); }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0; }
+    button.tab {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 12px; font-size: 13px; cursor: pointer;
     }
+    button.tab.active { background: var(--accent); color: #06131f; font-weight: 600; border-color: var(--accent); }
     .hidden { display: none; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-      margin-bottom: 10px;
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      justify-content: space-between;
-    }
+    .theory-sec { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
+    .theory-sec h3 { margin: 0 0 8px; font-size: 15px; color: var(--accent); }
+    .theory-sec p { margin: 0 0 8px; font-size: 14px; }
+    .theory-sec ul { margin: 0; padding-left: 18px; }
+    .theory-sec li { margin-bottom: 5px; font-size: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 10px; display: flex; gap: 12px; justify-content: space-between; }
     .card.ok { border-color: var(--ok); }
     .card.bad { border-color: var(--bad); }
-    .pos {
-      min-width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background: var(--panel);
-      display: grid;
-      place-items: center;
-      font-weight: 700;
-      font-size: 13px;
-      color: var(--accent);
-    }
+    .pos { min-width: 28px; height: 28px; border-radius: 8px; background: var(--panel); display: grid; place-items: center; font-weight: 700; font-size: 13px; color: var(--accent); }
     .title { font-weight: 600; font-size: 14px; }
     .focus { color: var(--muted); font-size: 12px; margin-top: 4px; }
     .warn { color: var(--warn); font-size: 12px; margin-top: 6px; }
     .controls { display: flex; flex-direction: column; gap: 4px; }
-    .controls button { padding: 4px 10px; font-size: 12px; }
-    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; align-items: center; }
-    .status { font-size: 14px; color: var(--muted); }
-    .flash {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
-      cursor: pointer;
+    .controls button, .actions button {
+      background: var(--panel); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 10px; font-size: 12px; cursor: pointer;
     }
-    .flash-label { font-size: 12px; color: var(--accent); text-transform: uppercase; letter-spacing: .04em; }
+    .actions button.primary { background: var(--accent); color: #06131f; font-weight: 600; border-color: var(--accent); }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
+    .status { font-size: 13px; color: var(--muted); }
+    .flash { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; cursor: pointer; }
+    .flash-label { font-size: 11px; color: var(--accent); text-transform: uppercase; }
     .flash-text { font-size: 16px; margin-top: 8px; }
-    label.check {
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px;
-      margin-bottom: 8px;
-      cursor: pointer;
-      font-size: 14px;
+    .cloze-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; font-size: 15px; line-height: 2.1; }
+    .cloze-inp {
+      display: inline-block; width: 155px; background: var(--panel); color: var(--text);
+      border: 1px solid var(--accent); border-radius: 6px; padding: 3px 8px; font-size: 14px; margin: 0 4px;
     }
-    ul.note { margin: 0; padding-left: 18px; color: var(--text); }
-    ul.note li { margin-bottom: 8px; }
-    .err-item {
-      background: var(--card);
-      border-left: 3px solid var(--warn);
-      border-radius: 8px;
-      padding: 12px 14px;
-      margin-bottom: 10px;
+    .cloze-inp.ok { border-color: var(--ok); background: rgba(34,197,94,.14); }
+    .cloze-inp.bad { border-color: var(--bad); background: rgba(239,68,68,.14); }
+    .quiz-item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 10px; }
+    .quiz-opt { display: block; padding: 6px 8px; border-radius: 8px; cursor: pointer; font-size: 13px; }
+    .quiz-opt.ok { background: rgba(34,197,94,.16); color: #bbf7d0; }
+    .quiz-opt.bad { background: rgba(239,68,68,.16); color: #fecaca; }
+    label.check { display: flex; gap: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 11px; margin-bottom: 8px; cursor: pointer; font-size: 13px; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 600px) { .grid2 { grid-template-columns: 1fr; } }
+    input, textarea, select {
+      width: 100%; background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 8px 10px; font-size: 13px; font-family: inherit;
     }
-    .err-fix { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    textarea { min-height: 140px; }
+    .sim-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
+    .sim-head { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .history-item { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; font-size: 13px; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <div class="tag">Pilot Titularizare EFS • Atletism</div>
-      <h1>Săritura în lungime cu elan (1 ½ pași)</h1>
-      <p class="sub">Ordine metodică, flashcarduri, greșeli frecvente și auto-evaluare pe barem.</p>
+      <div>
+        <div class="tag">iTitularizare • Educație Fizică și Sport</div>
+        <h1 id="chapter-title">Lecția de educație fizică și sport</h1>
+        <p class="sub" id="chapter-sub">Pilonul 2 • Didactica și metodica predării</p>
+      </div>
+      <div class="timers">
+        <div id="read-timer" class="timer-pill read" title="Timp lectură teorie (30 min)">Lectură: 30:00</div>
+        <div id="header-timer" class="timer-pill" title="Cronometru simulare 4 ore">04:00:00</div>
+      </div>
     </header>
 
-    <div class="tabs" role="tablist">
-      <button class="active" data-tab="ordine">1. Ordine metodică</button>
-      <button data-tab="fisa">2. Fișă &amp; Greșeli</button>
-      <button data-tab="flash">3. Flashcarduri</button>
-      <button data-tab="barem">4. Barem</button>
+    <div class="layout">
+      <aside class="sidebar" id="sidebar"></aside>
+
+      <main class="panel">
+        <div class="tabs">
+          <button class="tab active" data-tab="teorie">Teorie (30 min)</button>
+          <button class="tab" data-tab="flash">Flashcarduri</button>
+          <button class="tab" data-tab="cloze">Cuvinte lipsă</button>
+          <button class="tab" data-tab="grila">Grilă (10)</button>
+          <button class="tab" data-tab="ordine">Ordine metodică</button>
+          <button class="tab" data-tab="barem">Barem</button>
+          <button class="tab" data-tab="proiect">Șablon lecție</button>
+          <button class="tab" data-tab="simulare">Simulări 4h (30)</button>
+        </div>
+
+        <section id="tab-teorie">
+          <div class="sim-head">
+            <div class="status">Cronometrul de 30 de minute pornește automat când intri pe Teorie.</div>
+            <div class="actions" style="margin:0;">
+              <button id="read-toggle">Pauză lectură</button>
+              <button id="read-reset">Resetează 30 min</button>
+            </div>
+          </div>
+          <div id="theory-sections" style="margin-top:10px;"></div>
+        </section>
+
+        <section id="tab-flash" class="hidden">
+          <div id="flash-card" class="flash">
+            <div id="flash-side" class="flash-label"></div>
+            <div id="flash-text" class="flash-text"></div>
+          </div>
+          <div class="actions">
+            <button id="flip-flash">Întoarce</button>
+            <button id="prev-flash">Înapoi</button>
+            <button id="next-flash">Următorul</button>
+            <span id="flash-counter" class="status"></span>
+          </div>
+        </section>
+
+        <section id="tab-cloze" class="hidden">
+          <p class="status" style="margin-top:0;">Completează spațiile libere (cu indicii între paranteze) și verifică.</p>
+          <div id="cloze-box" class="cloze-box"></div>
+          <div class="actions">
+            <button class="primary" id="check-cloze">Verifică textul</button>
+            <button id="reveal-cloze">Arată răspunsurile</button>
+            <span id="cloze-result" class="status"></span>
+          </div>
+        </section>
+
+        <section id="tab-grila" class="hidden">
+          <div id="quiz-list"></div>
+          <div class="actions">
+            <button class="primary" id="check-quiz">Corectează grila</button>
+            <button id="reset-quiz">Resetează</button>
+            <span id="quiz-result" class="status"></span>
+          </div>
+        </section>
+
+        <section id="tab-ordine" class="hidden">
+          <p id="order-prompt" style="margin-top:0;color:var(--muted);font-size:13px;"></p>
+          <div id="cards-list"></div>
+          <div class="actions">
+            <button id="check-order">Verifică ordinea</button>
+            <button id="shuffle-order">Amestecă</button>
+            <span id="order-result" class="status"></span>
+          </div>
+        </section>
+
+        <section id="tab-barem" class="hidden">
+          <div id="barem-list"></div>
+          <div id="barem-score" class="status" style="margin-top:8px;"></div>
+        </section>
+
+        <section id="tab-proiect" class="hidden">
+          <div class="grid2">
+            <div><label class="focus">Clasa / Nivelul</label><input id="p-clasa" value="a VI-a" /></div>
+            <div><label class="focus">Veriga lecției</label><input id="p-veriga" value="Învățarea / consolidarea deprinderilor motrice" /></div>
+            <div><label class="focus">Durata / Dozarea</label><input id="p-dozare" value="12 min • 3–4 serii x 2–3 execuții" /></div>
+            <div><label class="focus">Formația de lucru</label><input id="p-formatie" value="Pe șiruri, la groapa de nisip" /></div>
+          </div>
+          <div class="actions">
+            <button id="gen-proiect">Generează schița</button>
+            <button id="copy-proiect">Copiază</button>
+            <span id="copy-status" class="status"></span>
+          </div>
+          <div style="margin-top:10px;"><textarea id="p-output" readonly></textarea></div>
+        </section>
+
+        <section id="tab-simulare" class="hidden">
+          <div class="sim-head">
+            <div>
+              <h2 style="margin:0;font-size:17px;">Bancă de 30 simulări cronometrate — 4 ore (240 min)</h2>
+              <div class="status">Alege unul dintre cele 30 de teste. Timpul și redactarea se salvează automat în browser.</div>
+            </div>
+            <div class="actions" style="margin:0;">
+              <button class="primary" id="sim-toggle">Pornește</button>
+              <button id="sim-reset">Resetează 4h</button>
+              <button id="sim-submit">Predă testul</button>
+            </div>
+          </div>
+          <div class="grid2" style="margin-bottom:12px;">
+            <div>
+              <label class="focus">Filtrează după arie</label>
+              <select id="sim-area-filter">
+                <option value="ALL">Toate ariile (30 teste)</option>
+                <option value="TEFS">TEFS (10 teste)</option>
+                <option value="Didactică & Metodică">Didactică &amp; Metodică (10 teste)</option>
+                <option value="Metodica Ramuri">Metodica Ramuri (10 teste)</option>
+              </select>
+            </div>
+            <div>
+              <label class="focus">Selectează testul (1–30)</label>
+              <select id="sim-select"></select>
+            </div>
+          </div>
+          <div id="sim-status" class="status" style="margin-bottom:12px;"></div>
+          <div id="sim-questions"></div>
+          <h3 style="margin:18px 0 8px;font-size:15px;">Istoric simulări (local)</h3>
+          <div id="sim-history"></div>
+        </section>
+      </main>
     </div>
-
-    <section id="tab-ordine" class="panel">
-      <p style="margin-top:0;color:var(--muted);font-size:14px;">
-        Așază casetele de la <strong>1</strong> la <strong>5</strong> în ordinea metodică de predare/învățare.
-      </p>
-      <div id="cards-list"></div>
-      <div class="actions">
-        <button id="check-order">Verifică ordinea</button>
-        <button id="shuffle-order">Amestecă</button>
-        <span id="order-result" class="status"></span>
-      </div>
-    </section>
-
-    <section id="tab-fisa" class="panel hidden">
-      <h2 style="margin:0 0 10px;font-size:17px;">Repere de bază</h2>
-      <ul class="note">
-        <li><strong>Elanul:</strong> alergare accelerată controlată, cu ritm constant și pregătirea ultimilor pași pentru bătaie.</li>
-        <li><strong>Bătaia-desprinderea:</strong> contact scurt și energic cu pragul/zona de bătaie, combinat cu avântarea genunchiului liber și a brațelor.</li>
-        <li><strong>Zborul:</strong> menținerea echilibrului și a amplitudinii (la procedeul cu 1 ½ pași, mișcarea alternativă de pedalare/pășire în aer).</li>
-        <li><strong>Aterizarea:</strong> ducerea picioarelor înainte, amortizarea pe groapa de nisip și proiectarea trunchiului înainte (evitând căderea înapoi).</li>
-      </ul>
-
-      <h2 style="margin:20px 0 10px;font-size:17px;">Greșeli frecvente și corecții rapide</h2>
-      <div class="err-item">
-        <div><strong>Viteză prea mică sau frânare înainte de bătaie</strong></div>
-        <div class="err-fix">Corecție: accelerare progresivă și menținerea frecvenței pe ultimii pași.</div>
-      </div>
-      <div class="err-item">
-        <div><strong>Desprindere doar pe verticală sau impulsie incompletă</strong></div>
-        <div class="err-fix">Corecție: unghiul de plecare și coordonarea brațelor.</div>
-      </div>
-      <div class="err-item">
-        <div><strong>Trunchi/umeri prea aplecați înainte la bătaie</strong></div>
-        <div class="err-fix">Corecție: privirea înainte și postura înaltă la contact.</div>
-      </div>
-      <div class="err-item">
-        <div><strong>Piciorul de avântare blocat/întins sau aterizare pe spate/brațe</strong></div>
-        <div class="err-fix">Corecție: sărituri de control din elan scurt și exerciții de aterizare în nisip.</div>
-      </div>
-    </section>
-
-    <section id="tab-flash" class="panel hidden">
-      <div id="flash-card" class="flash" title="Click pentru a întoarce">
-        <div id="flash-side" class="flash-label">Față • Click pentru răspuns</div>
-        <div id="flash-text" class="flash-text"></div>
-      </div>
-      <div class="actions">
-        <button id="flip-flash">Întoarce</button>
-        <button id="prev-flash">Înapoi</button>
-        <button id="next-flash">Următorul</button>
-        <span id="flash-counter" class="status"></span>
-      </div>
-    </section>
-
-    <section id="tab-barem" class="panel hidden">
-      <p style="margin-top:0;color:var(--muted);font-size:14px;">
-        Bifează criteriile pe care le-ai acoperit în redactarea ta:
-      </p>
-      <div id="barem-list"></div>
-      <div id="barem-score" class="status" style="margin-top:10px;"></div>
-    </section>
   </div>
 
   <script>
-    const STORAGE_KEY = "efs_pilot_saritura_v1";
-    const CORRECT_CARDS = [
-      { id: "1", title: "Aterizarea și echilibrul: sărituri scurte de pe loc sau de pe o treaptă mică în nisip, cu accent pe picioare înainte și trecerea corpului peste linia de contact.", focus: "Etapa 1 • Siguranță & amortizare", warn: "Nu crește viteza elanului dacă elevul cade pe spate." },
-      { id: "2", title: "Bătaia-desprinderea: desprinderi după 3–5 pași de alergare ușoară, inclusiv în pas săltat, pentru direcția înainte-sus.", focus: "Etapa 2 • Impuls & unghi" },
-      { id: "3", title: "Zborul: alergare de 5–7 pași urmată de desprinderi în pas sărit (obstacole joase 30–40 cm sau aterizare în fandat / pe ambele picioare).", focus: "Etapa 3 • Amplitudine & echilibru" },
-      { id: "4", title: "Elanul și etalonarea: alergări accelerate pe 20–30 m, plasarea piciorului de bătaie în zona marcată fără dereglarea ritmului și fixarea elanului.", focus: "Etapa 4 • Ritm & etalonare" },
-      { id: "5", title: "Cuplarea integrală: legarea tuturor fazelor cu accent pe ultimii doi pași ai elanului, urmată de execuții în condiții de concurs.", focus: "Etapa 5 • Integrare" }
-    ];
-    const FLASHCARDS = [
-      { q: "Ce urmărești la faza de elan?", a: "Alergare accelerată controlată, ritm constant și pregătirea ultimilor pași pentru bătaie." },
-      { q: "Ce caracterizează zborul la procedeul cu 1 ½ pași?", a: "Menținerea echilibrului și a amplitudinii prin mișcarea alternativă de pedalare/pășire în aer." },
-      { q: "Cum corectezi frânarea înainte de bătaie?", a: "Accelerare progresivă și menținerea frecvenței pe ultimii pași." },
-      { q: "Cum eviți căderea înapoi la aterizare?", a: "Ducerea picioarelor înainte, amortizare pe nisip și proiectarea trunchiului înainte." }
-    ];
-    const BAREM = [
-      "Respectă ordinea metodică (aterizare → bătaie → zbor → elan/etalonare → cuplare).",
-      "Menționează etalonarea elanului (20–30 m, zonă marcată, etape).",
-      "Include repere pentru zbor (5–7 pași, 30–40 cm / aterizare controlată).",
-      "Precizează măsuri de siguranță și corecții pentru greșelile frecvente."
+    const EXAM_DURATION_SEC = 4 * 60 * 60;
+    const READ_DURATION_SEC = 30 * 60;
+    const SIM_KEY = "itit_sim_30_4h_v1";
+    const SIM_TESTS = [
+      {"id": "test-01", "area": "TEFS", "title": "Simulare 01 — Domeniu și subsisteme (TEFS)", "prompt": "Definiți educația fizică, sportul, antrenamentul sportiv și cultura fizică; delimitați actul, acțiunea și activitatea motrică.", "barem": ["Definirea corectă a fiecărui subsistem", "Delimitarea act / acțiune / activitate motrică", "Exemple relevante pentru EFS"]},
+      {"id": "test-02", "area": "TEFS", "title": "Simulare 02 — Psihomotricitatea (TEFS)", "prompt": "Prezentați componentele psihomotricității și rolul lor în formarea deprinderilor motrice la elevi.", "barem": ["Schema corporală, lateralitate, coordonare", "Organizare și orientare spațio-temporală", "Aplicații în lecția de EFS"]},
+      {"id": "test-03", "area": "TEFS", "title": "Simulare 03 — Dezvoltarea fizică (TEFS)", "prompt": "Explicați obiectivele dezvoltării fizice armonioase și indicii somatometrici/fiziologici utilizați la școală.", "barem": ["Obiective morfologice și funcționale", "Indici de evaluare și interpretare", "Adaptarea pe niveluri de vârstă"]},
+      {"id": "test-04", "area": "TEFS", "title": "Simulare 04 — Capacitatea motrică (TEFS)", "prompt": "Analizați structura capacității motrice (generală vs. specifică) și relația cu aptitudinile și performanța.", "barem": ["Structura capacității motrice", "Relația aptitudini — deprinderi — performanță", "Exemple de transfer"]},
+      {"id": "test-05", "area": "TEFS", "title": "Simulare 05 — Competiția sportivă (TEFS)", "prompt": "Caracterizați competiția sportivă ca subsistem și rolul ei educativ în mediul școlar.", "barem": ["Funcții educative și formative", "Riscuri ale suprasolicitării", "Principii de organizare"]},
+      {"id": "test-06", "area": "TEFS", "title": "Simulare 06 — Exercițiul fizic (TEFS)", "prompt": "Distingeți conținutul de forma exercițiului fizic și prezentați criteriile de sistematizare.", "barem": ["Conținut (mișcări, efort, relații)", "Formă (durată, intensitate, tempo, poziții)", "Sistematizare metodică"]},
+      {"id": "test-07", "area": "TEFS", "title": "Simulare 07 — Deprinderi și priceperi motrice (TEFS)", "prompt": "Explicați mecanismele formării deprinderilor motrice și diferența față de priceperile motrice.", "barem": ["Etapele formării deprinderilor", "Transfer și interferență", "Rolul automatizării"]},
+      {"id": "test-08", "area": "TEFS", "title": "Simulare 08 — Viteza și coordonarea (TEFS)", "prompt": "Prezentați formele de manifestare a vitezei și îndemânării/coordonării și reperele de dezvoltare.", "barem": ["Forme de manifestare (reacție, execuție, repetiție)", "Coordonare spațio-temporală și ritmică", "Dozare și pauze de refacere"]},
+      {"id": "test-09", "area": "TEFS", "title": "Simulare 09 — Forța, rezistența și mobilitatea (TEFS)", "prompt": "Detaliați regimurile de lucru pentru forță, rezistență și mobilitate și precauțiile la elevi.", "barem": ["Regimuri de efort și sisteme energetice", "Dozare pe cicluri curriculare", "Prevenirea accidentărilor"]},
+      {"id": "test-10", "area": "TEFS", "title": "Simulare 10 — Efortul fizic și adaptarea (TEFS)", "prompt": "Analizați parametrii efortului fizic, mecanismele de adaptare și dinamica efortului în lecție.", "barem": ["Volum, intensitate, complexitate, densitate, pauze", "Compensare și supracompensare", "Curba efortului în lecție"]},
+      {"id": "test-11", "area": "Didactică & Metodică", "title": "Simulare 11 — Programe școlare și CDȘ (Didactică)", "prompt": "Prezentați structura programei școlare de EFS și modalitățile de valorificare a CDȘ.", "barem": ["Competențe generale/specifice, conținuturi", "Opționale / CDȘ adaptate bazei materiale", "Corelare cu evaluarea"]},
+      {"id": "test-12", "area": "Didactică & Metodică", "title": "Simulare 12 — Planificarea calendaristică (Didactică)", "prompt": "Elaborați principiile întocmirii planificării calendaristice și legătura cu unitățile de învățare.", "barem": ["Eșalonare pe intervale de învățare", "Repartizarea orelor pe domenii", "Flexibilitate și actualizare"]},
+      {"id": "test-13", "area": "Didactică & Metodică", "title": "Simulare 13 — Unitatea de învățare (Didactică)", "prompt": "Definiți unitatea de învățare și prezentați elementele componente ale unui proiect de unitate.", "barem": ["Caracter unitar și tematic", "Resurse materiale și temporale", "Instrumente de evaluare"]},
+      {"id": "test-14", "area": "Didactică & Metodică", "title": "Simulare 14 — Proiectul de lecție (Didactică)", "prompt": "Structurați un proiect didactic pentru o lecție de EFS, precizând obiectivele operaționale și verigile.", "barem": ["Obiective / competențe vizate", "Verigi, formații, dozare", "Măsuri de securitate"]},
+      {"id": "test-15", "area": "Didactică & Metodică", "title": "Simulare 15 — Verigile lecției de EFS (Didactică)", "prompt": "Descrieți succesiunea verigilor lecției de EFS și rolul fiecăreia în atingerea scopului.", "barem": ["Organizare, pregătire organism, influențare", "Învățare/consolidare, revenire, aprecieri", "Tranziții eficiente"]},
+      {"id": "test-16", "area": "Didactică & Metodică", "title": "Simulare 16 — Tipuri și clasificarea lecțiilor (Didactică)", "prompt": "Clasificați lecțiile de EFS după scopul didactic și modul de organizare; dați exemple concrete.", "barem": ["Lecții de transmitere, consolidare, verificare, mixte", "Specificul lecției de antrenament/bilanț", "Adecvarea la programa școlară"]},
+      {"id": "test-17", "area": "Didactică & Metodică", "title": "Simulare 17 — Densitatea lecției (Didactică)", "prompt": "Definiți densitatea motrică și pedagogică; analizați cauzele densității slabe și soluțiile de remediere.", "barem": ["Formule și interpretare", "Cauze organizatorice și metodice", "Optimizarea formațiilor de lucru"]},
+      {"id": "test-18", "area": "Didactică & Metodică", "title": "Simulare 18 — Etapele învățării motrice (Didactică)", "prompt": "Prezentați cele trei etape ale învățării motrice și sarcinile cadrului didactic în fiecare etapă.", "barem": ["Inițiere/orientare, aprofundare, perfecționare", "Greșeli tipice pe etape", "Feedback adecvat"]},
+      {"id": "test-19", "area": "Didactică & Metodică", "title": "Simulare 19 — Principii și metode didactice (Didactică)", "prompt": "Analizați metodele verbale, intuitive și practice în predarea EFS și criteriile de selecție.", "barem": ["Explicație, demonstrație, exersare", "Lucru în grupe/circuite/parcurs", "Adaptare la vârsta elevilor"]},
+      {"id": "test-20", "area": "Didactică & Metodică", "title": "Simulare 20 — Evaluarea în EFS (Didactică)", "prompt": "Prezentați metodele și instrumentele de evaluare, criteriile și descriptorii/baremele adaptate clasei.", "barem": ["Evaluare inițială, continuă, sumativă", "Probe motrice și criterii de progres", "Obiectivitate și feedback"]},
+      {"id": "test-21", "area": "Metodica Ramuri", "title": "Simulare 21 — Atletism: Săritura în lungime (1 ½ pași)", "prompt": "Elaborați succesiunea metodică la săritura în lungime cu elan (1 ½ pași), etalonarea și corecția greșelilor.", "barem": ["Aterizare → bătaie → zbor → elan → cuplare", "Etalonare 20–30 m și zbor 30–40 cm", "Corecții la frânare și aterizare"]},
+      {"id": "test-22", "area": "Metodica Ramuri", "title": "Simulare 22 — Atletism: Alergarea de viteză", "prompt": "Prezentați metodica învățării startului de pe blocstart și a alergării lansate pe distanțe scurte.", "barem": ["Poziții la comandă și reacție", "Frecvență și amplitudine", "Greșeli și exerciții corective"]},
+      {"id": "test-23", "area": "Metodica Ramuri", "title": "Simulare 23 — Atletism: Alergarea de rezistență", "prompt": "Structurați progresia metodică pentru alergarea de durată și reglarea ritmului respirator.", "barem": ["Dozare progresivă și pacing", "Respirație și postură", "Prevenirea suprasolicitării"]},
+      {"id": "test-24", "area": "Metodica Ramuri", "title": "Simulare 24 — Atletism: Aruncarea mingii de oină", "prompt": "Detaliați etapele de învățare la aruncarea mingii de oină cu elan și măsurile de securitate.", "barem": ["Priza, zvârlirea, blocajul", "Coordonare segmentară", "Organizarea spațiului de aruncare"]},
+      {"id": "test-25", "area": "Metodica Ramuri", "title": "Simulare 25 — Gimnastică: Acrobatică de bază", "prompt": "Prezentați structura metodică pentru rostogolirea înainte/înapoi, pod și stând pe mâini cu asigurare.", "barem": ["Poziții de ajutor și priză", "Exerciții pregătitoare", "Corectarea devierilor"]},
+      {"id": "test-26", "area": "Metodica Ramuri", "title": "Simulare 26 — Gimnastică: Sărituri la aparate", "prompt": "Elaborați metodica săriturilor la ladă/capră (apropiat, depărtat), incluzând trambulina și aterizarea.", "barem": ["Elan, bătaie pe trambulină, respingere", "Asigurare și sprijin", "Amortizare și ținută"]},
+      {"id": "test-27", "area": "Metodica Ramuri", "title": "Simulare 27 — Gimnastică: Ritmică și dans", "prompt": "Structurați un complex de exerciții libere / dans tematic pe muzică pentru ciclul gimnazial.", "barem": ["Ritmicitate, tempo, expresivitate", "Structuri de mișcare", "Adaptare la colectiv"]},
+      {"id": "test-28", "area": "Metodica Ramuri", "title": "Simulare 28 — Handbal: Elemente tehnico-tactice", "prompt": "Prezentați metodica pasei, prinderii și aruncării la poartă din alergare, plus tranziția atac-apărare.", "barem": ["Tehnică individuală și în perechi", "Circuite și joc condiționat", "Reguli adaptate școlii"]},
+      {"id": "test-29", "area": "Metodica Ramuri", "title": "Simulare 29 — Baschet: Dribling și aruncare", "prompt": "Detaliați învățarea driblingului cu schimbare de direcție, pivotării și aruncării la coș din oprire/deplasare.", "barem": ["Controlul mingii și protecția ei", "Mecanică de aruncare", "Sisteme de exerciții"]},
+      {"id": "test-30", "area": "Metodica Ramuri", "title": "Simulare 30 — Volei / Fotbal: Structuri de joc", "prompt": "Elaborați un sistem de exerciții pentru preluare/pasă și acțiuni tactice de grup, cu trecere spre jocul școală.", "barem": ["Execuții de bază și precizie", "Cooperare și spațiere", "Arbitraj și disciplină de joc"]}
     ];
 
-    const state = loadState();
-    let checkMarks = {};
-    let flashIdx = 0;
-    let flashFlipped = false;
+    const LECTIA_EFS = {
+      title: "Lecția de educație fizică și sport",
+      sub: "Pilonul 2 • Didactica și metodica predării — Modul complet de studiu (30 min)",
+      theorySections: [
+        { heading: "Definiție și rol", paragraphs: ["Lecția de educație fizică și sport este forma principală de organizare a activității didactice prin care elevii își dezvoltă capacitățile motrice, competențele și atitudinile față de mișcare, de regulă în 2–3 ore pe săptămână conform programei școlare."] },
+        { heading: "Verigi permanente", bullets: ["Organizarea colectivului de elevi.", "Pregătirea organismului pentru efort (încălzirea).", "Influențarea selectivă a aparatului locomotor.", "Liniștirea organismului după efort.", "Aprecieri și recomandări."] },
+        { heading: "Verigi variabile (în funcție de temă)", bullets: ["Dezvoltarea calităților motrice (viteză, forță, rezistență, îndemânare).", "Învățarea, consolidarea sau perfecționarea deprinderilor și priceperilor motrice (ex. atletism, jocuri sportive)."] },
+        { heading: "Organizare, efort și evaluare", bullets: ["Forme de exersare: frontală, pe perechi, pe echipe/pe ateliere sau individuală.", "Dozarea efortului: se reglează prin volum, intensitate și complexitate.", "Urmărire și evaluare: densitatea lecției (motrică, pedagogică, fiziologică) și probe din Sistemul Național Școlar de Evaluare (S.N.Ș.E.)."] }
+      ],
+      flashcards: [
+        { q: "Ce este lecția de educație fizică și sport?", a: "Forma principală de organizare a activității didactice (de regulă 2–3 ore/săptămână) prin care elevii își dezvoltă capacitățile motrice, competențele și atitudinile față de mișcare." },
+        { q: "Enumerați verigile permanente ale lecției.", a: "Organizarea colectivului, pregătirea organismului pentru efort, influențarea selectivă a aparatului locomotor, liniștirea organismului după efort, aprecieri și recomandări." },
+        { q: "Care sunt verigile variabile?", a: "Dezvoltarea calităților motrice și învățarea, consolidarea sau perfecționarea deprinderilor și priceperilor motrice." },
+        { q: "Prin ce se reglează dozarea efortului?", a: "Prin volum, intensitate și complexitate." },
+        { q: "Care sunt cele trei tipuri de densitate urmărite în lecție?", a: "Densitatea motrică, densitatea pedagogică și densitatea fiziologică." },
+        { q: "Ce acronim desemnează sistemul de probe de evaluare școlară?", a: "S.N.Ș.E. (Sistemul Național Școlar de Evaluare)." }
+      ],
+      cloze: { segments: ["Lecția de educație fizică și sport este forma principală de organizare a activității didactice, desfășurată de regulă în ", { answer: "2–3", hint: "ore/săptămână" }, " ore pe săptămână. Verigile permanente includ organizarea colectivului, ", { answer: "încălzirea", hint: "pregătirea organismului" }, ", influențarea selectivă a aparatului locomotor, ", { answer: "liniștirea", hint: "după efort" }, " organismului și aprecierile. Dozarea efortului se reglează prin volum, ", { answer: "intensitate", hint: "parametru de efort" }, " și complexitate, iar evaluarea utilizează densitatea lecției și probe din ", { answer: "S.N.Ș.E.", hint: "acronim evaluare" }, "."] },
+      quiz: [
+        { q: "1. Care este frecvența săptămânală obișnuită menționată pentru lecția de EFS?", opts: ["1 oră/săptămână", "2–3 ore/săptămână", "5 ore/săptămână", "Doar semestrial"], ans: 1 },
+        { q: "2. Care dintre următoarele este o verigă PERMANENTĂ?", opts: ["Dezvoltarea vitezei", "Consolidarea pasului de handbal", "Influențarea selectivă a aparatului locomotor", "Joc bilateral condiționat"], ans: 2 },
+        { q: "3. Care dintre următoarele este o verigă VARIABILĂ?", opts: ["Organizarea colectivului", "Aprecieri și recomandări", "Liniștirea organismului", "Dezvoltarea calităților motrice"], ans: 3 },
+        { q: "4. Prin ce parametri se reglează dozarea efortului?", opts: ["Volum, intensitate și complexitate", "Doar durata pauzei", "Numărul de bănci din sală", "Doar nota din catalog"], ans: 0 },
+        { q: "5. Care NU este o formă de exersare menționată?", opts: ["Frontală", "Pe perechi", "Pe echipe/pe ateliere", "Exclusiv teoretică în bancă"], ans: 3 },
+        { q: "6. Ce tip de densitate NU este inclus în triada menționată?", opts: ["Motrică", "Pedagogică", "Fiziologică", "Financiară"], ans: 3 },
+        { q: "7. Ce reprezintă S.N.Ș.E.?", opts: ["Sistemul Național Școlar de Evaluare", "Standardul Numeric Sportiv European", "Societatea Națională de Sport Educativ", "Serviciul Național de Școli EFS"], ans: 0 },
+        { q: "8. În ce moment al lecției se realizează revenirea treptată?", opts: ["La organizarea inițială", "La liniștirea organismului după efort", "La influențarea selectivă", "Înainte de încălzire"], ans: 1 },
+        { q: "9. Ce urmărește veriga «Aprecieri și recomandări»?", opts: ["Cronometrarea probelor oficiale", "Feedback final, concluzii și teme pentru acasă", "Schimbarea echipamentului", "Împărțirea pe ateliere"], ans: 1 },
+        { q: "10. Care este scopul principal al lecției de EFS?", opts: ["Selecția exclusivă de performanță", "Dezvoltarea capacităților motrice, competențelor și atitudinilor față de mișcare", "Înlocuirea orelor de biologie", "Eliminarea evaluării"], ans: 1 }
+      ],
+      barem: ["Definește corect lecția de EFS și frecvența (2–3 ore/săptămână).", "Distinge verigile permanente de cele variabile.", "Precizează formele de exersare și parametrii de dozare.", "Include densitatea lecției (motrică, pedagogică, fiziologică) și S.N.Ș.E."],
+      cards: [
+        { id: "1", title: "Organizarea colectivului de elevi", focus: "Verigă permanentă • Start" },
+        { id: "2", title: "Pregătirea organismului pentru efort (încălzirea)", focus: "Verigă permanentă • Activare" },
+        { id: "3", title: "Influențarea selectivă a aparatului locomotor", focus: "Verigă permanentă • Mobilitate/postură" },
+        { id: "4", title: "Verigi variabile: calități motrice / deprinderi & priceperi", focus: "Tema centrală a lecției" },
+        { id: "5", title: "Liniștirea organismului + Aprecieri și recomandări", focus: "Verigi permanente • Final" }
+      ]
+    };
 
-    function loadState() {
-      try {
-        const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
-        if (parsed && Array.isArray(parsed.order) && parsed.order.length === CORRECT_CARDS.length) {
-          return { order: parsed.order, barem: parsed.barem || [] };
-        }
-      } catch (_) {}
-      return { order: shuffle(CORRECT_CARDS.map(c => c.id)), barem: [] };
+    const PILOT_LUNGIME = {
+      slug: "atletism-lungime",
+      title: "Săritura în lungime cu elan (1 ½ pași)",
+      sub: "Pilonul 3 • Metodica disciplinelor și ramurilor sportive — Atletism",
+      theorySections: [
+        { heading: "Repere tehnico-metodice", bullets: [
+          "Elanul: alergare accelerată controlată, cu ritm constant și pregătirea ultimilor pași.",
+          "Bătaia-desprinderea: contact scurt și energic, combinat cu avântarea genunchiului liber și a brațelor.",
+          "Zborul (1 ½ pași): menținerea echilibrului și amplitudinii prin mișcarea alternativă de pedalare/pășire.",
+          "Aterizarea: picioare înainte, amortizare pe nisip și proiectarea trunchiului înainte."
+        ]}
+      ],
+      flashcards: [
+        { q: "Ce urmărești la faza de elan?", a: "Alergare accelerată controlată, ritm constant și pregătirea ultimilor pași pentru bătaie." },
+        { q: "Ce caracterizează zborul la procedeul cu 1 ½ pași?", a: "Menținerea echilibrului și a amplitudinii prin mișcarea alternativă de pedalare/pășire." }
+      ],
+      cloze: { segments: ["La săritura în lungime cu elan, etalonarea se face de regulă pe ", { answer: "20–30", hint: "metri" }, " m."] },
+      quiz: [
+        { q: "Ce greșeală eviți la aterizare?", opts: ["Căderea înapoi pe șezut/brațe", "Picioarele înainte", "Amortizarea în nisip", "Privirea înainte"], ans: 0 }
+      ],
+      cards: [
+        { id: "1", title: "Aterizarea și echilibrul în nisip.", focus: "Etapa 1", warn: "Nu crește viteza elanului dacă elevul cade pe spate." },
+        { id: "2", title: "Bătaia-desprinderea după 3–5 pași.", focus: "Etapa 2" },
+        { id: "3", title: "Zborul după 5–7 pași (obstacole 30–40 cm).", focus: "Etapa 3" },
+        { id: "4", title: "Elanul și etalonarea (20–30 m).", focus: "Etapa 4" },
+        { id: "5", title: "Cuplarea integrală.", focus: "Etapa 5" }
+      ],
+      barem: ["Ordinea metodică", "Etalonarea elanului", "Zborul", "Greșeli și corecții"]
+    };
+
+    const INDEX_DATA = {
+      pillars: [
+        { id: "tefs", title: "1. TEFS", chapters: [{ slug: "lectia-efs", title: "Concepte & legături (start)", status: "draft" }] },
+        { id: "didactica", title: "2. Didactica & metodica", chapters: [{ slug: "lectia-efs", title: "Lecția de educație fizică", status: "ready" }] },
+        { id: "metodica-ramuri", title: "3. Metodica ramurilor", subgroups: [{ title: "Discipline sportive", chapters: [{ slug: "atletism-lungime", title: "Atletism — Lungime (1 ½ pași)", status: "ready" }] }] }
+      ]
+    };
+
+    let activeSlug = "lectia-efs", activeChapter = LECTIA_EFS;
+    let orderState = [], checkMarks = {}, flashIdx = 0, flashFlipped = false, baremChecked = [], quizSelected = {};
+    let readRemaining = READ_DURATION_SEC, readRunning = true, readInterval = null;
+
+    function fmtMS(sec) { const s = Math.max(0, sec); return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; }
+    function renderReadTimer() {
+      document.getElementById("read-timer").textContent = `Lectură: ${fmtMS(readRemaining)}`;
+      document.getElementById("read-toggle").textContent = readRunning ? "Pauză lectură" : "Reia lectura";
     }
-    function saveState() {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    function startReadTimer() {
+      clearInterval(readInterval);
+      if (!readRunning) return;
+      readInterval = setInterval(() => { if (readRemaining > 0) { readRemaining--; renderReadTimer(); } else { readRunning = false; clearInterval(readInterval); renderReadTimer(); } }, 1000);
     }
-    function shuffle(arr) {
-      const copy = [...arr];
-      for (let i = copy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [copy[i], copy[j]] = [copy[j], copy[i]];
-      }
-      return copy;
+
+    const sim = loadSim();
+    let simInterval = null, selectedArea = "ALL", selectedTestId = SIM_TESTS[0].id;
+    function loadSim() {
+      try { const p = JSON.parse(localStorage.getItem(SIM_KEY) || "null"); if (p && typeof p.remaining === "number") return { remaining: p.remaining, running: false, answers: p.answers || {}, checks: p.checks || {}, history: p.history || [] }; } catch (_) {}
+      return { remaining: EXAM_DURATION_SEC, running: false, answers: {}, checks: {}, history: [] };
     }
-    function moveCard(index, delta) {
-      const target = index + delta;
-      if (target < 0 || target >= state.order.length) return;
-      [state.order[index], state.order[target]] = [state.order[target], state.order[index]];
-      checkMarks = {};
-      document.getElementById("order-result").textContent = "";
-      saveState();
-      renderOrder();
+    function saveSim() { localStorage.setItem(SIM_KEY, JSON.stringify({ remaining: sim.remaining, answers: sim.answers, checks: sim.checks, history: sim.history })); }
+    function fmtHMS(sec) { const s = Math.max(0, sec); return `${String(Math.floor(s / 3600)).padStart(2, "0")}:${String(Math.floor((s % 3600) / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; }
+    function renderTimer() {
+      const el = document.getElementById("header-timer");
+      el.textContent = fmtHMS(sim.remaining);
+      el.classList.remove("warn", "bad");
+      if (sim.remaining <= 300) el.classList.add("bad"); else if (sim.remaining <= 900) el.classList.add("warn");
+      document.getElementById("sim-toggle").textContent = sim.running ? "Pauză" : "Pornește";
+      document.getElementById("sim-status").textContent = sim.remaining === 0 ? "Timpul de 4 ore a expirat." : sim.running ? "Cronometrul rulează..." : "Cronometrul este pe pauză.";
     }
-    function renderOrder() {
-      const list = document.getElementById("cards-list");
-      list.innerHTML = "";
-      state.order.forEach((id, idx) => {
-        const card = CORRECT_CARDS.find(c => c.id === id);
+    function setRunning(run) {
+      sim.running = run; clearInterval(simInterval);
+      if (run) simInterval = setInterval(() => { if (sim.remaining > 0) { sim.remaining--; if (sim.remaining % 5 === 0) saveSim(); renderTimer(); } else { setRunning(false); saveSim(); } }, 1000);
+      renderTimer();
+    }
+    function populateSimSelect() {
+      const sel = document.getElementById("sim-select");
+      const filtered = selectedArea === "ALL" ? SIM_TESTS : SIM_TESTS.filter(t => t.area === selectedArea);
+      if (!filtered.some(t => t.id === selectedTestId)) selectedTestId = filtered[0]?.id || SIM_TESTS[0].id;
+      sel.innerHTML = filtered.map(t => `<option value="${t.id}" ${t.id === selectedTestId ? "selected" : ""}>${t.title}</option>`).join("");
+    }
+    function renderSim() {
+      renderTimer(); populateSimSelect();
+      const test = SIM_TESTS.find(t => t.id === selectedTestId) || SIM_TESTS[0];
+      const text = sim.answers[test.id] || "";
+      const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+      const checkedList = sim.checks[test.id] || [];
+      document.getElementById("sim-questions").innerHTML = `
+        <div class="sim-box">
+          <div class="sim-head"><strong>${test.title}</strong><span class="status">${test.area} • ${words} cuvinte</span></div>
+          <p style="margin:0 0 10px;font-size:13px;color:var(--muted);">${test.prompt}</p>
+          <textarea id="sim-ans" placeholder="Redactează aici răspunsul...">${text}</textarea>
+          <div style="margin-top:8px;">${test.barem.map((b, i) => `
+            <label class="check" style="margin-bottom:6px;padding:8px;">
+              <input type="checkbox" data-chk="${i}" ${checkedList.includes(i) ? "checked" : ""} /><span>${b}</span>
+            </label>`).join("")}</div>
+        </div>`;
+      document.getElementById("sim-ans").addEventListener("input", (e) => { sim.answers[test.id] = e.target.value; saveSim(); renderSim(); });
+      document.querySelectorAll("[data-chk]").forEach(cb => cb.addEventListener("change", (e) => {
+        const i = Number(e.target.dataset.chk);
+        const set = new Set(sim.checks[test.id] || []);
+        if (e.target.checked) set.add(i); else set.delete(i);
+        sim.checks[test.id] = [...set]; saveSim();
+      }));
+      document.getElementById("sim-history").innerHTML = sim.history.length
+        ? sim.history.map(h => `<div class="history-item"><strong>${h.testTitle}</strong> • ${h.date} • Timp: ${h.used} • Barem: ${h.pct}% • Cuvinte: ${h.words}</div>`).join("")
+        : `<div class="status">Niciun test predat încă.</div>`;
+    }
+
+    const shuffle = (arr) => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    function renderSidebar() {
+      const sb = document.getElementById("sidebar"); sb.innerHTML = "";
+      INDEX_DATA.pillars.forEach(p => {
+        const pDiv = document.createElement("div"); pDiv.className = "pillar";
+        pDiv.innerHTML = `<div class="pillar-title">${p.title}</div>`;
+        (p.subgroups || [{ title: null, chapters: p.chapters || [] }]).forEach(g => {
+          if (g.title) pDiv.innerHTML += `<div class="subgroup-title">${g.title}</div>`;
+          g.chapters.forEach(ch => {
+            const btn = document.createElement("button");
+            btn.className = "nav-btn" + (ch.slug === activeSlug ? " active" : "");
+            btn.innerHTML = `<span>${ch.title}</span><span class="badge ${ch.status === "ready" ? "ready" : ""}">${ch.status === "ready" ? "gata" : "draft"}</span>`;
+            btn.addEventListener("click", () => selectChapter(ch.slug));
+            pDiv.appendChild(btn);
+          });
+        });
+        sb.appendChild(pDiv);
+      });
+    }
+    function selectChapter(slug) {
+      activeSlug = slug; activeChapter = slug === "atletism-lungime" ? PILOT_LUNGIME : LECTIA_EFS;
+      checkMarks = {}; flashIdx = 0; flashFlipped = false; quizSelected = {};
+      orderState = (activeChapter.cards || []).length ? shuffle(activeChapter.cards.map(c => c.id)) : [];
+      try { baremChecked = JSON.parse(localStorage.getItem("itit_" + slug) || "null")?.barem || []; } catch (_) { baremChecked = []; }
+      readRemaining = READ_DURATION_SEC; readRunning = true; startReadTimer(); renderReadTimer();
+      renderSidebar(); renderAll();
+    }
+    function renderTheory() {
+      document.getElementById("theory-sections").innerHTML = (activeChapter.theorySections || []).map(sec => `
+        <div class="theory-sec">
+          <h3>${sec.heading}</h3>
+          ${(sec.paragraphs || []).map(p => `<p>${p}</p>`).join("")}
+          ${sec.bullets ? `<ul>${sec.bullets.map(b => `<li>${b}</li>`).join("")}</ul>` : ""}
+        </div>`).join("");
+    }
+    function renderCloze() {
+      const segs = activeChapter.cloze?.segments || [];
+      document.getElementById("cloze-box").innerHTML = segs.map((seg, i) => typeof seg === "string" ? seg : `<input class="cloze-inp" data-cloze="${i}" placeholder="${seg.hint || "..."}" />`).join("");
+      document.getElementById("cloze-result").textContent = "";
+    }
+    function renderQuiz() {
+      const qList = activeChapter.quiz || [];
+      document.getElementById("quiz-list").innerHTML = qList.map((item, qi) => `
+        <div class="quiz-item">
+          <div style="font-weight:600;margin-bottom:6px;font-size:14px;">${item.q}</div>
+          ${item.opts.map((opt, oi) => `<label class="quiz-opt" data-qopt="${qi}:${oi}"><input type="radio" name="q_${qi}" value="${oi}" ${quizSelected[qi] === oi ? "checked" : ""} /> ${opt}</label>`).join("")}
+        </div>`).join("");
+      document.querySelectorAll('input[type="radio"]').forEach(r => r.addEventListener("change", (e) => { quizSelected[Number(e.target.name.split("_")[1])] = Number(e.target.value); }));
+      document.getElementById("quiz-result").textContent = "";
+    }
+    function renderAll() {
+      document.getElementById("chapter-title").textContent = activeChapter.title;
+      document.getElementById("chapter-sub").textContent = activeChapter.sub || "";
+      renderTheory(); renderCloze(); renderQuiz(); renderFlash(); renderBarem();
+      const list = document.getElementById("cards-list"); list.innerHTML = "";
+      document.getElementById("order-prompt").textContent = "Așază verigile/etapele în ordinea corectă.";
+      orderState.forEach((id, idx) => {
+        const card = activeChapter.cards.find(c => c.id === id);
         const mark = checkMarks[id];
         const el = document.createElement("div");
         el.className = "card" + (mark === true ? " ok" : mark === false ? " bad" : "");
-        el.innerHTML = `
-          <div style="display:flex;gap:12px;align-items:flex-start;">
-            <div class="pos">${idx + 1}</div>
-            <div>
-              <div class="title">${card.title}</div>
-              <div class="focus">${card.focus}</div>
-              ${card.warn ? `<div class="warn">⚠ ${card.warn}</div>` : ""}
-            </div>
-          </div>
-          <div class="controls">
-            <button type="button" ${idx === 0 ? "disabled" : ""} data-move="${idx},-1">↑</button>
-            <button type="button" ${idx === state.order.length - 1 ? "disabled" : ""} data-move="${idx},1">↓</button>
-          </div>
-        `;
+        el.innerHTML = `<div style="display:flex;gap:10px;"><div class="pos">${idx + 1}</div><div><div class="title">${card.title}</div><div class="focus">${card.focus || ""}</div>${card.warn ? `<div class="warn">⚠ ${card.warn}</div>` : ""}</div></div>
+          <div class="controls"><button ${idx === 0 ? "disabled" : ""} onclick="moveCard(${idx},-1)">↑</button><button ${idx === orderState.length - 1 ? "disabled" : ""} onclick="moveCard(${idx},1)">↓</button></div>`;
         list.appendChild(el);
       });
-      list.querySelectorAll("[data-move]").forEach(btn => {
-        btn.addEventListener("click", () => {
-          const [i, d] = btn.dataset.move.split(",").map(Number);
-          moveCard(i, d);
-        });
-      });
     }
+    window.moveCard = (idx, d) => { const t = idx + d; if (t < 0 || t >= orderState.length) return; [orderState[idx], orderState[t]] = [orderState[t], orderState[idx]]; checkMarks = {}; renderAll(); };
     function renderFlash() {
-      const item = FLASHCARDS[flashIdx];
-      document.getElementById("flash-side").textContent = flashFlipped ? "Verso (răspuns)" : "Față (click pentru răspuns)";
+      const fc = activeChapter.flashcards || [];
+      const item = fc[flashIdx % fc.length] || { q: "—", a: "—" };
+      document.getElementById("flash-side").textContent = flashFlipped ? "Verso" : "Față (click)";
       document.getElementById("flash-text").textContent = flashFlipped ? item.a : item.q;
-      document.getElementById("flash-counter").textContent = `Card ${flashIdx + 1} / ${FLASHCARDS.length}`;
+      document.getElementById("flash-counter").textContent = `${(flashIdx % fc.length) + 1} / ${fc.length}`;
     }
     function renderBarem() {
-      const container = document.getElementById("barem-list");
-      container.innerHTML = "";
-      BAREM.forEach((text, idx) => {
-        const checked = state.barem.includes(idx);
-        const label = document.createElement("label");
-        label.className = "check";
-        label.innerHTML = `<input type="checkbox" ${checked ? "checked" : ""} /> <span>${text}</span>`;
-        label.querySelector("input").addEventListener("change", (e) => {
-          if (e.target.checked) {
-            if (!state.barem.includes(idx)) state.barem.push(idx);
-          } else {
-            state.barem = state.barem.filter(x => x !== idx);
-          }
-          saveState();
-          updateBaremScore();
+      const b = activeChapter.barem || [];
+      const box = document.getElementById("barem-list"); box.innerHTML = "";
+      b.forEach((txt, i) => {
+        const lbl = document.createElement("label"); lbl.className = "check";
+        lbl.innerHTML = `<input type="checkbox" ${baremChecked.includes(i) ? "checked" : ""} /> <span>${txt}</span>`;
+        lbl.querySelector("input").addEventListener("change", (e) => {
+          if (e.target.checked) { if (!baremChecked.includes(i)) baremChecked.push(i); } else baremChecked = baremChecked.filter(x => x !== i);
+          localStorage.setItem("itit_" + activeSlug, JSON.stringify({ barem: baremChecked }));
+          document.getElementById("barem-score").textContent = `Bifate: ${baremChecked.length} / ${b.length}`;
         });
-        container.appendChild(label);
+        box.appendChild(lbl);
       });
-      updateBaremScore();
-    }
-    function updateBaremScore() {
-      const pct = Math.round((state.barem.length / BAREM.length) * 100);
-      document.getElementById("barem-score").textContent = `Bifate: ${state.barem.length} / ${BAREM.length} (${pct}%)`;
+      document.getElementById("barem-score").textContent = `Bifate: ${baremChecked.length} / ${b.length}`;
     }
 
-    document.querySelectorAll(".tabs button").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".tabs button").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        const target = btn.dataset.tab;
-        document.querySelectorAll("section.panel").forEach(sec => {
-          sec.classList.toggle("hidden", sec.id !== "tab-" + target);
-        });
+    document.querySelectorAll("button.tab").forEach(btn => btn.addEventListener("click", () => {
+      document.querySelectorAll("button.tab").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const t = btn.dataset.tab;
+      document.querySelectorAll("main.panel > section").forEach(sec => sec.classList.toggle("hidden", sec.id !== "tab-" + t));
+      if (t === "simulare") renderSim();
+    }));
+
+    document.getElementById("read-toggle").addEventListener("click", () => { readRunning = !readRunning; startReadTimer(); renderReadTimer(); });
+    document.getElementById("read-reset").addEventListener("click", () => { readRemaining = READ_DURATION_SEC; readRunning = true; startReadTimer(); renderReadTimer(); });
+
+    document.getElementById("check-cloze").addEventListener("click", () => {
+      const segs = activeChapter.cloze?.segments || [];
+      let ok = 0, total = 0;
+      document.querySelectorAll(".cloze-inp").forEach(inp => {
+        const expected = (segs[Number(inp.dataset.cloze)]?.answer || "").toLowerCase().trim();
+        const got = inp.value.toLowerCase().trim();
+        total++; inp.classList.remove("ok", "bad");
+        if (got && (got === expected || expected.includes(got))) { inp.classList.add("ok"); ok++; } else inp.classList.add("bad");
       });
+      document.getElementById("cloze-result").textContent = `Corecte: ${ok} / ${total}`;
     });
+    document.getElementById("reveal-cloze").addEventListener("click", () => {
+      const segs = activeChapter.cloze?.segments || [];
+      document.querySelectorAll(".cloze-inp").forEach(inp => { inp.value = segs[Number(inp.dataset.cloze)]?.answer || ""; inp.classList.add("ok"); });
+    });
+
+    document.getElementById("check-quiz").addEventListener("click", () => {
+      const qList = activeChapter.quiz || [];
+      let score = 0;
+      qList.forEach((item, qi) => {
+        document.querySelectorAll(`[data-qopt^="${qi}:"]`).forEach(lbl => {
+          const oi = Number(lbl.dataset.qopt.split(":")[1]);
+          lbl.classList.remove("ok", "bad");
+          if (oi === item.ans) lbl.classList.add("ok"); else if (quizSelected[qi] === oi) lbl.classList.add("bad");
+        });
+        if (quizSelected[qi] === item.ans) score++;
+      });
+      document.getElementById("quiz-result").textContent = `Scor: ${score} / ${qList.length}`;
+    });
+    document.getElementById("reset-quiz").addEventListener("click", () => { quizSelected = {}; renderQuiz(); });
 
     document.getElementById("check-order").addEventListener("click", () => {
-      let okCount = 0;
-      checkMarks = {};
-      state.order.forEach((id, idx) => {
-        const isOk = String(idx + 1) === id;
-        checkMarks[id] = isOk;
-        if (isOk) okCount++;
-      });
-      renderOrder();
-      document.getElementById("order-result").textContent =
-        okCount === CORRECT_CARDS.length
-          ? "Excelent! Ordinea metodică este corectă (5/5)."
-          : `Corecte: ${okCount} / ${CORRECT_CARDS.length}. Ajustează casetele marcate cu roșu.`;
+      let ok = 0; checkMarks = {};
+      orderState.forEach((id, i) => { const good = String(i + 1) === id; checkMarks[id] = good; if (good) ok++; });
+      renderAll(); document.getElementById("order-result").textContent = `Corecte: ${ok} / ${orderState.length}`;
     });
-
-    document.getElementById("shuffle-order").addEventListener("click", () => {
-      state.order = shuffle(CORRECT_CARDS.map(c => c.id));
-      checkMarks = {};
-      document.getElementById("order-result").textContent = "";
-      saveState();
-      renderOrder();
-    });
-
+    document.getElementById("shuffle-order").addEventListener("click", () => { orderState = shuffle(orderState); checkMarks = {}; renderAll(); });
     document.getElementById("flash-card").addEventListener("click", () => { flashFlipped = !flashFlipped; renderFlash(); });
     document.getElementById("flip-flash").addEventListener("click", () => { flashFlipped = !flashFlipped; renderFlash(); });
-    document.getElementById("prev-flash").addEventListener("click", () => {
-      flashIdx = (flashIdx - 1 + FLASHCARDS.length) % FLASHCARDS.length;
-      flashFlipped = false;
-      renderFlash();
-    });
-    document.getElementById("next-flash").addEventListener("click", () => {
-      flashIdx = (flashIdx + 1) % FLASHCARDS.length;
-      flashFlipped = false;
-      renderFlash();
+    document.getElementById("prev-flash").addEventListener("click", () => { flashIdx = Math.max(0, flashIdx - 1); flashFlipped = false; renderFlash(); });
+    document.getElementById("next-flash").addEventListener("click", () => { flashIdx++; flashFlipped = false; renderFlash(); });
+
+    document.getElementById("sim-area-filter").addEventListener("change", (e) => { selectedArea = e.target.value; renderSim(); });
+    document.getElementById("sim-select").addEventListener("change", (e) => { selectedTestId = e.target.value; renderSim(); });
+    document.getElementById("sim-toggle").addEventListener("click", () => { setRunning(!sim.running); saveSim(); });
+    document.getElementById("sim-reset").addEventListener("click", () => { setRunning(false); sim.remaining = EXAM_DURATION_SEC; saveSim(); renderSim(); });
+    document.getElementById("sim-submit").addEventListener("click", () => {
+      setRunning(false);
+      const test = SIM_TESTS.find(t => t.id === selectedTestId) || SIM_TESTS[0];
+      const pct = test.barem.length ? Math.round(((sim.checks[test.id]?.length || 0) / test.barem.length) * 100) : 0;
+      const t = (sim.answers[test.id] || "").trim();
+      const words = t ? t.split(/\s+/).length : 0;
+      sim.history.unshift({ testTitle: test.title, date: new Date().toLocaleString("ro-RO"), used: fmtHMS(EXAM_DURATION_SEC - sim.remaining), pct, words });
+      sim.history = sim.history.slice(0, 20); saveSim(); renderSim();
     });
 
-    renderOrder();
-    renderFlash();
-    renderBarem();
+    document.getElementById("gen-proiect").addEventListener("click", () => {
+      document.getElementById("p-output").value =
+`Capitol: ${activeChapter.title}\nClasa: ${document.getElementById("p-clasa").value}\nVeriga: ${document.getElementById("p-veriga").value}\nFormație: ${document.getElementById("p-formatie").value}\nDozare: ${document.getElementById("p-dozare").value}`;
+    });
+    document.getElementById("copy-proiect").addEventListener("click", async () => {
+      const txt = document.getElementById("p-output").value;
+      if (!txt) return;
+      try { await navigator.clipboard.writeText(txt); document.getElementById("copy-status").textContent = "Copiat."; } catch (_) {}
+    });
+
+    selectChapter("lectia-efs");
+    renderTimer();
   </script>
 </body>
 </html>
