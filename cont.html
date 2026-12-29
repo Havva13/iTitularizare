@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cont & Creare cont — Hub Examene</title>
+  <link rel="stylesheet" href="assets/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">Hub Titularizare &amp; Definitivat</a>
+    <nav class="nav">
+      <a href="index.html" class="">Acasă</a>
+      <a href="examene.html" class="">Examene</a>
+      <a href="calendar.html" class="">Calendar</a>
+      <a href="capitole.html" class="">Capitole</a>
+      <a href="blog.html" class="">Blog</a>
+      <a href="despre.html" class="">Despre</a>
+      <a href="cont.html" class="active">Cont</a>
+      <span id="nav-auth-status" class="badge">Neautentificat</span>
+    </nav>
+  </header>
+  <main class="container">
+    
+        <section class="hero">
+          <span class="badge">Autentificare &amp; VIP</span>
+          <h1>Cont, creare cont și status VIP</h1>
+          <p class="muted">Flux demo local în <code>localStorage</code> pentru testarea interfeței pe GitHub Pages. Pentru protecție reală, conectează formularele la Supabase Auth + RLS.</p>
+        </section>
+
+        <section class="grid">
+          <article class="card">
+            <div class="tabs">
+              <button class="btn active-tab" id="tab-register" type="button">Creare cont</button>
+              <button class="btn secondary" id="tab-login" type="button">Autentificare</button>
+            </div>
+
+            <form id="form-register">
+              <label for="reg-name">Nume sau pseudonim</label>
+              <input id="reg-name" type="text" placeholder="Ex.: Maria" />
+              <label for="reg-email">Email</label>
+              <input id="reg-email" type="email" required placeholder="nume@exemplu.ro" />
+              <label for="reg-password">Parolă (min. 6 caractere)</label>
+              <input id="reg-password" type="password" required minlength="6" placeholder="••••••••" />
+              <label for="reg-password-2">Confirmă parola</label>
+              <input id="reg-password-2" type="password" required minlength="6" placeholder="••••••••" />
+              <button class="btn" type="submit">Creează cont</button>
+            </form>
+
+            <form id="form-login" style="display:none;">
+              <label for="login-email">Email</label>
+              <input id="login-email" type="email" required placeholder="nume@exemplu.ro" />
+              <label for="login-password">Parolă</label>
+              <input id="login-password" type="password" required placeholder="••••••••" />
+              <button class="btn" type="submit">Autentifică-te</button>
+            </form>
+
+            <div id="auth-feedback" class="callout" style="display:none;"></div>
+          </article>
+
+          <article class="card">
+            <h2>Sesiune activă &amp; VIP (demo)</h2>
+            <p id="session-summary" class="muted">Nu ești autentificat.</p>
+            <div class="row-actions">
+              <button class="btn" id="toggle-vip" type="button">Comută status VIP</button>
+              <button class="btn secondary" id="logout-btn" type="button">Deconectare</button>
+            </div>
+            <hr style="border:0;border-top:1px solid var(--border);margin:18px 0;" />
+            <h3>Notă de securitate</h3>
+            <p class="muted">Parolele din acest demo sunt stocate doar local pentru testarea fluxului UX. Nu folosi parola reală de email și mută validarea + rolurile VIP în Supabase.</p>
+          </article>
+        </section>
+
+        <script>
+          const formReg = document.getElementById("form-register");
+          const formLog = document.getElementById("form-login");
+          const tabReg = document.getElementById("tab-register");
+          const tabLog = document.getElementById("tab-login");
+          const feedback = document.getElementById("auth-feedback");
+          const summary = document.getElementById("session-summary");
+
+          function showFeedback(text, isError) {
+            feedback.style.display = "block";
+            feedback.style.borderLeftColor = isError ? "#ef4444" : "var(--accent-2)";
+            feedback.textContent = text;
+          }
+
+          function refreshSummary() {
+            const s = window.HubAuth.getSession();
+            if (!s) {
+              summary.textContent = "Nu ești autentificat. Creează un cont sau conectează-te.";
+              return;
+            }
+            summary.textContent = "Conectat ca " + s.name + " (" + s.email + ") · VIP: " + (s.vip ? "ACTIV" : "INACTIV");
+          }
+
+          tabReg.addEventListener("click", () => {
+            formReg.style.display = "block";
+            formLog.style.display = "none";
+            tabReg.className = "btn active-tab";
+            tabLog.className = "btn secondary";
+          });
+
+          tabLog.addEventListener("click", () => {
+            formReg.style.display = "none";
+            formLog.style.display = "block";
+            tabLog.className = "btn active-tab";
+            tabReg.className = "btn secondary";
+          });
+
+          formReg.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("reg-name").value;
+            const email = document.getElementById("reg-email").value;
+            const p1 = document.getElementById("reg-password").value;
+            const p2 = document.getElementById("reg-password-2").value;
+            if (p1 !== p2) {
+              showFeedback("Parolele nu coincid.", true);
+              return;
+            }
+            const res = window.HubAuth.register({ name, email, password: p1 });
+            if (!res.ok) {
+              showFeedback(res.error, true);
+              return;
+            }
+            showFeedback("Cont creat și autentificat local: " + res.session.email, false);
+            refreshSummary();
+          });
+
+          formLog.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const email = document.getElementById("login-email").value;
+            const password = document.getElementById("login-password").value;
+            const res = window.HubAuth.login({ email, password });
+            if (!res.ok) {
+              showFeedback(res.error, true);
+              return;
+            }
+            showFeedback("Autentificare reușită: " + res.session.email, false);
+            refreshSummary();
+          });
+
+          document.getElementById("toggle-vip").addEventListener("click", () => {
+            const next = !window.HubAuth.isVip();
+            const res = window.HubAuth.setVip(next);
+            if (!res.ok) {
+              showFeedback(res.error, true);
+              return;
+            }
+            showFeedback("Status VIP actualizat: " + (next ? "ACTIV" : "INACTIV"), false);
+            refreshSummary();
+          });
+
+          document.getElementById("logout-btn").addEventListener("click", () => {
+            window.HubAuth.logout();
+            showFeedback("Ai fost deconectat.", false);
+            refreshSummary();
+          });
+
+          refreshSummary();
+        </script>
+        
+  </main>
+  <footer class="footer">
+    Structură multi-page v3 pregătită pentru GitHub Pages · Acasă, Cont, Capitole, subcapitole, flashcarduri și grile JSON.
+  </footer>
+  <script src="assets/auth-vip.js"></script>
+</body>
+</html>

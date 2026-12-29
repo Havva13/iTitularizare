@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog — Hub Examene</title>
+  <link rel="stylesheet" href="assets/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">Hub Titularizare &amp; Definitivat</a>
+    <nav class="nav">
+      <a href="index.html" class="">Acasă</a>
+      <a href="examene.html" class="">Examene</a>
+      <a href="calendar.html" class="">Calendar</a>
+      <a href="capitole.html" class="">Capitole</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="despre.html" class="">Despre</a>
+      <a href="cont.html" class="">Cont</a>
+      <span id="nav-auth-status" class="badge">Neautentificat</span>
+    </nav>
+  </header>
+  <main class="container">
+    
+        <section class="hero">
+          <h1>Blog &amp; Jurnal de pregătire</h1>
+          <p class="muted">Demo local pentru testare în hub (articolele se salvează în <code>localStorage</code>).</p>
+        </section>
+        <section class="card" style="margin-bottom:20px;">
+          <h2>Articol nou (draft local)</h2>
+          <input id="post-title" placeholder="Titlul articolului..." />
+          <textarea id="post-body" rows="4" placeholder="Scrie notițele sau rezumatul..."></textarea>
+          <button class="btn" id="save-post" type="button">Publică local</button>
+        </section>
+        <section id="posts-list" class="grid"></section>
+        <script>
+          const KEY = "hub_blog_posts_v3";
+          const defaults = [
+            { title: "Cum împart cele 4 ore la simulare", body: "Primele 20 min: schiță + structură. Ultimele 15 min: verificare barem." }
+          ];
+          function loadPosts() {
+            const raw = localStorage.getItem(KEY);
+            return raw ? JSON.parse(raw) : defaults;
+          }
+          function renderPosts() {
+            const posts = loadPosts();
+            const wrap = document.getElementById("posts-list");
+            wrap.innerHTML = posts.map(p => `
+              <article class="card">
+                <h3>${p.title.replace(/</g,"&lt;")}</h3>
+                <p class="muted">${p.body.replace(/</g,"&lt;")}</p>
+              </article>
+            `).join("");
+          }
+          document.getElementById("save-post").addEventListener("click", () => {
+            const title = document.getElementById("post-title").value.trim();
+            const body = document.getElementById("post-body").value.trim();
+            if (!title || !body) return;
+            const posts = loadPosts();
+            posts.unshift({ title, body });
+            localStorage.setItem(KEY, JSON.stringify(posts));
+            document.getElementById("post-title").value = "";
+            document.getElementById("post-body").value = "";
+            renderPosts();
+          });
+          renderPosts();
+        </script>
+        
+  </main>
+  <footer class="footer">
+    Structură multi-page v3 pregătită pentru GitHub Pages · Acasă, Cont, Capitole, subcapitole, flashcarduri și grile JSON.
+  </footer>
+  <script src="assets/auth-vip.js"></script>
+</body>
+</html>

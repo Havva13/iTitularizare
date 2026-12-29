@@ -1,0 +1,28 @@
+{
+  "version": "3.0",
+  "pages": [
+    "index.html",
+    "cont.html",
+    "examene.html",
+    "calendar.html",
+    "capitole.html",
+    "blog.html",
+    "despre.html"
+  ],
+  "subchapters": [
+    "cap-01-pedagogie/1-1-concepte-curriculum.html",
+    "cap-01-pedagogie/1-2-evaluare-educationala.html",
+    "cap-02-psihologie/2-1-dezvoltare-invatare.html",
+    "cap-02-psihologie/2-2-motivatie-climat.html",
+    "cap-03-didactica/3-1-proiectare-didactica.html",
+    "cap-03-didactica/3-2-simulare-4h-ghid.html",
+    "cap-04-legislatie-management/4-1-deontologie-drepturi.html",
+    "cap-04-legislatie-management/4-2-incluziune-cerinte-speciale.html"
+  ],
+  "json_packs": [
+    "cap-01-pedagogie/quiz-flashcards.json",
+    "cap-02-psihologie/quiz-flashcards.json",
+    "cap-03-didactica/quiz-flashcards.json",
+    "cap-04-legislatie-management/quiz-flashcards.json"
+  ]
+}
