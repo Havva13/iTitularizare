@@ -169,7 +169,7 @@
     button.tab.active { background: var(--accent); color: #04101c; }
 
     .hidden { display: none; }
-    .theory-sec { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; max-width: 78ch; }
+    .theory-sec { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; max-width: none; }
     .theory-sec h3 { margin: 0 0 8px; font-size: 16px; color: var(--accent); }
     .theory-sec p { margin: 0 0 10px; font-size: 15px; color: #e2e8f0; }
     .theory-sec ul { margin: 0; padding-left: 20px; }
@@ -233,10 +233,37 @@
     .pay-paypal { background: #fbbf24; color: #111827; }
     .pay-card { background: #1e293b; color: #f8fafc; border: 1px solid var(--border); }
     @media (max-width: 900px) { .home-grid { grid-template-columns: 1fr; } }
+    .badge.free { color: var(--ok); background: rgba(34,197,94,.14); border: 1px solid rgba(34,197,94,.3); }
+    .badge.vip { color: var(--warn); background: rgba(245,158,11,.14); border: 1px solid rgba(245,158,11,.35); }
+    .vip-lock-banner { background: rgba(245,158,11,.1); border: 1px solid rgba(245,158,11,.35); border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center; }
 
   </style>
 </head>
 <body>
+  <div id="vip-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="vip-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="vip-modal-title" style="margin:0;font-size:18px;">Acces VIP — Capitole complete</h3>
+        <button id="vip-close-btn" class="btn" style="padding:4px 9px;">✕</button>
+      </div>
+      <p style="margin:0;color:var(--muted);font-size:13.5px;">Capitolele marcate <strong>Free</strong> rămân deschise. Capitolele <strong>VIP</strong> se deblochează prin abonament PayPal confirmat în Supabase (<code>profiles.is_vip</code>).</p>
+      <div class="price-tag">Abonament VIP — PayPal</div>
+      <div id="vip-status-text" class="status" style="margin-bottom:8px;">Status curent: Verificare...</div>
+      <div class="grid2" style="margin-bottom:8px;">
+        <input id="vip-email" type="email" placeholder="Email cont Supabase" />
+        <input id="vip-password" type="password" placeholder="Parolă" />
+      </div>
+      <div class="actions" style="margin-top:0;margin-bottom:8px;">
+        <button id="vip-login-btn" class="btn primary" style="flex:1;">Autentificare &amp; Verifică VIP</button>
+        <button id="vip-logout-btn" class="btn">Ieșire</button>
+        <button id="vip-signup-btn" class="btn">Cont nou</button>
+      </div>
+      <div id="paypal-button-container" style="margin-top:8px;"></div>
+      <button id="vip-activate-btn" class="pay-btn pay-paypal">Simulare / Test VIP local (fără server)</button>
+      <button id="vip-reset-btn" class="pay-btn pay-card">Resetează starea locală</button>
+    </div>
+  </div>
+
   <header class="topbar">
     <div class="topbar-left">
       <button id="mobile-menu-btn" class="btn mobile-only" aria-label="Deschide cuprinsul">☰ Cuprins</button>
@@ -464,45 +491,74 @@
     const SIM_KEY = "itit_sim_30_4h_v1";
     const PROGRESS_KEY = "itit_read_progress_v1";
     const LAST_SLUG_KEY = "itit_last_slug_v1";
+    const VIP_KEY = "itit_vip_unlocked_v1";
+    function isVipUnlocked() { return localStorage.getItem(VIP_KEY) === "1"; }
+    function isChapterLocked(slug) { return !FREE_SLUGS.has(slug) && !isVipUnlocked(); }
 
     const SIM_TESTS = [{"id": "test-01", "area": "TEFS", "title": "Simulare 01 — Domeniu și subsisteme (TEFS)", "prompt": "Definiți educația fizică, sportul, antrenamentul sportiv și cultura fizică; delimitați actul, acțiunea și activitatea motrică.", "barem": ["Definirea corectă a fiecărui subsistem", "Delimitarea act / acțiune / activitate motrică", "Exemple relevante pentru EFS"]}, {"id": "test-02", "area": "TEFS", "title": "Simulare 02 — Psihomotricitatea (TEFS)", "prompt": "Prezentați componentele psihomotricității și rolul lor în formarea deprinderilor motrice la elevi.", "barem": ["Schema corporală, lateralitate, coordonare", "Organizare și orientare spațio-temporală", "Aplicații în lecția de EFS"]}, {"id": "test-03", "area": "TEFS", "title": "Simulare 03 — Dezvoltarea fizică (TEFS)", "prompt": "Explicați obiectivele dezvoltării fizice armonioase și indicii somatometrici/fiziologici utilizați la școală.", "barem": ["Obiective morfologice și funcționale", "Indici de evaluare și interpretare", "Adaptarea pe niveluri de vârstă"]}, {"id": "test-04", "area": "TEFS", "title": "Simulare 04 — Capacitatea motrică (TEFS)", "prompt": "Analizați structura capacității motrice (generală vs. specifică) și relația cu aptitudinile și performanța.", "barem": ["Structura capacității motrice", "Relația aptitudini — deprinderi — performanță", "Exemple de transfer"]}, {"id": "test-05", "area": "TEFS", "title": "Simulare 05 — Competiția sportivă (TEFS)", "prompt": "Caracterizați competiția sportivă ca subsistem și rolul ei educativ în mediul școlar.", "barem": ["Funcții educative și formative", "Riscuri ale suprasolicitării", "Principii de organizare"]}, {"id": "test-06", "area": "TEFS", "title": "Simulare 06 — Exercițiul fizic (TEFS)", "prompt": "Distingeți conținutul de forma exercițiului fizic și prezentați criteriile de sistematizare.", "barem": ["Conținut (mișcări, efort, relații)", "Formă (durată, intensitate, tempo, poziții)", "Sistematizare metodică"]}, {"id": "test-07", "area": "TEFS", "title": "Simulare 07 — Deprinderi și priceperi motrice (TEFS)", "prompt": "Explicați mecanismele formării deprinderilor motrice și diferența față de priceperile motrice.", "barem": ["Etapele formării deprinderilor", "Transfer și interferență", "Rolul automatizării"]}, {"id": "test-08", "area": "TEFS", "title": "Simulare 08 — Viteza și coordonarea (TEFS)", "prompt": "Prezentați formele de manifestare a vitezei și îndemânării/coordonării și reperele de dezvoltare.", "barem": ["Forme de manifestare (reacție, execuție, repetiție)", "Coordonare spațio-temporală și ritmică", "Dozare și pauze de refacere"]}, {"id": "test-09", "area": "TEFS", "title": "Simulare 09 — Forța, rezistența și mobilitatea (TEFS)", "prompt": "Detaliați regimurile de lucru pentru forță, rezistență și mobilitate și precauțiile la elevi.", "barem": ["Regimuri de efort și sisteme energetice", "Dozare pe cicluri curriculare", "Prevenirea accidentărilor"]}, {"id": "test-10", "area": "TEFS", "title": "Simulare 10 — Efortul fizic și adaptarea (TEFS)", "prompt": "Analizați parametrii efortului fizic, mecanismele de adaptare și dinamica efortului în lecție.", "barem": ["Volum, intensitate, complexitate, densitate, pauze", "Compensare și supracompensare", "Curba efortului în lecție"]}, {"id": "test-11", "area": "Didactică & Metodică", "title": "Simulare 11 — Programe școlare și CDȘ (Didactică)", "prompt": "Prezentați structura programei școlare de EFS și modalitățile de valorificare a CDȘ.", "barem": ["Competențe generale/specifice, conținuturi", "Opționale / CDȘ adaptate bazei materiale", "Corelare cu evaluarea"]}, {"id": "test-12", "area": "Didactică & Metodică", "title": "Simulare 12 — Planificarea calendaristică (Didactică)", "prompt": "Elaborați principiile întocmirii planificării calendaristice și legătura cu unitățile de învățare.", "barem": ["Eșalonare pe intervale de învățare", "Repartizarea orelor pe domenii", "Flexibilitate și actualizare"]}, {"id": "test-13", "area": "Didactică & Metodică", "title": "Simulare 13 — Unitatea de învățare (Didactică)", "prompt": "Definiți unitatea de învățare și prezentați elementele componente ale unui proiect de unitate.", "barem": ["Caracter unitar și tematic", "Resurse materiale și temporale", "Instrumente de evaluare"]}, {"id": "test-14", "area": "Didactică & Metodică", "title": "Simulare 14 — Proiectul de lecție (Didactică)", "prompt": "Structurați un proiect didactic pentru o lecție de EFS, precizând obiectivele operaționale și verigile.", "barem": ["Obiective / competențe vizate", "Verigi, formații, dozare", "Măsuri de securitate"]}, {"id": "test-15", "area": "Didactică & Metodică", "title": "Simulare 15 — Verigile lecției de EFS (Didactică)", "prompt": "Descrieți succesiunea verigilor lecției de EFS și rolul fiecăreia în atingerea scopului.", "barem": ["Organizare, pregătire organism, influențare", "Învățare/consolidare, revenire, aprecieri", "Tranziții eficiente"]}, {"id": "test-16", "area": "Didactică & Metodică", "title": "Simulare 16 — Tipuri și clasificarea lecțiilor (Didactică)", "prompt": "Clasificați lecțiile de EFS după scopul didactic și modul de organizare; dați exemple concrete.", "barem": ["Lecții de transmitere, consolidare, verificare, mixte", "Specificul lecției de antrenament/bilanț", "Adecvarea la programa școlară"]}, {"id": "test-17", "area": "Didactică & Metodică", "title": "Simulare 17 — Densitatea lecției (Didactică)", "prompt": "Definiți densitatea motrică și pedagogică; analizați cauzele densității slabe și soluțiile de remediere.", "barem": ["Formule și interpretare", "Cauze organizatorice și metodice", "Optimizarea formațiilor de lucru"]}, {"id": "test-18", "area": "Didactică & Metodică", "title": "Simulare 18 — Etapele învățării motrice (Didactică)", "prompt": "Prezentați cele trei etape ale învățării motrice și sarcinile cadrului didactic în fiecare etapă.", "barem": ["Inițiere/orientare, aprofundare, perfecționare", "Greșeli tipice pe etape", "Feedback adecvat"]}, {"id": "test-19", "area": "Didactică & Metodică", "title": "Simulare 19 — Principii și metode didactice (Didactică)", "prompt": "Analizați metodele verbale, intuitive și practice în predarea EFS și criteriile de selecție.", "barem": ["Explicație, demonstrație, exersare", "Lucru în grupe/circuite/parcurs", "Adaptare la vârsta elevilor"]}, {"id": "test-20", "area": "Didactică & Metodică", "title": "Simulare 20 — Evaluarea în EFS (Didactică)", "prompt": "Prezentați metodele și instrumentele de evaluare, criteriile și descriptorii/baremele adaptate clasei.", "barem": ["Evaluare inițială, continuă, sumativă", "Probe motrice și criterii de progres", "Obiectivitate și feedback"]}, {"id": "test-21", "area": "Metodica Ramuri", "title": "Simulare 21 — Atletism: Săritura în lungime (1 ½ pași)", "prompt": "Elaborați succesiunea metodică la săritura în lungime cu elan (1 ½ pași), etalonarea și corecția greșelilor.", "barem": ["Aterizare → bătaie → zbor → elan → cuplare", "Etalonare 20–30 m și zbor 30–40 cm", "Corecții la frânare și aterizare"]}, {"id": "test-22", "area": "Metodica Ramuri", "title": "Simulare 22 — Atletism: Alergarea de viteză", "prompt": "Prezentați metodica învățării startului de pe blocstart și a alergării lansate pe distanțe scurte.", "barem": ["Poziții la comandă și reacție", "Frecvență și amplitudine", "Greșeli și exerciții corective"]}, {"id": "test-23", "area": "Metodica Ramuri", "title": "Simulare 23 — Atletism: Alergarea de rezistență", "prompt": "Structurați progresia metodică pentru alergarea de durată și reglarea ritmului respirator.", "barem": ["Dozare progresivă și pacing", "Respirație și postură", "Prevenirea suprasolicitării"]}, {"id": "test-24", "area": "Metodica Ramuri", "title": "Simulare 24 — Atletism: Aruncarea mingii de oină", "prompt": "Detaliați etapele de învățare la aruncarea mingii de oină cu elan și măsurile de securitate.", "barem": ["Priza, zvârlirea, blocajul", "Coordonare segmentară", "Organizarea spațiului de aruncare"]}, {"id": "test-25", "area": "Metodica Ramuri", "title": "Simulare 25 — Gimnastică: Acrobatică de bază", "prompt": "Prezentați structura metodică pentru rostogolirea înainte/înapoi, pod și stând pe mâini cu asigurare.", "barem": ["Poziții de ajutor și priză", "Exerciții pregătitoare", "Corectarea devierilor"]}, {"id": "test-26", "area": "Metodica Ramuri", "title": "Simulare 26 — Gimnastică: Sărituri la aparate", "prompt": "Elaborați metodica săriturilor la ladă/capră (apropiat, depărtat), incluzând trambulina și aterizarea.", "barem": ["Elan, bătaie pe trambulină, respingere", "Asigurare și sprijin", "Amortizare și ținută"]}, {"id": "test-27", "area": "Metodica Ramuri", "title": "Simulare 27 — Gimnastică: Ritmică și dans", "prompt": "Structurați un complex de exerciții libere / dans tematic pe muzică pentru ciclul gimnazial.", "barem": ["Ritmicitate, tempo, expresivitate", "Structuri de mișcare", "Adaptare la colectiv"]}, {"id": "test-28", "area": "Metodica Ramuri", "title": "Simulare 28 — Handbal: Elemente tehnico-tactice", "prompt": "Prezentați metodica pasei, prinderii și aruncării la poartă din alergare, plus tranziția atac-apărare.", "barem": ["Tehnică individuală și în perechi", "Circuite și joc condiționat", "Reguli adaptate școlii"]}, {"id": "test-29", "area": "Metodica Ramuri", "title": "Simulare 29 — Baschet: Dribling și aruncare", "prompt": "Detaliați învățarea driblingului cu schimbare de direcție, pivotării și aruncării la coș din oprire/deplasare.", "barem": ["Controlul mingii și protecția ei", "Mecanică de aruncare", "Sisteme de exerciții"]}, {"id": "test-30", "area": "Metodica Ramuri", "title": "Simulare 30 — Volei / Fotbal: Structuri de joc", "prompt": "Elaborați un sistem de exerciții pentru preluare/pasă și acțiuni tactice de grup, cu trecere spre jocul școală.", "barem": ["Execuții de bază și precizie", "Cooperare și spațiere", "Arbitraj și disciplină de joc"]}];
+    const FREE_SLUGS = new Set([
+      "concepte-legaturi",
+      "notiuni-fundamentale",
+      "calitati-motrice",
+      "calitati-motrice-general",
+      "lectia-efs",
+      "atletism-lungime",
+      "sablon-lectie",
+      "mre"
+    ]);
     const CUPRINS = [
-      {"slug": "concepte-legaturi", "num": "0", "title": "Concepte & legături", "group": "Start", "status": "ready"},
-      {"slug": "notiuni-fundamentale", "num": "1", "title": "Noțiuni fundamentale în EFS", "group": "TEFS", "status": "ready"},
-      {"slug": "ideal-functii-obiective", "num": "2–4", "title": "Ideal, funcții, concepții și obiective", "group": "TEFS", "status": "draft"},
-      {"slug": "subsisteme-organizare", "num": "5–6", "title": "Subsisteme și forme de organizare", "group": "TEFS", "status": "draft"},
-      {"slug": "varste-invatare", "num": "7–8", "title": "Vârstele școlare și învățarea motrică", "group": "TEFS", "status": "draft"},
-      {"slug": "deprinderi-priceperi", "num": "9–10", "title": "Cunoștințe, deprinderi și priceperi", "group": "TEFS", "status": "draft"},
-      {"slug": "calitati-motrice", "num": "11", "title": "Calități motrice", "group": "TEFS", "status": "ready", "pages": [
-        {"slug": "calitati-motrice-general", "num": "11.0", "title": "Generalități", "status": "ready"},
-        {"slug": "cm-viteza", "num": "11.1", "title": "Viteza", "status": "ready"},
-        {"slug": "cm-indemanarea", "num": "11.2", "title": "Îndemânarea", "status": "ready"},
-        {"slug": "cm-rezistenta", "num": "11.3", "title": "Rezistența", "status": "ready"},
-        {"slug": "cm-forta", "num": "11.4", "title": "Forța", "status": "ready"},
-        {"slug": "cm-supletea", "num": "11.5", "title": "Suplețea", "status": "ready"},
-        {"slug": "cm-jocuri-miscare", "num": "11.6", "title": "Jocuri de mișcare", "status": "ready"}
+      {"slug": "concepte-legaturi", "num": "0", "title": "Concepte & legături", "group": "Start", "status": "ready", "tier": "free"},
+      {"slug": "notiuni-fundamentale", "num": "1", "title": "Noțiuni fundamentale în EFS", "group": "TEFS", "status": "ready", "tier": "free"},
+      {"slug": "ideal-functii-obiective", "num": "2–4", "title": "Ideal, funcții, concepții și obiective", "group": "TEFS", "status": "draft", "tier": "vip"},
+      {"slug": "subsisteme-organizare", "num": "5–6", "title": "Subsisteme și forme de organizare", "group": "TEFS", "status": "draft", "tier": "vip"},
+      {"slug": "varste-invatare", "num": "7–8", "title": "Vârstele școlare și învățarea motrică", "group": "TEFS", "status": "draft", "tier": "vip"},
+      {"slug": "deprinderi-priceperi", "num": "9–10", "title": "Cunoștințe, deprinderi și priceperi", "group": "TEFS", "status": "draft", "tier": "vip"},
+      {"slug": "calitati-motrice", "num": "11", "title": "Calități motrice", "group": "TEFS", "status": "ready", "tier": "free", "pages": [
+        {"slug": "calitati-motrice-general", "num": "11.0", "title": "Generalități", "status": "ready", "tier": "free"},
+        {"slug": "cm-viteza", "num": "11.1", "title": "Viteza", "status": "ready", "tier": "vip"},
+        {"slug": "cm-indemanarea", "num": "11.2", "title": "Îndemânarea", "status": "ready", "tier": "vip"},
+        {"slug": "cm-rezistenta", "num": "11.3", "title": "Rezistența", "status": "ready", "tier": "vip"},
+        {"slug": "cm-forta", "num": "11.4", "title": "Forța", "status": "ready", "tier": "vip"},
+        {"slug": "cm-supletea", "num": "11.5", "title": "Suplețea", "status": "ready", "tier": "vip"},
+        {"slug": "cm-jocuri-miscare", "num": "11.6", "title": "Jocuri de mișcare", "status": "ready", "tier": "vip"}
       ]},
-      {"slug": "mijloace-efort", "num": "12–13", "title": "Exercițiul fizic, mijloace și efort", "group": "TEFS", "status": "draft"},
-      {"slug": "profesor-lectie", "num": "14–15", "title": "Profesorul și lecția de EFS", "group": "Didactică", "status": "draft"},
-      {"slug": "lectia-efs", "num": "15+", "title": "Lecția de educație fizică (pagină dedicată)", "group": "Didactică", "status": "ready"},
-      {"slug": "organizare-principii-metode", "num": "16–17", "title": "Organizare, principii și metode", "group": "Didactică", "status": "draft"},
-      {"slug": "proiectare-evidenta-evaluare", "num": "18–20", "title": "Proiectare, evidență și evaluare", "group": "Didactică", "status": "draft"},
-      {"slug": "curriculum-cds", "num": "21–24", "title": "Curriculum național și CDS", "group": "Didactică", "status": "draft"},
-      {"slug": "metodica-ramuri-2012", "num": "25–34", "title": "Metodica ramurilor și gimnastică/atletism", "group": "Ramuri", "status": "draft"},
-      {"slug": "atletism-lungime", "num": "34+", "title": "Atletism — Lungime (1 ½ pași)", "group": "Ramuri", "status": "ready"},
-      {"slug": "sablon-lectie", "num": "S", "title": "Șablon lecție", "group": "Instrumente", "status": "ready"},
-      {"slug": "simulari-4h", "num": "30", "title": "Simulări 4h (30)", "group": "Instrumente", "status": "ready"},
-      {"slug": "variante-rezolvare", "num": "VR", "title": "Variante de rezolvare (4h)", "group": "Instrumente", "status": "ready"},
-      {"slug": "mre", "num": "MRE", "title": "MRE (Metodica ramurilor / evaluare)", "group": "Instrumente", "status": "ready"}
+      {"slug": "mijloace-efort", "num": "12–13", "title": "Exercițiul fizic, mijloace și efort", "group": "TEFS", "status": "draft", "tier": "vip"},
+      {"slug": "profesor-lectie", "num": "14–15", "title": "Profesorul și lecția de EFS", "group": "Didactică", "status": "draft", "tier": "vip"},
+      {"slug": "lectia-efs", "num": "15+", "title": "Lecția de educație fizică (pagină dedicată)", "group": "Didactică", "status": "ready", "tier": "free"},
+      {"slug": "organizare-principii-metode", "num": "16–17", "title": "Organizare, principii și metode", "group": "Didactică", "status": "draft", "tier": "vip"},
+      {"slug": "proiectare-evidenta-evaluare", "num": "18–20", "title": "Proiectare, evidență și evaluare", "group": "Didactică", "status": "draft", "tier": "vip"},
+      {"slug": "curriculum-cds", "num": "21–24", "title": "Curriculum național și CDS", "group": "Didactică", "status": "draft", "tier": "vip"},
+      {"slug": "metodica-ramuri-2012", "num": "25–34", "title": "Metodica ramurilor și gimnastică/atletism", "group": "Ramuri", "status": "draft", "tier": "vip"},
+      {"slug": "atletism-lungime", "num": "34+", "title": "Atletism — Lungime (1 ½ pași)", "group": "Ramuri", "status": "ready", "tier": "free"},
+      {"slug": "sablon-lectie", "num": "S", "title": "Șablon lecție", "group": "Instrumente", "status": "ready", "tier": "free"},
+      {"slug": "simulari-4h", "num": "30", "title": "Simulări 4h (30)", "group": "Instrumente", "status": "ready", "tier": "vip"},
+      {"slug": "variante-rezolvare", "num": "VR", "title": "Variante de rezolvare (4h)", "group": "Instrumente", "status": "ready", "tier": "vip"},
+      {"slug": "mre", "num": "MRE", "title": "MRE (Metodica ramurilor / evaluare)", "group": "Instrumente", "status": "ready", "tier": "free"}
     ];
     const CHAPTERS_MAP = {
-      "notiuni-fundamentale": {"slug": "notiuni-fundamentale", "title": "Noțiuni fundamentale în Teoria Educației Fizice și Sportului", "sub": "Pilonul 1 • TEFS — Motricitate, capacitate motrică, psihomotricitate, performanță, educație fizică și sport", "theorySections": [{"heading": "1. Motricitatea și structura acesteia", "paragraphs": ["Motricitatea exprimă o însușire a ființei umane, înnăscută și dobândită, de a reacționa cu ajutorul aparatului locomotor la stimuli externi și interni sub forma unei mișcări. Ea reprezintă ansamblul de procese și mecanisme prin care corpul uman sau segmentele sale se deplasează prin contracții musculare fazice/dinamice ori își mențin postura prin contracții tonice.", "În literatura de specialitate, motricitatea este analizată pe trei niveluri structurale aflate în relație de incluziune și subordonare:"], "bullets": ["Actul motric: elementul de bază al oricărei mișcări, realizat pentru adaptare imediată sau construirea acțiunii motrice (adesea reflex/instinctual, ex. împingerea mingii în dribling, retragerea la cald sau reacția de apărare).", "Acțiunea motrică: sistem de acte motrice articulate pentru un scop imediat, unic sau integrat într-o activitate motrică (mers, alergare, săritură, aruncare, dribling, contraatac); prezintă constanță și unicitate.", "Activitatea motrică: ansamblul de acțiuni motrice articulate sistemic pe baza unor idei, reguli, norme și forme organizatorice, unitară, conștientă, anticipată și susținută motivațional (ex. lecția de educație fizică, antrenamentul sportiv, competiția)."]}, {"heading": "2. Capacitatea motrică", "paragraphs": ["Capacitatea motrică reprezintă nivelul la care se realizează funcția motrică, ansamblul posibilităților motrice naturale și dobândite prin care se pot realiza eforturi variate (Terminologia EFS, 1978) și un complex de manifestări preponderent motrice condiționat de calități motrice, indici morfo-funcționali, procese psihice și biochimice (A. Dragnea, 1984).", "Exprimarea ei depinde atât de achiziții consolidate în timp, cât și de starea momentană a subiectului:"], "bullets": ["Componente stabile: aptitudini, calități motrice (viteză, îndemânare, rezistență, forță, suplețe), deprinderi motrice, priceperi motrice, structuri operaționale, cunoștințe, experiență motrică.", "Componente de stare: motivația, stările emoționale, nivelul de activare, oboseala de moment sau dispoziția (pot favoriza, reduce sau bloca exprimarea capacității motrice)."]}, {"heading": "3. Psihomotricitatea și componentele ei", "paragraphs": ["Psihomotricitatea desemnează ansamblul comportamentelor motrice în legătură cu psihismul (Larousse, 1991), rezultat al integrării funcțiilor motrice și psihice sub efectul maturizării sistemului nervos (R. Lafon, 1963).", "V. Horghidan (1998/2000) evidențiază componentele fundamentale ale psihomotricității:"], "bullets": ["Lateralitatea: inegalitatea/predominanța funcțională a jumătății drepte sau stângi a corpului (~90% sunt mai îndemânatici cu dreapta, corelat cu lateralizarea verbală și organizarea emisferică).", "Schema corporală: imaginea/reprezentarea proprie asupra corpului în stare statică sau dinamică și în raport cu spațiul și obiectele (U. Șchiopu, A. Porot, H. Wallon).", "Ideomotricitatea: reprezentări ideomotorii bazate pe experiența motrică anterioară, însoțite la activare de micro-acte ideomotorii (importante în pregătirea mentală și învățarea tehnică).", "Inteligența motrică: rezultatul interdependenței dintre motricitate și raționament (intuiție, operativitate, rapiditatea comparării, anticipare, creativitate, transfer — V. Horghidan, 2000).", "Coordonarea, echilibrul și orientarea spațio-temporală: integrarea informațiilor senzoriale (kinestezic, vizual, vestibular, auditiv) în reglarea fină a mișcării."]}, {"heading": "4. Performanța și competiția", "paragraphs": ["În domeniul EFS, evaluarea și ierarhizarea rezultatelor se realizează prin concepte distincte, dar strâns legate:"], "bullets": ["Performanța motrică: rezultatul efectuării unui act sau unei acțiuni motrice evaluat după criterii, probe și norme.", "Capacitatea de performanță: rezultatul interacțiunii operaționale a sistemelor bio-psiho-educogene concretizat în valori recunoscute.", "Performanța sportivă: rezultat valoros obținut într-o competiție sportivă, exprimat în cifre absolute (timp, distanță, înălțime, puncte) sau loc în clasament.", "Competiția / Competiția sportivă: sinteză a formelor de organizare ce evidențiază, ierarhizează și compară performanțele după reguli, regulamente și normative."]}, {"heading": "5. Educația fizică", "paragraphs": ["Educația fizică este o componentă a educației globale și un proces deliberat construit și dirijat pentru perfecționarea dezvoltării fizice și a capacității motrice (I. Sîclovan, 1979). Conform Legii educației fizice și sportului, este activitate de interes național, garantată ca drept fără discriminare.", "În abordarea contemporană, educația fizică se susține prin valori și perspective complementare:"], "bullets": ["Valori (Kretchmar, 1994): cunoaștere, fitness (condiție fizică/sănătate), deprinderi motrice, satisfacție/plăcere.", "Perspective (A. Dragnea): teoria acțiunii, didactică, teoria sistemelor, managementul educației, sociologie."]}, {"heading": "6. Sportul", "paragraphs": ["Sportul presupune competiție și competență, reunind formele de activitate fizică practicate organizat sau nu pentru condiția fizică, confortul spiritual, relații sociale și rezultate (Carta Europeană a Sporturilor, M. Epuran, 1990).", "Conduita motrică în sport se exprimă prin trei moduri fundamentale:"], "bullets": ["Mod 1: rezultat demonstrabil, obiectiv și măsurabil (timp, distanță, înălțime, încărcătură).", "Mod 2: optimizarea calitativă și gradată a mișcării în funcție de dificultate, estetică și ținută (gimnastică, patinaj, dans sportiv).", "Mod 3: avantaj asupra unui adversar direct prin comparație și confruntare (lupte, box, scrimă, jocuri sportive)."]}], "flashcards": [{"q": "Care este elementul de bază al oricărei mișcări?", "a": "Actul motric (adesea reflex/instinctual, pentru adaptare imediată sau construirea acțiunii motrice)."}, {"q": "Care este diferența dintre acțiunea motrică și activitatea motrică?", "a": "Acțiunea este un sistem de acte pentru un scop imediat; activitatea este ansamblul sistemic de acțiuni, conștient, anticipat și motivat."}, {"q": "Care sunt componentele stabile ale capacității motrice?", "a": "Aptitudini, calități motrice, deprinderi motrice, priceperi motrice, structuri operaționale, cunoștințe și experiență."}, {"q": "Care sunt componentele de stare ale capacității motrice?", "a": "Motivația, stările emoționale, nivelul de activare și oboseala de moment."}, {"q": "Ce elemente ale psihomotricității identifică V. Horghidan?", "a": "Schema corporală, lateralitatea, ideomotricitatea și inteligența motrică."}, {"q": "Care sunt cele 3 moduri fundamentale de conduită motrică sportivă?", "a": "Rezultat obiectiv măsurabil, optimizare calitativă a mișcării și avantaj prin comparație directă cu adversarul."}], "cloze": {"segments": ["Elementul de bază al mișcării este ", {"answer": "actul motric", "hint": "unitate de bază"}, ", iar sistemul de acte motrice pentru un scop imediat este ", {"answer": "acțiunea motrică", "hint": "ex. dribling"}, ". Activitatea motrică este un ansamblu ", {"answer": "sistemic", "hint": "organizat"}, ", conștient și motivat. Componentele de stare ale capacității motrice includ motivația și ", {"answer": "stările emoționale", "hint": "favorizează/blochează"}, ", iar reprezentările mentale însoțite de micro-acte se numesc ", {"answer": "ideomotricitate", "hint": "reprezentări"}, "."]}, "quiz": [{"q": "1. Care dintre următoarele aparține componentelor stabile ale capacității motrice?", "opts": ["Motivația", "Stările emoționale", "Deprinderile motrice", "Oboseala de moment"], "ans": 2}, {"q": "2. Ce reprezintă inegalitatea/predominanța funcțională a jumătății drepte sau stângi a corpului?", "opts": ["Ideomotricitatea", "Lateralitatea", "Competiția", "Performanța sportivă"], "ans": 1}, {"q": "3. Care mod de conduită sportivă este specific gimnasticii artistice și dansului sportiv?", "opts": ["Optimizarea calitativă a mișcării", "Comparația directă cu adversarul", "Doar recordul cronometric", "Niciunul"], "ans": 0}, {"q": "4. Care nivel structural desemnează ansamblul de acțiuni motrice articulate sistemic, conștient și motivat?", "opts": ["Actul motric", "Acțiunea motrică", "Activitatea motrică", "Reflexul necondiționat"], "ans": 2}], "cards": [{"id": "1", "title": "Act motric", "focus": "Element de bază, reflex/instinctual"}, {"id": "2", "title": "Acțiune motrică", "focus": "Sistem de acte pentru scop imediat"}, {"id": "3", "title": "Activitate motrică", "focus": "Ansamblu sistemic, conștient, motivat"}, {"id": "4", "title": "Capacitate motrică", "focus": "Nivelul de realizare și adaptare"}, {"id": "5", "title": "Performanță & competiție", "focus": "Evaluare, ierarhizare și întrecere"}], "errors": [{"err": "Confundarea actului motric cu activitatea motrică", "fix": "Actul este unitatea de bază; activitatea este ansamblul sistemic, conștient și susținut motivațional."}, {"err": "Ignorarea componentelor de stare la capacitatea motrică", "fix": "Menționează atât componentele stabile (aptitudini, deprinderi, cunoștințe), cât și motivația/emoțiile."}, {"err": "Reducerea psihomotricității doar la coordonare", "fix": "Include schema corporală, lateralitatea, ideomotricitatea și inteligența motrică."}], "barem": ["Definirea motricității și a structurii (act, acțiune, activitate)", "Capacitatea motrică: componente stabile și de stare", "Psihomotricitatea (lateralitate, schemă corporală, ideomotricitate, inteligență motrică)", "Performanță, competiție, educație fizică și sport"]},
+      "notiuni-fundamentale": {"slug": "notiuni-fundamentale", "title": "Noțiuni fundamentale în Teoria Educației Fizice și Sportului", "sub": "Pilonul 1 • TEFS — Text integral din imagini + Flashcarduri + Cuvinte lipsă + Grilă + Ordine clasificări + Greșeli + Barem", "theorySections": [{"heading": "Introducere & Motricitatea", "paragraphs": ["Un element important al oricarui demers stiintific il reprezinta definirea clara a conceptelor si termenilor utilizati, prin reunirea sintetica a principalelor puncte de vedere din literatura de specialitate.", "Motricitatea. Conceptul de motricitate este definit ca exprimand o insusire a fiintei umane innascuta si dobandita de a reactiona cu ajutorul aparatului locomotor la stimuli externi si interni, sub forma unei miscari. Este vorba de actele motrice realizate prin contractia muschilor scheletici. Motricitatea reprezinta ansamblul de procese si mecanisme prin care corpul uman sau segmentele sale se deplaseaza, detasandu-se de un reper, prin contractii musculare fazice sau dinamice ori isi mentin o anumita postura prin contractii tonice."]}, {"heading": "Structura motricității (actul, acțiunea, activitatea motrică)", "paragraphs": ["Actul motric. Este definit ca fiind elementul de baza al oricarei miscari, efectuat in scopul adaptarii imediate sau al construirii de actiuni motrice. Acesta se prezinta de regula ca act reflex, instinctual (miscarea de impingere a mingii in sol, in cazul driblingului, sau retragerea brusca a unui segment la atingerea unei suprafete fierbinti).", "Actiunea motrica. Desemneaza un sistem de acte motrice prin care se atinge un scop imediat, unic sau integrat intr-o activitate motrica (mersul, alergarea, driblingul, contraatacul, toate procedeele tehnice). Actiunea motrica are caracteristici de constanta (posibilitatea de a realiza o anumita sarcina motrica in repetate randuri, de exemplu, scrisul) sau de unicitate (miscarea nu se repeta niciodata identic, ci exista mici variatii ale ei, la fiecare repetare).", "Activitatea motrica. Reprezinta ansamblul de actiuni motrice, articulate sistemic, pe baza unor idei, reguli, forme organizatorice, avand drept rezultanta atingerea unui scop. Activitatea motrica este unitara, constienta, bazata pe anticipare si sustinuta de o motivatie consistenta. Ea este un fenomen complex, de mare amplitudine care in cele mai dese situatii poarta „marca” personalitatii individului."]}, {"heading": "Capacitatea motrică", "paragraphs": ["Capacitatea motrica. In perspectiva in care motricitatea reprezinta o caracteristica comuna tuturor, precizam ca ceea ce deosebeste indivizii intre ei este nivelul la care aceasta functie se realizeaza, masura in care ea face individul adaptat si adaptabil la situatiile complexe si variate ale mediului. Acest nivel este reprezentat de capacitatea motrica.", "Capacitatea motrica reprezinta ansamblul posibilitatilor motrice naturale si dobandite prin care se pot realiza eforturi variate ca structura si dozare (Terminologia educatiei fizice si sportului, 1978).", "Capacitatea motrica reprezinta un complex de manifestari preponderent motrice (priceperi si deprinderi), conditionat de nivelul de dezvoltare a calitatilor motrice, indicii morfo-functionali, procesele psihice (cognitive, afective, motivationale) si procesele biochimice metabolice, toate insumate, corelate si reciproc conditionate, avand ca rezultat efectuarea eficienta a actiunilor si actelor solicitate de conditiile specifice in care se practica activitatile motrice (A. Dragnea, 1984)."], "bullets": ["Componente stabile: aptitudini, calitati motrice, deprinderi motrice, structuri operationale, cunostinte, experienta.", "Componente de stare: motivatie, stari emotionale, care pot favoriza, reduce sau bloca exprimarea capacitatii motrice."]}, {"heading": "Psihomotricitatea, lateralitatea, schema corporală, ideomotricitatea și inteligența motrică", "paragraphs": ["Psihomotricitatea. Termenul de psihomotricitate desemneaza ansamblul comportamentelor motrice, considerate in functie de legatura lor cu psihismul (Dictionar de psihologie, Larousse, 1991).", "R. Lafon (1963) defineste psihomotricitatea ca rezultatul integrarii functiilor motrice si psihice, sub efectul maturizarii sistemului nervos, ce vizeaza raportul subiectului cu propriul corp.", "Componentele functiei psihomotrice. V. Horghidan (1998) identifica urmatoarele elemente ale psihomotricitatii: schema corporala; lateralitatea; ideomotricitatea; inteligenta motrica.", "Conceptul de lateralitate. Lafon considera lateralitatea ca fiind inegalitatea functionala a partii (jumatatii) drepte sau stangi a corpului. U. Schiopu (1997) defineste lateralitatea ca fiind predominanta functionala a unei parti a corpului asupra alteia, rezultand din utilizarea diferentiata a acesteia. Datele prezentate in literatura de specialitate mentioneaza ca 90% din oameni sunt mai indemanatici cu dreapta decat cu stanga, iar specializarea emisferei stangi pentru functiile verbale se observa intr-o proportie de acelasi ordin de marime.", "Conceptul de schema corporala. Pentru desemnarea conceptului de schema corporala in literatura de specialitate s-au folosit o serie de termeni sinonimi, cum ar fi: imaginea corpului, reprezentarea corpului propriu, schema posturala, imaginea de sine insusi, si au fost emise o serie de definitii. A. Porot (1960) considera schema corporala ca fiind imaginea pe care o are fiecare despre corpul sau, imagine totala sau partiala, perceputa in stare statica sau dinamica sau in raporturile partilor corpului intre ele si, mai ales, in raporturile acestuia cu spatiul si mediul inconjurator.", "U. Schiopu (1997) o defineste drept reprezentarea pe care o are fiecare individ asupra propriului sau corp si care serveste ca reper spatial in miscarile cele mai simple si in imaginea de sine.", "H. Wallon (1975) o considera un element de baza in formarea personalitatii copilului. Schema corporala in conceptia acestui autor este reprezentarea mai mult sau mai putin globala, mai mult sau mai putin stiintifica si diferentiata pe care copilul o are despre propriul sau corp.", "Conceptul de ideomotricitate. Reprezentarile ideomotorii sunt un anumit tip de reprezentari ale miscarilor pentru care exista experienta motrica anterioara, rezultate din si prin experienta de miscare a propriului corp si a segmentelor sale. Principalele caracteristici ale reprezentarilor ideomotorii sunt: se imbunatatesc si se precizeaza pe baza miscarilor, sursa lor fiind reprezentata de miscarile corpului si ale segmentelor lui; in momentul activarii lor sunt insotite de acte ideomotorii (acestea reprezinta micro-acte declansate spontan, in momentul activarii reprezentarii date). Teoria ideomotricitatii reprezinta baza intelegerii rolului miscarilor in perfectionarea imaginii mentale si a rolului imaginii mentale in programarea, desfasurarea si controlul realizarii actelor motrice. Prin comanda verbala (datorita functiei simbolice a cuvantului), sunt declansate imagini-reprezentari ideomotorii care antreneaza la randul lor, acte ideomotorii.", "Conceptul de inteligenta motrica. Inteligenta motrica exprima rezultatul interdependentei intre motricitate si rationament. V. Horghidan (2000) descrie principalele atribute ale inteligentei motrice: intuitie si operativitate in alegerea programului motor adecvat situatiei; rapiditatea compararii alternativelor; capacitatea de a prelucra in timp scurt o cantitate mare de informatii senzoriale; capacitatea de intelegere a sarcinii motrice; usurinta transferului; creativitatea motrica; capacitatea de anticipare."]}, {"heading": "Performanța, competiția, educația fizică și sportul", "paragraphs": ["Performanta motrica. Performanta motrica desemneaza rezultatul efectuarii unui anumit act motric (actiuni motrice) ce poate fi evaluat dupa anumite criterii, norme stabilite.", "Capacitatea de performanta. Se defineste ca rezultat al interactiunii operationale a unor sisteme bio-psiho-educogene concretizata in valori recunoscute si clasificate pe baza unor criterii elaborate social-istoric.", "Performanta sportiva. Este un rezultat valoros, individual sau colectiv, obtinut intr-o competitie sportiva si exprimata in cifre absolute, dupa sistemul locurilor oficiale sau prin locul ocupat in clasament.", "Competitia (in sens larg) reprezinta o activitate si o sinteza a diferitelor forme de organizare specifice unei activitati, care scoate in evidenta, pe baza unor reguli, rezultatele obtinute si ierarhizarea acestora (Enciclopedia educatiei fizice si sportului, 2004).", "Competitia sportiva este o forma de organizare a intrecerii intre sportivii de diferite categorii, ce are ca obiectiv principal compararea performantelor (rezultatelor) conform unor reguli precise si unor normative stabilite anterior.", "Educatia fizica este o componenta a educatiei globale. Prin continutul si sarcinile sale specifice, prin influentele sale sistemice asupra individului, atat in plan motric, cat si fizic, intelectual, afectiv, estetic, etc., ea se constituie intr-o cale spre educatia generala.", "Conceptul de educatie fizica reprezinta o abstractizare si o generalizare a experientei acumulate in acest domeniu, incepand din cele mai vechi timpuri si pana in zilele noastre (Terminologia educatiei fizice si sportului, 1974).", "Conceptia despre educatia fizica reprezinta valorificarea conceptului de educatie fizica, prin aplicarea lui la conditiile concrete ale anumitor societati. In Romania, expresia acestei conceptii se materializeaza in „Legea educatiei fizice si sportului”.", "Conform acestui document, educatia fizica si sportul sunt activitati de interes national, sprijinite de stat. Prin educatie fizica si sport se intelege toate formele de activitate fizica menite, printr-o participare organizata sau independenta, sa exprime sau sa amelioreze conditia fizica si confortul spiritual, sa stabileasca relatii sociale civilizate si sa conduca la obtinerea de rezultate in competitii de orice nivel.", "Practicarea educatiei fizice si sportului este un drept al persoanei, fara nici o discriminare, garantat de stat, iar autoritatile administrative, institutiile de invatamant si institutiile sportive au obligatia de a sprijini educatia fizica, sportul pentru toti si sportul de performanta si de a asigura conditiile de practicare a acestora (Legea Educatiei Fizice si Sportului, 2000).", "In viziunea lui Kretchmar (1994) valorile create si promovate de educatia fizica sunt reprezentate de: cunoastere, fitness, deprinderi motrice si satisfactie (placere): educatia fizica contribuie la transmiterea unor cunostinte (informatii) despre organismul uman, exercitiul fizic, igiena efortului, biomecanica miscarii, regulamentele ramurilor sportive, etc.; fitness-ul (aptitudinile sau calitatile motrice) reprezinta un vector important al influentei educatiei fizice; deprinderile motrice, achizitionate in numar cat mai mare, determina cresterea posibilitatilor de miscare; educatia fizica presupune un continut emotional important, generand satisfactii si bucurii.", "Educatia fizica este „un proces deliberat construit si dirijat, in vederea perfectionarii dezvoltarii fizice, a capacitatii motrice, in concordanta cu particularitatile de varsta, de sex, cu cerintele de integrare sociala a tinerilor, cu solicitarile fizice ale profesiilor si cu mentinerea conditiei fizice” (I. Siclovann, 1979).", "Educatia fizica este „o activitate care valorifica sistematic ansamblul formelor de practicare a exercitiului fizic, in scopul maririi in principal a potentialului biologic al omului, in concordanta cu cerintele sociale” (Terminologia educatiei fizice si sportului, 1974).", "Perspectivele lui A. Dragnea asupra educatiei fizice: 1. a teoriei actiunii (activitate motrica-biologica); 2. a didacticii (proces instructiv-educativ); 3. a teoriei sistemelor (sistem de concepte si actiuni); 4. a managementului educatiei (forma de organizare); 5. a sociologiei (factor de integrare socio-culturala).", "Sportul presupune competitie (intrecere, lupta, forma de organizare) si competenta (capacitate dobandita pentru intretinere, lupta, participare). Pentru G. Proteau, sportul este un joc care constrange individul la o tripla lupta: contra lui insusi, contra altor indivizi si contra naturii. In viziunea lui Magnane sportul reprezinta o activitate de loisir a carei dominanta este efortul fizic practicat in maniera competitionala. Se diferentiaza trei moduri fundamentale de conduita motrica sportiva: 1. rezultat demonstrabil, obiectiv (timp, distanta, incarcatura); 2. optimizarea calitativa si gradata a miscarii (gimnastica, patinaj, dans); 3. avantaj asupra unui adversar direct prin comparatie directa (lupte, jocuri sportive). M. Epuran (1990) afirma ca sportul este competitie, intrecere cu spatiul, timpul, gravitatia, natura, altii si sine (Carta Europeana a Sporturilor)."]}], "flashcards": [{"q": "Ce este motricitatea?", "a": "Însușire a ființei umane înnăscută și dobândită de a reacționa cu ajutorul aparatului locomotor la stimuli externi și interni sub forma unei mișcări (contracții fazice/dinamice sau tonice)."}, {"q": "Ce este actul motric?", "a": "Elementul de bază al oricărei mișcări, de regulă reflex/instinctual (ex. împingerea mingii în dribling, retragerea la suprafețe fierbinți)."}, {"q": "Ce caracteristici are acțiunea motrică?", "a": "Constanța (repetarea sarcinii) și unicitatea (mici variații la fiecare repetare)."}, {"q": "Ce este activitatea motrică?", "a": "Ansamblul de acțiuni motrice articulate sistemic, unitar, conștient, bazat pe anticipare și susținut motivațional, purtând „marca” personalității."}, {"q": "Care sunt componentele stabile vs. de stare ale capacității motrice?", "a": "Stabile: aptitudini, calități motrice, deprinderi motrice, structuri operaționale, cunoștințe, experiență. De stare: motivație, stări emoționale."}, {"q": "Ce definește A. Dragnea (1984) la capacitatea motrică?", "a": "Complex de manifestări preponderent motrice condiționat de calități motrice, indici morfo-funcționali, procese psihice și biochimice metabolice."}, {"q": "Care sunt cele 4 elemente ale psihomotricității la V. Horghidan (1998)?", "a": "Schema corporală, lateralitatea, ideomotricitatea și inteligența motrică."}, {"q": "Ce procent de oameni sunt mai îndemânatici cu dreapta conform textului?", "a": "Aproximativ 90% (corelat cu specializarea emisferei stângi pentru funcțiile verbale)."}, {"q": "Ce sunt actele ideomotorii?", "a": "Micro-acte declanșate spontan în momentul activării reprezentărilor ideomotorii."}, {"q": "Care sunt cele 5 perspective ale educației fizice la A. Dragnea?", "a": "1. Teoria acțiunii; 2. Didactica; 3. Teoria sistemelor; 4. Managementul educației; 5. Sociologia."}, {"q": "Care sunt cele 3 moduri fundamentale de conduită motrică sportivă?", "a": "1. Rezultat obiectiv măsurabil; 2. Optimizarea calitativă a mișcării; 3. Avantaj prin comparație directă cu adversarul."}], "cloze": {"segments": ["Motricitatea este o însușire ", {"answer": "înnăscută și dobândită", "hint": "origine"}, " a ființei umane. Actul motric este elementul de ", {"answer": "bază", "hint": "unitate"}, ", iar acțiunea motrică are caracteristici de constanță și ", {"answer": "unicitate", "hint": "variații"}, ". Capacitatea motrică are componente stabile și componente de ", {"answer": "stare", "hint": "motivație/emoții"}, ". V. Horghidan (1998) indică schema corporală, lateralitatea, ", {"answer": "ideomotricitatea", "hint": "reprezentări"}, " și inteligența motrică. Conform A. Dragnea, perspectivele educației fizice sunt: teoria acțiunii, didacticii, ", {"answer": "teoriei sistemelor", "hint": "concepte/acțiuni"}, ", managementului educației și sociologiei."]}, "quiz": [{"q": "1. Care autor definește capacitatea motrică (1984) ca un complex de manifestări condiționat de indici morfo-funcționali, procese psihice și biochimice metabolice?", "opts": ["I. Sîclovan", "A. Dragnea", "H. Wallon", "G. Proteau"], "ans": 1}, {"q": "2. Ce reprezintă micro-actele declanșate spontan în momentul activării reprezentării ideomotorii?", "opts": ["Acte ideomotorii", "Competiții sportive", "Norme somatometrice", "Calități specifice"], "ans": 0}, {"q": "3. Care perspectivă la A. Dragnea privește educația fizică ca „forma de organizare”?", "opts": ["Sociologia", "Didactica", "Managementul educației", "Teoria acțiunii"], "ans": 2}, {"q": "4. Care este al doilea mod fundamental de conduită motrică sportivă?", "opts": ["Rezultat obiectiv măsurabil", "Optimizarea calitativă și gradată a mișcării", "Avantaj asupra adversarului direct", "Niciunul"], "ans": 1}, {"q": "5. Care este definiția educației fizice dată de I. Sîclovan (1979)?", "opts": ["Proces deliberat construit și dirijat", "Activitate de loisir exclusiv", "Sistem de arbitraj", "Formă de reabilitare"], "ans": 0}], "cards": [{"id": "1", "title": "1. Teoria acțiunii (A. Dragnea)", "focus": "Activitate motrică-biologică"}, {"id": "2", "title": "2. Didactica (A. Dragnea)", "focus": "Proces instructiv-educativ"}, {"id": "3", "title": "3. Teoria sistemelor (A. Dragnea)", "focus": "Sistem de concepte și acțiuni"}, {"id": "4", "title": "4. Managementul educației (A. Dragnea)", "focus": "Formă de organizare"}, {"id": "5", "title": "5. Sociologia (A. Dragnea)", "focus": "Factor de integrare socio-culturală"}], "errors": [{"err": "Prescurtarea sau omiterea autorilor (Lafon, Horghidan, Dragnea, Sîclovan, Epuran)", "fix": "Păstrează autorii și anii menționați în notițe."}, {"err": "Confundarea constanței cu unicitatea la acțiunea motrică", "fix": "Constanța = repetarea sarcinii; unicitatea = mici variații la fiecare execuție."}, {"err": "Amestecarea perspectivelor lui A. Dragnea", "fix": "Respectă ordinea celor 5 perspective: acțiune, didactică, sisteme, management, sociologie."}], "barem": ["Motricitate & structură (act, acțiune, activitate)", "Capacitatea motrică (Terminologia 1978, Dragnea 1984, componente stabile/de stare)", "Psihomotricitate (Lafon, Horghidan, lateralitate, schemă corporală, ideomotricitate, inteligență motrică)", "Performanță & competiție", "Educația fizică (Lege, Kretchmar, Sîclovan, Dragnea) & Sportul (3 moduri, Epuran)"]},
       "calitati-motrice": {
         slug: "calitati-motrice",
         title: "Calități motrice (acces gratuit)",
         sub: "Pilonul 1 • TEFS — Pagină gratuită: alege Generalități, Viteza, Îndemânarea, Rezistența, Forța, Suplețea sau Jocuri de mișcare.",
         theorySections: [
-          { heading: "Cum folosești capitolul", paragraphs: ["Acesta este punctul de intrare gratuit pentru calitățile motrice. Folosește butoanele de subcapitole de mai sus sau cuprinsul din stânga pentru teorie, grile, flashcarduri și barem."] }
+          {
+            heading: "1. Definiție și încadrare în TEFS",
+            paragraphs: [
+              "Calitățile motrice reprezintă însușiri ale organismului uman, structurate pe baza interacțiunii dintre factorii genetici (înnăscuți) și cei dobândiți prin exersare sistematică, conștientă și dirijată.",
+              "În literatura de specialitate din domeniul Educației Fizice și Sportului, calitățile motrice sunt împărțite în calități motrice de bază (viteza, îndemânarea, rezistența, forța, suplețea) și calități motrice specifice unor ramuri și probe sportive."
+            ],
+            bullets: [
+              "Calități motrice de bază: viteza, îndemânarea, rezistența, forța și suplețea — stau la baza oricărei activități corporale.",
+              "Calități motrice specifice: forme particularizate cerute de regulamentul, biomecanica și profilul energetic al fiecărei discipline."
+            ]
+          },
+          {
+            heading: "2. Relația cu deprinderile motrice și efortul",
+            paragraphs: [
+              "Acțiunile motrice se efectuează în principal cu prezența calităților motrice de bază și pe seama formelor lor de manifestare. Dezvoltarea lor se realizează corelat cu etapele învățării motrice, vârsta biologică și parametrii efortului (volum, intensitate, complexitate, densitate, pauze)."
+            ]
+          }
         ],
         flashcards: [
           { q: "Care sunt cele 5 calități motrice de bază?", a: "Viteza, îndemânarea, rezistența, forța și suplețea." }
@@ -633,8 +689,29 @@
         title: "Lecția de educație fizică și sport",
         sub: "Pilonul 2 • Didactica și metodica predării — Modul complet de studiu (30 min)",
         theorySections: [
-          { heading: "Definiție și rol", paragraphs: ["Forma principală de organizare a activității didactice (2–3 ore/săptămână)."] },
-          { heading: "Verigi permanente", bullets: ["Organizarea colectivului", "Pregătirea organismului", "Influențarea selectivă", "Liniștirea organismului", "Aprecieri și recomandări"] }
+          {
+            heading: "1. Definiție, statut și rol",
+            paragraphs: [
+              "Lecția de educație fizică și sport este forma principală de organizare a activității didactice în școală (de regulă 2–3 ore/săptămână, conform planului-cadru), prin care se realizează competențele generale și specifice ale programei școlare."
+            ]
+          },
+          {
+            heading: "2. Verigile lecției de EFS (permanente și variabile)",
+            bullets: [
+              "Organizarea colectivului (alegerea formației, verificarea echipamentului, prezenței, stării de sănătate, anunțarea temelor).",
+              "Pregătirea organismului pentru efort (variante de mers, alergare, pași adăugați, jocuri de mișcare).",
+              "Influențarea selectivă a aparatului locomotor (complexe de exerciții analitice/sintetice pe grupe musculare, cu dozare clară).",
+              "Verigi variabile (învățarea, consolidarea, perfecționarea deprinderilor/priceperilor motrice, dezvoltarea calităților motrice, verificarea/evaluarea).",
+              "Revenirea organismului după efort / liniștirea (mers lent, exerciții de respirație, relaxare).",
+              "Aprecieri, concluzii și recomandări (feedback obiectiv, evidențieri, organizarea ieșirii din sala/terenul de sport)."
+            ]
+          },
+          {
+            heading: "3. Densitățile lecției și evaluarea",
+            paragraphs: [
+              "Calitatea organizatorică și metodică se urmărește prin densitatea motrică (timpul efectiv de acționare motrică), densitatea pedagogică și curba efortului fiziologic. Evaluarea îmbină evaluarea inițială, continuă/formativă și sumativă (inclusiv repere din S.N.Ș.E. și criterii adaptate incluziunii)."
+            ]
+          }
         ],
         flashcards: [{ q: "Care sunt cele 3 densități?", a: "Motrică, pedagogică și fiziologică." }],
         cloze: { segments: ["Evaluarea folosește probe din ", { answer: "S.N.Ș.E.", hint: "acronim" }, "."] },
@@ -653,7 +730,23 @@
         slug: "atletism-lungime",
         title: "Săritura în lungime cu elan (1 ½ pași)",
         sub: "Pilonul 3 • Metodica disciplinelor și ramurilor sportive — Atletism",
-        theorySections: [{ heading: "Repere", bullets: ["Elan 20–30 m", "Bătaie-desprindere", "Zbor 1 ½ pași", "Aterizare"] }],
+        theorySections: [
+          {
+            heading: "1. Fazele săriturii în lungime cu elan",
+            bullets: [
+              "Elanul (etalonare 20–30 m la nivel școlar): accelerare progresivă, controlată, fără frânare pe ultimii pași.",
+              "Bătaia-desprinderea: plasarea activă a piciorului de bătaie pe prag/zonă, pendularea genunchiului liber și a brațelor.",
+              "Zborul (procedeul «1 ½ pași» / «în ghemuit»): menținerea echilibrului aerian și pregătirea picioarelor pentru aterizare.",
+              "Aterizarea: ducerea picioarelor înainte, flexia genunchilor și proiectarea corpului înainte (evitarea căderii înapoi)."
+            ]
+          },
+          {
+            heading: "2. Succesiunea metodică și măsuri de securitate",
+            paragraphs: [
+              "Se parcurge în ordine inversă sau progresivă dirijată: aterizare și echilibru în groapa cu nisip → bătaie-desprindere după 3–5 pași → zbor după 5–7 pași (cu repere/obstacole joase de 30–40 cm) → elan și etalonare → cuplare integrală. Se verifică permanent afânarea nisipului și degajarea zonei de aterizare."
+            ]
+          }
+        ],
         flashcards: [{ q: "Etalonarea elanului?", a: "20–30 m." }],
         cloze: { segments: ["Etalonarea se face pe ", { answer: "20–30", hint: "metri" }, " m."] },
         quiz: [{ q: "1. Ce greșeală eviți?", opts: ["Căderea înapoi", "Picioarele înainte", "Amortizarea", "Privirea înainte"], ans: 0 }],
@@ -770,7 +863,9 @@
           const btn = document.createElement("button");
           btn.className = "chap-item" + (ch.slug === activeSlug ? " active" : "");
           const isRead = readSet.has(ch.slug);
-          btn.innerHTML = `<span class="chap-left"><span class="chap-num">${ch.num}</span><span>${ch.title}</span></span><span class="badge ${isRead ? "ready" : ""}">${isRead ? "✓" : ch.status === "ready" ? "gata" : ""}</span>`;
+          const locked = isChapterLocked(ch.slug);
+          const tierBadge = locked ? `<span class="badge vip">VIP</span>` : (FREE_SLUGS.has(ch.slug) ? `<span class="badge free">Free</span>` : `<span class="badge ready">VIP ✓</span>`);
+          btn.innerHTML = `<span class="chap-left"><span class="chap-num">${ch.num}</span><span>${ch.title}</span></span><span style="display:flex;gap:4px;align-items:center;">${tierBadge}${isRead ? `<span class="badge ready">✓</span>` : ``}</span>`;
           btn.addEventListener("click", () => { selectChapter(ch.slug); closeDrawer(); });
           gEl.appendChild(btn);
           if (Array.isArray(ch.pages) && ch.pages.length) {
@@ -780,7 +875,9 @@
               const sbtn = document.createElement("button");
               sbtn.className = "chap-item" + (p.slug === activeSlug ? " active" : "");
               const pRead = readSet.has(p.slug);
-              sbtn.innerHTML = `<span class="chap-left"><span class="chap-num">${p.num}</span><span>${p.title}</span></span><span class="badge ${pRead ? "ready" : ""}">${pRead ? "✓" : ""}</span>`;
+              const pLocked = isChapterLocked(p.slug);
+              const pTier = pLocked ? `<span class="badge vip">VIP</span>` : (FREE_SLUGS.has(p.slug) ? `<span class="badge free">Free</span>` : `<span class="badge ready">VIP ✓</span>`);
+              sbtn.innerHTML = `<span class="chap-left"><span class="chap-num">${p.num}</span><span>${p.title}</span></span><span style="display:flex;gap:4px;align-items:center;">${pTier}${pRead ? `<span class="badge ready">✓</span>` : ``}</span>`;
               sbtn.addEventListener("click", () => { selectChapter(p.slug); closeDrawer(); });
               subWrap.appendChild(sbtn);
             });
@@ -931,7 +1028,16 @@
       prevBtn.onclick = () => { if (idx > 0) selectChapter(FLAT_PAGES[idx - 1].slug); };
       nextBtn.onclick = () => { if (idx < FLAT_PAGES.length - 1) selectChapter(FLAT_PAGES[idx + 1].slug); };
 
-      document.getElementById("theory-sections").innerHTML = (activeChapter.theorySections || []).map(sec => `
+      const isLocked = isChapterLocked(activeSlug);
+      const lockBanner = isLocked ? `
+        <div class="vip-lock-banner">
+          <div>
+            <strong>Capitol VIP (cu plată)</strong>
+            <div class="status">Acest capitol face parte din pachetul VIP. Poți testa deblocarea sau poți deschide capitolele gratuite.</div>
+          </div>
+          <button class="btn primary" onclick="document.getElementById('vip-modal').classList.add('open')">Deblochează VIP</button>
+        </div>` : `<div class="status" style="margin-bottom:10px;"><span class="badge ${FREE_SLUGS.has(activeSlug) ? "free" : "ready"}">${FREE_SLUGS.has(activeSlug) ? "Acces Gratuit" : "Acces VIP activ"}</span></div>`;
+      document.getElementById("theory-sections").innerHTML = lockBanner + (activeChapter.theorySections || []).map(sec => `
         <div class="theory-sec">
           <h3>${sec.heading}</h3>
           ${(sec.paragraphs || []).map(p => `<p>${p}</p>`).join("")}
@@ -1135,11 +1241,170 @@
       }
     };
     document.getElementById("home-btn").addEventListener("click", showHome);
-    document.getElementById("vip-open-btn").addEventListener("click", () => document.getElementById("vip-modal").classList.add("open"));
+    function syncVipUi() {
+      const unlocked = isVipUnlocked();
+      document.getElementById("vip-status-text").textContent = unlocked ? "Status curent: Acces VIP activ" : "Status curent: Mod Gratuit";
+      document.getElementById("vip-open-btn").textContent = unlocked ? "VIP activ" : "Acces VIP";
+    }
+    syncVipUi();
+    document.getElementById("vip-open-btn").addEventListener("click", () => { syncVipUi(); document.getElementById("vip-modal").classList.add("open"); });
+    document.getElementById("vip-activate-btn").addEventListener("click", () => { localStorage.setItem(VIP_KEY, "1"); syncVipUi(); renderLists(); renderPage(); document.getElementById("vip-modal").classList.remove("open"); });
+    document.getElementById("vip-reset-btn").addEventListener("click", () => { localStorage.removeItem(VIP_KEY); syncVipUi(); renderLists(); renderPage(); document.getElementById("vip-modal").classList.remove("open"); });
     document.getElementById("vip-close-btn").addEventListener("click", () => document.getElementById("vip-modal").classList.remove("open"));
     document.getElementById("vip-modal").addEventListener("click", (e) => { if (e.target.id === "vip-modal") e.currentTarget.classList.remove("open"); });
 
     renderTimer();
   </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    const LIVE_CONFIG = {
+      supabaseUrl: "https://xtwpjebcjozmeiblslqg.supabase.co",
+      supabaseAnonKey: "sb_publishable_J0f2sqUScruEQmcnPqWAXA_ZjW_pVID",
+      paypalClientId: "BAAscZxwUAo2UC7iDcDk-iYvz3RRPmF0bHTwFBQI-pLgLaddEu8az46uNlUJtEQvM_i5dwMqZ_LJm4Zax8",
+      paypalPlanId: "P-8C4006598W3929547NMZZIBQ",
+      currency: "EUR"
+    };
+    const VIP_OWNER_EMAIL = "onisss03@gmail.com";
+    const VIP_OWNER_CUSTOM_ID = "vip-owner-onisss03-gmail-com";
+    function isOwnerEmail(email) {
+      return String(email || "").trim().toLowerCase() === VIP_OWNER_EMAIL;
+    }
+    function buildPayPalCustomId(userId, email) {
+      if (isOwnerEmail(email)) return VIP_OWNER_CUSTOM_ID;
+      return userId || email || "guest";
+    }
+</script>
+  <script>
+    // Configurare Supabase + PayPal (înlocuiește valorile cu cele din proiectul tău)
+    const SUPABASE_CFG_URL = window.ITIT_SUPABASE_URL || (typeof LIVE_CONFIG !== "undefined" ? LIVE_CONFIG.supabaseUrl : "");
+    const SUPABASE_CFG_ANON = window.ITIT_SUPABASE_ANON_KEY || (typeof LIVE_CONFIG !== "undefined" ? LIVE_CONFIG.supabaseAnonKey : "");
+
+    let sbClient = null;
+    let dbVipActive = false;
+    let currentUserEmail = "";
+
+    if (SUPABASE_CFG_URL && SUPABASE_CFG_ANON && window.supabase?.createClient) {
+      sbClient = window.supabase.createClient(SUPABASE_CFG_URL, SUPABASE_CFG_ANON);
+    }
+
+    async function refreshSupabaseVip() {
+      if (!sbClient) return;
+      try {
+        const { data: { session } } = await sbClient.auth.getSession();
+        if (!session?.user) {
+          dbVipActive = false;
+          currentUserEmail = "";
+          return;
+        }
+        currentUserEmail = session.user.email || "";
+        const { data: profile } = await sbClient
+          .from("profiles")
+          .select("is_vip, plan_status, paypal_subscription_id")
+          .eq("id", session.user.id)
+          .maybeSingle();
+        const ownerVip = typeof isOwnerEmail === "function" && isOwnerEmail(currentUserEmail);
+        dbVipActive = Boolean(profile?.is_vip) || profile?.plan_status === "ACTIVE" || ownerVip;
+      } catch (_) {
+        dbVipActive = false;
+      }
+    }
+
+    window.isVipUnlocked = function() {
+      return dbVipActive || localStorage.getItem(VIP_KEY) === "1";
+    };
+
+    window.syncVipUi = function() {
+      const unlocked = window.isVipUnlocked();
+      const source = dbVipActive
+        ? `Supabase VIP (${currentUserEmail || "cont activ"})`
+        : (localStorage.getItem(VIP_KEY) === "1" ? "Mod Test Local" : "Mod Gratuit");
+      const st = document.getElementById("vip-status-text");
+      if (st) st.textContent = `Status curent: ${unlocked ? "VIP activ" : "Blocat"} • ${source}`;
+      const btn = document.getElementById("vip-open-btn");
+      if (btn) btn.textContent = unlocked ? "VIP activ" : "Acces VIP";
+    };
+
+    document.getElementById("vip-login-btn")?.addEventListener("click", async () => {
+      const email = document.getElementById("vip-email")?.value?.trim();
+      const password = document.getElementById("vip-password")?.value || "";
+      if (!sbClient) {
+        alert("Lipsește configurația Supabase (URL / anon key) în pagină.");
+        return;
+      }
+      if (!email || !password) {
+        alert("Introdu emailul și parola.");
+        return;
+      }
+      const { error } = await sbClient.auth.signInWithPassword({ email, password });
+      if (error) {
+        alert("Autentificare eșuată: " + error.message);
+        return;
+      }
+      await refreshSupabaseVip();
+      syncVipUi();
+      renderLists();
+      renderPage();
+    });
+
+    document.getElementById("vip-logout-btn")?.addEventListener("click", async () => {
+      if (sbClient) await sbClient.auth.signOut();
+      dbVipActive = false;
+      currentUserEmail = "";
+      localStorage.removeItem(VIP_KEY);
+      syncVipUi();
+      renderLists();
+      renderPage();
+    });
+
+    (async () => {
+      await refreshSupabaseVip();
+      syncVipUi();
+      renderLists();
+      renderPage();
+    })();
+  </script>
+  <script>
+    function ensurePayPalLiveButtons(user) {
+      const box = document.getElementById("paypal-button-container");
+      if (!box) return;
+      const renderBtns = () => {
+        if (!window.paypal || box.dataset.rendered === "1") return;
+        box.innerHTML = "";
+        window.paypal.Buttons({
+          style: { shape: "rect", color: "gold", layout: "vertical", label: "subscribe" },
+          createSubscription: (_data, actions) => actions.subscription.create({
+            plan_id: LIVE_CONFIG.paypalPlanId,
+            custom_id: buildPayPalCustomId(user?.id, user?.email || document.getElementById("vip-email")?.value)
+          }),
+          onApprove: async (data) => {
+            if (sbClient && window.__ititCurrentUser?.id && data.subscriptionID) {
+              await sbClient.from("profiles").upsert({
+                id: window.__ititCurrentUser.id,
+                paypal_subscription_id: data.subscriptionID,
+                plan_status: "PENDING_WEBHOOK"
+              }, { onConflict: "id" });
+            }
+            alert("Abonament PayPal aprobat: " + (data.subscriptionID || "") + ". Se verifică activarea VIP.");
+            if (typeof refreshSupabaseVip === "function") await refreshSupabaseVip();
+            if (typeof syncVipUi === "function") syncVipUi();
+            if (typeof renderLists === "function") renderLists();
+            if (typeof renderPage === "function") renderPage();
+          }
+        }).render("#paypal-button-container");
+        box.dataset.rendered = "1";
+      };
+      if (window.paypal) { renderBtns(); return; }
+      if (!document.getElementById("paypal-sdk-live")) {
+        const s = document.createElement("script");
+        s.id = "paypal-sdk-live";
+        s.src = `https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(LIVE_CONFIG.paypalClientId)}&vault=true&intent=subscription&currency=${encodeURIComponent(LIVE_CONFIG.currency)}`;
+        s.onload = renderBtns;
+        document.head.appendChild(s);
+      }
+    }
+    document.getElementById("vip-open-btn")?.addEventListener("click", () => {
+      ensurePayPalLiveButtons(window.__ititCurrentUser || null);
+    });
+</script>
 </body>
 </html>
