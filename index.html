@@ -246,21 +246,26 @@
         <h3 id="vip-modal-title" style="margin:0;font-size:18px;">Acces VIP — Capitole complete</h3>
         <button id="vip-close-btn" class="btn" style="padding:4px 9px;">✕</button>
       </div>
-      <p style="margin:0;color:var(--muted);font-size:13.5px;">Capitolele marcate <strong>Free</strong> rămân deschise. Capitolele <strong>VIP</strong> se deblochează prin abonament PayPal confirmat în Supabase (<code>profiles.is_vip</code>).</p>
+      <p style="margin:0;color:var(--muted);font-size:13.5px;">Capitolele marcate <strong>Free</strong> rămân deschise. Capitolele <strong>VIP</strong> se deblochează prin abonament PayPal.</p>
       <div class="price-tag">Abonament VIP — PayPal</div>
       <div id="vip-status-text" class="status" style="margin-bottom:8px;">Status curent: Verificare...</div>
-      <div class="grid2" style="margin-bottom:8px;">
-        <input id="vip-email" type="email" placeholder="Email cont Supabase" />
-        <input id="vip-password" type="password" placeholder="Parolă" />
+      <div style="margin-bottom:8px;">
+        <button type="button" id="vip-toggle-auth" class="btn" style="width:100%;font-size:12.5px;">Ai deja cont? Autentifică-te</button>
       </div>
-      <div class="actions" style="margin-top:0;margin-bottom:8px;">
-        <button id="vip-login-btn" class="btn primary" style="flex:1;">Autentificare &amp; Verifică VIP</button>
-        <button id="vip-logout-btn" class="btn">Ieșire</button>
-        <button id="vip-signup-btn" class="btn">Cont nou</button>
+      <div id="vip-auth-panel" style="display:none;margin-bottom:8px;">
+        <div class="grid2" style="margin-bottom:8px;">
+          <input id="vip-email" type="email" placeholder="Email" />
+          <input id="vip-password" type="password" placeholder="Parolă" />
+        </div>
+        <div class="actions" style="margin-top:0;margin-bottom:8px;">
+          <button id="vip-login-btn" class="btn primary" style="flex:1;">Autentificare &amp; Verifică VIP</button>
+          <button id="vip-logout-btn" class="btn">Ieșire</button>
+          <button id="vip-signup-btn" class="btn">Cont nou</button>
+        </div>
       </div>
       <div id="paypal-button-container" style="margin-top:8px;"></div>
-      <button id="vip-activate-btn" class="pay-btn pay-paypal" style="display:none;">Simulare / Test VIP local (fără server)</button>
-      <button id="vip-reset-btn" class="pay-btn pay-card">Resetează starea locală</button>
+      <button id="vip-activate-btn" class="pay-btn pay-paypal">Simulare / Test VIP local (fără server)</button>
+      <button id="vip-reset-btn" class="pay-btn pay-card" style="display:none;">Resetează starea locală</button>
     </div>
   </div>
 
@@ -1302,7 +1307,6 @@
           .select("is_vip, plan_status, paypal_subscription_id")
           .eq("id", session.user.id)
           .maybeSingle();
-        window.__ititCurrentUser = session.user;
         const ownerVip = typeof isOwnerEmail === "function" && isOwnerEmail(currentUserEmail);
         dbVipActive = Boolean(profile?.is_vip) || profile?.plan_status === "ACTIVE" || ownerVip;
       } catch (_) {
@@ -1323,10 +1327,6 @@
       if (st) st.textContent = `Status curent: ${unlocked ? "VIP activ" : "Blocat"} • ${source}`;
       const btn = document.getElementById("vip-open-btn");
       if (btn) btn.textContent = unlocked ? "VIP activ" : "Acces VIP";
-      const debugParam = new URLSearchParams(window.location.search).get("vip_debug") === "1";
-      const showTestBtn = debugParam || (typeof isOwnerEmail === "function" && isOwnerEmail(currentUserEmail));
-      const testBtn = document.getElementById("vip-activate-btn");
-      if (testBtn) testBtn.style.display = showTestBtn ? "block" : "none";
     };
 
     document.getElementById("vip-login-btn")?.addEventListener("click", async () => {
@@ -1361,13 +1361,6 @@
       renderPage();
     });
 
-    sbClient?.auth?.onAuthStateChange(async (_event, session) => {
-      window.__ititCurrentUser = session?.user || null;
-      await refreshSupabaseVip();
-      syncVipUi();
-      renderLists();
-      renderPage();
-    });
     (async () => {
       await refreshSupabaseVip();
       syncVipUi();
