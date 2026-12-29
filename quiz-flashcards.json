@@ -1,18 +1,18 @@
 {
-  "chapter": "cap-03-didactica",
+  "chapter": "cap-04-legislatie-management",
   "flashcards": [
     {
-      "q": "Care este rolul unității de învățare?",
-      "a": "Organizează coerent o succesiune de lecții orientate spre aceleași competențe specifice."
+      "q": "Care este principiul central în deciziile despre elevi?",
+      "a": "Interesul superior al copilului, coroborat cu normele de protecție și confidențialitate."
     }
   ],
   "quiz": [
     {
-      "q": "Ce este recomandat în ultimele 15 minute ale simulării de 4h?",
+      "q": "Cum se realizează incluziunea efectivă la clasă?",
       "options": [
-        "Începerea unui subiect nou",
-        "Verificarea cerințelor din barem și corectura",
-        "Rescrierea ciornei"
+        "Prin excluderea sarcinilor dificile",
+        "Prin adaptări rezonabile și lucru în echipă",
+        "Prin note separate"
       ],
       "answer": 1
     }
