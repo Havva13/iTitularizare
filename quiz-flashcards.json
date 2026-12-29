@@ -1,18 +1,18 @@
 {
-  "chapter": "cap-01-pedagogie",
+  "chapter": "cap-02-psihologie",
   "flashcards": [
     {
-      "q": "Ce este curriculumul ascuns?",
-      "a": "Totalitatea achizițiilor implicite, valorilor și atitudinilor transmise prin cultura și rutina școlii."
+      "q": "Ce reprezintă ZPD (Vîgotski)?",
+      "a": "Distanța dintre nivelul actual de rezolvare independentă și nivelul potențial atins cu sprijin."
     }
   ],
   "quiz": [
     {
-      "q": "Ce evaluare urmărește reglarea din mers a învățării?",
+      "q": "Ce tip de feedback susține cel mai bine autonomia?",
       "options": [
-        "Inițială",
-        "Formativă",
-        "Sumativă"
+        "Etichetarea",
+        "Feedback specific pe sarcină și strategie",
+        "Comparația publică"
       ],
       "answer": 1
     }
