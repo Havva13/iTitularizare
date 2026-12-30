@@ -3011,29 +3011,29 @@
           "id": "cap-33-sub-019",
           "title": "Rostogolire înapoi cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.1"
         },
         {
           "id": "cap-33-sub-020",
           "title": "Rostogolire înapoi cu picioarele apropiate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.2"
         },
         {
           "id": "cap-33-sub-021",
           "title": "Rostogolire înainte cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.3"
         },
         {
           "id": "cap-33-sub-022",
           "title": "Rostogoliri înapoi peste umăr ( cilindrul)",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.4"
         },
         {
           "id": "cap-33-sub-023",
@@ -3046,8 +3046,8 @@
           "id": "cap-33-sub-024",
           "title": "Roata laterală",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.5"
         },
         {
           "id": "cap-33-sub-025",

@@ -3205,29 +3205,29 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-33-sub-019",
           "title": "Rostogolire înapoi cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.1"
         },
         {
           "id": "cap-33-sub-020",
           "title": "Rostogolire înapoi cu picioarele apropiate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.2"
         },
         {
           "id": "cap-33-sub-021",
           "title": "Rostogolire înainte cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.3"
         },
         {
           "id": "cap-33-sub-022",
           "title": "Rostogoliri înapoi peste umăr ( cilindrul)",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.4"
         },
         {
           "id": "cap-33-sub-023",
@@ -3240,8 +3240,8 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-33-sub-024",
           "title": "Roata laterală",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "35.5"
         },
         {
           "id": "cap-33-sub-025",
@@ -15789,7 +15789,8 @@ window.ITIT_CUPRINS_DATA = {
         },
         {
           "type": "h4",
-          "text": "Succesiunea exercițiilor"
+          "text": "Succesiunea exercițiilor",
+          "orderActivityId": "ord-25-ex-1"
         },
         {
           "type": "ol",
@@ -15861,11 +15862,13 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-25-ex-1"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare)"
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-25-meth-1"
         },
         {
           "type": "ul",
@@ -15919,7 +15922,8 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-25-meth-1"
         },
         {
           "type": "h4",
@@ -16019,6 +16023,170 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "c) Cel mai frecvent procedeu la nivel de bază",
           "explanation": "Sinteză editorială din textul lecției: procedeul este utilizat cel mai frecvent, mai ales la nivelul de bază al instruirii."
         }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-25-ex-1",
+          "sectionKey": null,
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "Așază cele 7 exerciții în ordinea numerotată originală din document (1–7).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Formații de lucru: coloane câte 5; în fața unor linii trasate se execută sărituri cu ducerea brațelor sus, având grijă la aterizare să nu se calce liniile (sărituri cât mai înalte și apropiate de vertical). Dozare 2x8–10 execuții, pauza 30 sec.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloane câte 5; în fața unor linii trasate se execută sărituri cu ducerea brațelor sus, având grijă la aterizare să nu se calce liniile (sărituri cât mai înalte și apropiate de vertical). Dozare 2x8–10 execuții, pauza 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Formații de lucru: în toată sala, cu fața la perete, fiecare cu o minge; își aruncă mingea în perete, înalt, elan, săritura și prinderea mingii cu brațele întinse sus, pentru obișnuirea lovirii ei la punctul maxim al săriturii și menținerea momentului de plutire; Dozare: 3x8–10 execuții, pauza 2 minute.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "în toată sala, cu fața la perete, fiecare cu o minge; își aruncă mingea în perete, înalt, elan, săritura și prinderea mingii cu brațele întinse sus, pentru obișnuirea lovirii ei la punctul maxim al săriturii și menținerea momentului de plutire; Dozare: 3x8–10 execuții, pauza 2 minute."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Formații de lucru: coloane câte 5, execuția elanului stâng–drept (dreptaci), bătaie săritură, pe distanță de 10 m. Dozare: 2–3x10 execuții, pauza 1 minut.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloane câte 5, execuția elanului stâng–drept (dreptaci), bătaie săritură, pe distanță de 10 m. Dozare: 2–3x10 execuții, pauza 1 minut."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Formații de lucru: în toată sala, cu fața la perete, fiecare cu o minge; lovitura de atac doar din brațe, fără elan, din minge ținută cu brațul neîndemânatic oblic sus. Dozare 2–3x8–10 execuții de fiecare, pauza 1 minut.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "în toată sala, cu fața la perete, fiecare cu o minge; lovitura de atac doar din brațe, fără elan, din minge ținută cu brațul neîndemânatic oblic sus. Dozare 2–3x8–10 execuții de fiecare, pauza 1 minut."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Formații de lucru: șiruri de 3–4 elevi, la fiecare scara fixă, pe care este fixată o minge, la cca 2 m de sol; execută alternativ de la 2 m de scară, elan, bătaie, săritură și lovirea mingii; Dozare: 2–3x10 execuții, pauza 1 minut. Accent pe coordonarea elanului de brațe cu cel de picioare.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "șiruri de 3–4 elevi, la fiecare scara fixă, pe care este fixată o minge, la cca 2 m de sol; execută alternativ de la 2 m de scară, elan, bătaie, săritură și lovirea mingii; Dozare: 2–3x10 execuții, pauza 1 minut. Accent pe coordonarea elanului de brațe cu cel de picioare."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Formații de lucru: elevii pe două șiruri în zona 4 a fiecărei jumătăți de teren; atac la fileu la o minge susținută de coleg, deasupra fileului (așezat pe un scaun în terenul advers). La început cu fileul la 2,10 m, 2,15 m, 2,24 m; Dozare: 2x8–10 execuții cu schimbarea zonei de atac, respectiv din zona 2.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "elevii pe două șiruri în zona 4 a fiecărei jumătăți de teren; atac la fileu la o minge susținută de coleg, deasupra fileului (așezat pe un scaun în terenul advers). La început cu fileul la 2,10 m, 2,15 m, 2,24 m; Dozare: 2x8–10 execuții cu schimbarea zonei de atac, respectiv din zona 2."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Lovitura de atac din zona 4 și zona 2, din minge ridicată de un jucător din zona 3; 2x1 min, pauza 1 min.",
+              "runs": [
+                {
+                  "text": "Lovitura de atac din zona 4 și zona 2, din minge ridicată de un jucător din zona 3; 2x1 min, pauza 1 min."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-25-meth-1",
+          "sectionKey": null,
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "Așază cele 7 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Sărituri pe loc în fața liniilor trasate cu ducerea brațelor sus și evitarea călcării liniilor la aterizare.",
+              "runs": [
+                {
+                  "text": "Sărituri pe loc în fața liniilor trasate cu ducerea brațelor sus și evitarea călcării liniilor la aterizare."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Lovitură de atac doar din brațe, fără elan, din minge ținută oblic sus cu brațul neîndemânatic.",
+              "runs": [
+                {
+                  "text": "Lovitură de atac doar din brațe, fără elan, din minge ținută oblic sus cu brațul neîndemânatic."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Aruncarea mingii înalt în perete, elan, săritură și prindere cu brațele întinse la punctul maxim.",
+              "runs": [
+                {
+                  "text": "Aruncarea mingii înalt în perete, elan, săritură și prindere cu brațele întinse la punctul maxim."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Execuția elanului stâng–drept (dreptaci) cu bătaie și săritură pe distanța de 10 m.",
+              "runs": [
+                {
+                  "text": "Execuția elanului stâng–drept (dreptaci) cu bătaie și săritură pe distanța de 10 m."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Elan, bătaie, săritură și lovirea mingii fixate la scara fixă (cca 2 m de sol).",
+              "runs": [
+                {
+                  "text": "Elan, bătaie, săritură și lovirea mingii fixate la scara fixă (cca 2 m de sol)."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Atac la fileu din zona 4 și zona 2 la minge susținută de pe scaun (2,10 m, 2,15 m, 2,24 m).",
+              "runs": [
+                {
+                  "text": "Atac la fileu din zona 4 și zona 2 la minge susținută de pe scaun (2,10 m, 2,15 m, 2,24 m)."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Lovitură de atac din zona 4 și zona 2 din minge ridicată de jucătorul din zona 3.",
+              "runs": [
+                {
+                  "text": "Lovitură de atac din zona 4 și zona 2 din minge ridicată de jucătorul din zona 3."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -16061,7 +16229,8 @@ window.ITIT_CUPRINS_DATA = {
         },
         {
           "type": "h4",
-          "text": "Succesiunea exercițiilor"
+          "text": "Succesiunea exercițiilor",
+          "orderActivityId": "ord-26-ex-1"
         },
         {
           "type": "ol",
@@ -16130,11 +16299,13 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-26-ex-1"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare)"
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-26-meth-1"
         },
         {
           "type": "ul",
@@ -16188,7 +16359,8 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-26-meth-1"
         },
         {
           "type": "h4",
@@ -16256,6 +16428,167 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) Săritura cu bătaia palmelor sus",
           "explanation": "Sinteză editorială din textul lecției (ex. 2): la semnal sonor elevii se grupează câte doi și execută săritură ca pentru blocaj, cu bătaia palmelor sus."
         }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-26-ex-1",
+          "sectionKey": null,
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "Așază cele 7 exerciții în ordinea numerotată originală din document (1–7).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Formație de lucru: în linie câte 5; sărituri la blocaj fără minge, la fileu, de pe loc și apoi cu deplasare cu pas adăugat, spre stânga și spre dreapta, paralel cu fileul, lucru frontal; 2x8–10 execuții, pauză 1 min.",
+              "runs": [
+                {
+                  "text": "Formație de lucru: în linie câte 5; sărituri la blocaj fără minge, la fileu, de pe loc și apoi cu deplasare cu pas adăugat, spre stânga și spre dreapta, paralel cu fileul, lucru frontal; 2x8–10 execuții, pauză 1 min."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Formația de lucru: în coloană câte doi. Elevii se deplasează în jurul terenului (alergare ușoară), la semnal sonor se grupează câte doi și execută săritură ca pentru blocaj, cu bătaia palmelor sus; 2x1 min, pauză mers 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în coloană câte doi. Elevii se deplasează în jurul terenului (alergare ușoară), la semnal sonor se grupează câte doi și execută săritură ca pentru blocaj, cu bătaia palmelor sus; 2x1 min, pauză mers 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Formația de lucru: câte doi jucători la fileu, pe două zone apropiate, sar la blocaj, se retrag, oblic la linia de 3 m, cu spatele și schimbă locurile reluând săriturile la blocaj, dar pe zona cealaltă; 2x8–10 execuții, pauză 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "câte doi jucători la fileu, pe două zone apropiate, sar la blocaj, se retrag, oblic la linia de 3 m, cu spatele și schimbă locurile reluând săriturile la blocaj, dar pe zona cealaltă; 2x8–10 execuții, pauză 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Formația de lucru: pe perechi, cu o minge, de o parte și de alta a fileului; blocaj efectuat la minge aruncată de coleg și inversarea rolurilor; 2–3x8–10 execuții, pauză 1 min.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "pe perechi, cu o minge, de o parte și de alta a fileului; blocaj efectuat la minge aruncată de coleg și inversarea rolurilor; 2–3x8–10 execuții, pauză 1 min."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Formația de lucru: în coloană câte unul; pe două scări fixe, se așază câte o minge în golul din scară, la 2 m de sol, unde pe rând, fiecare elev execută de 6–8 ori blocaj cu deplasare stânga–dreapta la fiecare scară; două serii, pauză pasivă 1 min.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în coloană câte unul; pe două scări fixe, se așază câte o minge în golul din scară, la 2 m de sol, unde pe rând, fiecare elev execută de 6–8 ori blocaj cu deplasare stânga–dreapta la fiecare scară; două serii, pauză pasivă 1 min."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Formația de lucru: în coloană câte unul. Blocaj la minge ținută de partener deasupra fileului, cu deplasare spre dreapta din zona 4 (și invers spre stânga din zona 2); 2x2x1 min, pauză 1 min cu schimbarea rolurilor în terenul A și B.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în coloană câte unul. Blocaj la minge ținută de partener deasupra fileului, cu deplasare spre dreapta din zona 4 (și invers spre stânga din zona 2); 2x2x1 min, pauză 1 min cu schimbarea rolurilor în terenul A și B."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Pasă la ridicător, ridicare, atac dirijat, blocaj în 2 pe zona 2 a terenului A și blocaj individual în zona 2 a terenului B; cel care a atacat rămâne la blocaj (sau rotează spre dreapta) și trece la coada șirului opus, 2–3x3 min, pauză 2 min.",
+              "runs": [
+                {
+                  "text": "Pasă la ridicător, ridicare, atac dirijat, blocaj în 2 pe zona 2 a terenului A și blocaj individual în zona 2 a terenului B; cel care a atacat rămâne la blocaj (sau rotează spre dreapta) și trece la coada șirului opus, 2–3x3 min, pauză 2 min."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-26-meth-1",
+          "sectionKey": null,
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "Așază cele 7 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Sărituri la blocaj fără minge, de pe loc și cu pas adăugat paralel cu fileul.",
+              "runs": [
+                {
+                  "text": "Sărituri la blocaj fără minge, de pe loc și cu pas adăugat paralel cu fileul."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Alergare ușoară în jurul terenului, grupare câte doi la semnal și săritură cu bătaia palmelor sus.",
+              "runs": [
+                {
+                  "text": "Alergare ușoară în jurul terenului, grupare câte doi la semnal și săritură cu bătaia palmelor sus."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Blocaj la minge ținută de partener deasupra fileului cu deplasare din zona 4 și zona 2.",
+              "runs": [
+                {
+                  "text": "Blocaj la minge ținută de partener deasupra fileului cu deplasare din zona 4 și zona 2."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Blocaj la minge aruncată de coleg de o parte și de alta a fileului, cu inversarea rolurilor.",
+              "runs": [
+                {
+                  "text": "Blocaj la minge aruncată de coleg de o parte și de alta a fileului, cu inversarea rolurilor."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Sărituri la blocaj cu retragere oblică cu spatele la linia de 3 m și schimbarea zonei.",
+              "runs": [
+                {
+                  "text": "Sărituri la blocaj cu retragere oblică cu spatele la linia de 3 m și schimbarea zonei."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Blocaj cu deplasare stânga–dreapta la două scări fixe (minge la 2 m).",
+              "runs": [
+                {
+                  "text": "Blocaj cu deplasare stânga–dreapta la două scări fixe (minge la 2 m)."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Structură de joc: pasă la ridicător, ridicare, atac dirijat, blocaj în 2 și blocaj individual.",
+              "runs": [
+                {
+                  "text": "Structură de joc: pasă la ridicător, ridicare, atac dirijat, blocaj în 2 și blocaj individual."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -16301,7 +16634,8 @@ window.ITIT_CUPRINS_DATA = {
         },
         {
           "type": "h4",
-          "text": "Succesiunea predării săriturii în lungime cu 1½ pași"
+          "text": "Succesiunea predării săriturii în lungime cu 1½ pași",
+          "orderActivityId": "ord-27-ex-1"
         },
         {
           "type": "ol",
@@ -16386,11 +16720,13 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-27-ex-1"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare)"
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-27-meth-1"
         },
         {
           "type": "ul",
@@ -16451,7 +16787,8 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-27-meth-1"
         },
         {
           "type": "h4",
@@ -16542,6 +16879,194 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "b) 30 cm",
           "explanation": "Din 30 în 30 cm."
         }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-27-ex-1",
+          "sectionKey": null,
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "Așază cele 8 exerciții în ordinea numerotată originală din document (1–8).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Formația de lucru: în coloană câte trei, bătaie și desprindere repetate, precedate de trei, apoi de cinci pași de alergare, cu aterizare pe piciorul de avântare, 4–6x; pauză pasivă 45 sec; se va lucra pe lățimea gropii;",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în coloană câte trei, bătaie și desprindere repetate, precedate de trei, apoi de cinci pași de alergare, cu aterizare pe piciorul de avântare, 4–6x; pauză pasivă 45 sec; se va lucra pe lățimea gropii;"
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Formația de lucru: în linie pe trei rânduri, trecere cu pas sărit peste linii trasate pe sol sau peste diferite obstacole joase (10–12 linii; bețe), 3–4x; pauză pasivă 45 sec;",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie pe trei rânduri, trecere cu pas sărit peste linii trasate pe sol sau peste diferite obstacole joase (10–12 linii; bețe), 3–4x; pauză pasivă 45 sec;"
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Formația de lucru: în linie pe două rânduri, din alergare la interval de trei–cinci pași execută pas săltat cu desprindere înaltă, 3x10–15 m; pauză pasivă 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie pe două rânduri, din alergare la interval de trei–cinci pași execută pas săltat cu desprindere înaltă, 3x10–15 m; pauză pasivă 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Formația de lucru: în coloană câte unul, cu elan de 5–7 pași, sărituri peste diferite obstacole cu înălțimea de 40–60 cm și aterizare pe ambele picioare în groapa de nisip (sau pe saltele), 4–5x; pauză pasivă 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în coloană câte unul, cu elan de 5–7 pași, sărituri peste diferite obstacole cu înălțimea de 40–60 cm și aterizare pe ambele picioare în groapa de nisip (sau pe saltele), 4–5x; pauză pasivă 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Formația de lucru: în coloană câte unul, cu elan de 7–9 pași, desprindere cu aterizare în groapa de nisip în ghemuit, 3–4x; pauză pasivă 30 sec;",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în coloană câte unul, cu elan de 7–9 pași, desprindere cu aterizare în groapa de nisip în ghemuit, 3–4x; pauză pasivă 30 sec;"
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Formația de lucru: în coloană câte unul, cu elan de 5–7, 9–11, 13–15 pași de alergare, săritură cu bătaie liberă, zbor și aterizare în poziția «fandat». Se insistă, pe lângă «avântare» și «impulsie», pe poziția avansată a bazinului, contactul cu nisipul fiind luat în primul rând pe piciorul pendulant, apoi aproape în același timp pe piciorul de bătaie. 3–4x; pauză pasivă 30–40 sec;",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în coloană câte unul, cu elan de 5–7, 9–11, 13–15 pași de alergare, săritură cu bătaie liberă, zbor și aterizare în poziția «fandat». Se insistă, pe lângă «avântare» și «impulsie», pe poziția avansată a bazinului, contactul cu nisipul fiind luat în primul rând pe piciorul pendulant, apoi aproape în același timp pe piciorul de bătaie. 3–4x; pauză pasivă 30–40 sec;"
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Formația de lucru: în coloană câte unul «Cine totalizează cele mai multe puncte»: se efectuează sărituri cu elan complet și aterizare într-o zonă cât mai îndepărtată. În groapa de nisip se trasează linii din 30 în 30 cm, care delimitează anumite zone: prima zonă are un punct, a doua două puncte etc. Câștigă cine a acumulat cele mai multe puncte, 3–4x; pauză pasivă 30 sec;",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în coloană câte unul «Cine totalizează cele mai multe puncte»: se efectuează sărituri cu elan complet și aterizare într-o zonă cât mai îndepărtată. În groapa de nisip se trasează linii din 30 în 30 cm, care delimitează anumite zone: prima zonă are un punct, a doua două puncte etc. Câștigă cine a acumulat cele mai multe puncte, 3–4x; pauză pasivă 30 sec;"
+                }
+              ]
+            },
+            {
+              "origNum": 8,
+              "text": "Formația de lucru: în coloană câte unul, sărituri în lungime cu elan complet de 13–15 pași cu accent pe ritmul ultimilor pași și bătaie pe prag, apoi cu accent pe accelerarea uniformă a alergării pe lungimea elanului 3–4x; pauză pasivă 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în coloană câte unul, sărituri în lungime cu elan complet de 13–15 pași cu accent pe ritmul ultimilor pași și bătaie pe prag, apoi cu accent pe accelerarea uniformă a alergării pe lungimea elanului 3–4x; pauză pasivă 30 sec."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-27-meth-1",
+          "sectionKey": null,
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "Așază cele 8 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Bătaie și desprindere repetate precedate de 3–5 pași, cu aterizare pe piciorul de avântare.",
+              "runs": [
+                {
+                  "text": "Bătaie și desprindere repetate precedate de 3–5 pași, cu aterizare pe piciorul de avântare."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Trecere cu pas sărit peste 10–12 linii sau obstacole joase.",
+              "runs": [
+                {
+                  "text": "Trecere cu pas sărit peste 10–12 linii sau obstacole joase."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Pas săltat cu desprindere înaltă din alergare (3x10–15 m).",
+              "runs": [
+                {
+                  "text": "Pas săltat cu desprindere înaltă din alergare (3x10–15 m)."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Sărituri cu elan de 5–7 pași peste obstacole de 40–60 cm, aterizare pe ambele picioare.",
+              "runs": [
+                {
+                  "text": "Sărituri cu elan de 5–7 pași peste obstacole de 40–60 cm, aterizare pe ambele picioare."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Desprindere cu elan de 7–9 pași și aterizare în ghemuit.",
+              "runs": [
+                {
+                  "text": "Desprindere cu elan de 7–9 pași și aterizare în ghemuit."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Săritură cu elan variabil (5–15 pași) și aterizare în poziția «fandat».",
+              "runs": [
+                {
+                  "text": "Săritură cu elan variabil (5–15 pași) și aterizare în poziția «fandat»."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Concurs «Cine totalizează cele mai multe puncte» pe zone de 30 cm.",
+              "runs": [
+                {
+                  "text": "Concurs «Cine totalizează cele mai multe puncte» pe zone de 30 cm."
+                }
+              ]
+            },
+            {
+              "origNum": 8,
+              "text": "Sărituri cu elan complet de 13–15 pași cu accent pe ritmul ultimilor pași și bătaia pe prag.",
+              "runs": [
+                {
+                  "text": "Sărituri cu elan complet de 13–15 pași cu accent pe ritmul ultimilor pași și bătaia pe prag."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -16600,7 +17125,8 @@ window.ITIT_CUPRINS_DATA = {
         },
         {
           "type": "h4",
-          "text": "Exerciții (numerotare originală)"
+          "text": "Exerciții (numerotare originală)",
+          "orderActivityId": "ord-28-ex-1"
         },
         {
           "type": "ol",
@@ -16685,11 +17211,13 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-28-ex-1"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare)"
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-28-meth-1"
         },
         {
           "type": "ul",
@@ -16743,7 +17271,8 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-28-meth-1"
         },
         {
           "type": "h4",
@@ -16823,6 +17352,185 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "b) 100–200 m",
           "explanation": "«Ghicește timpul realizat» pe 100–200 m."
         }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-28-ex-1",
+          "sectionKey": null,
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "Așază cele 8 exerciții în ordinea numerotată originală din document (1–8).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Formația de lucru: în linie câte 6–8 elevi, de pe loc și din mers - exerciții de respirație - 2 timpi inspirație - 2 timpi expirație - 2 timpi inspirație - 3 timpi expirație - 3 timpi inspirație - 3 timpi expirație. Execuția se face la semnal sonor, 2x3 min, pauză pasivă 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie câte 6–8 elevi, de pe loc și din mers - exerciții de respirație - 2 timpi inspirație - 2 timpi expirație - 2 timpi inspirație - 3 timpi expirație - 3 timpi inspirație - 3 timpi expirație. Execuția se face la semnal sonor, 2x3 min, pauză pasivă 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Formația de lucru: în linie câte 6–8 elevi, la semnal sonor, de pe loc, din mers și din alergare controlul mișcării brațelor (economică și corectă); 3x1 min–1 min 30 sec, pauză pasivă 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie câte 6–8 elevi, la semnal sonor, de pe loc, din mers și din alergare controlul mișcării brațelor (economică și corectă); 3x1 min–1 min 30 sec, pauză pasivă 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Formația de lucru: în linie câte 6–8 elevi, mers cu pasul întins și trecere în alergare ușoară, 2–3x, pauză pasivă 30 sec–1 min. Se efectuează sub formă de alternări cu trecere de la mersul obișnuit la cel cu pasul întins mărind frecvența până la limita supertabilității și drept consecință trecerea în alergare cu același tempo, apoi revenire la mers.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie câte 6–8 elevi, mers cu pasul întins și trecere în alergare ușoară, 2–3x, pauză pasivă 30 sec–1 min. Se efectuează sub formă de alternări cu trecere de la mersul obișnuit la cel cu pasul întins mărind frecvența până la limita supertabilității și drept consecință trecerea în alergare cu același tempo, apoi revenire la mers."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Formația de lucru: în șir câte 6–8 elevi, alergare cu schimbarea repetată a tempoului pe teren împărțit în 3 zone a câte 40 m fiecare, cu plecare la semnal vizual - în prima zonă alergare ușoară, în a doua zonă alergare în tempo susținut, în a treia zonă mers cu exerciții de respirație, 2–3x, pauză activă 1–1,30 min;",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în șir câte 6–8 elevi, alergare cu schimbarea repetată a tempoului pe teren împărțit în 3 zone a câte 40 m fiecare, cu plecare la semnal vizual - în prima zonă alergare ușoară, în a doua zonă alergare în tempo susținut, în a treia zonă mers cu exerciții de respirație, 2–3x, pauză activă 1–1,30 min;"
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Formația de lucru: în linie câte 6–8 elevi, alergare cu menținerea tempoului pe distanțe ce cresc progresiv - 50 m în 18 sec, 100 m în 36 sec, 150 m în 54 sec, 200 m în 72 sec, 2–3x, pauză activă 1–2 min, plecare la semnal sonor;",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie câte 6–8 elevi, alergare cu menținerea tempoului pe distanțe ce cresc progresiv - 50 m în 18 sec, 100 m în 36 sec, 150 m în 54 sec, 200 m în 72 sec, 2–3x, pauză activă 1–2 min, plecare la semnal sonor;"
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Formația de lucru: în linie câte 6–8 elevi, alergare pe linia marcată a culoarului (se va atrage atenția asupra așezării tălpilor - paralel cu axa alergării), tempo 2/4, 3–4x50 m, pauză 1 min (revenire în mers la linia de plecare), plecare la semnal sonor;",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie câte 6–8 elevi, alergare pe linia marcată a culoarului (se va atrage atenția asupra așezării tălpilor - paralel cu axa alergării), tempo 2/4, 3–4x50 m, pauză 1 min (revenire în mers la linia de plecare), plecare la semnal sonor;"
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Formația de lucru: grupe de 6–8 elevi „Ghicește timpul realizat” - alergare în tempo moderat pe distanța de 100–200 m. La sfârșitul fiecărei porțiuni elevii trebuie să aprecieze timpul realizat. Plecarea se face la semnal sonor, 3–4x, pauză 1–1,30 min;",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "grupe de 6–8 elevi „Ghicește timpul realizat” - alergare în tempo moderat pe distanța de 100–200 m. La sfârșitul fiecărei porțiuni elevii trebuie să aprecieze timpul realizat. Plecarea se face la semnal sonor, 3–4x, pauză 1–1,30 min;"
+                }
+              ]
+            },
+            {
+              "origNum": 8,
+              "text": "Formația de lucru: grupe de 6–8 elevi, alergare în tempo moderat pe distanța de 100 m tempo 2/4 - plecare la semnal sonor, 4–5x, pauză (mers) 1 min. Accent pe coordonarea intersegmentară încrucișată a brațelor cu picioarele.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "grupe de 6–8 elevi, alergare în tempo moderat pe distanța de 100 m tempo 2/4 - plecare la semnal sonor, 4–5x, pauză (mers) 1 min. Accent pe coordonarea intersegmentară încrucișată a brațelor cu picioarele."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-28-meth-1",
+          "sectionKey": null,
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "Așază cele 7 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Exerciții de respirație (2/2, 2/3, 3/3 timpi) de pe loc și din mers.",
+              "runs": [
+                {
+                  "text": "Exerciții de respirație (2/2, 2/3, 3/3 timpi) de pe loc și din mers."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Controlul mișcării brațelor de pe loc, din mers și din alergare.",
+              "runs": [
+                {
+                  "text": "Controlul mișcării brațelor de pe loc, din mers și din alergare."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Alternări mers obișnuit – pas întins – alergare ușoară.",
+              "runs": [
+                {
+                  "text": "Alternări mers obișnuit – pas întins – alergare ușoară."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Alergare pe 3 zone de 40 m cu schimbarea tempoului și respirație.",
+              "runs": [
+                {
+                  "text": "Alergare pe 3 zone de 40 m cu schimbarea tempoului și respirație."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Menținerea tempoului pe distanțe progresive (50 m, 100 m, 150 m, 200 m).",
+              "runs": [
+                {
+                  "text": "Menținerea tempoului pe distanțe progresive (50 m, 100 m, 150 m, 200 m)."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Alergare pe linia marcată cu tălpile paralele cu axa alergării.",
+              "runs": [
+                {
+                  "text": "Alergare pe linia marcată cu tălpile paralele cu axa alergării."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Jocul «Ghicește timpul realizat» (100–200 m) și alergare în grup (100 m, tempo 2/4).",
+              "runs": [
+                {
+                  "text": "Jocul «Ghicește timpul realizat» (100–200 m) și alergare în grup (100 m, tempo 2/4)."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -16867,7 +17575,8 @@ window.ITIT_CUPRINS_DATA = {
         },
         {
           "type": "h4",
-          "text": "Exerciții (numerotare originală)"
+          "text": "Exerciții (numerotare originală)",
+          "orderActivityId": "ord-29-ex-1"
         },
         {
           "type": "ol",
@@ -16952,11 +17661,13 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-29-ex-1"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare)"
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-29-meth-1"
         },
         {
           "type": "ul",
@@ -16996,7 +17707,8 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-29-meth-1"
         },
         {
           "type": "h4",
@@ -17060,6 +17772,167 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) Înălțime mărită",
           "explanation": ""
         }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-29-ex-1",
+          "sectionKey": null,
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "Așază cele 8 exerciții în ordinea numerotată originală din document (1–8).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Formații de lucru: coloana câte unul; cu sprijinul mâinilor pe capră, bătăi succesive pe trambulină cu depărtarea picioarelor. 8–10x",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloana câte unul; cu sprijinul mâinilor pe capră, bătăi succesive pe trambulină cu depărtarea picioarelor. 8–10x"
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Formații de lucru: coloana câte unul; cu sprijinul mâinilor pe capră, bătaie pe trambulină și trecere în șezând pe capră. Coborâre cu împingere în brațe; 2–3x8",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloana câte unul; cu sprijinul mâinilor pe capră, bătaie pe trambulină și trecere în șezând pe capră. Coborâre cu împingere în brațe; 2–3x8"
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Formații de lucru: coloana câte unul; săritura în sprijin depărtat peste un partener care stă cu trunchiul îndoit înainte (capra vie); 4x, pauza 30 sec.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloana câte unul; săritura în sprijin depărtat peste un partener care stă cu trunchiul îndoit înainte (capra vie); 4x, pauza 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Formații de lucru: coloana câte unul; săritura în sprijin depărtat peste capră în lățime, cu înălțime mică 3–4x, pauza 30 sec.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloana câte unul; săritura în sprijin depărtat peste capră în lățime, cu înălțime mică 3–4x, pauza 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Formații de lucru: coloana câte unul; săritura peste capră în lungime cu înălțime medie; 3x; pauza 30 sec.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloana câte unul; săritura peste capră în lungime cu înălțime medie; 3x; pauza 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Formații de lucru: coloana câte unul; săritura în sprijin depărtat peste capră cu bătaie pe trambulină; 3–4x; pauza 30 sec.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloana câte unul; săritura în sprijin depărtat peste capră cu bătaie pe trambulină; 3–4x; pauza 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Formații de lucru: coloana câte unul; elan de 4–5 pași de alergare, bătaie pe trambulină și săritură în sprijin depărtat peste capră; 3–4x, pauza 30 sec.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloana câte unul; elan de 4–5 pași de alergare, bătaie pe trambulină și săritură în sprijin depărtat peste capră; 3–4x, pauza 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 8,
+              "text": "Formații de lucru: coloana câte unul; elan de 7–9 pași de alergare, bătaie pe trambulină (distanță mărită față de capră) săritură în sprijin depărtat peste capră (înălțime mărită). Ajutorul – profesorul stă în fața caprei, apucă săritorul aproape de umeri și-l trage peste capră.",
+              "runs": [
+                {
+                  "b": "Formații de lucru: "
+                },
+                {
+                  "text": "coloana câte unul; elan de 7–9 pași de alergare, bătaie pe trambulină (distanță mărită față de capră) săritură în sprijin depărtat peste capră (înălțime mărită). Ajutorul – profesorul stă în fața caprei, apucă săritorul aproape de umeri și-l trage peste capră."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-29-meth-1",
+          "sectionKey": null,
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "Așază cele 5 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Bătăi succesive pe trambulină cu sprijinul mâinilor pe capră și depărtarea picioarelor.",
+              "runs": [
+                {
+                  "text": "Bătăi succesive pe trambulină cu sprijinul mâinilor pe capră și depărtarea picioarelor."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Bătaie pe trambulină cu trecere în șezând pe capră și coborâre prin împingere în brațe.",
+              "runs": [
+                {
+                  "text": "Bătaie pe trambulină cu trecere în șezând pe capră și coborâre prin împingere în brațe."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Săritura în sprijin depărtat peste «capra vie».",
+              "runs": [
+                {
+                  "text": "Săritura în sprijin depărtat peste «capra vie»."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Săritura peste capră în lățime (înălțime mică) și în lungime (înălțime medie).",
+              "runs": [
+                {
+                  "text": "Săritura peste capră în lățime (înălțime mică) și în lungime (înălțime medie)."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Săritura cu bătaie pe trambulină și elan progresiv de 4–5, apoi 7–9 pași.",
+              "runs": [
+                {
+                  "text": "Săritura cu bătaie pe trambulină și elan progresiv de 4–5, apoi 7–9 pași."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -17117,7 +17990,8 @@ window.ITIT_CUPRINS_DATA = {
         },
         {
           "type": "h4",
-          "text": "Exerciții (numerotare originală)"
+          "text": "Exerciții (numerotare originală)",
+          "orderActivityId": "ord-30-ex-1"
         },
         {
           "type": "ol",
@@ -17199,11 +18073,13 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-30-ex-1"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare)"
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-30-meth-1"
         },
         {
           "type": "ul",
@@ -17250,7 +18126,8 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-30-meth-1"
         },
         {
           "type": "h4",
@@ -17329,13 +18206,179 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "c) 4 pași",
           "explanation": ""
         }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-30-ex-1",
+          "sectionKey": null,
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "Așază cele 8 exerciții în ordinea numerotată originală din document (1–8).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Pe perechi; prinderea și aruncarea mingilor mici (în vederea dobândirii îndemânării elevilor în manuirea mingilor), 10–12x, pauza pasivă 30 sec.",
+              "runs": [
+                {
+                  "text": "Pe perechi; prinderea și aruncarea mingilor mici (în vederea dobândirii îndemânării elevilor în manuirea mingilor), 10–12x, pauza pasivă 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Formația de lucru: în linie pe două rânduri; învățarea mișcării de azvârlire fără și cu obiecte ușoare (pietricele, bulgări de zăpadă); 10–12x, pauza pasivă 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie pe două rânduri; învățarea mișcării de azvârlire fără și cu obiecte ușoare (pietricele, bulgări de zăpadă); 10–12x, pauza pasivă 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Formația de lucru: în linie pe două rânduri; aruncarea mingii de oină din stând, din șezând, din stând pe genunchi (din partea brațului aruncător) și cu celălalt îndoit în față, 8–10 pauza pasivă 30 sec. Atenția la eliberarea mingii deasupra umărului.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie pe două rânduri; aruncarea mingii de oină din stând, din șezând, din stând pe genunchi (din partea brațului aruncător) și cu celălalt îndoit în față, 8–10 pauza pasivă 30 sec. Atenția la eliberarea mingii deasupra umărului."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Formația de lucru: în linie pe două rânduri; aruncarea mingii de oină din poziția stând cu fața spre direcția de aruncare; 6–8x, pauza pasivă 30 sec. Exclusiv prin acțiunea brațului aruncător.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie pe două rânduri; aruncarea mingii de oină din poziția stând cu fața spre direcția de aruncare; 6–8x, pauza pasivă 30 sec. Exclusiv prin acțiunea brațului aruncător."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Formația de lucru: în linie pe două rânduri; aruncarea mingii de oină din stând cu piciorul opus brațului de aruncare în față; angajarea picioarelor, trunchiul răsucindu-se spre direcția de aruncare, mingea eliberată deasupra umărului; 5–6x pauza pasivă 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie pe două rânduri; aruncarea mingii de oină din stând cu piciorul opus brațului de aruncare în față; angajarea picioarelor, trunchiul răsucindu-se spre direcția de aruncare, mingea eliberată deasupra umărului; 5–6x pauza pasivă 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Formația de lucru: în linie pe două rânduri; din mers, ducerea brațului cu mingea înapoi, aruncare din poziția cu piciorul opus brațului aruncător în față și continuarea mersului; 4–6x pauza pasivă 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie pe două rânduri; din mers, ducerea brațului cu mingea înapoi, aruncare din poziția cu piciorul opus brațului aruncător în față și continuarea mersului; 4–6x pauza pasivă 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Formația de lucru: în linie pe două rânduri; aruncarea mingii de oină cu elan de 3 pași (stângul, dreptul încrucișat, stângul cu «blocaj» și aruncare); 4–5x, pauza 30 sec.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie pe două rânduri; aruncarea mingii de oină cu elan de 3 pași (stângul, dreptul încrucișat, stângul cu «blocaj» și aruncare); 4–5x, pauza 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 8,
+              "text": "Formația de lucru: în linie pe două rânduri; aruncarea mingii de oină cu elan de 4 pași (dreptul... stângul... drept, stâng și aruncare). 4–5x, pauza 30 sec. Sub formă de concurs.",
+              "runs": [
+                {
+                  "b": "Formația de lucru: "
+                },
+                {
+                  "text": "în linie pe două rânduri; aruncarea mingii de oină cu elan de 4 pași (dreptul... stângul... drept, stâng și aruncare). 4–5x, pauza 30 sec. Sub formă de concurs."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-30-meth-1",
+          "sectionKey": null,
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "Așază cele 6 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Prinderea și aruncarea mingilor mici pe perechi.",
+              "runs": [
+                {
+                  "text": "Prinderea și aruncarea mingilor mici pe perechi."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Mișcarea de azvârlire fără și cu obiecte ușoare.",
+              "runs": [
+                {
+                  "text": "Mișcarea de azvârlire fără și cu obiecte ușoare."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Aruncarea din stând, șezând și pe genunchi, cu eliberare deasupra umărului.",
+              "runs": [
+                {
+                  "text": "Aruncarea din stând, șezând și pe genunchi, cu eliberare deasupra umărului."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Aruncarea din stând cu piciorul opus în față și angajarea trunchiului.",
+              "runs": [
+                {
+                  "text": "Aruncarea din stând cu piciorul opus în față și angajarea trunchiului."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Aruncarea din mers cu continuarea deplasării.",
+              "runs": [
+                {
+                  "text": "Aruncarea din mers cu continuarea deplasării."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Aruncarea cu elan de 3 pași (cu «blocaj» pe stângul) și 4 pași sub formă de concurs.",
+              "runs": [
+                {
+                  "text": "Aruncarea cu elan de 3 pași (cu «blocaj» pe stângul) și 4 pași sub formă de concurs."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
       "code": "31-33",
-      "title": "31. Capacități coordinative, 32. Banca de gimnastică și 33. Scara fixă",
+      "title": "31. Capacități coordinative (îndemânarea) • 32. Banca de gimnastică • 33. Scara fixă",
       "theory": [
-        "NOTĂ DE INTEGRARE: Pachet complet actualizat din capitole25-34.docx. Tema 32 (banca de gimnastică) nu are ID propriu în cuprins și este integrată integral aici alături de tema 31 (cap-30) și tema 33 (cap-31), fără a inventa un capitol nou.",
         "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII)",
         "Structuri de ștafetă și exerciții aplicative cu mingi medicinale, mingi de baschet, bănci de gimnastică și joc de glezne.",
         "Exerciții (numerotare originală) — Tema 31",
@@ -17393,19 +18436,35 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "theoryBlocks": [
         {
-          "type": "def",
-          "runs": [
+          "type": "subtoc",
+          "heading": "Cuprins intern — Temele 31, 32 și 33",
+          "note": "Selectează o temă pentru navigare directă sau afișează toate cele trei teme împreună.",
+          "items": [
             {
-              "b": "NOTĂ DE INTEGRARE: "
+              "target": "tema-31",
+              "num": "31",
+              "label": "31. Capacități coordinative (îndemânarea)",
+              "meta": "8 exerciții • 5 repere metodice"
             },
             {
-              "text": "Pachet complet actualizat din capitole25-34.docx. Tema 32 (banca de gimnastică) nu are ID propriu în cuprins și este integrată integral aici alături de tema 31 (cap-30) și tema 33 (cap-31), fără a inventa un capitol nou."
+              "target": "tema-32",
+              "num": "32",
+              "label": "32. Exerciții pentru dezvoltare fizică armonioasă, executate la banca de gimnastică",
+              "meta": "10 exerciții • 4 repere metodice"
+            },
+            {
+              "target": "tema-33",
+              "num": "33",
+              "label": "33. Exerciții pentru dezvoltare fizică armonioasă, executate la scara fixă",
+              "meta": "8 exerciții • 3 repere metodice"
             }
           ]
         },
         {
           "type": "h3",
-          "text": "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII)"
+          "text": "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII)",
+          "sectionKey": "tema-31",
+          "id": "tema-31"
         },
         {
           "type": "p",
@@ -17413,11 +18472,14 @@ window.ITIT_CUPRINS_DATA = {
             {
               "text": "Structuri de ștafetă și exerciții aplicative cu mingi medicinale, mingi de baschet, bănci de gimnastică și joc de glezne."
             }
-          ]
+          ],
+          "sectionKey": "tema-31"
         },
         {
           "type": "h4",
-          "text": "Exerciții (numerotare originală) — Tema 31"
+          "text": "Exerciții (numerotare originală) — Tema 31",
+          "sectionKey": "tema-31",
+          "orderActivityId": "ord-31-33-ex-1"
         },
         {
           "type": "ol",
@@ -17478,11 +18540,15 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "sectionKey": "tema-31",
+          "orderActivityId": "ord-31-33-ex-1"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare) — Tema 31"
+          "text": "Ordine metodică (fără numerotare) — Tema 31",
+          "sectionKey": "tema-31",
+          "orderActivityId": "ord-31-33-meth-1"
         },
         {
           "type": "ul",
@@ -17522,11 +18588,15 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "sectionKey": "tema-31",
+          "orderActivityId": "ord-31-33-meth-1"
         },
         {
           "type": "h3",
-          "text": "32. EXERCIȚII PENTRU DEZVOLTARE FIZICĂ ARMONIOASĂ, EXECUTATE LA BANCA DE GIMNASTICĂ"
+          "text": "32. EXERCIȚII PENTRU DEZVOLTARE FIZICĂ ARMONIOASĂ, EXECUTATE LA BANCA DE GIMNASTICĂ",
+          "sectionKey": "tema-32",
+          "id": "tema-32"
         },
         {
           "type": "p",
@@ -17534,7 +18604,8 @@ window.ITIT_CUPRINS_DATA = {
             {
               "text": "Exerciții grupate pe brațe și centura scapulară, musculatura spatelui, musculatura abdominală și musculatura membrelor inferioare."
             }
-          ]
+          ],
+          "sectionKey": "tema-32"
         },
         {
           "type": "p",
@@ -17545,11 +18616,14 @@ window.ITIT_CUPRINS_DATA = {
             {
               "text": "Exercițiile 7 și 8 nu au dozări/pauze specificate în documentul transmis. În exercițiul cu cuvinte lipsă al temei 32, forma cu eroare de tipar «[armonicoasă]» din sursă este corectată la «[armonioasă]» (păstrată ca în v28)."
             }
-          ]
+          ],
+          "sectionKey": "tema-32"
         },
         {
           "type": "h4",
-          "text": "Exerciții (numerotare originală) — Tema 32"
+          "text": "Exerciții (numerotare originală) — Tema 32",
+          "sectionKey": "tema-32",
+          "orderActivityId": "ord-31-33-ex-2"
         },
         {
           "type": "ol",
@@ -17654,11 +18728,15 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "sectionKey": "tema-32",
+          "orderActivityId": "ord-31-33-ex-2"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare) — Tema 32"
+          "text": "Ordine metodică (fără numerotare) — Tema 32",
+          "sectionKey": "tema-32",
+          "orderActivityId": "ord-31-33-meth-2"
         },
         {
           "type": "ul",
@@ -17691,11 +18769,15 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "sectionKey": "tema-32",
+          "orderActivityId": "ord-31-33-meth-2"
         },
         {
           "type": "h3",
-          "text": "33. EXERCIȚII PENTRU DEZVOLTAREA FIZICĂ ARMONIOASĂ, EXECUTATE LA SCARA FIXĂ"
+          "text": "33. EXERCIȚII PENTRU DEZVOLTAREA FIZICĂ ARMONIOASĂ, EXECUTATE LA SCARA FIXĂ",
+          "sectionKey": "tema-33",
+          "id": "tema-33"
         },
         {
           "type": "p",
@@ -17703,11 +18785,14 @@ window.ITIT_CUPRINS_DATA = {
             {
               "text": "Exerciții în atârnat, urcare/coborâre din treaptă în treaptă, ridicare genunchi/picioare în echer și genuflexiuni la scara fixă."
             }
-          ]
+          ],
+          "sectionKey": "tema-33"
         },
         {
           "type": "h4",
-          "text": "Exerciții (numerotare originală) — Tema 33"
+          "text": "Exerciții (numerotare originală) — Tema 33",
+          "sectionKey": "tema-33",
+          "orderActivityId": "ord-31-33-ex-3"
         },
         {
           "type": "ol",
@@ -17792,11 +18877,15 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "sectionKey": "tema-33",
+          "orderActivityId": "ord-31-33-ex-3"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare) — Tema 33"
+          "text": "Ordine metodică (fără numerotare) — Tema 33",
+          "sectionKey": "tema-33",
+          "orderActivityId": "ord-31-33-meth-3"
         },
         {
           "type": "ul",
@@ -17822,7 +18911,9 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "sectionKey": "tema-33",
+          "orderActivityId": "ord-31-33-meth-3"
         },
         {
           "type": "h4",
@@ -17950,6 +19041,458 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "b) Membrele inferioare",
           "explanation": ""
         }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-31-33-ex-1",
+          "sectionKey": "tema-31",
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate — Tema 31",
+          "subtitle": "Așază cele 8 exerciții în ordinea numerotată originală din document (1–8).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Colectivul împărțit în șase–opt echipe de 3–4 elevi; deplasare cu ridicarea alternativă a genunchilor și atingerea mingilor sub genunchi până la mingea medicinală, predarea ștafetei; 2–3x, pauză 30 sec.",
+              "runs": [
+                {
+                  "text": "Colectivul împărțit în șase–opt echipe de 3–4 elevi; deplasare cu ridicarea alternativă a genunchilor și atingerea mingilor sub genunchi până la mingea medicinală, predarea ștafetei; 2–3x, pauză 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Colectivul împărțit în patru șiruri de 6–8 elevi, stând depărtat; transmiterea mingii deasupra capului și parcurgerea «tunelului» printre picioare; 2–3x, pauză 20 sec.",
+              "runs": [
+                {
+                  "text": "Colectivul împărțit în patru șiruri de 6–8 elevi, stând depărtat; transmiterea mingii deasupra capului și parcurgerea «tunelului» printre picioare; 2–3x, pauză 20 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Colectivul împărțit în 6–8 echipe de 4–5 elevi; alergare cu dribling cu mâna dreaptă, continuare pe bancă, întoarcere cu dribling cu mâna stângă; 2–3x, pauză 20 sec.",
+              "runs": [
+                {
+                  "text": "Colectivul împărțit în 6–8 echipe de 4–5 elevi; alergare cu dribling cu mâna dreaptă, continuare pe bancă, întoarcere cu dribling cu mâna stângă; 2–3x, pauză 20 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Colectivul împărțit în 4–6 șiruri de 3–4 elevi; mers pe banca așezată longitudinal cu partea îngustă sus, întoarcere 360° la jumătate; 3–5x.",
+              "runs": [
+                {
+                  "text": "Colectivul împărțit în 4–6 șiruri de 3–4 elevi; mers pe banca așezată longitudinal cu partea îngustă sus, întoarcere 360° la jumătate; 3–5x."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Colectivul în coloană din așezat cu o minge fixată între glezne; aruncarea mingii cu picioarele și prinderea cu mâinile, 2x8–10 repetări, pauză 20 sec.",
+              "runs": [
+                {
+                  "text": "Colectivul în coloană din așezat cu o minge fixată între glezne; aruncarea mingii cu picioarele și prinderea cu mâinile, 2x8–10 repetări, pauză 20 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Colectivul răspândit în sală, cu spatele la perete; aruncarea mingii printre picioare în perete, întoarcere 180° și prindere între genunchi, 2x8–10 repetări.",
+              "runs": [
+                {
+                  "text": "Colectivul răspândit în sală, cu spatele la perete; aruncarea mingii printre picioare în perete, întoarcere 180° și prindere între genunchi, 2x8–10 repetări."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Colectivul în coloană; alergare cu joc de glezne simultan cu rotirea brațelor înainte, apoi înapoi, 2x20 sec.",
+              "runs": [
+                {
+                  "text": "Colectivul în coloană; alergare cu joc de glezne simultan cu rotirea brațelor înainte, apoi înapoi, 2x20 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 8,
+              "text": "Colectivul împărțit în 6–8 echipe de 4–5 elevi; ștafetă cu dribling pe bancă (dreapta la dus, stânga la întors), 2–3x, pauză 20 sec.",
+              "runs": [
+                {
+                  "text": "Colectivul împărțit în 6–8 echipe de 4–5 elevi; ștafetă cu dribling pe bancă (dreapta la dus, stânga la întors), 2–3x, pauză 20 sec."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-31-33-meth-1",
+          "sectionKey": "tema-31",
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice — Tema 31",
+          "subtitle": "Așază cele 5 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Ștafetă cu mingi de cauciuc și mingi medicinale.",
+              "runs": [
+                {
+                  "text": "Ștafetă cu mingi de cauciuc și mingi medicinale."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Transmiterea mingii peste cap și parcurgerea «tunelului».",
+              "runs": [
+                {
+                  "text": "Transmiterea mingii peste cap și parcurgerea «tunelului»."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Mers pe bancă cu întoarcere 360° la jumătate.",
+              "runs": [
+                {
+                  "text": "Mers pe bancă cu întoarcere 360° la jumătate."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Aruncarea mingii cu picioarele și prinderea între genunchi după întoarcere 180°.",
+              "runs": [
+                {
+                  "text": "Aruncarea mingii cu picioarele și prinderea între genunchi după întoarcere 180°."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Joc de glezne combinat cu rotirea brațelor și ștafetă cu dribling pe bancă.",
+              "runs": [
+                {
+                  "text": "Joc de glezne combinat cu rotirea brațelor și ștafetă cu dribling pe bancă."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-31-33-ex-2",
+          "sectionKey": "tema-32",
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate — Tema 32",
+          "subtitle": "Așază cele 10 exerciții în ordinea numerotată originală din document (1–10).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Brațe și centura scapulară — Formații de lucru: câte 3 executanți la o bancă; stând pe genunchi la 3–4 lungimi de talpă față de bancă, arcuiri de trunchi cu sprijinul palmelor; 2x8, pauză 30 sec.",
+              "runs": [
+                {
+                  "b": "Brațe și centura scapulară — Formații de lucru: "
+                },
+                {
+                  "text": "câte 3 executanți la o bancă; stând pe genunchi la 3–4 lungimi de talpă față de bancă, arcuiri de trunchi cu sprijinul palmelor; 2x8, pauză 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Brațe și centura scapulară — Formații de lucru: câte 3 executanți la o bancă; sprijin culcat la nivelul coapsei peste bancă în lățime, îndoirea și întinderea brațelor; 2x8, pauză 30 sec.",
+              "runs": [
+                {
+                  "b": "Brațe și centura scapulară — Formații de lucru: "
+                },
+                {
+                  "text": "câte 3 executanți la o bancă; sprijin culcat la nivelul coapsei peste bancă în lățime, îndoirea și întinderea brațelor; 2x8, pauză 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Musculatura spatelui — Formații de lucru: câte 3–4 executanți la o bancă; îndoirea laterală a trunchiului spre bancă cu ducerea brațelor; 3x8.",
+              "runs": [
+                {
+                  "b": "Musculatura spatelui — Formații de lucru: "
+                },
+                {
+                  "text": "câte 3–4 executanți la o bancă; îndoirea laterală a trunchiului spre bancă cu ducerea brațelor; 3x8."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Musculatura spatelui — Formații de lucru: câte 3 executanți la o bancă; șezând pe bancă în lățime, îndoirea trunchiului înainte cu ducerea unui braț la vârful piciorului opus; 3x8.",
+              "runs": [
+                {
+                  "b": "Musculatura spatelui — Formații de lucru: "
+                },
+                {
+                  "text": "câte 3 executanți la o bancă; șezând pe bancă în lățime, îndoirea trunchiului înainte cu ducerea unui braț la vârful piciorului opus; 3x8."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Musculatura spatelui — Formații de lucru: pe perechi, călare șezând spate în spate pe bancă, aplecare înainte cu ridicarea partenerului; 3x8.",
+              "runs": [
+                {
+                  "b": "Musculatura spatelui — Formații de lucru: "
+                },
+                {
+                  "text": "pe perechi, călare șezând spate în spate pe bancă, aplecare înainte cu ridicarea partenerului; 3x8."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Musculatura abdominală — Formații de lucru: pe perechi, gleznele sub bancă, coborârea trunchiului până atinge solul cu capul și revenire; 2x8, pauză 30 sec.",
+              "runs": [
+                {
+                  "b": "Musculatura abdominală — Formații de lucru: "
+                },
+                {
+                  "text": "pe perechi, gleznele sub bancă, coborârea trunchiului până atinge solul cu capul și revenire; 2x8, pauză 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Musculatura abdominală — Formații de lucru: câte 3 executanți la o bancă; așezat cu fața spre bancă, coborârea și ridicarea trunchiului.",
+              "runs": [
+                {
+                  "b": "Musculatura abdominală — Formații de lucru: "
+                },
+                {
+                  "text": "câte 3 executanți la o bancă; așezat cu fața spre bancă, coborârea și ridicarea trunchiului."
+                }
+              ]
+            },
+            {
+              "origNum": 8,
+              "text": "Musculatura abdominală — Formații de lucru: câte 3–4 executanți la o bancă; picioarele în echer, îndoirea și întinderea alternativă a picioarelor.",
+              "runs": [
+                {
+                  "b": "Musculatura abdominală — Formații de lucru: "
+                },
+                {
+                  "text": "câte 3–4 executanți la o bancă; picioarele în echer, îndoirea și întinderea alternativă a picioarelor."
+                }
+              ]
+            },
+            {
+              "origNum": 9,
+              "text": "Musculatura membrelor inferioare — Formații de lucru: coloana câte doi; sărituri cu desprindere pe ambele picioare peste bancă și înapoi; 1x8.",
+              "runs": [
+                {
+                  "b": "Musculatura membrelor inferioare — Formații de lucru: "
+                },
+                {
+                  "text": "coloana câte doi; sărituri cu desprindere pe ambele picioare peste bancă și înapoi; 1x8."
+                }
+              ]
+            },
+            {
+              "origNum": 10,
+              "text": "Musculatura membrelor inferioare — Formații de lucru: grupe de 3–5 executanți; îndoirea răsucită a trunchiului, ridicarea băncii deasupra capului, revenire în stând; 3x8, pauză 30 sec.",
+              "runs": [
+                {
+                  "b": "Musculatura membrelor inferioare — Formații de lucru: "
+                },
+                {
+                  "text": "grupe de 3–5 executanți; îndoirea răsucită a trunchiului, ridicarea băncii deasupra capului, revenire în stând; 3x8, pauză 30 sec."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-31-33-meth-2",
+          "sectionKey": "tema-32",
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice — Tema 32",
+          "subtitle": "Așază cele 4 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Exerciții pentru brațe și centura scapulară (arcuiri și flotări cu sprijin pe bancă).",
+              "runs": [
+                {
+                  "text": "Exerciții pentru brațe și centura scapulară (arcuiri și flotări cu sprijin pe bancă)."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Exerciții pentru musculatura spatelui (îndoiri laterale, răsuciri, ridicări pe perechi).",
+              "runs": [
+                {
+                  "text": "Exerciții pentru musculatura spatelui (îndoiri laterale, răsuciri, ridicări pe perechi)."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Exerciții pentru musculatura abdominală (coborâri/ridicări de trunchi, echer).",
+              "runs": [
+                {
+                  "text": "Exerciții pentru musculatura abdominală (coborâri/ridicări de trunchi, echer)."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Exerciții pentru membrele inferioare (sărituri peste bancă, ridicarea băncii).",
+              "runs": [
+                {
+                  "text": "Exerciții pentru membrele inferioare (sărituri peste bancă, ridicarea băncii)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-31-33-ex-3",
+          "sectionKey": "tema-33",
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate — Tema 33",
+          "subtitle": "Așază cele 8 exerciții în ordinea numerotată originală din document (1–8).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Formație de lucru: câte unul la scara fixă; menținut în atârnat; 10–25 sec.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "câte unul la scara fixă; menținut în atârnat; 10–25 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Formație de lucru: câte unul la scara fixă; culcat facial cu fața la scara fixă, urcare din treaptă în treaptă doar cu ajutorul brațelor; 1x8, pauză 40 sec.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "câte unul la scara fixă; culcat facial cu fața la scara fixă, urcare din treaptă în treaptă doar cu ajutorul brațelor; 1x8, pauză 40 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Formație de lucru: atârnat cu fața la scara fixă, coborâre din treaptă în treaptă până în stând pe genunchi; 1x8, pauză 40 sec.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "atârnat cu fața la scara fixă, coborâre din treaptă în treaptă până în stând pe genunchi; 1x8, pauză 40 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Formație de lucru: din atârnat cu spatele spre scară, ridicarea genunchilor la piept și coborâre; 2x8, pauză 30 sec.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "din atârnat cu spatele spre scară, ridicarea genunchilor la piept și coborâre; 2x8, pauză 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Formație de lucru: atârnat cu spatele spre scară, ridicarea picioarelor întinse în echer înainte și coborâre lentă; 1x8, pauză 30 sec.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "atârnat cu spatele spre scară, ridicarea picioarelor întinse în echer înainte și coborâre lentă; 1x8, pauză 30 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Formație de lucru: pe perechi, executant atârnat, partenerul îl apucă de glezne și îl îndepărtează de scară; 1x8.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "pe perechi, executant atârnat, partenerul îl apucă de glezne și îl îndepărtează de scară; 1x8."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Formație de lucru: stând lateral față de scara fixă, genuflexiune pe piciorul din interior; 2x8, pauză 40 sec.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "stând lateral față de scara fixă, genuflexiune pe piciorul din interior; 2x8, pauză 40 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 8,
+              "text": "Formație de lucru: stând cu fața la scara fixă, întinderea și îndoirea genunchilor pe scară; 3x8, pauză 30 sec.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "stând cu fața la scara fixă, întinderea și îndoirea genunchilor pe scară; 3x8, pauză 30 sec."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-31-33-meth-3",
+          "sectionKey": "tema-33",
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice — Tema 33",
+          "subtitle": "Așază cele 3 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Menținere în atârnat (10–25 sec) și urcare/coborâre prin tracțiune în brațe.",
+              "runs": [
+                {
+                  "text": "Menținere în atârnat (10–25 sec) și urcare/coborâre prin tracțiune în brațe."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Ridicarea genunchilor la piept și a picioarelor în echer din atârnat.",
+              "runs": [
+                {
+                  "text": "Ridicarea genunchilor la piept și a picioarelor în echer din atârnat."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Tracțiuni cu partener și genuflexiuni cu sprijin la scară.",
+              "runs": [
+                {
+                  "text": "Tracțiuni cu partener și genuflexiuni cu sprijin la scară."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -17993,7 +19536,8 @@ window.ITIT_CUPRINS_DATA = {
         },
         {
           "type": "h4",
-          "text": "Exerciții (numerotare originală)"
+          "text": "Exerciții (numerotare originală)",
+          "orderActivityId": "ord-34-ex-1"
         },
         {
           "type": "ol",
@@ -18068,11 +19612,13 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-34-ex-1"
         },
         {
           "type": "h4",
-          "text": "Ordine metodică (fără numerotare)"
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-34-meth-1"
         },
         {
           "type": "ul",
@@ -18105,7 +19651,8 @@ window.ITIT_CUPRINS_DATA = {
                 }
               ]
             }
-          ]
+          ],
+          "orderActivityId": "ord-34-meth-1"
         },
         {
           "type": "h4",
@@ -18165,13 +19712,1623 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "c) Triunghi echilateral",
           "explanation": "Asigură baza stabilă de susținere."
         }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-34-ex-1",
+          "sectionKey": null,
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "Așază cele 7 exerciții în ordinea numerotată originală din document (1–7).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Formație de lucru: culcat facial pe lada de gimnastică, coborâri și ridicări ale picioarelor în extensie maximă; 8–10x.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "culcat facial pe lada de gimnastică, coborâri și ridicări ale picioarelor în extensie maximă; 8–10x."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Formație de lucru: câte 3 la o saltea; sprijin ghemuit, așezarea mâinilor și capului pe sol și revenire; 8–10x.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "câte 3 la o saltea; sprijin ghemuit, așezarea mâinilor și capului pe sol și revenire; 8–10x."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Formație de lucru: câte 3 la o saltea; mișcări circulare ale capului în ambele sensuri, păstrând contact permanent pe sol; 2x8.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "câte 3 la o saltea; mișcări circulare ale capului în ambele sensuri, păstrând contact permanent pe sol; 2x8."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Formație de lucru: câte 1 la o saltea; sprijin ghemuit, desprinderea picioarelor cu menținerea echilibrului (triunghiul); 3–4x, menținere 5–6 sec.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "câte 1 la o saltea; sprijin ghemuit, desprinderea picioarelor cu menținerea echilibrului (triunghiul); 3–4x, menținere 5–6 sec."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Formație de lucru: câte 1 la scara fixă; sprijin ghemuit cu spatele la scară, urcarea alternativă a picioarelor la verticală; 3–4x.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "câte 1 la scara fixă; sprijin ghemuit cu spatele la scară, urcarea alternativă a picioarelor la verticală; 3–4x."
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "Formație de lucru: câte 1 la scara fixă; stând pe cap cu sprijinirea spatelui sau picioarelor la scară; 3–4x.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "câte 1 la scara fixă; stând pe cap cu sprijinirea spatelui sau picioarelor la scară; 3–4x."
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "Formație de lucru: câte 1 la o saltea; stând pe cap cu ajutor și fără, apoi introducerea în combinații simple; 3–4x.",
+              "runs": [
+                {
+                  "b": "Formație de lucru: "
+                },
+                {
+                  "text": "câte 1 la o saltea; stând pe cap cu ajutor și fără, apoi introducerea în combinații simple; 3–4x."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-34-meth-1",
+          "sectionKey": null,
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "Așază cele 4 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Coborâri și ridicări ale picioarelor din culcat facial pe ladă.",
+              "runs": [
+                {
+                  "text": "Coborâri și ridicări ale picioarelor din culcat facial pe ladă."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Așezarea mâinilor și capului pe sol (triunghiul) și mișcări circulare controlate.",
+              "runs": [
+                {
+                  "text": "Așezarea mâinilor și capului pe sol (triunghiul) și mișcări circulare controlate."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Desprinderea picioarelor în ghemuit cu menținerea echilibrului.",
+              "runs": [
+                {
+                  "text": "Desprinderea picioarelor în ghemuit cu menținerea echilibrului."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Urcare la verticală cu sprijin la scara fixă/perete, apoi cu și fără ajutor pe saltea.",
+              "runs": [
+                {
+                  "text": "Urcare la verticală cu sprijin la scara fixă/perete, apoi cu și fără ajutor pe saltea."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "35.1",
+      "title": "35.1 ROSTOGOLIRE ÎNAPOI CU PICIOARELE DEPĂRTATE (CONTINUARE)",
+      "parentChapter": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
+      "theory": [
+        "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări",
+        "35.1 ROSTOGOLIRE ÎNAPOI CU PICIOARELE DEPĂRTATE (CONTINUARE)",
+        "Continuarea metodicei de învățare, ajutorul și greșelile de execuție pentru rostogolirea înapoi cu picioarele depărtate.",
+        "Exerciții / Metodica învățării (numerotare originală)",
+        "1. așezat depărtat: apropierea și depărtarea picioarelor cu îndoirea trunchiului înainte; 2 min.; 3 linii x 10 elevi;",
+        "2. culcat dorsal: ridicarea picioarelor peste cap cu atingerea solului cu vârfurile, concomitent cu așezarea palmelor pe lângă corp; 2 min.; 3 linii x 10 elevi;",
+        "3. stând depărtat cu brațele sus: îndoirea trunchiului înainte, concomitent cu coborârea brațelor înainte în jos, înapoi și trecerea în așezat depărtat; 2 min.; 3 linii x 10 elevi;",
+        "4. așezat depărtat pe un plan înclinat cu brațele îndoite: rostogolire înapoi cu picioarele depărtate și întinse, cu întinderea energică a brațelor în finalul mișcării; 3 min.; 3 linii x 10 elevi;",
+        "5. stând depărtat: rostogolire înapoi din depărtat în depărtat cu și fără ajutor; 2 min.; 3 linii x 10 elevi;",
+        "6. legări de două trei – rostogoliri; 2 min.; 3 linii x 10 elevi;",
+        "7. introducerea elementului în combinații simple; 3 min.; 3 linii x 10 elevi.",
+        "Ordine metodică (fără numerotare)",
+        "Apropierea și depărtarea picioarelor din așezat depărtat cu îndoirea trunchiului.",
+        "Ridicarea picioarelor peste cap din culcat dorsal cu palmele pe lângă corp.",
+        "Trecere din stând depărtat în așezat depărtat cu coborârea brațelor.",
+        "Rostogolire înapoi pe plan înclinat cu picioarele depărtate și întinse.",
+        "Rostogolire înapoi din depărtat în depărtat, legări și combinații simple.",
+        "Greșeli de execuție și corectare",
+        "Ajutorul se acordă din lateral și puțin înapoia executantului, prinzându-l de mijloc și ridicându-l în sus și înapoi. Greșeli de execuție: cădere greoaie pe bazin; insuficientă îndoire a trunchiului înainte; așezarea mâinilor prea mult înaintea bazinului; cădere înapoi cu picioarele îndoite; așezarea picioarelor înapoi prea depărtate pe linia brațelor după rostogolire; lipsa împingerii și întinderii brațelor; ridicarea înceată sau târzie a capului."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "cls": "itit-tb-parent-tag",
+          "runs": [
+            {
+              "b": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ"
+            },
+            {
+              "text": " • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "tema-35-1",
+          "text": "35.1 ROSTOGOLIRE ÎNAPOI CU PICIOARELE DEPĂRTATE (CONTINUARE)"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Continuarea metodicei de învățare, ajutorul și greșelile de execuție pentru rostogolirea înapoi cu picioarele depărtate."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Exerciții / Metodica învățării (numerotare originală)",
+          "orderActivityId": "ord-35-1-ex"
+        },
+        {
+          "type": "ol",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "așezat depărtat: apropierea și depărtarea picioarelor cu îndoirea trunchiului înainte; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "culcat dorsal: ridicarea picioarelor peste cap cu atingerea solului cu vârfurile, concomitent cu așezarea palmelor pe lângă corp; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "stând depărtat cu brațele sus: îndoirea trunchiului înainte, concomitent cu coborârea brațelor înainte în jos, înapoi și trecerea în așezat depărtat; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "așezat depărtat pe un plan înclinat cu brațele îndoite: rostogolire înapoi cu picioarele depărtate și întinse, cu întinderea energică a brațelor în finalul mișcării; 3 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "stând depărtat: rostogolire înapoi din depărtat în depărtat cu și fără ajutor; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "legări de două trei – rostogoliri; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "introducerea elementului în combinații simple; 3 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-1-ex"
+        },
+        {
+          "type": "h4",
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-35-1-meth"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Apropierea și depărtarea picioarelor din așezat depărtat cu îndoirea trunchiului."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Ridicarea picioarelor peste cap din culcat dorsal cu palmele pe lângă corp."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Trecere din stând depărtat în așezat depărtat cu coborârea brațelor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Rostogolire înapoi pe plan înclinat cu picioarele depărtate și întinse."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Rostogolire înapoi din depărtat în depărtat, legări și combinații simple."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-1-meth"
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli de execuție și corectare"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Ajutorul se acordă din lateral și puțin înapoia executantului, prinzându-l de mijloc și ridicându-l în sus și înapoi. Greșeli de execuție: cădere greoaie pe bazin; insuficientă îndoire a trunchiului înainte; așezarea mâinilor prea mult înaintea bazinului; cădere înapoi cu picioarele îndoite; așezarea picioarelor înapoi prea depărtate pe linia brațelor după rostogolire; lipsa împingerii și întinderii brațelor; ridicarea înceată sau târzie a capului."
+            }
+          ]
+        }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-35-1-ex",
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "35.1 ROSTOGOLIRE ÎNAPOI CU PICIOARELE DEPĂRTATE (CONTINUARE) — Așază cele 7 exerciții în ordinea numerotată originală din document (1–7).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "așezat depărtat: apropierea și depărtarea picioarelor cu îndoirea trunchiului înainte; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "așezat depărtat: apropierea și depărtarea picioarelor cu îndoirea trunchiului înainte; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "culcat dorsal: ridicarea picioarelor peste cap cu atingerea solului cu vârfurile, concomitent cu așezarea palmelor pe lângă corp; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "culcat dorsal: ridicarea picioarelor peste cap cu atingerea solului cu vârfurile, concomitent cu așezarea palmelor pe lângă corp; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "stând depărtat cu brațele sus: îndoirea trunchiului înainte, concomitent cu coborârea brațelor înainte în jos, înapoi și trecerea în așezat depărtat; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "stând depărtat cu brațele sus: îndoirea trunchiului înainte, concomitent cu coborârea brațelor înainte în jos, înapoi și trecerea în așezat depărtat; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "așezat depărtat pe un plan înclinat cu brațele îndoite: rostogolire înapoi cu picioarele depărtate și întinse, cu întinderea energică a brațelor în finalul mișcării; 3 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "așezat depărtat pe un plan înclinat cu brațele îndoite: rostogolire înapoi cu picioarele depărtate și întinse, cu întinderea energică a brațelor în finalul mișcării; 3 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "stând depărtat: rostogolire înapoi din depărtat în depărtat cu și fără ajutor; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "stând depărtat: rostogolire înapoi din depărtat în depărtat cu și fără ajutor; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "legări de două trei – rostogoliri; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "legări de două trei – rostogoliri; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "introducerea elementului în combinații simple; 3 min.; 3 linii x 10 elevi.",
+              "runs": [
+                {
+                  "text": "introducerea elementului în combinații simple; 3 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-35-1-meth",
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "35.1 ROSTOGOLIRE ÎNAPOI CU PICIOARELE DEPĂRTATE (CONTINUARE) — Așază cele 5 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Apropierea și depărtarea picioarelor din așezat depărtat cu îndoirea trunchiului.",
+              "runs": [
+                {
+                  "text": "Apropierea și depărtarea picioarelor din așezat depărtat cu îndoirea trunchiului."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Ridicarea picioarelor peste cap din culcat dorsal cu palmele pe lângă corp.",
+              "runs": [
+                {
+                  "text": "Ridicarea picioarelor peste cap din culcat dorsal cu palmele pe lângă corp."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Trecere din stând depărtat în așezat depărtat cu coborârea brațelor.",
+              "runs": [
+                {
+                  "text": "Trecere din stând depărtat în așezat depărtat cu coborârea brațelor."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Rostogolire înapoi pe plan înclinat cu picioarele depărtate și întinse.",
+              "runs": [
+                {
+                  "text": "Rostogolire înapoi pe plan înclinat cu picioarele depărtate și întinse."
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "Rostogolire înapoi din depărtat în depărtat, legări și combinații simple.",
+              "runs": [
+                {
+                  "text": "Rostogolire înapoi din depărtat în depărtat, legări și combinații simple."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Ajutorul",
+          "back": "Din lateral și puțin înapoia executantului, de mijloc, ridicând în sus și înapoi."
+        },
+        {
+          "front": "Greșeală tipică",
+          "back": "Cădere înapoi cu picioarele îndoite sau lipsa împingerii în brațe."
+        }
+      ],
+      "cloze": [
+        "1. La rostogolirea înapoi cu picioarele depărtate, ajutorul prinde executantul de __________. [mijloc]"
+      ],
+      "quiz": [
+        "1. De unde se acordă ajutorul? a) Din lateral și puțin înapoi; b) Din față; c) De la glezne — Răspuns: a — Explicație: Se prinde de mijloc și se ridică în sus și înapoi."
+      ],
+      "mistakes": [
+        {
+          "question": "1. De unde se acordă ajutorul? a) Din lateral și puțin înapoi; b) Din față; c) De la glezne",
+          "wrong_option": "b) Din față",
+          "correct_option": "a) Din lateral și puțin înapoi",
+          "explanation": "Se prinde de mijloc și se ridică în sus și înapoi."
+        }
+      ]
+    },
+    {
+      "code": "35.2",
+      "title": "35.2 ROSTOGOLIRE ÎNAPOI CU PICIOARELE APROPIATE",
+      "parentChapter": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
+      "theory": [
+        "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări",
+        "35.2 ROSTOGOLIRE ÎNAPOI CU PICIOARELE APROPIATE",
+        "Descrierea tehnică: stând: îndoirea trunchiului înainte cu ducerea brațelor înapoi pe lângă coapse, cădere înapoi cu așezarea mâinilor pe sol pentru amortizare; rulare înapoi pe bazin, spate, umeri, urmată de așezarea mâinilor cu palma pe sol, lângă cap și ducerea picioarelor peste cap, pe sol, cât mai aproape de cap, urmează împingerea și întinderea brațelor și ridicarea capului; revenire în stând cu brațele sus.",
+        "Exerciții / Metodica învățării (numerotare originală)",
+        "1. exerciții de mobilitate, îndoiri cu ducerea pieptului cât mai aproape de coapse, cu arcuire, din poziția așezat și stând; 2 min.; 3 linii x 10 elevi;",
+        "2. stând: îndoirea trunchiului cu deplasarea lui cât mai înainte, concomitent cu deplasarea bazinului înapoi și apropierea de saltea, brațele frânează șocul la cădere; 3 min.; 3 linii x 10 elevi;",
+        "3. culcat dorsal: ridicarea picioarelor peste cap, cu atingerea solului cu vârfurile, concomitent cu așezarea palmelor pe lângă corp; 3 min.; 3 linii x 10 elevi;",
+        "4. sprijin culcat facial: deplasarea alternativă a palmelor înapoi spre picioare, concomitent cu închiderea corpului, din articulațiile coxo-femurale (genunchii rămân întinși); aceeași mișcare cu deplasarea palmelor înapoi și împingere; 2 min.; 3 linii x 10 elevi;",
+        "5. stând facial pe lungimea băncii de gimnastică: îndoirea corpului din articulațiile coxo-femurale și așezarea palmelor cu coatele îndoite pe bancă, împingere în brațe și revenire în stând; 3 min; 6 bănci de gimnastică, se lucrează câte doi la bancă; fiecare elev repetă de două ori;",
+        "6. rostogolire înapoi cu și fără ajutor; 3 min; 3 linii x 10 elevi;",
+        "7. combinații simple cu rostogolirea învățată; 3 min.; 3 linii x 10 elevi.",
+        "Ordine metodică (fără numerotare)",
+        "Exerciții de mobilitate și amortizare a căderii înapoi.",
+        "Ridicarea picioarelor peste cap și închiderea unghiului coxo-femural.",
+        "Lucru pe bancă de gimnastică cu împingere în brațe.",
+        "Rostogolire înapoi cu și fără ajutor, apoi combinații simple.",
+        "Greșeli de execuție și corectare",
+        "Ajutorul se acordă din lateral, apucând cu o mână la nivelul umărului și cu cealaltă la nivelul bazinului, menținând închiderea corpului și ușurând împingerea brațelor. Greșeli de execuție: îndoirea genunchilor; cădere pe bazin, fără așezarea mâinilor; împingere lentă sau întârziată cu brațele; așezarea picioarelor prea departe de mâini după trecerea bazinului peste cap."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "cls": "itit-tb-parent-tag",
+          "runs": [
+            {
+              "b": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ"
+            },
+            {
+              "text": " • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "tema-35-2",
+          "text": "35.2 ROSTOGOLIRE ÎNAPOI CU PICIOARELE APROPIATE"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Descrierea tehnică: stând: îndoirea trunchiului înainte cu ducerea brațelor înapoi pe lângă coapse, cădere înapoi cu așezarea mâinilor pe sol pentru amortizare; rulare înapoi pe bazin, spate, umeri, urmată de așezarea mâinilor cu palma pe sol, lângă cap și ducerea picioarelor peste cap, pe sol, cât mai aproape de cap, urmează împingerea și întinderea brațelor și ridicarea capului; revenire în stând cu brațele sus."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Exerciții / Metodica învățării (numerotare originală)",
+          "orderActivityId": "ord-35-2-ex"
+        },
+        {
+          "type": "ol",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "exerciții de mobilitate, îndoiri cu ducerea pieptului cât mai aproape de coapse, cu arcuire, din poziția așezat și stând; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "stând: îndoirea trunchiului cu deplasarea lui cât mai înainte, concomitent cu deplasarea bazinului înapoi și apropierea de saltea, brațele frânează șocul la cădere; 3 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "culcat dorsal: ridicarea picioarelor peste cap, cu atingerea solului cu vârfurile, concomitent cu așezarea palmelor pe lângă corp; 3 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "sprijin culcat facial: deplasarea alternativă a palmelor înapoi spre picioare, concomitent cu închiderea corpului, din articulațiile coxo-femurale (genunchii rămân întinși); aceeași mișcare cu deplasarea palmelor înapoi și împingere; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "stând facial pe lungimea băncii de gimnastică: îndoirea corpului din articulațiile coxo-femurale și așezarea palmelor cu coatele îndoite pe bancă, împingere în brațe și revenire în stând; 3 min; 6 bănci de gimnastică, se lucrează câte doi la bancă; fiecare elev repetă de două ori;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "rostogolire înapoi cu și fără ajutor; 3 min; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "combinații simple cu rostogolirea învățată; 3 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-2-ex"
+        },
+        {
+          "type": "h4",
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-35-2-meth"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Exerciții de mobilitate și amortizare a căderii înapoi."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Ridicarea picioarelor peste cap și închiderea unghiului coxo-femural."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Lucru pe bancă de gimnastică cu împingere în brațe."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Rostogolire înapoi cu și fără ajutor, apoi combinații simple."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-2-meth"
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli de execuție și corectare"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Ajutorul se acordă din lateral, apucând cu o mână la nivelul umărului și cu cealaltă la nivelul bazinului, menținând închiderea corpului și ușurând împingerea brațelor. Greșeli de execuție: îndoirea genunchilor; cădere pe bazin, fără așezarea mâinilor; împingere lentă sau întârziată cu brațele; așezarea picioarelor prea departe de mâini după trecerea bazinului peste cap."
+            }
+          ]
+        }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-35-2-ex",
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "35.2 ROSTOGOLIRE ÎNAPOI CU PICIOARELE APROPIATE — Așază cele 7 exerciții în ordinea numerotată originală din document (1–7).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "exerciții de mobilitate, îndoiri cu ducerea pieptului cât mai aproape de coapse, cu arcuire, din poziția așezat și stând; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "exerciții de mobilitate, îndoiri cu ducerea pieptului cât mai aproape de coapse, cu arcuire, din poziția așezat și stând; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "stând: îndoirea trunchiului cu deplasarea lui cât mai înainte, concomitent cu deplasarea bazinului înapoi și apropierea de saltea, brațele frânează șocul la cădere; 3 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "stând: îndoirea trunchiului cu deplasarea lui cât mai înainte, concomitent cu deplasarea bazinului înapoi și apropierea de saltea, brațele frânează șocul la cădere; 3 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "culcat dorsal: ridicarea picioarelor peste cap, cu atingerea solului cu vârfurile, concomitent cu așezarea palmelor pe lângă corp; 3 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "culcat dorsal: ridicarea picioarelor peste cap, cu atingerea solului cu vârfurile, concomitent cu așezarea palmelor pe lângă corp; 3 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "sprijin culcat facial: deplasarea alternativă a palmelor înapoi spre picioare, concomitent cu închiderea corpului, din articulațiile coxo-femurale (genunchii rămân întinși); aceeași mișcare cu deplasarea palmelor înapoi și împingere; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "sprijin culcat facial: deplasarea alternativă a palmelor înapoi spre picioare, concomitent cu închiderea corpului, din articulațiile coxo-femurale (genunchii rămân întinși); aceeași mișcare cu deplasarea palmelor înapoi și împingere; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "stând facial pe lungimea băncii de gimnastică: îndoirea corpului din articulațiile coxo-femurale și așezarea palmelor cu coatele îndoite pe bancă, împingere în brațe și revenire în stând; 3 min; 6 bănci de gimnastică, se lucrează câte doi la bancă; fiecare elev repetă de două ori;",
+              "runs": [
+                {
+                  "text": "stând facial pe lungimea băncii de gimnastică: îndoirea corpului din articulațiile coxo-femurale și așezarea palmelor cu coatele îndoite pe bancă, împingere în brațe și revenire în stând; 3 min; 6 bănci de gimnastică, se lucrează câte doi la bancă; fiecare elev repetă de două ori;"
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "rostogolire înapoi cu și fără ajutor; 3 min; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "rostogolire înapoi cu și fără ajutor; 3 min; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "combinații simple cu rostogolirea învățată; 3 min.; 3 linii x 10 elevi.",
+              "runs": [
+                {
+                  "text": "combinații simple cu rostogolirea învățată; 3 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-35-2-meth",
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "35.2 ROSTOGOLIRE ÎNAPOI CU PICIOARELE APROPIATE — Așază cele 4 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Exerciții de mobilitate și amortizare a căderii înapoi.",
+              "runs": [
+                {
+                  "text": "Exerciții de mobilitate și amortizare a căderii înapoi."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Ridicarea picioarelor peste cap și închiderea unghiului coxo-femural.",
+              "runs": [
+                {
+                  "text": "Ridicarea picioarelor peste cap și închiderea unghiului coxo-femural."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Lucru pe bancă de gimnastică cu împingere în brațe.",
+              "runs": [
+                {
+                  "text": "Lucru pe bancă de gimnastică cu împingere în brațe."
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "Rostogolire înapoi cu și fără ajutor, apoi combinații simple.",
+              "runs": [
+                {
+                  "text": "Rostogolire înapoi cu și fără ajutor, apoi combinații simple."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Priza ajutorului",
+          "back": "O mână la nivelul umărului, cealaltă la nivelul bazinului."
+        }
+      ],
+      "cloze": [
+        "1. La rostogolirea înapoi cu picioarele apropiate, mâinile se așază cu palma pe sol, lângă __________. [cap]"
+      ],
+      "quiz": [
+        "1. Ce greșeală apare frecvent la trecerea bazinului? a) Așezarea picioarelor prea departe de mâini; b) Extensia excesivă a gâtului; c) Săritura pe loc — Răspuns: a — Explicație: Îngreunează ridicarea."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Ce greșeală apare frecvent la trecerea bazinului? a) Așezarea picioarelor prea departe de mâini; b) Extensia excesivă a gâtului; c) Săritura pe loc",
+          "wrong_option": "b) Extensia excesivă a gâtului",
+          "correct_option": "a) Așezarea picioarelor prea departe de mâini",
+          "explanation": "Îngreunează ridicarea."
+        }
+      ]
+    },
+    {
+      "code": "35.3",
+      "title": "35.3 ROSTOGOLIRE ÎNAINTE CU PICIOARELE DEPĂRTATE",
+      "parentChapter": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
+      "theory": [
+        "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări",
+        "35.3 ROSTOGOLIRE ÎNAINTE CU PICIOARELE DEPĂRTATE",
+        "Descrierea tehnică: din poziția stând depărtat, trunchiul se îndoaie înainte, mâinile se așază pe sol între picioare, depărtate la lățimea umerilor, cu degetele înainte. Urmează o împingere din picioare, trecerea șezutei peste cap, rulare pe omoplați, spate și bazin; în continuare picioarele coboară întinse și depărtate spre sol, brațele se duc rapid înainte și se așază printre picioare (cât se poate sub bazin) și efectuează împingerea energică în sol; pieptul și capul se proiectează înainte. Concomitent, trunchiul se avântă înainte și se execută o îndreptare a acestuia, finalizată în poziția stând depărtat.",
+        "Exerciții / Metodica învățării (numerotare originală)",
+        "1. așezat depărtat: rulare pe spate și revenire înainte cu picioarele depărtate și întinse; 4x; 3 linii x 10 elevi;",
+        "2. așezat depărtat: rulare înapoi și revenire în șezând cu picioarele depărtate și așezarea mâinilor între picioare, cu ușoară ridicare a bazinului de pe sol; 2 min.; 3 linii x 10 elevi;",
+        "3. șezând depărtat pe banca de gimnastică, cu mâinile sprijinite pe bancă între picioare: îndoirea trunchiului înainte, împingere din brațe și ridicarea corpului în stând depărtat; 4x; câte doi elevi așezați pe bancă, fiecare la câte un capăt al băncii; 10 bănci x 2 elevi pe bancă;",
+        "4. stând pe omoplați: rulare înainte cu depărtarea picioarelor și împingere în mâini, cu ridicare în stând depărtat; 6x; 3 linii x 10 elevi;",
+        "5. așezat depărtat cu fața la capătul de sus al unui plan înclinat: rostogolire înainte cu picioarele depărtate; 4x; 3 linii x 10 elevi;",
+        "6. stând depărtat: rostogolire înainte în stând depărtat cu și fără ajutor; 8x; 3 linii x 10 elevi;",
+        "7. combinații simple cu rostogolirea învățată; 3 min.; 3 linii x 10 elevi.",
+        "Ordine metodică (fără numerotare)",
+        "Rulări și reveniri în așezat depărtat cu sprijin între picioare.",
+        "Împingere în brațe pe bancă și rulare din stând pe omoplați.",
+        "Rostogolire înainte pe plan înclinat, apoi din stând depărtat cu și fără ajutor.",
+        "Greșeli de execuție și corectare",
+        "Ajutorul se acordă din față, prinzând executantul cu mâinile la nivelul umerilor, ajutând la ridicarea corpului; se mai poate ajuta din spatele executantului, ridicându-l de la bazin pentru a-i ușura lucrul brațelor. Greșeli de execuție: îndoirea genunchilor; întârzierea mâinilor pe sol și lipsa împingerii; lipsa de acțiune a capului și trunchiului; ridicarea trunchiului spre verticală, în loc să se ducă înainte, pentru a evita căderea înapoi."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "cls": "itit-tb-parent-tag",
+          "runs": [
+            {
+              "b": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ"
+            },
+            {
+              "text": " • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "tema-35-3",
+          "text": "35.3 ROSTOGOLIRE ÎNAINTE CU PICIOARELE DEPĂRTATE"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Descrierea tehnică: din poziția stând depărtat, trunchiul se îndoaie înainte, mâinile se așază pe sol între picioare, depărtate la lățimea umerilor, cu degetele înainte. Urmează o împingere din picioare, trecerea șezutei peste cap, rulare pe omoplați, spate și bazin; în continuare picioarele coboară întinse și depărtate spre sol, brațele se duc rapid înainte și se așază printre picioare (cât se poate sub bazin) și efectuează împingerea energică în sol; pieptul și capul se proiectează înainte. Concomitent, trunchiul se avântă înainte și se execută o îndreptare a acestuia, finalizată în poziția stând depărtat."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Exerciții / Metodica învățării (numerotare originală)",
+          "orderActivityId": "ord-35-3-ex"
+        },
+        {
+          "type": "ol",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "așezat depărtat: rulare pe spate și revenire înainte cu picioarele depărtate și întinse; 4x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "așezat depărtat: rulare înapoi și revenire în șezând cu picioarele depărtate și așezarea mâinilor între picioare, cu ușoară ridicare a bazinului de pe sol; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "șezând depărtat pe banca de gimnastică, cu mâinile sprijinite pe bancă între picioare: îndoirea trunchiului înainte, împingere din brațe și ridicarea corpului în stând depărtat; 4x; câte doi elevi așezați pe bancă, fiecare la câte un capăt al băncii; 10 bănci x 2 elevi pe bancă;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "stând pe omoplați: rulare înainte cu depărtarea picioarelor și împingere în mâini, cu ridicare în stând depărtat; 6x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "așezat depărtat cu fața la capătul de sus al unui plan înclinat: rostogolire înainte cu picioarele depărtate; 4x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "stând depărtat: rostogolire înainte în stând depărtat cu și fără ajutor; 8x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "combinații simple cu rostogolirea învățată; 3 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-3-ex"
+        },
+        {
+          "type": "h4",
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-35-3-meth"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Rulări și reveniri în așezat depărtat cu sprijin între picioare."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Împingere în brațe pe bancă și rulare din stând pe omoplați."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Rostogolire înainte pe plan înclinat, apoi din stând depărtat cu și fără ajutor."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-3-meth"
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli de execuție și corectare"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Ajutorul se acordă din față, prinzând executantul cu mâinile la nivelul umerilor, ajutând la ridicarea corpului; se mai poate ajuta din spatele executantului, ridicându-l de la bazin pentru a-i ușura lucrul brațelor. Greșeli de execuție: îndoirea genunchilor; întârzierea mâinilor pe sol și lipsa împingerii; lipsa de acțiune a capului și trunchiului; ridicarea trunchiului spre verticală, în loc să se ducă înainte, pentru a evita căderea înapoi."
+            }
+          ]
+        }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-35-3-ex",
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "35.3 ROSTOGOLIRE ÎNAINTE CU PICIOARELE DEPĂRTATE — Așază cele 7 exerciții în ordinea numerotată originală din document (1–7).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "așezat depărtat: rulare pe spate și revenire înainte cu picioarele depărtate și întinse; 4x; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "așezat depărtat: rulare pe spate și revenire înainte cu picioarele depărtate și întinse; 4x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "așezat depărtat: rulare înapoi și revenire în șezând cu picioarele depărtate și așezarea mâinilor între picioare, cu ușoară ridicare a bazinului de pe sol; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "așezat depărtat: rulare înapoi și revenire în șezând cu picioarele depărtate și așezarea mâinilor între picioare, cu ușoară ridicare a bazinului de pe sol; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "șezând depărtat pe banca de gimnastică, cu mâinile sprijinite pe bancă între picioare: îndoirea trunchiului înainte, împingere din brațe și ridicarea corpului în stând depărtat; 4x; câte doi elevi așezați pe bancă, fiecare la câte un capăt al băncii; 10 bănci x 2 elevi pe bancă;",
+              "runs": [
+                {
+                  "text": "șezând depărtat pe banca de gimnastică, cu mâinile sprijinite pe bancă între picioare: îndoirea trunchiului înainte, împingere din brațe și ridicarea corpului în stând depărtat; 4x; câte doi elevi așezați pe bancă, fiecare la câte un capăt al băncii; 10 bănci x 2 elevi pe bancă;"
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "stând pe omoplați: rulare înainte cu depărtarea picioarelor și împingere în mâini, cu ridicare în stând depărtat; 6x; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "stând pe omoplați: rulare înainte cu depărtarea picioarelor și împingere în mâini, cu ridicare în stând depărtat; 6x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "așezat depărtat cu fața la capătul de sus al unui plan înclinat: rostogolire înainte cu picioarele depărtate; 4x; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "așezat depărtat cu fața la capătul de sus al unui plan înclinat: rostogolire înainte cu picioarele depărtate; 4x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "stând depărtat: rostogolire înainte în stând depărtat cu și fără ajutor; 8x; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "stând depărtat: rostogolire înainte în stând depărtat cu și fără ajutor; 8x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "combinații simple cu rostogolirea învățată; 3 min.; 3 linii x 10 elevi.",
+              "runs": [
+                {
+                  "text": "combinații simple cu rostogolirea învățată; 3 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-35-3-meth",
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "35.3 ROSTOGOLIRE ÎNAINTE CU PICIOARELE DEPĂRTATE — Așază cele 3 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Rulări și reveniri în așezat depărtat cu sprijin între picioare.",
+              "runs": [
+                {
+                  "text": "Rulări și reveniri în așezat depărtat cu sprijin între picioare."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Împingere în brațe pe bancă și rulare din stând pe omoplați.",
+              "runs": [
+                {
+                  "text": "Împingere în brațe pe bancă și rulare din stând pe omoplați."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Rostogolire înainte pe plan înclinat, apoi din stând depărtat cu și fără ajutor.",
+              "runs": [
+                {
+                  "text": "Rostogolire înainte pe plan înclinat, apoi din stând depărtat cu și fără ajutor."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Finalul elementului",
+          "back": "Poziția stând depărtat."
+        }
+      ],
+      "cloze": [
+        "1. Elementul se finalizează în poziția stând __________. [depărtat]"
+      ],
+      "quiz": [
+        "1. Cum se acordă ajutorul principal? a) Din față, la nivelul umerilor; b) Din lateral, la glezne; c) Fără ajutor — Răspuns: a — Explicație: Sprijină ridicarea trunchiului."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Cum se acordă ajutorul principal? a) Din față, la nivelul umerilor; b) Din lateral, la glezne; c) Fără ajutor",
+          "wrong_option": "b) Din lateral, la glezne",
+          "correct_option": "a) Din față, la nivelul umerilor",
+          "explanation": "Sprijină ridicarea trunchiului."
+        }
+      ]
+    },
+    {
+      "code": "35.4",
+      "title": "35.4 ROSTOGOLIRI ÎNAPOI PESTE UMĂR (CILINDRUL)",
+      "parentChapter": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
+      "theory": [
+        "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări",
+        "35.4 ROSTOGOLIRI ÎNAPOI PESTE UMĂR (CILINDRUL)",
+        "Se execută în plan sagital (antero-posterior), realizându-se un joc de unghiuri în articulațiile coxo-femurale și ale coloanei vertebrale, necesitând o bună orientare în spațiu. Descrierea tehnică: stând: îndoirea trunchiului înainte, așezarea mâinilor și a bazinului pe sol, urmată de o rulare pe spate, până când centrul de greutate ajunge deasupra omoplaților. În acest moment, se realizează o întindere a corpului spre verticală cu ducerea brațelor lateral și a capului pe umărul opus trecerii picioarelor. Se trece peste umăr și în continuare se execută o rulare pe piept (facială), abdomen, coapse, cu corpul în extensie mare; oprirea este în sprijin înainte culcat.",
+        "Exerciții / Metodica învățării (numerotare originală)",
+        "1. culcat facial: ridicarea corpului în extensie; 2 min.; 3 linii x 10 elevi;",
+        "2. culcat facial: partenerul îl ridică în extensie la 45 grade, cu indicația să mențină extensia și să contracte musculatura posterioară, după care îl lasă liber; 4x; 15 grupe x 2 elevi; fiecare elev din grupă execută de 4x;",
+        "3. șezând culcat sau stând: rulare înapoi, cu ridicarea corpului întins la verticală, cu ducerea brațelor lateral și a capului spre umărul opus trecerii picioarelor; 2 min.; 3 linii x 10 elevi;",
+        "4. culcat dorsal: cilindru înapoi cu ajutor, cu menținerea picioarelor la verticală, frânare și rulare încetinită; 4x; 15 grupe x 2 elevi; fiecare elev din grupă execută de 4x;",
+        "5. stând: cilindru cu ajutor în partea a doua; 6x; 15 grupe x 2 elevi;",
+        "6. stând cu brațele sus: cilindru cu și fără ajutor; 6x; 15 grupe x 2 elevi;",
+        "7. combinații cu cilindru; 4 min.; 3 linii x 10 elevi.",
+        "Ordine metodică (fără numerotare)",
+        "Extensia musculaturii posterioare din culcat facial (individual și cu partener).",
+        "Rulare înapoi cu orientarea capului spre umărul opus trecerii picioarelor.",
+        "Cilindru cu ajutor pe faze, apoi cu și fără ajutor din stând.",
+        "Greșeli de execuție și corectare",
+        "Ajutorul se acordă din lateral, apucând executantul de glezne, trecându-l prin fazele elementului, la început mai lent, pentru orientare. Greșeli de execuție: lipsa amortizării cu brațele la rulare înapoi; întinderea insuficientă a corpului la verticală; lipsa extensiei în timpul și după trecerea de verticală; îndoire în articulațiile coxo-femurale; așezarea incorectă a capului; lipsa controlului și orientării în spațiu."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "cls": "itit-tb-parent-tag",
+          "runs": [
+            {
+              "b": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ"
+            },
+            {
+              "text": " • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "tema-35-4",
+          "text": "35.4 ROSTOGOLIRI ÎNAPOI PESTE UMĂR (CILINDRUL)"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Se execută în plan sagital (antero-posterior), realizându-se un joc de unghiuri în articulațiile coxo-femurale și ale coloanei vertebrale, necesitând o bună orientare în spațiu. Descrierea tehnică: stând: îndoirea trunchiului înainte, așezarea mâinilor și a bazinului pe sol, urmată de o rulare pe spate, până când centrul de greutate ajunge deasupra omoplaților. În acest moment, se realizează o întindere a corpului spre verticală cu ducerea brațelor lateral și a capului pe umărul opus trecerii picioarelor. Se trece peste umăr și în continuare se execută o rulare pe piept (facială), abdomen, coapse, cu corpul în extensie mare; oprirea este în sprijin înainte culcat."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Exerciții / Metodica învățării (numerotare originală)",
+          "orderActivityId": "ord-35-4-ex"
+        },
+        {
+          "type": "ol",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "culcat facial: ridicarea corpului în extensie; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "culcat facial: partenerul îl ridică în extensie la 45 grade, cu indicația să mențină extensia și să contracte musculatura posterioară, după care îl lasă liber; 4x; 15 grupe x 2 elevi; fiecare elev din grupă execută de 4x;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "șezând culcat sau stând: rulare înapoi, cu ridicarea corpului întins la verticală, cu ducerea brațelor lateral și a capului spre umărul opus trecerii picioarelor; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "culcat dorsal: cilindru înapoi cu ajutor, cu menținerea picioarelor la verticală, frânare și rulare încetinită; 4x; 15 grupe x 2 elevi; fiecare elev din grupă execută de 4x;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "stând: cilindru cu ajutor în partea a doua; 6x; 15 grupe x 2 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "stând cu brațele sus: cilindru cu și fără ajutor; 6x; 15 grupe x 2 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "combinații cu cilindru; 4 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-4-ex"
+        },
+        {
+          "type": "h4",
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-35-4-meth"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Extensia musculaturii posterioare din culcat facial (individual și cu partener)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Rulare înapoi cu orientarea capului spre umărul opus trecerii picioarelor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Cilindru cu ajutor pe faze, apoi cu și fără ajutor din stând."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-4-meth"
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli de execuție și corectare"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Ajutorul se acordă din lateral, apucând executantul de glezne, trecându-l prin fazele elementului, la început mai lent, pentru orientare. Greșeli de execuție: lipsa amortizării cu brațele la rulare înapoi; întinderea insuficientă a corpului la verticală; lipsa extensiei în timpul și după trecerea de verticală; îndoire în articulațiile coxo-femurale; așezarea incorectă a capului; lipsa controlului și orientării în spațiu."
+            }
+          ]
+        }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-35-4-ex",
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "35.4 ROSTOGOLIRI ÎNAPOI PESTE UMĂR (CILINDRUL) — Așază cele 7 exerciții în ordinea numerotată originală din document (1–7).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "culcat facial: ridicarea corpului în extensie; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "culcat facial: ridicarea corpului în extensie; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "culcat facial: partenerul îl ridică în extensie la 45 grade, cu indicația să mențină extensia și să contracte musculatura posterioară, după care îl lasă liber; 4x; 15 grupe x 2 elevi; fiecare elev din grupă execută de 4x;",
+              "runs": [
+                {
+                  "text": "culcat facial: partenerul îl ridică în extensie la 45 grade, cu indicația să mențină extensia și să contracte musculatura posterioară, după care îl lasă liber; 4x; 15 grupe x 2 elevi; fiecare elev din grupă execută de 4x;"
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "șezând culcat sau stând: rulare înapoi, cu ridicarea corpului întins la verticală, cu ducerea brațelor lateral și a capului spre umărul opus trecerii picioarelor; 2 min.; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "șezând culcat sau stând: rulare înapoi, cu ridicarea corpului întins la verticală, cu ducerea brațelor lateral și a capului spre umărul opus trecerii picioarelor; 2 min.; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "culcat dorsal: cilindru înapoi cu ajutor, cu menținerea picioarelor la verticală, frânare și rulare încetinită; 4x; 15 grupe x 2 elevi; fiecare elev din grupă execută de 4x;",
+              "runs": [
+                {
+                  "text": "culcat dorsal: cilindru înapoi cu ajutor, cu menținerea picioarelor la verticală, frânare și rulare încetinită; 4x; 15 grupe x 2 elevi; fiecare elev din grupă execută de 4x;"
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "stând: cilindru cu ajutor în partea a doua; 6x; 15 grupe x 2 elevi;",
+              "runs": [
+                {
+                  "text": "stând: cilindru cu ajutor în partea a doua; 6x; 15 grupe x 2 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "stând cu brațele sus: cilindru cu și fără ajutor; 6x; 15 grupe x 2 elevi;",
+              "runs": [
+                {
+                  "text": "stând cu brațele sus: cilindru cu și fără ajutor; 6x; 15 grupe x 2 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "combinații cu cilindru; 4 min.; 3 linii x 10 elevi.",
+              "runs": [
+                {
+                  "text": "combinații cu cilindru; 4 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-35-4-meth",
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "35.4 ROSTOGOLIRI ÎNAPOI PESTE UMĂR (CILINDRUL) — Așază cele 3 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Extensia musculaturii posterioare din culcat facial (individual și cu partener).",
+              "runs": [
+                {
+                  "text": "Extensia musculaturii posterioare din culcat facial (individual și cu partener)."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Rulare înapoi cu orientarea capului spre umărul opus trecerii picioarelor.",
+              "runs": [
+                {
+                  "text": "Rulare înapoi cu orientarea capului spre umărul opus trecerii picioarelor."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Cilindru cu ajutor pe faze, apoi cu și fără ajutor din stând.",
+              "runs": [
+                {
+                  "text": "Cilindru cu ajutor pe faze, apoi cu și fără ajutor din stând."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Oprirea la cilindru",
+          "back": "În sprijin înainte culcat, cu extensie mare."
+        }
+      ],
+      "cloze": [
+        "1. Cilindrul se execută în plan __________ (antero-posterior). [sagital]"
+      ],
+      "quiz": [
+        "1. În ce poziție se finalizează cilindrul? a) Sprijin înainte culcat; b) Pe spate; c) Șezând — Răspuns: a — Explicație: După rularea pe piept, abdomen și coapse."
+      ],
+      "mistakes": [
+        {
+          "question": "1. În ce poziție se finalizează cilindrul? a) Sprijin înainte culcat; b) Pe spate; c) Șezând",
+          "wrong_option": "b) Pe spate",
+          "correct_option": "a) Sprijin înainte culcat",
+          "explanation": "După rularea pe piept, abdomen și coapse."
+        }
+      ]
+    },
+    {
+      "code": "35.5",
+      "title": "35.5 RĂSTURNĂRI — ROATA LATERALĂ",
+      "parentChapter": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
+      "theory": [
+        "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări",
+        "35.5 RĂSTURNĂRI — ROATA LATERALĂ",
+        "Caracterizare: răsturnările sunt elemente acrobatice cu caracter de rotare, în care greutatea corpului trece de pe picioare pe brațe și de pe brațe din nou pe picioare, fără ca altă parte a corpului să mai ia contact cu solul. Roata laterală este un element de bază în gimnastica acrobatică. Descrierea tehnică: stând cu umărul stâng spre direcția de deplasare: ridicarea piciorului stâng și a brațelor lateral sus, cu ușoară înclinare a corpului spre dreapta, privirea după brațul stâng; așezarea piciorului stâng pe sol, avântarea piciorului drept în sus-înapoi, așezarea palmelor succesiv pe sol (stâng–drept), trecere prin stând pe mâini cu picioarele depărtate, așezarea succesivă a tălpilor (drept–stâng) și ridicarea trunchiului în stând depărtat cu brațele sus.",
+        "Exerciții / Metodica învățării (numerotare originală)",
+        "1. culcat dorsal cu brațele sus: depărtarea picioarelor și încordarea musculaturii întregului corp în această poziție; 4x; pauză 10 secunde; 3 linii x 10 elevi;",
+        "2. culcat facial cu brațele sus: depărtarea picioarelor și menținerea poziției 3 secunde, cu mușchii fesieri încordați; 6x; 3 linii x 10 elevi;",
+        "3. stând pe mâini, sprijinit de scara fixă: depărtarea și apropierea picioarelor; 4x; 5 linii x 6 elevi;",
+        "4. escaladarea băncii, prin simularea răsturnării laterale, ridicând treptat picioarele cât mai sus; 3 min.; 5 linii x 6 elevi;",
+        "5. roata laterală cu așezarea mâinilor peste o minge medicinală, cu ajutor; 8x; 3 linii x 10 elevi;",
+        "6. roata laterală cu așezarea mâinilor pe un culoar hașurat sau pe semne marcate pe sol; 8x; 3 linii x 10 elevi;",
+        "7. includerea roții în combinații simple; 5 min.; 3 linii x 10 elevi.",
+        "Ordine metodică (fără numerotare)",
+        "Controlul depărtării picioarelor din culcat dorsal și facial.",
+        "Lucru pe verticală la scara fixă și escaladarea băncii.",
+        "Roata laterală peste minge medicinală / culoar marcat, apoi combinații simple.",
+        "Greșeli de execuție și corectare",
+        "Ajutorul se acordă din spatele executantului, apucându-l de mijloc (talie) cu mâna care corespunde direcției de deplasare – deasupra. Greșeli de execuție: răsucirea umerilor; îndoirea corpului; deviere din planul mișcării; așezarea mâinilor înapoia liniei picioarelor; apropierea sau forfecarea picioarelor în momentul trecerii prin stând pe mâini; îndoirea picioarelor sau a brațelor; lipsa împingerii în brațe în partea a doua a mișcării; așezarea pe genunchii îndoiți sau cădere pe bazin."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "cls": "itit-tb-parent-tag",
+          "runs": [
+            {
+              "b": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ"
+            },
+            {
+              "text": " • Transcriere integrală fără scurtări, numerotare 35 / 35.1 / 35.2 / 35.3 / 35.4 / 35.5, ordine metodică fără numerotare, greșeli, flashcarduri, grile și completări"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "tema-35-5",
+          "text": "35.5 RĂSTURNĂRI — ROATA LATERALĂ"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Caracterizare: răsturnările sunt elemente acrobatice cu caracter de rotare, în care greutatea corpului trece de pe picioare pe brațe și de pe brațe din nou pe picioare, fără ca altă parte a corpului să mai ia contact cu solul. Roata laterală este un element de bază în gimnastica acrobatică. Descrierea tehnică: stând cu umărul stâng spre direcția de deplasare: ridicarea piciorului stâng și a brațelor lateral sus, cu ușoară înclinare a corpului spre dreapta, privirea după brațul stâng; așezarea piciorului stâng pe sol, avântarea piciorului drept în sus-înapoi, așezarea palmelor succesiv pe sol (stâng–drept), trecere prin stând pe mâini cu picioarele depărtate, așezarea succesivă a tălpilor (drept–stâng) și ridicarea trunchiului în stând depărtat cu brațele sus."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Exerciții / Metodica învățării (numerotare originală)",
+          "orderActivityId": "ord-35-5-ex"
+        },
+        {
+          "type": "ol",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "culcat dorsal cu brațele sus: depărtarea picioarelor și încordarea musculaturii întregului corp în această poziție; 4x; pauză 10 secunde; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "culcat facial cu brațele sus: depărtarea picioarelor și menținerea poziției 3 secunde, cu mușchii fesieri încordați; 6x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "stând pe mâini, sprijinit de scara fixă: depărtarea și apropierea picioarelor; 4x; 5 linii x 6 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "escaladarea băncii, prin simularea răsturnării laterale, ridicând treptat picioarele cât mai sus; 3 min.; 5 linii x 6 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "roata laterală cu așezarea mâinilor peste o minge medicinală, cu ajutor; 8x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "roata laterală cu așezarea mâinilor pe un culoar hașurat sau pe semne marcate pe sol; 8x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "includerea roții în combinații simple; 5 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-5-ex"
+        },
+        {
+          "type": "h4",
+          "text": "Ordine metodică (fără numerotare)",
+          "orderActivityId": "ord-35-5-meth"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Controlul depărtării picioarelor din culcat dorsal și facial."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Lucru pe verticală la scara fixă și escaladarea băncii."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Roata laterală peste minge medicinală / culoar marcat, apoi combinații simple."
+                }
+              ]
+            }
+          ],
+          "orderActivityId": "ord-35-5-meth"
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli de execuție și corectare"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Ajutorul se acordă din spatele executantului, apucându-l de mijloc (talie) cu mâna care corespunde direcției de deplasare – deasupra. Greșeli de execuție: răsucirea umerilor; îndoirea corpului; deviere din planul mișcării; așezarea mâinilor înapoia liniei picioarelor; apropierea sau forfecarea picioarelor în momentul trecerii prin stând pe mâini; îndoirea picioarelor sau a brațelor; lipsa împingerii în brațe în partea a doua a mișcării; așezarea pe genunchii îndoiți sau cădere pe bazin."
+            }
+          ]
+        }
+      ],
+      "orderingActivities": [
+        {
+          "id": "ord-35-5-ex",
+          "kind": "exercises",
+          "title": "A. Ordonarea exercițiilor numerotate",
+          "subtitle": "35.5 RĂSTURNĂRI — ROATA LATERALĂ — Așază cele 7 exerciții în ordinea numerotată originală din document (1–7).",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "culcat dorsal cu brațele sus: depărtarea picioarelor și încordarea musculaturii întregului corp în această poziție; 4x; pauză 10 secunde; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "culcat dorsal cu brațele sus: depărtarea picioarelor și încordarea musculaturii întregului corp în această poziție; 4x; pauză 10 secunde; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "culcat facial cu brațele sus: depărtarea picioarelor și menținerea poziției 3 secunde, cu mușchii fesieri încordați; 6x; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "culcat facial cu brațele sus: depărtarea picioarelor și menținerea poziției 3 secunde, cu mușchii fesieri încordați; 6x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "stând pe mâini, sprijinit de scara fixă: depărtarea și apropierea picioarelor; 4x; 5 linii x 6 elevi;",
+              "runs": [
+                {
+                  "text": "stând pe mâini, sprijinit de scara fixă: depărtarea și apropierea picioarelor; 4x; 5 linii x 6 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 4,
+              "text": "escaladarea băncii, prin simularea răsturnării laterale, ridicând treptat picioarele cât mai sus; 3 min.; 5 linii x 6 elevi;",
+              "runs": [
+                {
+                  "text": "escaladarea băncii, prin simularea răsturnării laterale, ridicând treptat picioarele cât mai sus; 3 min.; 5 linii x 6 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 5,
+              "text": "roata laterală cu așezarea mâinilor peste o minge medicinală, cu ajutor; 8x; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "roata laterală cu așezarea mâinilor peste o minge medicinală, cu ajutor; 8x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 6,
+              "text": "roata laterală cu așezarea mâinilor pe un culoar hașurat sau pe semne marcate pe sol; 8x; 3 linii x 10 elevi;",
+              "runs": [
+                {
+                  "text": "roata laterală cu așezarea mâinilor pe un culoar hașurat sau pe semne marcate pe sol; 8x; 3 linii x 10 elevi;"
+                }
+              ]
+            },
+            {
+              "origNum": 7,
+              "text": "includerea roții în combinații simple; 5 min.; 3 linii x 10 elevi.",
+              "runs": [
+                {
+                  "text": "includerea roții în combinații simple; 5 min.; 3 linii x 10 elevi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ord-35-5-meth",
+          "kind": "method",
+          "title": "B. Ordonarea reperelor metodice",
+          "subtitle": "35.5 RĂSTURNĂRI — ROATA LATERALĂ — Așază cele 3 repere metodice (fără numerotare) în succesiunea explicită din document.",
+          "items": [
+            {
+              "origNum": 1,
+              "text": "Controlul depărtării picioarelor din culcat dorsal și facial.",
+              "runs": [
+                {
+                  "text": "Controlul depărtării picioarelor din culcat dorsal și facial."
+                }
+              ]
+            },
+            {
+              "origNum": 2,
+              "text": "Lucru pe verticală la scara fixă și escaladarea băncii.",
+              "runs": [
+                {
+                  "text": "Lucru pe verticală la scara fixă și escaladarea băncii."
+                }
+              ]
+            },
+            {
+              "origNum": 3,
+              "text": "Roata laterală peste minge medicinală / culoar marcat, apoi combinații simple.",
+              "runs": [
+                {
+                  "text": "Roata laterală peste minge medicinală / culoar marcat, apoi combinații simple."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Priza ajutorului la roata laterală",
+          "back": "Din spate, de mijloc (talie), cu mâna corespunzătoare direcției."
+        }
+      ],
+      "cloze": [
+        "1. Ajutorul la roata laterală se acordă din spatele executantului, apucându-l de __________. [mijloc]"
+      ],
+      "quiz": [
+        "1. Ce greșeală afectează planul mișcării la roata laterală? a) Răsucirea umerilor; b) Întinderea vârfurilor; c) Privirea spre direcția de deplasare — Răspuns: a — Explicație: Produce deviere din plan."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Ce greșeală afectează planul mișcării la roata laterală? a) Răsucirea umerilor; b) Întinderea vârfurilor; c) Privirea spre direcția de deplasare",
+          "wrong_option": "b) Întinderea vârfurilor",
+          "correct_option": "a) Răsucirea umerilor",
+          "explanation": "Produce deviere din plan."
+        }
       ]
     },
     {
       "code": "34-28M",
       "title": "28. Metodica gimnastică, Gimnastică acrobatică și Atletism — viteză / înălțime (material parțial — rezumat)",
       "theory": [
-        "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL — ÎN PREGĂTIRE): Tema 34 («Stând pe cap din ghemuit», cap-32 și cap-33-sub-010) și tema 28 («Alergarea de rezistență», cap-27) sunt acum active integral ca lecții separate (codurile 34 și 28). Sursa capitole25-34.docx NU conține materialul complet pentru celelalte 41 de subteme din cap-33 (cap-33-sub-001–009 și cap-33-sub-011–042: săritură peste ladă, poduri, sfori, cumpene, stând pe omoplați/mâini, rostogoliri, cilindru, roata laterală, alergare de viteză, săritura în lungime/înălțime, forme complementare), acestea rămânând «În pregătire».",
+        "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL — ÎN PREGĂTIRE): Tema 34 («Stând pe cap din ghemuit», cap-32 și cap-33-sub-010), tema 28 («Alergarea de rezistență», cap-27) și subtemele temei 35 (35.1–35.5: cap-33-sub-019, cap-33-sub-020, cap-33-sub-021, cap-33-sub-022 și cap-33-sub-024) sunt acum active integral ca lecții separate. Restul de 36 de subteme din cap-33 (săritură peste ladă, poduri, sfori, cumpene, stând pe omoplați/mâini, rostogoliri din ghemuit / din săritură, alergare de viteză, săritura în lungime/înălțime, forme complementare) rămân «În pregătire».",
         "5. Gimnastică — Stând pe cap din ghemuit, Sărituri cu sprijin și Gimnastică acrobatică (pp. 142–147)",
         "34. EXERCIȚII PENTRU ÎNVĂȚAREA STANDULUI PE CAP DIN GHEMUIT (1–7, ajutor din lateral cu o mână la bazin și cealaltă la gleznă).",
         "28. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ: Bazele metodice ale învățării săriturilor cu sprijin (succesiunea fazelor: aterizare, elan, pasul sărit și bătaia, primul zbor și sprijinul mâinilor, zborul al doilea), indicații metodice generale, 1. SĂRITURA ÎN SPRIJIN DEPĂRTAT PESTE CAPRĂ, 2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME.",
@@ -18201,7 +21358,7 @@ window.ITIT_CUPRINS_DATA = {
               "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL — ÎN PREGĂTIRE):"
             },
             {
-              "text": " Tema 34 («Stând pe cap din ghemuit», cap-32 și cap-33-sub-010) și tema 28 («Alergarea de rezistență», cap-27) sunt acum active integral ca lecții separate (codurile 34 și 28). Sursa capitole25-34.docx NU conține materialul complet pentru celelalte 41 de subteme din cap-33 (cap-33-sub-001–009 și cap-33-sub-011–042: săritură peste ladă, poduri, sfori, cumpene, stând pe omoplați/mâini, rostogoliri, cilindru, roata laterală, alergare de viteză, săritura în lungime/înălțime, forme complementare), acestea rămânând «În pregătire»."
+              "text": " Tema 34 («Stând pe cap din ghemuit», cap-32 și cap-33-sub-010), tema 28 («Alergarea de rezistență», cap-27) și subtemele temei 35 (35.1–35.5: cap-33-sub-019, cap-33-sub-020, cap-33-sub-021, cap-33-sub-022 și cap-33-sub-024) sunt acum active integral ca lecții separate. Restul de 36 de subteme din cap-33 (săritură peste ladă, poduri, sfori, cumpene, stând pe omoplați/mâini, rostogoliri din ghemuit / din săritură, alergare de viteză, săritura în lungime/înălțime, forme complementare) rămân «În pregătire»."
             }
           ]
         },
@@ -19009,7 +22166,12 @@ window.ITIT_CUPRINS_DATA = {
     "cap-30": "31-33",
     "cap-31": "31-33",
     "cap-32": "34",
-    "cap-33-sub-010": "34"
+    "cap-33-sub-010": "34",
+    "cap-33-sub-019": "35.1",
+    "cap-33-sub-020": "35.2",
+    "cap-33-sub-021": "35.3",
+    "cap-33-sub-022": "35.4",
+    "cap-33-sub-024": "35.5"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -19784,5 +22946,6 @@ window.ITIT_CUPRINS_DATA = {
   "source_content_extra_cap21_22_24": "capitol21-22.docx",
   "source_content_extra_ultimele_v3": "ultimelecapitole-v3.docx",
   "source_content_extra_ultimele_v4": "ultimelecapitole-v4.docx",
-  "source_content_extra_cap25_34": "capitole25-34.docx"
+  "source_content_extra_cap25_34": "capitole25-34.docx",
+  "source_content_extra_cap35": "capitol35.docx"
 };
