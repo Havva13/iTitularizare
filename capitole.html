@@ -3,12 +3,27 @@
 <head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Capitole — iTitularizare</title><link rel="stylesheet" href="assets/site.css?v=20261230v10"/>
 
 <style>
-. {
-  display: none;
+.cuprins-panel {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 16px; margin-bottom: 18px;
 }
-..open { display: block; }
+.cuprins-panel details {
+  margin: 6px 0; border: 1px solid var(--border); border-radius: 10px;
+  padding: 8px 12px; background: var(--card);
+}
+.cuprins-panel summary {
+  font-weight: 700; cursor: pointer; font-size: 14px; list-style: none;
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+}
+.cuprins-panel summary::-webkit-details-marker { display: none; }
+.cuprins-panel summary::after { content: "▾"; font-size: 12px; opacity: .7; }
+.cuprins-panel details[open] summary::after { content: "▴"; }
+.cuprins-lessons {
+  margin: 10px 0 2px; padding: 0; list-style: none; display: grid; gap: 6px;
+}
+.cuprins-badge {
+  font-size: 11.5px; opacity: .78; white-space: nowrap; flex-shrink: 0;
+}
 .toc-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
 .chap-item {
   width: 100%; text-align: left; background: var(--card); color: var(--text);
@@ -31,14 +46,31 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
 </style></head>
 <body>
 <header class="topbar">
-  <div class="topbar-left">
-    <a class="brand-mark" href="index.html">iT</a>
-    <a class="brand-title" href="index.html">iTitularizare</a>
-  </div>
-  <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Cuprins</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></nav>
-  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">⋮</button>
-</header>
-<div class="mobile-drawer" id="mobile-drawer"><div style="display:flex;justify-content:flex-end;margin-bottom:8px;"><button type="button" class="close-x" id="itit-drawer-close" aria-label="Închide meniul">×</button></div><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Cuprins</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
+    <div class="topbar-left">
+      <a class="brand-mark" href="index.html">iT</a>
+      <a class="brand-title" href="index.html">iTitularizare</a>
+    </div>
+    <nav class="nav-links" aria-label="Navigație principală">
+      <a class="nav-link" href="index.html">Acasă</a>
+      <a class="nav-link" href="blog.html">Blog</a>
+      <a class="nav-link active" href="capitole.html">Cuprins</a>
+      <a class="nav-link" href="calendar.html">Calendar</a>
+      <a class="nav-link" href="despre.html">Despre noi</a>
+      <a class="nav-link" href="examene.html">Examene</a>
+      <a class="nav-link" href="cont.html">Cont</a>
+    </nav>
+    <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Deschide meniul" aria-expanded="false" aria-controls="mobile-drawer">⋮</button>
+  </header>
+
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Meniu mobil">
+    <a class="nav-link" href="index.html">Acasă</a>
+    <a class="nav-link" href="blog.html">Blog</a>
+    <a class="nav-link active" href="capitole.html">Cuprins</a>
+    <a class="nav-link" href="calendar.html">Calendar</a>
+    <a class="nav-link" href="despre.html">Despre noi</a>
+    <a class="nav-link" href="examene.html">Examene</a>
+    <a class="nav-link" href="cont.html">Cont</a>
+  </nav><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Cuprins</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
 <main class="wrap">
   <section class="hero" id="cap-top">
     <div>
@@ -49,13 +81,19 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     <div class="actions">
       
       <button class="btn" id="mark-read-btn" type="button">Marchează citit</button>
-      <a class="btn" href="cont.html">Cont VIP</a>
+      <a class="btn" href="cont.html">Cont</a>
     </div>
   </section>
 
-  
-    
-    
+  <section class="cuprins-panel" id="cuprins-panel" aria-label="Cuprins capitole și lecții">
+    <div class="toc-head">
+      <div>
+        <h2 style="margin:0;font-size:18px;">Cuprins</h2>
+        <p class="status" style="margin:2px 0 0;">Capitolele și lecțiile numerotate (Titularizare Educație Fizică și Sport)</p>
+      </div>
+      <button type="button" class="btn" id="toggle-cuprins-btn" aria-expanded="true">Ascunde cuprinsul</button>
+    </div>
+    <div id="cuprins-list"></div>
   </section>
 
   <section class="panel">
@@ -95,11 +133,20 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
 (function(){
   const hb = document.getElementById("hamburger-btn");
   const dr = document.getElementById("mobile-drawer");
+  function setDrawerState(open){
+    if(!hb || !dr) return;
+    dr.classList.toggle("open", open);
+    hb.setAttribute("aria-expanded", String(open));
+    hb.textContent = open ? "×" : "⋮";
+  }
   if(hb && dr){
+    setDrawerState(false);
     hb.addEventListener("click", ()=>{
-      const open = dr.classList.toggle("open");
-      hb.setAttribute("aria-expanded", String(open));
-      hb.textContent = open ? "✕" : "☰";
+      const nextOpen = !dr.classList.contains("open");
+      setDrawerState(nextOpen);
+    });
+    dr.querySelectorAll("a").forEach(a=>{
+      a.addEventListener("click", ()=>setDrawerState(false));
     });
   }
   const sb = (LIVE_CONFIG.supabaseUrl && LIVE_CONFIG.supabaseAnonKey && window.supabase?.createClient)
@@ -121,110 +168,6 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   window.refreshItitSession = refreshSession;
   window.isVipUnlocked = () => Boolean(window.__ititDbVipActive) || isOwnerEmail(window.__ititCurrentUser?.email||"");
   document.addEventListener("DOMContentLoaded", ()=>refreshSession().then(info=>window.dispatchEvent(new CustomEvent("itit:auth-ready",{detail:info}))));
-})();
-</script>
-<script>
-(function(){
-  const payload = window.ITIT_CUPRINS_DATA;
-  function esc(s){
-    return String(s || "").replace(/[&<>"']/g, m => ({
-      "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-    }[m]));
-  }
-
-  document.querySelectorAll("header .nav-links a.nav-link, .mobile-drawer a.nav-link").forEach(a => {
-    const href = (a.getAttribute("href") || "").toLowerCase();
-    if (href.includes("capitole.html") || /^capitole$/i.test((a.textContent || "").trim())){
-      a.textContent = "Cuprins";
-      a.setAttribute("data-cuprins-trigger", "1");
-      a.setAttribute("aria-expanded", "false");
-    }
-  });
-
-  if (!payload || !Array.isArray(payload.cuprins)) return;
-
-  const existing = document.getElementById("itit-cuprins-menu");
-  if (existing) existing.remove();
-
-  const panel = document.createElement("div");
-  panel.id = "itit-cuprins-menu";
-  panel.setAttribute("role", "dialog");
-  panel.setAttribute("aria-label", "Cuprins complet");
-
-  const head = document.createElement("div");
-  head.style.cssText = "display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;position:sticky;top:0;background:#fff;padding:6px 0;border-bottom:1px solid #e2e8f0;";
-  head.innerHTML = '<strong style="font-size:16px;">Cuprins complet (Titularizare 2012)</strong>' +
-    '<button type="button" class="close-x" id="itit-cuprins-close-btn" aria-label="Închide cuprinsul">×</button>';
-  panel.appendChild(head);
-
-  const listWrap = document.createElement("div");
-  payload.cuprins.forEach(ch => {
-    const det = document.createElement("details");
-    det.style.cssText = "margin:6px 0;border:1px solid #e2e8f0;border-radius:10px;padding:8px 12px;background:#f8fafc;";
-    const sum = document.createElement("summary");
-    sum.style.cssText = "font-weight:700;cursor:pointer;";
-    sum.textContent = ch.title;
-    det.appendChild(sum);
-
-    const handleSelect = (itemObj) => {
-      const url = "capitole.html?item=" + encodeURIComponent(itemObj.id) + "#" + encodeURIComponent(itemObj.id);
-      if (location.pathname.endsWith("capitole.html") && typeof window.__ITIT_SELECT_ITEM === "function"){
-        panel.style.display = "none";
-        window.__ITIT_SELECT_ITEM(itemObj);
-      } else {
-        location.href = url;
-      }
-    };
-
-    if (Array.isArray(ch.items) && ch.items.length){
-      const ul = document.createElement("ul");
-      ul.style.cssText = "margin:8px 0 0 12px;padding:0;list-style:none;display:grid;gap:6px;";
-      ch.items.forEach(it => {
-        const li = document.createElement("li");
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "btn";
-        btn.style.cssText = "width:100%;text-align:left;justify-content:space-between;display:flex;gap:8px;";
-        const isAvail = (it.status === "disponibil" && !!it.lesson_code) || !!it.theory_only_ref;
-        const badge = (it.status === "disponibil" && !!it.lesson_code) ? "Disponibil" : (it.theory_only_ref ? "Teorie disponibilă" : "În pregătire");
-        btn.innerHTML = '<span>' + esc(it.title) + '</span><span style="font-size:12px;opacity:.75;">' + badge + '</span>';
-        btn.addEventListener("click", () => handleSelect(it));
-        li.appendChild(btn);
-        ul.appendChild(li);
-      });
-      det.appendChild(ul);
-    } else {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "btn";
-      btn.style.cssText = "margin-top:8px;width:100%;text-align:left;justify-content:space-between;display:flex;";
-      btn.innerHTML = '<span>' + esc(ch.title) + '</span><span style="font-size:12px;opacity:.75;">În pregătire</span>';
-      btn.addEventListener("click", () => handleSelect({id: ch.id, title: ch.title, status: "in_pregatire", lesson_code: null}));
-      det.appendChild(btn);
-    }
-    listWrap.appendChild(det);
-  });
-  panel.appendChild(listWrap);
-  document.body.appendChild(panel);
-
-  function togglePanel(forceState){
-    const next = typeof forceState === "boolean" ? forceState : (panel.style.display !== "block");
-    panel.style.display = next ? "block" : "none";
-    document.querySelectorAll('[data-cuprins-trigger="1"]').forEach(el => el.setAttribute("aria-expanded", next ? "true" : "false"));
-  }
-
-  document.querySelectorAll('[data-cuprins-trigger="1"]').forEach(el => {
-    el.addEventListener("click", (e) => {
-      e.preventDefault();
-      const drawer = document.getElementById("mobile-drawer");
-      if (drawer) drawer.classList.remove("open");
-      togglePanel();
-    });
-  });
-
-  const closeBtn = document.getElementById("itit-cuprins-close-btn");
-  if (closeBtn) closeBtn.addEventListener("click", () => togglePanel(false));
-  document.addEventListener("keydown", e => { if (e.key === "Escape") togglePanel(false); });
 })();
 </script>
 <script>
@@ -517,10 +460,95 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     });
   }
 
+  const IS_NUMBERED_CHAPTER = (title) => /^\s*\d+\./.test(String(title || ""));
+  const IS_NUMBERED_LESSON = (title) => /^\s*\d+(?:\.\d+)+\.?\s*/.test(String(title || ""));
+
+  const filteredChapters = (payload.cuprins || [])
+    .filter(ch => IS_NUMBERED_CHAPTER(ch.title))
+    .map(ch => ({
+      id: ch.id,
+      title: ch.title,
+      items: (Array.isArray(ch.items) ? ch.items : []).filter(it => IS_NUMBERED_LESSON(it.title))
+    }));
+
+  let activeItemId = null;
+
+  function highlightActiveCuprins(id){
+    activeItemId = id || null;
+    document.querySelectorAll("#cuprins-list .chap-item").forEach(btn => {
+      const isAct = btn.getAttribute("data-item-id") === activeItemId;
+      btn.classList.toggle("active", isAct);
+      if (isAct){
+        const det = btn.closest("details");
+        if (det) det.open = true;
+      }
+    });
+  }
+
+  function renderCuprins(){
+    const wrap = document.getElementById("cuprins-list");
+    if (!wrap) return;
+    wrap.innerHTML = "";
+    filteredChapters.forEach((ch, idx) => {
+      if (ch.items.length){
+        const det = document.createElement("details");
+        if (idx === 0) det.open = true;
+        const sum = document.createElement("summary");
+        sum.innerHTML = '<span>' + esc(ch.title) + '</span><span class="cuprins-badge">' + ch.items.length + ' lecții</span>';
+        det.appendChild(sum);
+
+        const ul = document.createElement("ul");
+        ul.className = "cuprins-lessons";
+        ch.items.forEach(it => {
+          const li = document.createElement("li");
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chap-item";
+          btn.setAttribute("data-item-id", it.id);
+          const isAvail = it.status === "disponibil" && !!it.lesson_code;
+          const badge = isAvail ? "Disponibil" : "În pregătire";
+          btn.innerHTML = '<span>' + esc(it.title) + '</span><span class="cuprins-badge">' + badge + '</span>';
+          btn.addEventListener("click", () => {
+            window.__ITIT_SELECT_ITEM(it);
+            const topEl = document.getElementById("cap-top");
+            if (topEl) topEl.scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+          li.appendChild(btn);
+          ul.appendChild(li);
+        });
+        det.appendChild(ul);
+        wrap.appendChild(det);
+      } else {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chap-item";
+        btn.setAttribute("data-item-id", ch.id);
+        btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="cuprins-badge">În pregătire</span>';
+        btn.addEventListener("click", () => {
+          window.__ITIT_SELECT_ITEM({ id: ch.id, title: ch.title, status: "in_pregatire", lesson_code: null });
+          const topEl = document.getElementById("cap-top");
+          if (topEl) topEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+        wrap.appendChild(btn);
+      }
+    });
+  }
+
+  const toggleCuprinsBtn = document.getElementById("toggle-cuprins-btn");
+  const cuprinsListEl = document.getElementById("cuprins-list");
+  if (toggleCuprinsBtn && cuprinsListEl){
+    toggleCuprinsBtn.addEventListener("click", () => {
+      const hidden = cuprinsListEl.classList.toggle("hidden");
+      toggleCuprinsBtn.textContent = hidden ? "Afișează cuprinsul" : "Ascunde cuprinsul";
+      toggleCuprinsBtn.setAttribute("aria-expanded", String(!hidden));
+    });
+  }
+
   window.__ITIT_SELECT_ITEM = function(item){
     const id = item && item.id ? item.id : "";
     const meta = id && itemMetaById[id] ? itemMetaById[id] : null;
     const mappedCode = id && itemMap[id] ? itemMap[id] : null;
+    highlightActiveCuprins(id);
     if (mappedCode && lessonByCode[mappedCode]){
       renderLesson(lessonByCode[mappedCode], meta ? meta.chapter.title : "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
       showTab("teorie");
@@ -535,18 +563,36 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     showTab("teorie");
   };
 
+  renderCuprins();
+
+  const SLUG_MAP = {
+    "notiuni-fundamentale": "cap-02-sub-001",
+    "calitati-motrice": "cap-02-sub-016",
+    "lectia-efs": "cap-16",
+    "atletism-lungime": "cap-26"
+  };
+
   const params = new URLSearchParams(location.search);
-  const itemParam = params.get("item") || (location.hash ? location.hash.slice(1) : "");
+  const slugParam = params.get("slug") || "";
+  const itemParam = params.get("item") || (slugParam && SLUG_MAP[slugParam]) || (location.hash ? location.hash.slice(1) : "");
   if (itemParam && itemMap[itemParam] && lessonByCode[itemMap[itemParam]]){
     const meta = itemMetaById[itemParam];
     renderLesson(lessonByCode[itemMap[itemParam]], meta ? meta.chapter.title : "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
+    highlightActiveCuprins(itemParam);
     showTab("teorie");
   } else if (itemParam && itemMetaById[itemParam]){
     renderInPreparation(itemMetaById[itemParam].item);
+    highlightActiveCuprins(itemParam);
+    showTab("teorie");
+  } else if (itemParam && filteredChapters.some(c => c.id === itemParam)){
+    const ch = filteredChapters.find(c => c.id === itemParam);
+    renderInPreparation({ id: ch.id, title: ch.title, status: "in_pregatire" });
+    highlightActiveCuprins(ch.id);
     showTab("teorie");
   } else {
     const firstLesson = payload.lessons_1_1_22[0];
     renderLesson(firstLesson, "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
+    highlightActiveCuprins("cap-02-sub-001");
     showTab("teorie");
   }
 })();
