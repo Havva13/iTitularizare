@@ -534,9 +534,13 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   // Build lookup by unique item_id -> chapter & item
   const itemMetaById = {};
   (payload.cuprins || []).forEach(ch => {
-    (ch.items || []).forEach(it => {
-      itemMetaById[it.id] = { chapter: ch, item: it };
-    });
+    if (Array.isArray(ch.items) && ch.items.length){
+      ch.items.forEach(it => {
+        itemMetaById[it.id] = { chapter: ch, item: it };
+      });
+    } else if (ch && ch.id){
+      itemMetaById[ch.id] = { chapter: ch, item: ch };
+    }
   });
 
   function esc(s){
@@ -1122,7 +1126,7 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   window.__ITIT_SELECT_ITEM = function(item){
     const id = item && item.id ? item.id : "";
     const meta = id && itemMetaById[id] ? itemMetaById[id] : null;
-    const mappedCode = id && itemMap[id] ? itemMap[id] : null;
+    const mappedCode = id && itemMap[id] ? itemMap[id] : (meta && meta.item && meta.item.status === "disponibil" && meta.item.lesson_code ? meta.item.lesson_code : null);
     highlightActiveCuprins(id);
     if (mappedCode && lessonByCode[mappedCode]){
       renderLesson(lessonByCode[mappedCode], meta ? meta.chapter.title : "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
@@ -1164,7 +1168,12 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     showTab("teorie");
   } else if (itemParam && filteredChapters.some(c => c.id === itemParam)){
     const ch = filteredChapters.find(c => c.id === itemParam);
-    renderInPreparation({ id: ch.id, title: ch.title, status: "in_pregatire" });
+    const chCode = itemMap[ch.id] || (ch.status === "disponibil" && ch.lesson_code ? ch.lesson_code : null);
+    if (chCode && lessonByCode[chCode]){
+      renderLesson(lessonByCode[chCode], ch.title);
+    } else {
+      renderInPreparation({ id: ch.id, title: ch.title, status: "in_pregatire" });
+    }
     highlightActiveCuprins(ch.id);
     showTab("teorie");
   } else {
@@ -1350,13 +1359,18 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
       det.appendChild(ul);
       listEl.appendChild(det);
     } else {
+      const mappedCode = (payload && payload.lesson_item_map && payload.lesson_item_map[ch.id]) || (ch.status === "disponibil" && ch.lesson_code ? ch.lesson_code : null);
+      const hasLesson = Boolean(mappedCode && payload && Array.isArray(payload.lessons_1_1_22) && payload.lessons_1_1_22.some(function(l){ return l.code === mappedCode; }));
+      const isAvail = hasLesson;
+      const badgeCls = isAvail ? "menu-cuprins-badge is-avail" : "menu-cuprins-badge";
+      const badgeTxt = isAvail ? "Disponibil" : "În pregătire";
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "menu-cuprins-item menu-cuprins-item-standalone";
       btn.setAttribute("data-item-id", ch.id);
-      btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="menu-cuprins-badge">În pregătire</span>';
+      btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="' + badgeCls + '">' + badgeTxt + '</span>';
       btn.addEventListener("click", function(){
-        handleSelect({ id: ch.id, title: ch.title, status: "in_pregatire", lesson_code: null });
+        handleSelect({ id: ch.id, title: ch.title, status: isAvail ? "disponibil" : "in_pregatire", lesson_code: isAvail ? mappedCode : null });
       });
       listEl.appendChild(btn);
     }

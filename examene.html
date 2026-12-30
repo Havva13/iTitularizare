@@ -300,13 +300,18 @@
       det.appendChild(ul);
       listEl.appendChild(det);
     } else {
+      const mappedCode = (payload && payload.lesson_item_map && payload.lesson_item_map[ch.id]) || (ch.status === "disponibil" && ch.lesson_code ? ch.lesson_code : null);
+      const hasLesson = Boolean(mappedCode && payload && Array.isArray(payload.lessons_1_1_22) && payload.lessons_1_1_22.some(function(l){ return l.code === mappedCode; }));
+      const isAvail = hasLesson;
+      const badgeCls = isAvail ? "menu-cuprins-badge is-avail" : "menu-cuprins-badge";
+      const badgeTxt = isAvail ? "Disponibil" : "În pregătire";
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "menu-cuprins-item menu-cuprins-item-standalone";
       btn.setAttribute("data-item-id", ch.id);
-      btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="menu-cuprins-badge">În pregătire</span>';
+      btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="' + badgeCls + '">' + badgeTxt + '</span>';
       btn.addEventListener("click", function(){
-        handleSelect({ id: ch.id, title: ch.title, status: "in_pregatire", lesson_code: null });
+        handleSelect({ id: ch.id, title: ch.title, status: isAvail ? "disponibil" : "in_pregatire", lesson_code: isAvail ? mappedCode : null });
       });
       listEl.appendChild(btn);
     }
