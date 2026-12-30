@@ -616,128 +616,128 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-08-sub-001",
           "title": "1. Vârsta antepubertară (școlară mică-clasele I-V; 6-11 ani)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-002",
           "title": "1.1. Particularități morfologice (somatice)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-003",
           "title": "1.2. Particularități funcționale",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-004",
           "title": "1.3. Particularități psihice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-005",
           "title": "1.4. Particularități motrice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-006",
           "title": "Aplicatii practice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-007",
           "title": "2. Vârsta pubertară (școlară mijlocie-clasele V-IX; 11-14 ani)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-008",
           "title": "2.1. Particularități morfologice (somatice)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-009",
           "title": "2.2. Particularități funcționale",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-010",
           "title": "2.3. Particularități psihice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-011",
           "title": "2.4. Particularități motrice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-012",
           "title": "Aplicatii practice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-013",
           "title": "3. Vârsta postpubertară (școlară mare-clasele IX-XII; 14-18)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-014",
           "title": "3.1. Particularități morfologice (somatice)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-015",
           "title": "3.2. Particularități funcționale",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-016",
           "title": "2.3. Particularități psihice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-017",
           "title": "2.4. Particularități motrice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         },
         {
           "id": "cap-08-sub-018",
           "title": "Aplicatii practice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "7",
+          "status": "disponibil",
+          "lesson_code": "7"
         }
       ]
     },
@@ -748,79 +748,79 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-09-sub-001",
           "title": "Definitie",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-002",
           "title": "sarcini formative concrete ale învățării motrice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-003",
           "title": "tipuri de învățare motrică",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-004",
           "title": "a) După modul în care se administrează \"experiența umană\" care urmează să fie însușită",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-005",
           "title": "b) După modul de abordare a deprinderilor motrice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-006",
           "title": "c) După tipul de învățare a deprinderilor motrice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-007",
           "title": "etape in formarea deprinderilor motrice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-008",
           "title": "1. ETAPA INITIERII",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-009",
           "title": "2. ETAPA CONSOLIDĂRII DEPRINDERILOR MOTRICE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-010",
           "title": "3. ETAPA PERFECȚIONĂRII DEPRINDERILOR MOTRICE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         },
         {
           "id": "cap-09-sub-011",
           "title": "Transferul și interferenta în învățarea motrică",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "8",
+          "status": "disponibil",
+          "lesson_code": "8"
         }
       ]
     },
@@ -831,37 +831,37 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-10-sub-001",
           "title": "Definiție",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "9",
+          "status": "disponibil",
+          "lesson_code": "9"
         },
         {
           "id": "cap-10-sub-002",
           "title": "Tipuri (categorii) de cunoștințe teoretice care pot fi transmise in procesul practicării exercițiilor fizice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "9",
+          "status": "disponibil",
+          "lesson_code": "9"
         },
         {
           "id": "cap-10-sub-003",
           "title": "Metodologia formarii cunoștințelor de specialitate",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "9",
+          "status": "disponibil",
+          "lesson_code": "9"
         },
         {
           "id": "cap-10-sub-004",
           "title": "Metode",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "9",
+          "status": "disponibil",
+          "lesson_code": "9"
         },
         {
           "id": "cap-10-sub-005",
           "title": "Cerințe",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "9",
+          "status": "disponibil",
+          "lesson_code": "9"
         }
       ]
     },
@@ -8357,6 +8357,945 @@ window.ITIT_CUPRINS_DATA = {
           ]
         }
       ]
+    },
+    {
+      "code": "7",
+      "title": "7. Caracteristicile motricității la vârstele școlarității",
+      "theory": [
+        "Periodizarea biologică este prioritară față de cea cronologică, întrucât vârsta fiziologică nu coincide întotdeauna cu etapele de școlarizare. Grupele de vârstă stabilite sunt:",
+        "1. Vârsta antepubertară (școlară mică, clasele I–V; 6–11 ani);",
+        "2. Vârsta pubertară (școlară mijlocie, clasele V–IX; 11–14 ani);",
+        "3. Vârsta postpubertară (școlară mare, clasele IX–XII; 14–18 ani), cu trei subetape: preadolescența (14–16 ani), adolescența (16–18 ani) și adolescența prelungită (18–25 ani).",
+        "1. VÂRSTA ANTEPUBERTARĂ (ȘCOLARĂ MICĂ — CLASELE I–V; 6–11 ANI)",
+        "1.1. Particularități morfologice (somatice)",
+        "Ritmul creșterii scade la debutul etapei și se intensifică spre finalul ciclului primar; greutatea crește cu cca. 10 kg (la 10 ani ~30 kg), iar înălțimea cu cca. 20 cm (130–132 cm).",
+        "Diferențe de sex: la fete, accelerarea creșterii legată de pubertate oprește mai devreme creșterea membrelor inferioare (trunchiul devine mai lung); la băieți, creșterea membrelor inferioare continuă până la 15 ani (crește anvergura).",
+        "Sistemul osos și muscular: crește rezistența și duritatea oaselor, masa musculară generală și musculatura fină a mâinilor; posturile incorecte sau ghiozdanele grele pot favoriza deviații ale coloanei vertebrale.",
+        "1.2. Particularități funcționale",
+        "Cardio-vascular: reacție puternică, dar neeconomică la efort; reglare încă imperfectă până la 7 ani.",
+        "Respirator: formă apropiată de adult, volum redus, musculatura accesorie insuficient dezvoltată; capacitatea de efort crește, dar rămâne sub nivel maxim.",
+        "Sistem nervos: predomină excitația; inhibiția de diferențiere este redusă, iar maturarea ariei motorii corticale se apropie de final în jurul vârstei de 13–14 ani.",
+        "Endocrin: rol marcat al timusului, tiroidei, epifizei și hipofizei.",
+        "1.3. Particularități psihice și 1.4. Particularități motrice",
+        "Psihic: memorie predominant mecanică și involuntară; ascensiunea analizatorilor auditiv și vizual; percepția capătă nuanțe, dar orientarea spațio-temporală se consolidează treptat.",
+        "Motric: mobilitate articulară favorabilă, forță relativ redusă, învățare motrică rapidă dar cu nevoie de repetare sistematică; la alergare și săritura în lungime se perfecționează ritmul și coordonarea.",
+        "Aplicații practice: postură corectă, atenție la musculatura extensoare a spatelui/gâtului, evitarea eforturilor mari de forță/rezistență și a solicitărilor statice excesive.",
+        "2. VÂRSTA PUBERTARĂ (ȘCOLARĂ MIJLOCIE — CLASELE V–IX; 11–14 ANI)",
+        "Somatic (2.1): dimorfism sexual accentuat, puseu de creștere (12–14 ani), posibile dizarmonii (anvergura poate depăși înălțimea), sistem articular mai fragil.",
+        "Funcțional (2.2): dezvoltare accelerată cardio-vasculară și respiratorie (capacitatea vitală crește de la ~2000 cm³ la 12 ani la ~3000 cm³ la 15 ani), dar cu labilitate și oboseală ușoară; plasticitate corticală ridicată, excitație și iradiere dominante.",
+        "Psihic (2.3): gândirea evoluează spre analiză, sinteză și abstractizare; memoria devine logică; atenția și voința se consolidează.",
+        "Motric și aplicații (2.4): etapă favorabilă însușirii tehnicilor sportive, vitezei pe distanțe scurte, detentei și coordonării; pauze de refacere mai lungi; diferențe de preferințe între băieți (forță/azvârlire) și fete (expresivitate/împingere).",
+        "3. VÂRSTA POSTPUBERTARĂ (ȘCOLARĂ MARE — CLASELE IX–XII; 14–18 ANI)",
+        "Somatic (3.1): creșterea în lungime încetinește (1–2 cm/an între 16–18 ani), crește grosimea compactei osoase; osificarea completă a centrelor se finalizează mai târziu (20–25 ani).",
+        "Funcțional (3.2): vascularizare și economie a efortului apropiate de adult (ex. FC repaus ~70 b/min în clasa a X-a, ~64 b/min în clasa a XII-a), echilibru mai bun excitație–inhibiție, dar sensibilitate la suprasolicitare prelungită.",
+        "Psihic și motric (2.3 / 2.4 din sursă): profilul personalității se conturează; forța (prin hipertrofie) și rezistența se dezvoltă eficient, viteza pură are limite fiziologice mai strânse; accent pe viteză în regim de rezistență, intervale de refacere adecvate și limitarea contracțiilor izometrice maxime repetate."
+      ],
+      "flashcards": [
+        {
+          "q": "Periodizarea biologică",
+          "a": "Antepubertară (6–11 ani), pubertară (11–14 ani), postpubertară (14–18 ani; prelungită 18–25 ani)."
+        },
+        {
+          "q": "Antepubertară — Aplicații",
+          "a": "Postură corectă, extensori spate/gât, evitarea forței/rezistenței maximale."
+        },
+        {
+          "q": "Pubertară — Repere",
+          "a": "Puseu de creștere, labilitate funcțională, fereastră bună pentru tehnici sportive și detentă."
+        },
+        {
+          "q": "Postpubertară — Repere",
+          "a": "Apropiere de parametrii adultului, hipertrofie musculară, refacere și prudență la izometrie."
+        }
+      ],
+      "cloze": [
+        "1. Periodizarea ______ primează față de cea cronologică. [biologică] — Explicație: Corelează maturarea cu efortul.",
+        "2. La pubertate apar frecvent ______ de creștere și labilitate funcțională. [puseuri] — Explicație: Necesită adaptarea volumului.",
+        "3. În postpubertate, ______ musculară susține creșterea forței. [hipertrofia] — Explicație: Alături de refacerea adecvată."
+      ],
+      "quiz": [
+        "1. Care reper este prioritar în analiza motricității la școlari? a) vârsta calendaristică; b) periodizarea biologică; c) grupa sanguină; d) numărul de ore — Răspuns: b. Explicație: Vârsta fiziologică ghidează dozarea.",
+        "2. În etapa antepubertară, memoria este predominant: a) logică; b) mecanică și involuntară; c) abstractă; d) tardivă — Răspuns: b. Explicație: Se consolidează prin joc și repetare.",
+        "3. Ce se recomandă la vârsta antepubertară? a) eforturi maxime de forță; b) atenție la postură și evitarea supraîncărcărilor; c) izometrie intensă; d) absența pauzelor — Răspuns: b. Explicație: Protejează aparatul locomotor în formare.",
+        "4. La pubertate, capacitatea vitală (conform textului): a) scade; b) crește de la ~2000 cm³ la ~3000 cm³; c) rămâne constantă; d) se dublează la 6 ani — Răspuns: b. Explicație: Reflectă maturizarea toraco-pulmonară.",
+        "5. În pubertate, sistemul cardio-vascular manifestă: a) stabilitate absolută; b) labilitate și oboseală ușoară; c) absența reacției la efort; d) bradicardie severă — Răspuns: b. Explicație: Impune dozare atentă și pauze.",
+        "6. Sudarea completă a centrelor de osificare are loc, în general, la: a) 10 ani; b) 20–25 ani; c) 6 ani; d) 12 ani — Răspuns: b. Explicație: După încheierea etapei școlare.",
+        "7. În postpubertate, dezvoltarea forței se sprijină pe: a) hipertrofie musculară; b) lipsa antrenamentului; c) repaus absolut; d) imobilizare — Răspuns: a. Explicație: Mai accentuată la băieți.",
+        "8. La vârsta postpubertară, ce se limitează ca volum repetat? a) alergarea ușoară; b) contracțiile izometrice mari și repetate; c) mobilitatea; d) respirația — Răspuns: b. Explicație: Prevenirea suprasolicitării.",
+        "9. Câte subetape are vârsta postpubertară în text? a) 2; b) 3; c) 4; d) 5 — Răspuns: b. Explicație: Preadolescența, adolescența, adolescența prelungită.",
+        "10. Care factor influențează cel mai mult stabilizarea mișcărilor la 6–11 ani? a) repetarea sistematică; b) o singură execuție; c) lipsa feedback-ului; d) renunțarea la joc — Răspuns: a. Explicație: Fixează structurile motrice noi."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care reper este prioritar în analiza motricității la școlari? a) vârsta calendaristică; b) periodizarea biologică; c) grupa sanguină; d) numărul de ore",
+          "wrong_option": "a) vârsta calendaristică",
+          "correct_option": "b) periodizarea biologică",
+          "explanation": "Vârsta fiziologică ghidează dozarea."
+        },
+        {
+          "question": "2. În etapa antepubertară, memoria este predominant: a) logică; b) mecanică și involuntară; c) abstractă; d) tardivă",
+          "wrong_option": "a) logică",
+          "correct_option": "b) mecanică și involuntară",
+          "explanation": "Se consolidează prin joc și repetare."
+        },
+        {
+          "question": "3. Ce se recomandă la vârsta antepubertară? a) eforturi maxime de forță; b) atenție la postură și evitarea supraîncărcărilor; c) izometrie intensă; d) absența pauzelor",
+          "wrong_option": "a) eforturi maxime de forță",
+          "correct_option": "b) atenție la postură și evitarea supraîncărcărilor",
+          "explanation": "Protejează aparatul locomotor în formare."
+        },
+        {
+          "question": "4. La pubertate, capacitatea vitală (conform textului): a) scade; b) crește de la ~2000 cm³ la ~3000 cm³; c) rămâne constantă; d) se dublează la 6 ani",
+          "wrong_option": "a) scade",
+          "correct_option": "b) crește de la ~2000 cm³ la ~3000 cm³",
+          "explanation": "Reflectă maturizarea toraco-pulmonară."
+        },
+        {
+          "question": "5. În pubertate, sistemul cardio-vascular manifestă: a) stabilitate absolută; b) labilitate și oboseală ușoară; c) absența reacției la efort; d) bradicardie severă",
+          "wrong_option": "a) stabilitate absolută",
+          "correct_option": "b) labilitate și oboseală ușoară",
+          "explanation": "Impune dozare atentă și pauze."
+        },
+        {
+          "question": "6. Sudarea completă a centrelor de osificare are loc, în general, la: a) 10 ani; b) 20–25 ani; c) 6 ani; d) 12 ani",
+          "wrong_option": "a) 10 ani",
+          "correct_option": "b) 20–25 ani",
+          "explanation": "După încheierea etapei școlare."
+        },
+        {
+          "question": "7. În postpubertate, dezvoltarea forței se sprijină pe: a) hipertrofie musculară; b) lipsa antrenamentului; c) repaus absolut; d) imobilizare",
+          "wrong_option": "b) lipsa antrenamentului",
+          "correct_option": "a) hipertrofie musculară",
+          "explanation": "Mai accentuată la băieți."
+        },
+        {
+          "question": "8. La vârsta postpubertară, ce se limitează ca volum repetat? a) alergarea ușoară; b) contracțiile izometrice mari și repetate; c) mobilitatea; d) respirația",
+          "wrong_option": "a) alergarea ușoară",
+          "correct_option": "b) contracțiile izometrice mari și repetate",
+          "explanation": "Prevenirea suprasolicitării."
+        },
+        {
+          "question": "9. Câte subetape are vârsta postpubertară în text? a) 2; b) 3; c) 4; d) 5",
+          "wrong_option": "a) 2",
+          "correct_option": "b) 3",
+          "explanation": "Preadolescența, adolescența, adolescența prelungită."
+        },
+        {
+          "question": "10. Care factor influențează cel mai mult stabilizarea mișcărilor la 6–11 ani? a) repetarea sistematică; b) o singură execuție; c) lipsa feedback-ului; d) renunțarea la joc",
+          "wrong_option": "b) o singură execuție",
+          "correct_option": "a) repetarea sistematică",
+          "explanation": "Fixează structurile motrice noi."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Periodizarea biologică"
+            },
+            {
+              "text": " este "
+            },
+            {
+              "b": "prioritară față de cea cronologică"
+            },
+            {
+              "text": ", întrucât vârsta fiziologică nu coincide întotdeauna cu etapele de școlarizare. Grupele de vârstă stabilite sunt:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "start": 1,
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Vârsta antepubertară"
+                },
+                {
+                  "text": " (școlară mică, clasele I–V; 6–11 ani);"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Vârsta pubertară"
+                },
+                {
+                  "text": " (școlară mijlocie, clasele V–IX; 11–14 ani);"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Vârsta postpubertară"
+                },
+                {
+                  "text": " (școlară mare, clasele IX–XII; 14–18 ani), cu trei subetape: "
+                },
+                {
+                  "b": "preadolescența"
+                },
+                {
+                  "text": " (14–16 ani), "
+                },
+                {
+                  "b": "adolescența"
+                },
+                {
+                  "text": " (16–18 ani) și "
+                },
+                {
+                  "b": "adolescența prelungită"
+                },
+                {
+                  "text": " (18–25 ani)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "1. VÂRSTA ANTEPUBERTARĂ (ȘCOLARĂ MICĂ — CLASELE I–V; 6–11 ANI)"
+        },
+        {
+          "type": "h4",
+          "text": "1.1. Particularități morfologice (somatice)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Ritmul creșterii"
+                },
+                {
+                  "text": " scade la debutul etapei și se intensifică spre finalul ciclului primar; greutatea crește cu "
+                },
+                {
+                  "b": "cca. 10 kg"
+                },
+                {
+                  "text": " (la 10 ani ~30 kg), iar înălțimea cu "
+                },
+                {
+                  "b": "cca. 20 cm"
+                },
+                {
+                  "text": " (130–132 cm)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Diferențe de sex:"
+                },
+                {
+                  "text": " la fete, accelerarea creșterii legată de pubertate oprește mai devreme creșterea membrelor inferioare (trunchiul devine mai lung); la băieți, creșterea membrelor inferioare continuă până la 15 ani (crește anvergura)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Sistemul osos și muscular:"
+                },
+                {
+                  "text": " crește rezistența și duritatea oaselor, masa musculară generală și musculatura fină a mâinilor; posturile incorecte sau ghiozdanele grele pot favoriza deviații ale coloanei vertebrale."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "1.2. Particularități funcționale"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Cardio-vascular:"
+                },
+                {
+                  "text": " reacție puternică, dar neeconomică la efort; reglare încă imperfectă până la 7 ani."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Respirator:"
+                },
+                {
+                  "text": " formă apropiată de adult, volum redus, musculatura accesorie insuficient dezvoltată; capacitatea de efort crește, dar rămâne sub nivel maxim."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Sistem nervos:"
+                },
+                {
+                  "text": " predomină excitația; inhibiția de diferențiere este redusă, iar maturarea ariei motorii corticale se apropie de final în jurul vârstei de 13–14 ani."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Endocrin:"
+                },
+                {
+                  "text": " rol marcat al timusului, tiroidei, epifizei și hipofizei."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "1.3. Particularități psihice și 1.4. Particularități motrice"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Psihic:"
+                },
+                {
+                  "text": " memorie predominant mecanică și involuntară; ascensiunea analizatorilor auditiv și vizual; percepția capătă nuanțe, dar orientarea spațio-temporală se consolidează treptat."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Motric:"
+                },
+                {
+                  "text": " mobilitate articulară favorabilă, forță relativ redusă, învățare motrică rapidă dar cu nevoie de repetare sistematică; la alergare și săritura în lungime se perfecționează ritmul și coordonarea."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Aplicații practice:"
+                },
+                {
+                  "text": " postură corectă, atenție la musculatura extensoare a spatelui/gâtului, evitarea eforturilor mari de forță/rezistență și a solicitărilor statice excesive."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "2. VÂRSTA PUBERTARĂ (ȘCOLARĂ MIJLOCIE — CLASELE V–IX; 11–14 ANI)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Somatic (2.1):"
+                },
+                {
+                  "text": " dimorfism sexual accentuat, puseu de creștere (12–14 ani), posibile dizarmonii (anvergura poate depăși înălțimea), sistem articular mai fragil."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Funcțional (2.2):"
+                },
+                {
+                  "text": " dezvoltare accelerată cardio-vasculară și respiratorie (capacitatea vitală crește de la ~2000 cm³ la 12 ani la ~3000 cm³ la 15 ani), dar cu labilitate și oboseală ușoară; plasticitate corticală ridicată, excitație și iradiere dominante."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Psihic (2.3):"
+                },
+                {
+                  "text": " gândirea evoluează spre analiză, sinteză și abstractizare; memoria devine logică; atenția și voința se consolidează."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Motric și aplicații (2.4):"
+                },
+                {
+                  "text": " etapă favorabilă însușirii tehnicilor sportive, vitezei pe distanțe scurte, detentei și coordonării; pauze de refacere mai lungi; diferențe de preferințe între băieți (forță/azvârlire) și fete (expresivitate/împingere)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "3. VÂRSTA POSTPUBERTARĂ (ȘCOLARĂ MARE — CLASELE IX–XII; 14–18 ANI)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Somatic (3.1):"
+                },
+                {
+                  "text": " creșterea în lungime încetinește (1–2 cm/an între 16–18 ani), crește grosimea compactei osoase; osificarea completă a centrelor se finalizează mai târziu (20–25 ani)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Funcțional (3.2):"
+                },
+                {
+                  "text": " vascularizare și economie a efortului apropiate de adult (ex. FC repaus ~70 b/min în clasa a X-a, ~64 b/min în clasa a XII-a), echilibru mai bun excitație–inhibiție, dar sensibilitate la suprasolicitare prelungită."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Psihic și motric (2.3 / 2.4 din sursă):"
+                },
+                {
+                  "text": " profilul personalității se conturează; forța (prin hipertrofie) și rezistența se dezvoltă eficient, viteza pură are limite fiziologice mai strânse; accent pe viteză în regim de rezistență, intervale de refacere adecvate și limitarea contracțiilor izometrice maxime repetate."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "8",
+      "title": "8. Învățarea motrică (formarea deprinderilor motrice)",
+      "theory": [
+        "Definiție: proces complex intelectual-motric, marcat de conștientizarea permanentă a actelor motrice. Poate fi privită ca proces (dirijat sau independent) și ca finalitate (deprinderi, priceperi, cunoștințe, atitudini).",
+        "Sarcini formative concrete: pregătirea dirijării mișcărilor simple, însușirea exercițiilor de încălzire și dezvoltare fizică armonioasă, formarea/perfecționarea deprinderilor și priceperilor utile.",
+        "Tipuri de învățare motrică (clasificări)",
+        "După administrarea experienței: euristică (problematizată, prin descoperire), programată, algoritmică, prin modelare, independentă.",
+        "După abordarea deprinderii: globală (deprinderi simple) și parțială/analitică (deprinderi complexe).",
+        "După tipul de învățare: intensivă (o singură temă în activitate) și extensivă (două sau mai multe teme).",
+        "Faze și etape în formarea deprinderilor motrice",
+        "Psihologie: inițială, însușirea fiecărui element, unificarea componentelor, automatizarea.",
+        "Fiziologie: mișcări inutile/grosiere; mișcări concordante dar cu încordări excesive; formarea și stabilizarea stereotipului dinamic.",
+        "Metodică (3 etape): inițierea (reprezentare, ritm, volum), consolidarea (condiții standardizate, autocontrol), perfecționarea (variabilitate, legări, transfer spre priceperi).",
+        "Dragnea A. (4 etape): informarea/imaginea mentală, mișcări grosiere, consolidarea/coordonarea fină, perfecționarea/supraînvățarea.",
+        "Transferul și interferența în învățarea motrică",
+        "Transferul: influența pozitivă a unei deprinderi anterioare asupra uneia noi (ex. driblingul sprijină aruncarea din dribling).",
+        "Interferența: influența negativă a unei deprinderi însușite asupra alteia (ex. mecanisme diferite de bătaie/desprindere)."
+      ],
+      "flashcards": [
+        {
+          "q": "Învățarea motrică",
+          "a": "Proces intelectual-motric conștient, analizat ca proces și ca finalitate."
+        },
+        {
+          "q": "Global vs. Analitic",
+          "a": "Global pentru deprinderi simple; analitic/parțial pentru structuri complexe."
+        },
+        {
+          "q": "Etape metodice",
+          "a": "Inițiere -> Consolidare -> Perfecționare."
+        },
+        {
+          "q": "Transfer vs. Interferență",
+          "a": "Transfer = influență pozitivă; Interferență = influență negativă."
+        }
+      ],
+      "cloze": [
+        "1. Influența pozitivă a unei deprinderi anterioare se numește ______. [transfer] — Explicație: Scurtează timpul de învățare.",
+        "2. Influența negativă asupra noii deprinderi se numește ______. [interferență] — Explicație: Poate genera erori tehnice.",
+        "3. Etapa în care se urmărește variabilitatea execuției este ______. [perfecționarea] — Explicație: A treia etapă metodică."
+      ],
+      "quiz": [
+        "1. Învățarea motrică intensivă presupune: a) o singură temă în activitate; b) cinci teme; c) lipsa exersării; d) doar teorie — Răspuns: a. Explicație: Concentrare pe o singură deprindere.",
+        "2. Învățarea globală este recomandată, de regulă, pentru: a) deprinderi simple; b) structuri foarte complexe; c) arbitraj; d) refacere — Răspuns: a. Explicație: Nu necesită fragmentare amplă.",
+        "3. În etapa de inițiere predomină: a) volumul efortului și reprezentarea; b) competiția maximă; c) automatizarea totală; d) absența demonstrației — Răspuns: a. Explicație: Formarea imaginii motrice.",
+        "4. Consolidarea se sprijină pe: a) exersare în condiții relativ constante; b) improvizație haotică; c) lipsa corectării; d) oboseală extremă — Răspuns: a. Explicație: Stabilizează execuția.",
+        "5. Perfecționarea urmărește în special: a) variabilitatea și legările de elemente; b) doar mișcări izolate; c) scăderea complexității; d) renunțarea la tactică — Răspuns: a. Explicație: Pregătește trecerea la priceperi.",
+        "6. Transferul desemnează: a) influență pozitivă; b) influență negativă; c) uitare; d) blocaj — Răspuns: a. Explicație: Facilitează însușirea noii structuri.",
+        "7. Interferența poate apărea când: a) tehnicile intră în conflict; b) se face încălzirea; c) se respectă ritmul; d) se folosește feedback — Răspuns: a. Explicație: Îngreunează fixarea.",
+        "8. Câte etape metodice clasice sunt enumerate? a) 2; b) 3; c) 5; d) 6 — Răspuns: b. Explicație: Inițiere, consolidare, perfecționare.",
+        "9. În clasificarea lui Dragnea A., etapa a 4-a este: a) informarea; b) perfecționarea și supraînvățarea; c) mișcări grosiere; d) selecția — Răspuns: b. Explicație: Stabilizare superioară.",
+        "10. Învățarea algoritmică este utilă pentru: a) situații tipice; b) haos; c) repaus; d) arbitraj — Răspuns: a. Explicație: Succesiune clară de pași."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Învățarea motrică intensivă presupune: a) o singură temă în activitate; b) cinci teme; c) lipsa exersării; d) doar teorie",
+          "wrong_option": "b) cinci teme",
+          "correct_option": "a) o singură temă în activitate",
+          "explanation": "Concentrare pe o singură deprindere."
+        },
+        {
+          "question": "2. Învățarea globală este recomandată, de regulă, pentru: a) deprinderi simple; b) structuri foarte complexe; c) arbitraj; d) refacere",
+          "wrong_option": "b) structuri foarte complexe",
+          "correct_option": "a) deprinderi simple",
+          "explanation": "Nu necesită fragmentare amplă."
+        },
+        {
+          "question": "3. În etapa de inițiere predomină: a) volumul efortului și reprezentarea; b) competiția maximă; c) automatizarea totală; d) absența demonstrației",
+          "wrong_option": "b) competiția maximă",
+          "correct_option": "a) volumul efortului și reprezentarea",
+          "explanation": "Formarea imaginii motrice."
+        },
+        {
+          "question": "4. Consolidarea se sprijină pe: a) exersare în condiții relativ constante; b) improvizație haotică; c) lipsa corectării; d) oboseală extremă",
+          "wrong_option": "b) improvizație haotică",
+          "correct_option": "a) exersare în condiții relativ constante",
+          "explanation": "Stabilizează execuția."
+        },
+        {
+          "question": "5. Perfecționarea urmărește în special: a) variabilitatea și legările de elemente; b) doar mișcări izolate; c) scăderea complexității; d) renunțarea la tactică",
+          "wrong_option": "b) doar mișcări izolate",
+          "correct_option": "a) variabilitatea și legările de elemente",
+          "explanation": "Pregătește trecerea la priceperi."
+        },
+        {
+          "question": "6. Transferul desemnează: a) influență pozitivă; b) influență negativă; c) uitare; d) blocaj",
+          "wrong_option": "b) influență negativă",
+          "correct_option": "a) influență pozitivă",
+          "explanation": "Facilitează însușirea noii structuri."
+        },
+        {
+          "question": "7. Interferența poate apărea când: a) tehnicile intră în conflict; b) se face încălzirea; c) se respectă ritmul; d) se folosește feedback",
+          "wrong_option": "b) se face încălzirea",
+          "correct_option": "a) tehnicile intră în conflict",
+          "explanation": "Îngreunează fixarea."
+        },
+        {
+          "question": "8. Câte etape metodice clasice sunt enumerate? a) 2; b) 3; c) 5; d) 6",
+          "wrong_option": "a) 2",
+          "correct_option": "b) 3",
+          "explanation": "Inițiere, consolidare, perfecționare."
+        },
+        {
+          "question": "9. În clasificarea lui Dragnea A., etapa a 4-a este: a) informarea; b) perfecționarea și supraînvățarea; c) mișcări grosiere; d) selecția",
+          "wrong_option": "a) informarea",
+          "correct_option": "b) perfecționarea și supraînvățarea",
+          "explanation": "Stabilizare superioară."
+        },
+        {
+          "question": "10. Învățarea algoritmică este utilă pentru: a) situații tipice; b) haos; c) repaus; d) arbitraj",
+          "wrong_option": "b) haos",
+          "correct_option": "a) situații tipice",
+          "explanation": "Succesiune clară de pași."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Definiție:"
+            },
+            {
+              "text": " "
+            },
+            {
+              "b": "proces complex intelectual-motric"
+            },
+            {
+              "text": ", marcat de conștientizarea permanentă a actelor motrice. Poate fi privită ca "
+            },
+            {
+              "b": "proces"
+            },
+            {
+              "text": " (dirijat sau independent) și ca "
+            },
+            {
+              "b": "finalitate"
+            },
+            {
+              "text": " (deprinderi, priceperi, cunoștințe, atitudini)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Sarcini formative concrete:"
+            },
+            {
+              "text": " pregătirea dirijării mișcărilor simple, însușirea exercițiilor de încălzire și dezvoltare fizică armonioasă, formarea/perfecționarea deprinderilor și priceperilor utile."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Tipuri de învățare motrică (clasificări)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "După administrarea experienței:"
+                },
+                {
+                  "text": " euristică (problematizată, prin descoperire), programată, algoritmică, prin modelare, independentă."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "După abordarea deprinderii:"
+                },
+                {
+                  "text": " globală (deprinderi simple) și parțială/analitică (deprinderi complexe)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "După tipul de învățare:"
+                },
+                {
+                  "text": " intensivă (o singură temă în activitate) și extensivă (două sau mai multe teme)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Faze și etape în formarea deprinderilor motrice"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Psihologie:"
+                },
+                {
+                  "text": " inițială, însușirea fiecărui element, unificarea componentelor, automatizarea."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Fiziologie:"
+                },
+                {
+                  "text": " mișcări inutile/grosiere; mișcări concordante dar cu încordări excesive; formarea și stabilizarea stereotipului dinamic."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Metodică (3 etape):"
+                },
+                {
+                  "text": " inițierea (reprezentare, ritm, volum), consolidarea (condiții standardizate, autocontrol), perfecționarea (variabilitate, legări, transfer spre priceperi)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Dragnea A. (4 etape):"
+                },
+                {
+                  "text": " informarea/imaginea mentală, mișcări grosiere, consolidarea/coordonarea fină, perfecționarea/supraînvățarea."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Transferul și interferența în învățarea motrică"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Transferul:"
+                },
+                {
+                  "text": " influența pozitivă a unei deprinderi anterioare asupra uneia noi (ex. driblingul sprijină aruncarea din dribling)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Interferența:"
+                },
+                {
+                  "text": " influența negativă a unei deprinderi însușite asupra alteia (ex. mecanisme diferite de bătaie/desprindere)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "9",
+      "title": "9. Cunoștințele de specialitate",
+      "theory": [
+        "Definiție: reflectarea în conștiința practicanților a percepțiilor, reprezentărilor, regulilor, principiilor și interdependențelor specifice educației fizice și sportului. Au natură teoretică, se transmit verbal/intuitiv sau în lecții dedicate și susțin conștientizarea și motricitatea.",
+        "Categorii de cunoștințe teoretice",
+        "Argumente privind importanța practicării; segmente, grupe musculare, articulații, planuri de mișcare; regulamente.",
+        "Parametrii efortului și efectele funcționale (FC, FR); reguli de organizare și igienă/nutriție.",
+        "Elemente/procedee tehnice, acțiuni tactice, complexe de influențare selectivă, recorduri, olimpism, organizarea întrecerilor.",
+        "Metodologia formării cunoștințelor de specialitate",
+        "Metode: explicația, dialogul, expunerea, convorbirea (adaptate categoriilor, elevilor și obiectivelor).",
+        "Cerințe: terminologie adecvată, argumente logice pentru indicații, gestionarea eficientă a timpului.",
+        "Aprofundare în afara lecției: dirijat (teme, referate, vizionări/participări) și spontan (mediatizarea fenomenului sportiv)."
+      ],
+      "flashcards": [
+        {
+          "q": "Cunoștințele de specialitate",
+          "a": "Componentă teoretică care susține conștientizarea și execuția motrică."
+        },
+        {
+          "q": "Metode de transmitere",
+          "a": "Explicația, dialogul, expunerea, convorbirea."
+        },
+        {
+          "q": "Aprofundare extra-lecție",
+          "a": "Dirijată (teme, referate, competiții) și spontană (media)."
+        }
+      ],
+      "cloze": [
+        "1. Transmiterea cunoștințelor impune folosirea unei ______ adecvate. [terminologii] — Explicație: Precizie conceptuală.",
+        "2. În afara lecției, aprofundarea poate fi dirijată sau ______. [spontană] — Explicație: Prin contactul cu media.",
+        "3. Printre metodele verbale se numără explicația, dialogul, expunerea și ______. [convorbirea] — Explicație: Dialog dirijat."
+      ],
+      "quiz": [
+        "1. Cunoștințele de specialitate au, în principal, natură: a) teoretică; b) strict financiară; c) juridică; d) aleatorie — Răspuns: a. Explicație: Se integrează în instruire.",
+        "2. Care metodă NU este menționată la formarea cunoștințelor? a) explicația; b) dialogul; c) convorbirea; d) cronometrarea — Răspuns: d. Explicație: Sunt metode verbale.",
+        "3. Aprofundarea dirijată în afara lecției include: a) referate și participări la competiții; b) absența temelor; c) repaus; d) arbitraj — Răspuns: a. Explicație: Coordonează studiul elevului.",
+        "4. O cerință esențială la transmiterea cunoștințelor este: a) terminologia adecvată; b) limbajul colocvial excesiv; c) grabă; d) lipsa argumentelor — Răspuns: a. Explicație: Claritate și rigoare.",
+        "5. Care categorie intră în conținuturile teoretice? a) reguli de igienă și nutriție; b) bugete de stat; c) codul fiscal; d) cadastru — Răspuns: a. Explicație: Educație pentru sănătate.",
+        "6. Transmiterea se poate realiza: a) simultan cu exersarea sau în lecții teoretice; b) doar prin examen; c) doar acasă; d) niciodată — Răspuns: a. Explicație: Flexibilitate metodică.",
+        "7. Elementele de istorie și filozofie includ: a) olimpismul și mișcarea olimpică; b) doar statistica; c) reguli rutiere; d) contabilitate — Răspuns: a. Explicație: Cultură sportivă.",
+        "8. Care reper ghidează alegerea metodelor? a) particularitățile elevilor; b) culoarea sălii; c) vântul; d) sponsorii — Răspuns: a. Explicație: Adaptare pedagogică.",
+        "9. Aprofundarea spontană este favorizată de: a) mediatizarea sportului; b) lipsa informației; c) izolare; d) interdicții — Răspuns: a. Explicație: Contact informal cu domeniul.",
+        "10. Rolul principal al cunoștințelor de specialitate este: a) conștientizarea și susținerea motricității; b) înlocuirea mișcării; c) eliminarea efortului; d) notarea — Răspuns: a. Explicație: Leagă teoria de practică."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Cunoștințele de specialitate au, în principal, natură: a) teoretică; b) strict financiară; c) juridică; d) aleatorie",
+          "wrong_option": "b) strict financiară",
+          "correct_option": "a) teoretică",
+          "explanation": "Se integrează în instruire."
+        },
+        {
+          "question": "2. Care metodă NU este menționată la formarea cunoștințelor? a) explicația; b) dialogul; c) convorbirea; d) cronometrarea",
+          "wrong_option": "a) explicația",
+          "correct_option": "d) cronometrarea",
+          "explanation": "Sunt metode verbale."
+        },
+        {
+          "question": "3. Aprofundarea dirijată în afara lecției include: a) referate și participări la competiții; b) absența temelor; c) repaus; d) arbitraj",
+          "wrong_option": "b) absența temelor",
+          "correct_option": "a) referate și participări la competiții",
+          "explanation": "Coordonează studiul elevului."
+        },
+        {
+          "question": "4. O cerință esențială la transmiterea cunoștințelor este: a) terminologia adecvată; b) limbajul colocvial excesiv; c) grabă; d) lipsa argumentelor",
+          "wrong_option": "b) limbajul colocvial excesiv",
+          "correct_option": "a) terminologia adecvată",
+          "explanation": "Claritate și rigoare."
+        },
+        {
+          "question": "5. Care categorie intră în conținuturile teoretice? a) reguli de igienă și nutriție; b) bugete de stat; c) codul fiscal; d) cadastru",
+          "wrong_option": "b) bugete de stat",
+          "correct_option": "a) reguli de igienă și nutriție",
+          "explanation": "Educație pentru sănătate."
+        },
+        {
+          "question": "6. Transmiterea se poate realiza: a) simultan cu exersarea sau în lecții teoretice; b) doar prin examen; c) doar acasă; d) niciodată",
+          "wrong_option": "b) doar prin examen",
+          "correct_option": "a) simultan cu exersarea sau în lecții teoretice",
+          "explanation": "Flexibilitate metodică."
+        },
+        {
+          "question": "7. Elementele de istorie și filozofie includ: a) olimpismul și mișcarea olimpică; b) doar statistica; c) reguli rutiere; d) contabilitate",
+          "wrong_option": "b) doar statistica",
+          "correct_option": "a) olimpismul și mișcarea olimpică",
+          "explanation": "Cultură sportivă."
+        },
+        {
+          "question": "8. Care reper ghidează alegerea metodelor? a) particularitățile elevilor; b) culoarea sălii; c) vântul; d) sponsorii",
+          "wrong_option": "b) culoarea sălii",
+          "correct_option": "a) particularitățile elevilor",
+          "explanation": "Adaptare pedagogică."
+        },
+        {
+          "question": "9. Aprofundarea spontană este favorizată de: a) mediatizarea sportului; b) lipsa informației; c) izolare; d) interdicții",
+          "wrong_option": "b) lipsa informației",
+          "correct_option": "a) mediatizarea sportului",
+          "explanation": "Contact informal cu domeniul."
+        },
+        {
+          "question": "10. Rolul principal al cunoștințelor de specialitate este: a) conștientizarea și susținerea motricității; b) înlocuirea mișcării; c) eliminarea efortului; d) notarea",
+          "wrong_option": "b) înlocuirea mișcării",
+          "correct_option": "a) conștientizarea și susținerea motricității",
+          "explanation": "Leagă teoria de practică."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Definiție:"
+            },
+            {
+              "text": " reflectarea în conștiința practicanților a percepțiilor, reprezentărilor, regulilor, principiilor și interdependențelor specifice educației fizice și sportului. Au "
+            },
+            {
+              "b": "natură teoretică"
+            },
+            {
+              "text": ", se transmit verbal/intuitiv sau în lecții dedicate și susțin "
+            },
+            {
+              "b": "conștientizarea și motricitatea"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Categorii de cunoștințe teoretice"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Argumente privind importanța practicării"
+                },
+                {
+                  "text": "; segmente, grupe musculare, articulații, planuri de mișcare; "
+                },
+                {
+                  "b": "regulamente"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Parametrii efortului și efectele funcționale (FC, FR)"
+                },
+                {
+                  "text": "; reguli de organizare și "
+                },
+                {
+                  "b": "igienă/nutriție"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Elemente/procedee tehnice, acțiuni tactice"
+                },
+                {
+                  "text": ", complexe de influențare selectivă, recorduri, "
+                },
+                {
+                  "b": "olimpism, organizarea întrecerilor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Metodologia formării cunoștințelor de specialitate"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Metode:"
+                },
+                {
+                  "text": " explicația, dialogul, expunerea, convorbirea (adaptate categoriilor, elevilor și obiectivelor)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Cerințe:"
+                },
+                {
+                  "text": " terminologie adecvată, argumente logice pentru indicații, gestionarea eficientă a timpului."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Aprofundare în afara lecției:"
+                },
+                {
+                  "text": " dirijat (teme, referate, vizionări/participări) și spontan (mediatizarea fenomenului sportiv)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "lesson_item_map": {
@@ -8411,7 +9350,41 @@ window.ITIT_CUPRINS_DATA = {
     "cap-06-sub-010": "5",
     "cap-07-sub-001": "6",
     "cap-07-sub-002": "6",
-    "cap-07-sub-003": "6"
+    "cap-07-sub-003": "6",
+    "cap-08-sub-001": "7",
+    "cap-08-sub-002": "7",
+    "cap-08-sub-003": "7",
+    "cap-08-sub-004": "7",
+    "cap-08-sub-005": "7",
+    "cap-08-sub-006": "7",
+    "cap-08-sub-007": "7",
+    "cap-08-sub-008": "7",
+    "cap-08-sub-009": "7",
+    "cap-08-sub-010": "7",
+    "cap-08-sub-011": "7",
+    "cap-08-sub-012": "7",
+    "cap-08-sub-013": "7",
+    "cap-08-sub-014": "7",
+    "cap-08-sub-015": "7",
+    "cap-08-sub-016": "7",
+    "cap-08-sub-017": "7",
+    "cap-08-sub-018": "7",
+    "cap-09-sub-001": "8",
+    "cap-09-sub-002": "8",
+    "cap-09-sub-003": "8",
+    "cap-09-sub-004": "8",
+    "cap-09-sub-005": "8",
+    "cap-09-sub-006": "8",
+    "cap-09-sub-007": "8",
+    "cap-09-sub-008": "8",
+    "cap-09-sub-009": "8",
+    "cap-09-sub-010": "8",
+    "cap-09-sub-011": "8",
+    "cap-10-sub-001": "9",
+    "cap-10-sub-002": "9",
+    "cap-10-sub-003": "9",
+    "cap-10-sub-004": "9",
+    "cap-10-sub-005": "9"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -9177,5 +10150,6 @@ window.ITIT_CUPRINS_DATA = {
     }
   },
   "source_content_extra": "Idealul si functiile educatiei fizice.docx",
-  "source_content_extra_cap3_6": "Capitole 3-6.docx"
+  "source_content_extra_cap3_6": "Capitole 3-6.docx",
+  "source_content_extra_cap7_9": "capitole7-9.docx"
 };
