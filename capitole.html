@@ -36,9 +36,9 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     <a class="brand-title" href="index.html">iTitularizare</a>
   </div>
   <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Cuprins</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></nav>
-  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">⋮</button>
 </header>
-<div class="mobile-drawer" id="mobile-drawer"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Cuprins</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
+<div class="mobile-drawer" id="mobile-drawer"><div style="display:flex;justify-content:flex-end;margin-bottom:8px;"><button type="button" class="close-x" id="itit-drawer-close" aria-label="Închide meniul">×</button></div><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Cuprins</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
 <main class="wrap">
   <section class="hero" id="cap-top">
     <div>
@@ -381,6 +381,7 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
       const qs = lesson.quiz || [];
       const renderQuizSet = () => {
         const answers = {};
+        window.__ITIT_WRONG_QUIZ_SET = new Set();
         gEl.innerHTML = '<div class="theory-sec"><h3 style="margin-top:0;">Grile — ' + esc(lesson.title) + '</h3>' +
           (qs.length ? qs.map((raw, qIdx) => {
             const q = parseQuiz(raw);
@@ -425,6 +426,9 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
               const isCorrect = (k === ans);
               if (!isCorrect) opt.classList.add("is-wrong");
               answers[qIdx] = { selected: k, isCorrect };
+              window.__ITIT_WRONG_QUIZ_SET = window.__ITIT_WRONG_QUIZ_SET || new Set();
+              if (!isCorrect) window.__ITIT_WRONG_QUIZ_SET.add(Number(qIdx));
+              else window.__ITIT_WRONG_QUIZ_SET.delete(Number(qIdx));
               if (fb){
                 fb.classList.remove("hidden");
                 fb.innerHTML = '<strong>' + (isCorrect ? 'Corect (' + esc(ans) + ')' : 'Greșit (' + esc(k) + ') • Răspuns corect: ' + esc(ans)) + '</strong>' +
@@ -444,15 +448,30 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     const mEl = document.getElementById("tab-fisa");
     if (mEl){
       const ms = Array.isArray(lesson.mistakes) ? lesson.mistakes : [];
-      mEl.innerHTML = '<div class="theory-sec"><h3 style="margin-top:0;">Greșeli frecvente (din grilele documentului) — ' + esc(lesson.title) + '</h3>' +
-        (ms.length ? ms.map(m =>
-          '<div class="theory-sec" style="margin-top:10px;">' +
-            '<p style="margin-top:0;"><strong>' + esc(m.question) + '</strong></p>' +
-            '<p class="status">Capcană / variantă greșită: ' + esc(m.wrong_option) + '</p>' +
-            '<p class="status">Răspuns corect: ' + esc(m.correct_option) + '</p>' +
-            (m.explanation ? '<p class="status">Explicație: ' + esc(m.explanation) + '</p>' : '') +
-          '</div>'
-        ).join("") : '<p class="status">Nu există suficiente informații în documentul Word pentru această lecție.</p>') + '</div>';
+      const renderMistakes = (onlySessionWrong) => {
+        const wrongSet = window.__ITIT_WRONG_QUIZ_SET || new Set();
+        const filtered = onlySessionWrong
+          ? ms.filter((_, idx) => wrongSet.has(idx))
+          : ms;
+        mEl.innerHTML = '<div class="theory-sec"><h3 style="margin-top:0;">Greșeli frecvente — ' + esc(lesson.title) + '</h3>' +
+          '<div class="actions" style="margin-bottom:10px;">' +
+            '<button type="button" class="btn ' + (!onlySessionWrong ? 'primary' : '') + '" id="itit-m-all">Toate (' + ms.length + ')</button>' +
+            '<button type="button" class="btn ' + (onlySessionWrong ? 'primary' : '') + '" id="itit-m-wrong">Greșite în sesiune (' + wrongSet.size + ')</button>' +
+          '</div>' +
+          (filtered.length ? filtered.map(m =>
+            '<div class="theory-sec" style="margin-top:10px;">' +
+              '<p style="margin-top:0;"><strong>' + esc(m.question) + '</strong></p>' +
+              '<p class="status">Capcană / variantă greșită: ' + esc(m.wrong_option) + '</p>' +
+              '<p class="status">Răspuns corect: ' + esc(m.correct_option) + '</p>' +
+              (m.explanation ? '<p class="status">Explicație: ' + esc(m.explanation) + '</p>' : '') +
+            '</div>'
+          ).join("") : '<p class="status">' + (onlySessionWrong ? 'Nu ai greșeli înregistrate în sesiunea curentă la această lecție.' : 'Nu există suficiente informații în documentul Word pentru această lecție.') + '</p>') + '</div>';
+        const bAll = document.getElementById("itit-m-all");
+        const bWrong = document.getElementById("itit-m-wrong");
+        if (bAll) bAll.addEventListener("click", () => renderMistakes(false));
+        if (bWrong) bWrong.addEventListener("click", () => renderMistakes(true));
+      };
+      renderMistakes(false);
     }
   }
 
