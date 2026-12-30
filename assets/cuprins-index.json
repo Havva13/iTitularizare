@@ -2879,7 +2879,7 @@
     },
     {
       "id": "cap-33",
-      "title": "28. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
+      "title": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
       "items": [
         {
           "id": "cap-33-sub-001",
@@ -3178,31 +3178,40 @@
       ]
     },
     {
+      "id": "cap-36",
+      "title": "36. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE — ATLETISM",
+      "items": [],
+      "status": "disponibil",
+      "lesson_code": "36"
+    },
+    {
       "id": "cap-34",
-      "title": "23. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+      "title": "37. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
       "items": [
         {
           "id": "cap-34-sub-001",
           "title": "SARCINILE JOCURILOR",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "37"
         },
         {
           "id": "cap-34-sub-002",
           "title": "CERINȚE METODICE GENERALE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "37"
         },
         {
           "id": "cap-34-sub-003",
           "title": "LOCUL JOCULUI în lecția de educație fizică",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "37"
         }
-      ]
+      ],
+      "status": "disponibil",
+      "lesson_code": "37"
     }
   ]
 }

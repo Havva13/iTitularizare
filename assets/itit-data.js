@@ -3073,7 +3073,7 @@ window.ITIT_CUPRINS_DATA = {
     },
     {
       "id": "cap-33",
-      "title": "28. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
+      "title": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
       "items": [
         {
           "id": "cap-33-sub-001",
@@ -3372,31 +3372,40 @@ window.ITIT_CUPRINS_DATA = {
       ]
     },
     {
+      "id": "cap-36",
+      "title": "36. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE — ATLETISM",
+      "items": [],
+      "status": "disponibil",
+      "lesson_code": "36"
+    },
+    {
       "id": "cap-34",
-      "title": "23. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+      "title": "37. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
       "items": [
         {
           "id": "cap-34-sub-001",
           "title": "SARCINILE JOCURILOR",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "37"
         },
         {
           "id": "cap-34-sub-002",
           "title": "CERINȚE METODICE GENERALE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "37"
         },
         {
           "id": "cap-34-sub-003",
           "title": "LOCUL JOCULUI în lecția de educație fizică",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "37"
         }
-      ]
+      ],
+      "status": "disponibil",
+      "lesson_code": "37"
     }
   ],
   "lessons_1_1_22": [
@@ -21325,13 +21334,1584 @@ window.ITIT_CUPRINS_DATA = {
       ]
     },
     {
+      "code": "36",
+      "title": "36. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE — ATLETISM",
+      "parentChapter": "36. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE — ATLETISM",
+      "theory": [
+        "36. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE — ATLETISM",
+        "1. BAZELE METODICE ALE ÎNVĂȚĂRII ALERGĂRILOR PE TEREN PLAT",
+        "ALERGARE REZISTENȚĂ — A) PASUL ALERGĂTOR, LANSAT ÎN TEMPO MODERAT (PASUL ALERGĂTOR DE SEMIFOND ȘI FOND)",
+        "Metodica învățării:",
+        "1. mers obișnuit și mers cu pasul întins, din ce în ce mai rapid, urmat de trecere în alergare ușoară: alternări de mers obișnuit și mers cu pasul întins, alergare ușoară și odihnă activă; 100 m; 3x; în coloană câte doi;",
+        "2. alergare pe linia marcată a culoarului, cu atenția îndreptată asupra punerii tălpilor paralel cu axa alergării; 4x; 100 m; în coloană câte unul;",
+        "3. alergări cu aterizări diferite: pe călcâi; pe toată talpa; pe pingea; 50 m; 5 linii x 6 elevi;",
+        "4. alergări cu avântarea exagerată a gambelor înainte și înapoi, apoi a coapselor; 3 min; 5 linii x 6 elevi;",
+        "5. alergări pe distanțe de 80, 100, 150 m, cu executarea unui număr minim de pași (se va evita alergarea sărită); 3 min; 6 grupe x 5 elevi; grupele pleacă una după alta la interval de 5 secunde;",
+        "• în paralel cu lucrul pentru învățarea tehnicii alergării pe plat și atunci când distanțele de lucru depășesc 200 m, se va trece la învățarea ritmului respirator.",
+        "6. inspirație și expirație de durată egală, efectuate pe 2, 4, 6, 8 pași de mers, apoi de alergare (un pas inspirație, un pas expirație; doi pași inspirație, doi pași expirație etc.).",
+        "7. inspirație și expirație pe durate inegale (expirația va fi totdeauna mai lungă): un pas inspirație și doi expirație, sau un pas inspirație și trei pași expirație etc., până la aflarea celui mai convenabil ritm respirator.",
+        "Startul din picioare și lansarea de la start:",
+        "- se face direct pe baza demonstrației și a repetărilor integrale, puse în legătură directă cu comenzile starterului.",
+        "1. stând depărtat cu piciorul drept înainte: pornire în alergare, prin aplecarea și pierderea echilibrului; 10 – 15 execuții; 5 linii x 6 elevi;",
+        "2. din aceeași poziție: pornire în alergare la semnal; 10 – 15 execuții; 5 linii x 6 elevi;",
+        "3. start din picioare de la linia de plecare, pe grupe de 4 – 6 alergători, în linie dreaptă la comandă; 4x; 15 m;",
+        "4. același exercițiu efectuat în turnantă, câte unul și câte doi, apoi în grup; 3x; 80 m.",
+        "Exerciții de alergare în grup:",
+        "1. câte 2, apoi câte 3 sau 4 alergători, deplasare „pas în pas”; elevii sunt așezați prin flanc câte unul; 80 m; 4x;",
+        "2. alergare în pluton strâns, pe linie dreaptă; 6 – 10 alergători; 60 m; 3x;",
+        "3. același exercițiu, dar în turnantă (5 – 6 alergători), încercând să alerge cât mai aproape de bordura interioară a pistei; 150 m; 2x;",
+        "4. start la intrarea în turnantă și alergare în turnantă în vederea ocupării unui loc cât mai favorabil pe turnantă (4 – 6 alergători); 150 m; 3x;",
+        "5. alergare în grup, pe linie dreaptă, cu încercări de evadare din pluton; cel care „evadează” este desemnat și, ca atare, este cunoscut dinainte; 4 – 6 în grup; 100 m; 4 – 6x;",
+        "6. alergare în grup (6 – 9 alergători), cu evadare din pluton la intrarea în turnantă, pe turnantă și la ieșirea din turnantă; startul se va da în linie dreaptă, cu circa 50 m înainte de intrarea în turnantă; 400 m; 2x;",
+        "7. alergare în pluton; un alergător rămâne în urmă la 10 – 12 m, apoi încearcă să reintre în pluton, prin accelerarea treptată a alergării; grupe 6 – 8 alergători; 300 m; 2x;",
+        "ALERGARE DE VITEZĂ — PASUL ALERGĂTOR DE ACCELERARE",
+        "În cursul activității de învățare și perfecționare a acestui element, atenția alergătorilor va fi îndreptată asupra creșterii treptate a vitezei, până la atingerea vitezei normale a acesteia. La început se va evita atingerea vitezei maxime, până când alergarea nu mai prezintă greșeli. Exercițiile se caracterizează prin mărirea și micșorarea vitezei efectuate, mai lin sau mai brusc.",
+        "Metodica învățării:",
+        "1. alergare accelerată, în linie dreaptă, la început pe 20 – 30 m, apoi pe 40 – 60 m. Viteza nu depășește la început 80 – 90 % din posibilitățile maxime; mai târziu se poate ajunge la 95 – 100 %; se execută individual dar și pe perechi, ori 4 – 6 elevi așezați în linie; creșterea vitezei se face lent; 4x;",
+        "2. alergare accelerată în turnantă; distanțele de lucru 40 – 60 m, individual apoi în perechi; se indică aplecarea trunchiului spre interiorul turnantei și acțiunea mai amplă a brațului exterior; 2x;",
+        "3. alergare în tempo variat; distanța de alergare 100 – 150 m; se mărește și se micșorează viteza în tempouri și pe distanțe prestabilite; astfel, se execută 5 – 6 schimbări de viteză, ajungându-se și la 90 – 95 % din posibilitățile maxime ale executanților; grupe de 6 – 8 elevi; 3x;",
+        "4. starturi din picioare, în linie dreaptă, pornindu-se la început cu viteză maximă; se lucrează pe 20 – 30 m; oprirea din alergare se face pe distanță mai mare, lucrându-se individual, dar și pe grupe de 4 – 5 executanți, așezați în linie; 4x;",
+        "5. același exercițiu, ca mai sus, dar în turnantă, pe culoare; 4 – 5 executanți; 30 m; 2x;",
+        "6. trecere în alergare accelerată din joc de glezne; frecvența în jocul de glezne crește treptat, până la maximum, apoi se trece în alergare accelerată, cu pasul din ce în ce mai lung; grupe de 6 – 8 alergători; 30 – 40 m; 2x;",
+        "7. accelerări bruște, efectuate din poziții înalte, de pe loc, prin dezechilibrarea bruscă înainte; pentru a evita căderea înainte, alergătorul este obligat să execute o alergare cu pași scurți și rapizi, apoi din ce în ce mai lungi; grupe de 6 – 8 alergători; 30 – 40 m; 2x;",
+        "PASUL ALERGĂTOR LANSAT DE VITEZĂ",
+        "Descrierea tehnică:",
+        "- contactul cu solul se va face exclusiv și permanent pe pingea;",
+        "- pasul este ceva mai lung decât în alergarea în tempo moderat, fără o pendulare prea evidentă a gambei înainte, dar cu ridicarea amplă a călcâiului la spate;",
+        "- poziția trunchiului este dreaptă, capul aflându-se în prelungirea trunchiului, iar privirea îndreptată înspre linia de sosire;",
+        "- mișcările brațelor sunt ritmice, acestea aflându-se îndoite din coate la unghi drept.",
+        "Metodica învățării:",
+        "1. alergare cu accelerare, în linie dreaptă și cu atingerea vitezei maxime la sfârșitul accelerării; 4x; 5 linii x 6 elevi, 30 m;",
+        "2. alergare accelerată, în linie dreaptă pe 20 – 30 m, atingerea vitezei maxime, urmată de o alergare liberă, fără efort; se execută individual, apoi pe grupe mici în linie; 4x;",
+        "3. exercițiul de mai sus este repetat în continuare, fără pauze; accelerare, alergare liberă, accelerare; 30 m; 3x; 5 linii x 6 elevi;",
+        "4. alergare cu accelerare, pe 20 – 30 m, în linie dreaptă, cu atingerea vitezei indicate și menținerea ei pe o distanță de 10 – 20 m, urmată de încetinirea vitezei și oprirea alergării; 3x; 5 linii x 6 elevi;",
+        "5. exercițiile b, c, d, se vor executa și pe turnantă, în vederea însușirii particularităților tehnicii alergării pe turnantă; 3x; grupe de 5 elevi;",
+        "6. alergare cu executarea mișcării corecte a brațelor în ritmuri diferite; 40 m; 3x; 5 linii x 6 elevi;",
+        "STARTUL DE JOS ȘI LANSAREA DE LA START",
+        "Metodica învățării:",
+        "1. start din picioare, greutatea corpului pe piciorul din față, piciorul din spate sprijinit înapoi la o distanță mai mare de 2 tălpi; plecarea se face liber și la comandă, pe grupe de 4 – 6 elevi, așezați în linie; 10 m; 4x;",
+        "2. plecări din poziția ghemuit, apropiată mult de poziția startului de jos; plecări libere și la comandă; 10 m; 4x;",
+        "3. luarea poziției corespunzătoare comenzii „pe locuri”, apoi trecerea în poziția corespunzătoare comenzii „gata”; se fac reluări și alternări ale celor două poziții, fără comandă și la comandă; se lucrează la început pe grupe în linie, apoi individual pentru corectări; 3 min.;",
+        "4. starturi de jos la comandă, în linie dreaptă, pe 5 – 10 m, apoi pe 20 – 30 m, cu atenția îndreptată și asupra lansării de la start; 4x; 5 linii x 6 elevi;",
+        "5. exercițiul de mai sus executat în turnantă; 2x; grupe de 4 – 6 elevi;",
+        "6. starturi de jos, pe sub o sfoară ori o bară, așezată transversal pe pistă, la 6 – 8 m de la linia de plecare; 4x; 5 linii x 6 elevi;",
+        "SOSIREA",
+        "7. alergare cu start lansat și cu trecerea liberă peste linia de sosire; 4x; 5 linii x 6 elevi; 15 – 20 m;",
+        "8. alergare cu pas lansat și cu aplecarea trunchiului peste linia de sosire, efectuată pe ultimul pas de alergare; se va continua alergarea în viteză, peste și după linia de sosire (5 – 6 m).",
+        "4. SĂRITURA ÎN LUNGIME",
+        "SUCCESIUNEA ÎNVĂȚĂRII",
+        "a) Exerciții pentru învățarea elanului:",
+        "1. mers cu picioarele întinse; după desprindere, talpa se ridică ușor, piciorul este dus înainte cu vârful ridicat, talpa este așezată elastic și plat pe sol începând cu baza degetelor; 2 min.; 3 linii x 10 elevi; 20 m;",
+        "2. alergare cu joc de glezne și trecere în alergare accelerată; 3x; distanța 20 m; 6 linii x 5 elevi; (fiecare linie aleargă distanța și se întorc pe margine la pas);",
+        "3. alergare cu joc de glezne și trecere în alergare accelerată; 4x; distanța 15 m; 6 linii x 5 elevi;",
+        "4. alergare accelerată pe distanțele de 20 – 30 m; apoi pe 40 – 50 m; 3x; 5 linii x 6 elevi;",
+        "5. alergare accelerată pe 20 – 30 m, atingând spre sfârșitul distanței viteza maximă; 2x, 5 linii x 6 elevi;",
+        "6. poziție de plecare în elan cu picioarele pe aceeași linie, palmele sprijinite pe genunchi sau coborâte liber jos, genunchii ușor îndoiți; pas cu piciorul de bătaie și accelerare pe 15 – 20 m, 3x; 5 linii x 6 elevi;",
+        "7. plecări în elan cu marcarea celui de-al patrulea pas; 15 – 20 m; 3x; 5 linii x 6 elevi;",
+        "8. concurs cu punerea piciorului de bătaie într-o zonă marcată, fără dereglarea pașilor; 4x; 10 – 15 m; 5 linii x 6 elevi;",
+        "9. sărituri cu marcarea ultimilor pași ai elanului; 4x; 10 – 15 m distanță elan; în coloană câte unul;",
+        "10. alergare ușoară, cu așezarea piciorului de atac într-o zonă de 40 – 70 cm, marcată la distanță de 5 – 6 m de prag; după care urmează alergare rapidă (piciorul de bătaie, apoi cel de atac și desprindere).",
+        "b) Exerciții pentru învățarea bătăii:",
+        "1. executarea desprinderii din mers, la fiecare al treilea pas; 2 min.; 3 linii x 10 elevi;",
+        "2. același exercițiu efectuat din alergare ușoară; 60 m; 15 grupe x 2 elevi; 4x;",
+        "3. din mers, apoi din alergare, sărituri cu avântarea piciorului de atac la scara fixă, piciorul de bătaie atârnă liber în jos; 2 min.; 5 linii x 6 elevi;",
+        "4. elan de 3 – 5 pași: desprindere în „pasul ștrengarului” cu atingerea unui obiect suspendat; 2 min.; coloană câte doi;",
+        "5. cu elan de 3 – 5 pași; apoi de 7 – 9 pași desprinderi în pas săltat, cu efectuarea bătăii la marginea gropii; 2 min.; coloană câte 2;",
+        "6. elan de 3 – 5 pași, apoi de 7 – 9 pași desprinderi în pas sărit și aterizare pe piciorul de atac; 2 min.; coloană câte 2;",
+        "7. accelerare pe distanța de 10 – 15 m, cu simularea desprinderii în finalul alergării; 2 min.; coloană câte 4;",
+        "8. săritură pe lada de gimnastică (cu mai puține cutii); saltele suprapuse, cu elan de 4 – 6 – 8 pași, cu aterizare pe piciorul de bătaie; desprinderea se execută pe un prag fixat la aproximativ 1 – 3 m de aparat (în funcție de gradul de pregătire al elevilor); 3 min.; coloană câte 1;",
+        "9. același exercițiu fără prag; 3 min.; coloană câte 1;",
+        "10. sărituri pe saltele suprapuse, folosind un elan de 4 – 6 – 8 pași cu aterizare pe ambele picioare; 4 min.; coloană câte 1;",
+        "c) Exerciții pentru învățarea zborului:",
+        "1. din atârnat (la lecțiile desfășurate în sală – la bară, inele, paralele, iar la cele desfășurate în aer liber, de crengile copacilor sau ceva similar), se vor executa pași de alergare; 2 min.; 2, 3, sau 4 în funcție de condiții;",
+        "2. executarea amplă a mișcărilor de alergare în aer cu sprijin pe umerii a doi parteneri; 3 min.; coloană câte 3;",
+        "3. același exercițiu, cu ajutorul a doi colegi care aleargă cu executantul, sprijinindu-l de coate; 2 min.; coloană câte 3;",
+        "4. elan de 4 – 6 pași, bătaie pe lada de gimnastică cu două cutii și aterizare pe piciorul de desprindere; indicații: piciorul de atac este puternic avântat înainte – sus, cel de desprindere rămâne întins înapoi, trunchiul drept; după ce piciorul de atac coboară, cel de bătaie este dus înainte (îndoit din genunchi), continuând alergarea și aterizare la groapa de nisip; 4x; coloană câte 1;",
+        "5. același exercițiu fără ladă; 4x; coloană câte 1;",
+        "6. sărituri de pe un obstacol mai înalt, cu elan de 6 pași; se urmărește prelungirea fazei de zbor; indicații: piciorul de bătaie să fie rapid așezat, trunchiul drept, iar piciorul de desprindere în timpul zborului să rămână înapoia trunchiului (ducerea piciorului de bătaie prea repede în față nu permite o extensie suficientă în aer); 6x; coloană câte 1;",
+        "7. sărituri de pe un obstacol, cu desprindere, executarea a doi pași în aer și aterizare cu continuarea alergării; se urmărește obișnuirea cu continuarea alergării în timpul zborului; indicații: de regulă începătorii execută pași în aer mai mult la nivelul gambelor; pentru a-i învăța mișcarea corectă (din șold), îi obligăm să continue alergarea; 6x; coloană câte 1;",
+        "8. elan 6 – 8 pași și sărituri cu efectuarea bătăii pe un postament mai înalt și a pașilor în aer; se urmărește ușurarea execuției mișcărilor în ansamblul lor; indicații: după desprindere (care trebuie să fie „explozivă”), se accentuează mișcarea pasului, în special al doilea, deoarece acesta pregătește aterizarea; 6x; coloană câte 1;",
+        "9. pentru învățarea zborului se mai poate folosi trambulina elastică; aceasta aproape că dublează durata fazei de zbor, ceea ce permite săritorului să execute pași de „alergare” în aer; de asemenea, ea ajută la obișnuirea cu menținerea echilibrului; trambulina nu trebuie folosită prea des, deoarece dăunează desprinderii;",
+        "d) Exerciții pentru învățarea aterizării:",
+        "- în general aceste exerciții vor urmări să-l oblige pe săritor să-și ridice cât mai mult picioarele în momentul aterizării;",
+        "1. sărituri în lungime peste o bandă elastică (sfoară, bandă elastică, baston de gimnastică), așezate la o înălțime de aproximativ 20 cm, în zona de aterizare; săritorul este obligat să-și ridice picioarele pentru a putea ateriza dincolo de banda elastică; indicații: să evite căderea pe spate, prin împingerea rapidă a șoldurilor și a trunchiului înainte; 4x; coloană câte 2;",
+        "2. desprinderi cu piciorul de atac, aterizare pe o grămadă de nisip; 4x; coloană câte 2;",
+        "3. sărituri în lungime de pe loc, peste un anumit semn; se recomandă ca aceste exerciții să se desfășoare și sub formă de concurs, pentru a-i stimula pe elevi; 8x; coloană câte 2;",
+        "5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOLIRE VENTRALĂ",
+        "Indicații metodice:",
+        "• tehnica probei impune trecerea unui obstacol – ștacheta și căderea de la o anumită înălțime pe o altă parte a corpului decât picioarele – aterizarea;",
+        "• atât existența ștachetei cât și particularitățile aterizării pot produce o stare de inhibiție;",
+        "• prima grijă a profesorului la învățarea săriturii trebuie să fie aceea de a pregăti cu atenție locul de antrenament și în special suprafața de aterizare;",
+        "• înainte de a se trece la lucrul practic, se recomandă ca elevii să fie puși în temă cu tehnica procedeului, cu ajutorul diferitelor fotografii, chinograme, explicații verbale și în special demonstrații practice.",
+        "a) Exerciții pentru învățarea bătăii:",
+        "1. stând pe piciorul de atac îndoit: piciorul de bătaie se duce înainte și concomitent, brațele înapoi; se urmărește punerea activă a piciorului de bătaie pe sol și avântarea bazinului înainte, greutatea corpului fiind trecută pe piciorul de bătaie care se îndoaie, amortizând mișcarea; brațele rămân înapoi, iar piciorul de atac nu se desprinde de pe sol; 6 – 8 repetări; 3 linii x 10 elevi;",
+        "2. stând: pendularea piciorului de atac înainte – sus, cât se poate de întins, fără însă a se lăsa corpul pe spate; 6 – 8 repetări; 3 linii x 10 elevi;",
+        "3. același exercițiu ca la 1; dar cu pendularea piciorului de atac și desprindere de pe sol; brațele se avântă înainte – sus; se execută serii de 8 – 10 repetări; 5 linii x 6 elevi;",
+        "4. exercițiile 2 și 3 se pot efectua după aceea cu 1 – 3 pași de elan; trebuie să se urmărească sincronizarea perfectă între acțiunea piciorului de bătaie, a celui de atac și a brațelor; la aceste exerciții aterizarea se face pe piciorul de bătaie; 3 min.; 5 linii x 6 elevi;",
+        "5. elan de 3 – 5 pași, perpendicular pe ștachetă, cu execuția bătăii; piciorul de atac este coborât activ, după ce a trecut dincolo de ștachetă, iar cel de bătaie, îndoit din articulația genunchiului; 3 min.; coloană câte 1;",
+        "6. același exercițiu ca la 5, executat fără trecere peste ștachetă și fără elan; el se poate executa din mers; 3 min; în coloană câte 3;",
+        "7. același exercițiu, cu sărituri succesive peste 6 – 10 garduri; înălțimea gardului va fi stabilită în funcție de vârstă, sexul și pregătirea elevilor; se urmărește execuția corectă a mișcării; 4 min.; coloană câte 1;",
+        "b) Exerciții pentru învățarea atacului:",
+        "1. sprijin la spalier cu un braț; balansarea înainte a piciorului de atac; 1 min.; 6 linii x 5 elevi;",
+        "2. același exercițiu cu partener, executanții stând lateral față în față, sprijinindu-se cu mâinile unul pe umărul celuilalt; 2 min.; 15 grupe x 2 elevi;",
+        "3. stând în fața spalierului, cu piciorul de atac înapoi sprijinit pe vârf: avântarea și așezarea acestuia pe spalier, cât mai sus deasupra capului; 2 min.; 6 linii x 5 elevi;",
+        "4. același exercițiu cu o ușoară desprindere; se poate executa și cu 1 – 3 pași de elan; 3 min.; 6 linii x 5 elevi;",
+        "5. elan de 1 – 2 – 5 pași: desprindere cu executarea atacului (piciorul de atac va fi dus întins din genunchi și cu vârful piciorului tras înapoi); se urmărește atingerea unui obiect suspendat, cu piciorul de atac; înălțimea la care va fi suspendat obiectul trebuie să fie în așa fel aleasă încât să-l solicite la maximum pe săritor; 3 min.; 6 linii x 5 elevi;",
+        "6. la exercițiile de mai sus se lucrează și cu brațele, în sensul că ele sunt duse puternic în sus, odată cu avântarea piciorului de atac și cu impulsia celui de bătaie; 3 min.; 6 linii x 5 elevi;",
+        "7. din poziția stând, pas cu piciorul de bătaie pe un semn marcat pe sol, bătaie, desprindere și întoarcere 180 grade, aterizare pe piciorul de atac, pe același semn, respectiv evitarea mișcării de translație; 3 min.; 6 linii x 5 elevi;",
+        "c) Exerciții pentru învățarea trecerii peste ștachetă:",
+        "1. elan de un pas, sărituri peste ștachetă cu întoarcere de 90 grade și aterizare pe piciorul de atac; înălțimea ștachetei va fi de 50 – 70 cm; 3 min.; coloană câte 1;",
+        "2. același exercițiu cu elan de 3 pași; 3 min.; coloană câte 1;",
+        "3. idem cu întoarcere de 145 grade; acest exercițiu se poate executa cu un elan de 3 – 5 pași; 3 min.; coloană câte 1;",
+        "4. executarea mișcării de învăluire a ștachetei din poziția sprijin culcat; 4 min.; coloană câte 1;",
+        "5. elan de 1 – 3 pași și săritură peste ștachetă cu ajutorul partenerului la executarea învăluirii; 4 min.; coloană câte 1;",
+        "6. sprijin cu brațele pe lada de gimnastică: imitarea mișcării de evitare a ștachetei cu piciorul de bătaie; 4 min.; coloană câte 1;",
+        "7. cu elan de 3 – 5 pași, sărituri la ștacheta oblică, fixată pe suporții stâlpilor, aterizare în groapa de nisip, sau pe o suprafață moale mai joasă; ștacheta se fixează la înălțimi ușor accesibile; 4 min.; coloană câte 1;",
+        "8. cu elan de 5 pași, sărituri în condiții de concurs; 6 min.; coloană câte 1;",
+        "6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ",
+        "Succesiunea învățării:",
+        "a) elanul și bătaia cu rotație în jurul axei longitudinale;",
+        "b) aterizarea și trecerea ștachetei prin răsturnare în jurul axului transversal;",
+        "c) elaborarea formei globale;",
+        "d) perfecționarea tehnicii;",
+        "a) Exerciții pentru învățarea elanului și a bătăii:",
+        "1. succesiune de pași săltați, consecutiv numai pe piciorul de bătaie, avântarea cu piciorul de atac în diagonală spre cel de bătaie și cu ambele brațe; 20 m: 4x; 5 linii x 6 elevi;",
+        "2. de pe loc, avântarea piciorului de atac în diagonală și cu ambele brațe, pivotare 90 grade spre piciorul de impulsie; 10x; 5 linii x 6 elevi;",
+        "3. același exercițiu, dar cu desprindere și aterizare în același punct de pe loc, apoi cu elan de un pas, cu proiectarea în față a bazinului și așezarea rapidă pe sol a piciorului de impulsie; 10x; 5 linii x 6 elevi;",
+        "4. din alergare pe un cerc cu raza de 10 – 15 m, bătaie și desprindere, întoarcere 90 grade spre piciorul de impulsie, aterizare pe locul desprinderii; sensul alergării spre partea piciorului de „bătaie”; la început bătaia se face la semnal, apoi după 3 – 5 – 7 pași de alergare; 3 min.; 3 cercuri x 10 elevi;",
+        "5. același exercițiu, dar alergarea se face pe un traseu în formă de 8, bătaia făcându-se pe vârful buclei, unde sensul alergării este cel necesar (stânga sau dreapta, după caz); 3 min.; 2 grupe x 15 elevi;",
+        "6. cu elan de 3 – 5 pași, pe un traseu curb cu raza de 8 – 10 m, bătaie, întoarcere, cu 90 grade, aterizare pe locul desprinderii; 4 min.; în coloană câte 1;",
+        "7. cu elan de 3 – 5 pași rectiliniar, urmat de încă 3 – 5 pași efectuați pe un traseu curb, aceeași rază, bătaie, întoarcere cu 90 grade, aterizare pe locul desprinderii, liber și în fața ștachetei; 4 min.; în coloană câte 1;",
+        "b) Exerciții pentru învățarea aterizării și trecerii ștachetei:",
+        "1. din poziția stând, cu spatele la locul de aterizare (saltea), desprindere de pe ambele picioare spre în sus și înapoi, aterizare pe spate, regiunea toracală, cu corpul în echer; 4 min; în coloană câte 1;",
+        "2. același exercițiu se poate efectua de pe banca de gimnastică; de pe 1, 2, 3 cutii de la lada de gimnastică; de pe o trambulină elastică; 4 min; în coloană câte 1;",
+        "3. din stând, avântarea cu ambele brațe și desprindere de pe ambele picioare, cu trecere în extensie pronunțată la nivel lombar și coxo-femural; 3 min; în coloană câte 1;",
+        "4. din stând cu spatele, avântare cu ambele brațe, desprindere de pe ambele picioare, aterizare pe saltea, pe spate, cu gambele flexate și atârnând la marginea saltelei; 4 min; în coloană câte 1;",
+        "5. același exercițiu, pe saltele supraînălțate și cu desprindere de pe lada de gimnastică și apoi de pe trambulina elastică; 3 min; în coloană câte 1;",
+        "6. același exercițiu ca la 5, dar aterizarea se face pe o saltea specială, sub formă de plan înclinat (prefigurează coborârea trunchiului după trecerea ștachetei); 3 min; în coloană câte 1;",
+        "7. săritură „flop”, de pe ambele picioare, cu bătaie, progresiv pe bancă, ladă și trambulină elastică, peste ștachetă; 3 min; în coloană câte 1;",
+        "8. același exercițiu, cu accent pe extinderea gambelor pe coapse, evitarea ștachetei și trecere în poziția L; 3 min; în coloană câte 1;",
+        "c) Exerciții pentru învățarea formei globale:",
+        "1. săritură în înălțime cu „pășire”, cu elan de „flop”; 3 min; în coloană câte 1;",
+        "2. cu 3 – 5 pași („curba de impulsie”) și 5 pași accelerare în linie dreaptă; 3 min; în coloană câte 1;",
+        "3. cu 3 – 5 pași („curba de impulsie”), săritură cu aterizare pe spate, cu gambele flexate; 3 min; în coloană câte 1;",
+        "4. cu elan de 3 – 5 pași (curba de impulsie), săritură cu răsturnare dorsală la înălțimi mai accesibile și, progresiv, la înălțimi mai mari, care stimulează lucrul corect deasupra ștachetei; se va urmări și lucrul corect al brațului, opus piciorului de bătaie și al capului; 3 min; în coloană câte 1;",
+        "5. același exercițiu, dar elanul va fi complet, respectiv 5 + 3 – 5 (5 pași față de accelerare în linie dreaptă - 3 – 5 pași curbă de impulsie); 3 min; în coloană câte 1;",
+        "6. introducerea pașilor preliminari și stabilirea, în raport cu calitățile de viteză ale elevului, a variantelor optime privind numărul pașilor (3 sau 5), curbei de impulsie, ca și a celor din faza de accelerare; 3 min; în coloană câte 1;",
+        "7. trecerea ștachetei, în condiții de elan mic și în condiții de elan de concurs; 5 min; în coloană câte 1;"
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "id": "atletism-alergari",
+          "text": "1. BAZELE METODICE ALE ÎNVĂȚĂRII ALERGĂRILOR PE TEREN PLAT"
+        },
+        {
+          "type": "h4",
+          "text": "ALERGARE REZISTENȚĂ — A) PASUL ALERGĂTOR, LANSAT ÎN TEMPO MODERAT (PASUL ALERGĂTOR DE SEMIFOND ȘI FOND)"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Metodica învățării:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "mers obișnuit și mers cu pasul întins, din ce în ce mai rapid, urmat de trecere în alergare ușoară: alternări de mers obișnuit și mers cu pasul întins, alergare ușoară și odihnă activă; 100 m; 3x; în coloană câte doi;"
+              }
+            ],
+            [
+              {
+                "text": "alergare pe linia marcată a culoarului, cu atenția îndreptată asupra punerii tălpilor paralel cu axa alergării; 4x; 100 m; în coloană câte unul;"
+              }
+            ],
+            [
+              {
+                "text": "alergări cu aterizări diferite: pe călcâi; pe toată talpa; pe pingea; 50 m; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "alergări cu avântarea exagerată a gambelor înainte și înapoi, apoi a coapselor; 3 min; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "alergări pe distanțe de 80, 100, 150 m, cu executarea unui număr minim de pași (se va evita alergarea sărită); 3 min; 6 grupe x 5 elevi; grupele pleacă una după alta la interval de 5 secunde;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "în paralel cu lucrul pentru învățarea tehnicii alergării pe plat și atunci când distanțele de lucru depășesc 200 m, se va trece la învățarea ritmului respirator."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "inspirație și expirație de durată egală, efectuate pe 2, 4, 6, 8 pași de mers, apoi de alergare (un pas inspirație, un pas expirație; doi pași inspirație, doi pași expirație etc.)."
+              }
+            ],
+            [
+              {
+                "text": "inspirație și expirație pe durate inegale (expirația va fi totdeauna mai lungă): un pas inspirație și doi expirație, sau un pas inspirație și trei pași expirație etc., până la aflarea celui mai convenabil ritm respirator."
+              }
+            ]
+          ],
+          "start": 6
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Startul din picioare și lansarea de la start:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "se face direct pe baza demonstrației și a repetărilor integrale, puse în legătură directă cu comenzile starterului."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "stând depărtat cu piciorul drept înainte: pornire în alergare, prin aplecarea și pierderea echilibrului; 10 – 15 execuții; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "din aceeași poziție: pornire în alergare la semnal; 10 – 15 execuții; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "start din picioare de la linia de plecare, pe grupe de 4 – 6 alergători, în linie dreaptă la comandă; 4x; 15 m;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu efectuat în turnantă, câte unul și câte doi, apoi în grup; 3x; 80 m."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Exerciții de alergare în grup:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "câte 2, apoi câte 3 sau 4 alergători, deplasare „pas în pas”; elevii sunt așezați prin flanc câte unul; 80 m; 4x;"
+              }
+            ],
+            [
+              {
+                "text": "alergare în pluton strâns, pe linie dreaptă; 6 – 10 alergători; 60 m; 3x;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu, dar în turnantă (5 – 6 alergători), încercând să alerge cât mai aproape de bordura interioară a pistei; 150 m; 2x;"
+              }
+            ],
+            [
+              {
+                "text": "start la intrarea în turnantă și alergare în turnantă în vederea ocupării unui loc cât mai favorabil pe turnantă (4 – 6 alergători); 150 m; 3x;"
+              }
+            ],
+            [
+              {
+                "text": "alergare în grup, pe linie dreaptă, cu încercări de evadare din pluton; cel care „evadează” este desemnat și, ca atare, este cunoscut dinainte; 4 – 6 în grup; 100 m; 4 – 6x;"
+              }
+            ],
+            [
+              {
+                "text": "alergare în grup (6 – 9 alergători), cu evadare din pluton la intrarea în turnantă, pe turnantă și la ieșirea din turnantă; startul se va da în linie dreaptă, cu circa 50 m înainte de intrarea în turnantă; 400 m; 2x;"
+              }
+            ],
+            [
+              {
+                "text": "alergare în pluton; un alergător rămâne în urmă la 10 – 12 m, apoi încearcă să reintre în pluton, prin accelerarea treptată a alergării; grupe 6 – 8 alergători; 300 m; 2x;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "ALERGARE DE VITEZĂ — PASUL ALERGĂTOR DE ACCELERARE"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "În cursul activității de învățare și perfecționare a acestui element, atenția alergătorilor va fi îndreptată asupra creșterii treptate a vitezei, până la atingerea vitezei normale a acesteia. La început se va evita atingerea vitezei maxime, până când alergarea nu mai prezintă greșeli. Exercițiile se caracterizează prin mărirea și micșorarea vitezei efectuate, mai lin sau mai brusc."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Metodica învățării:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "alergare accelerată, în linie dreaptă, la început pe 20 – 30 m, apoi pe 40 – 60 m. Viteza nu depășește la început 80 – 90 % din posibilitățile maxime; mai târziu se poate ajunge la 95 – 100 %; se execută individual dar și pe perechi, ori 4 – 6 elevi așezați în linie; creșterea vitezei se face lent; 4x;"
+              }
+            ],
+            [
+              {
+                "text": "alergare accelerată în turnantă; distanțele de lucru 40 – 60 m, individual apoi în perechi; se indică aplecarea trunchiului spre interiorul turnantei și acțiunea mai amplă a brațului exterior; 2x;"
+              }
+            ],
+            [
+              {
+                "text": "alergare în tempo variat; distanța de alergare 100 – 150 m; se mărește și se micșorează viteza în tempouri și pe distanțe prestabilite; astfel, se execută 5 – 6 schimbări de viteză, ajungându-se și la 90 – 95 % din posibilitățile maxime ale executanților; grupe de 6 – 8 elevi; 3x;"
+              }
+            ],
+            [
+              {
+                "text": "starturi din picioare, în linie dreaptă, pornindu-se la început cu viteză maximă; se lucrează pe 20 – 30 m; oprirea din alergare se face pe distanță mai mare, lucrându-se individual, dar și pe grupe de 4 – 5 executanți, așezați în linie; 4x;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu, ca mai sus, dar în turnantă, pe culoare; 4 – 5 executanți; 30 m; 2x;"
+              }
+            ],
+            [
+              {
+                "text": "trecere în alergare accelerată din joc de glezne; frecvența în jocul de glezne crește treptat, până la maximum, apoi se trece în alergare accelerată, cu pasul din ce în ce mai lung; grupe de 6 – 8 alergători; 30 – 40 m; 2x;"
+              }
+            ],
+            [
+              {
+                "text": "accelerări bruște, efectuate din poziții înalte, de pe loc, prin dezechilibrarea bruscă înainte; pentru a evita căderea înainte, alergătorul este obligat să execute o alergare cu pași scurți și rapizi, apoi din ce în ce mai lungi; grupe de 6 – 8 alergători; 30 – 40 m; 2x;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "PASUL ALERGĂTOR LANSAT DE VITEZĂ"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Descrierea tehnică:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "contactul cu solul se va face exclusiv și permanent pe pingea;"
+              }
+            ],
+            [
+              {
+                "text": "pasul este ceva mai lung decât în alergarea în tempo moderat, fără o pendulare prea evidentă a gambei înainte, dar cu ridicarea amplă a călcâiului la spate;"
+              }
+            ],
+            [
+              {
+                "text": "poziția trunchiului este dreaptă, capul aflându-se în prelungirea trunchiului, iar privirea îndreptată înspre linia de sosire;"
+              }
+            ],
+            [
+              {
+                "text": "mișcările brațelor sunt ritmice, acestea aflându-se îndoite din coate la unghi drept."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Metodica învățării:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "alergare cu accelerare, în linie dreaptă și cu atingerea vitezei maxime la sfârșitul accelerării; 4x; 5 linii x 6 elevi, 30 m;"
+              }
+            ],
+            [
+              {
+                "text": "alergare accelerată, în linie dreaptă pe 20 – 30 m, atingerea vitezei maxime, urmată de o alergare liberă, fără efort; se execută individual, apoi pe grupe mici în linie; 4x;"
+              }
+            ],
+            [
+              {
+                "text": "exercițiul de mai sus este repetat în continuare, fără pauze; accelerare, alergare liberă, accelerare; 30 m; 3x; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "alergare cu accelerare, pe 20 – 30 m, în linie dreaptă, cu atingerea vitezei indicate și menținerea ei pe o distanță de 10 – 20 m, urmată de încetinirea vitezei și oprirea alergării; 3x; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "exercițiile b, c, d, se vor executa și pe turnantă, în vederea însușirii particularităților tehnicii alergării pe turnantă; 3x; grupe de 5 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "alergare cu executarea mișcării corecte a brațelor în ritmuri diferite; 40 m; 3x; 5 linii x 6 elevi;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "STARTUL DE JOS ȘI LANSAREA DE LA START"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Metodica învățării:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "start din picioare, greutatea corpului pe piciorul din față, piciorul din spate sprijinit înapoi la o distanță mai mare de 2 tălpi; plecarea se face liber și la comandă, pe grupe de 4 – 6 elevi, așezați în linie; 10 m; 4x;"
+              }
+            ],
+            [
+              {
+                "text": "plecări din poziția ghemuit, apropiată mult de poziția startului de jos; plecări libere și la comandă; 10 m; 4x;"
+              }
+            ],
+            [
+              {
+                "text": "luarea poziției corespunzătoare comenzii „pe locuri”, apoi trecerea în poziția corespunzătoare comenzii „gata”; se fac reluări și alternări ale celor două poziții, fără comandă și la comandă; se lucrează la început pe grupe în linie, apoi individual pentru corectări; 3 min.;"
+              }
+            ],
+            [
+              {
+                "text": "starturi de jos la comandă, în linie dreaptă, pe 5 – 10 m, apoi pe 20 – 30 m, cu atenția îndreptată și asupra lansării de la start; 4x; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "exercițiul de mai sus executat în turnantă; 2x; grupe de 4 – 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "starturi de jos, pe sub o sfoară ori o bară, așezată transversal pe pistă, la 6 – 8 m de la linia de plecare; 4x; 5 linii x 6 elevi;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "SOSIREA"
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "alergare cu start lansat și cu trecerea liberă peste linia de sosire; 4x; 5 linii x 6 elevi; 15 – 20 m;"
+              }
+            ],
+            [
+              {
+                "text": "alergare cu pas lansat și cu aplecarea trunchiului peste linia de sosire, efectuată pe ultimul pas de alergare; se va continua alergarea în viteză, peste și după linia de sosire (5 – 6 m)."
+              }
+            ]
+          ],
+          "start": 7
+        },
+        {
+          "type": "h3",
+          "id": "atletism-lungime",
+          "text": "4. SĂRITURA ÎN LUNGIME"
+        },
+        {
+          "type": "h4",
+          "text": "SUCCESIUNEA ÎNVĂȚĂRII"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "a) Exerciții pentru învățarea elanului:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "mers cu picioarele întinse; după desprindere, talpa se ridică ușor, piciorul este dus înainte cu vârful ridicat, talpa este așezată elastic și plat pe sol începând cu baza degetelor; 2 min.; 3 linii x 10 elevi; 20 m;"
+              }
+            ],
+            [
+              {
+                "text": "alergare cu joc de glezne și trecere în alergare accelerată; 3x; distanța 20 m; 6 linii x 5 elevi; (fiecare linie aleargă distanța și se întorc pe margine la pas);"
+              }
+            ],
+            [
+              {
+                "text": "alergare cu joc de glezne și trecere în alergare accelerată; 4x; distanța 15 m; 6 linii x 5 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "alergare accelerată pe distanțele de 20 – 30 m; apoi pe 40 – 50 m; 3x; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "alergare accelerată pe 20 – 30 m, atingând spre sfârșitul distanței viteza maximă; 2x, 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "poziție de plecare în elan cu picioarele pe aceeași linie, palmele sprijinite pe genunchi sau coborâte liber jos, genunchii ușor îndoiți; pas cu piciorul de bătaie și accelerare pe 15 – 20 m, 3x; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "plecări în elan cu marcarea celui de-al patrulea pas; 15 – 20 m; 3x; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "concurs cu punerea piciorului de bătaie într-o zonă marcată, fără dereglarea pașilor; 4x; 10 – 15 m; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "sărituri cu marcarea ultimilor pași ai elanului; 4x; 10 – 15 m distanță elan; în coloană câte unul;"
+              }
+            ],
+            [
+              {
+                "text": "alergare ușoară, cu așezarea piciorului de atac într-o zonă de 40 – 70 cm, marcată la distanță de 5 – 6 m de prag; după care urmează alergare rapidă (piciorul de bătaie, apoi cel de atac și desprindere)."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "b) Exerciții pentru învățarea bătăii:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "executarea desprinderii din mers, la fiecare al treilea pas; 2 min.; 3 linii x 10 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu efectuat din alergare ușoară; 60 m; 15 grupe x 2 elevi; 4x;"
+              }
+            ],
+            [
+              {
+                "text": "din mers, apoi din alergare, sărituri cu avântarea piciorului de atac la scara fixă, piciorul de bătaie atârnă liber în jos; 2 min.; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "elan de 3 – 5 pași: desprindere în „pasul ștrengarului” cu atingerea unui obiect suspendat; 2 min.; coloană câte doi;"
+              }
+            ],
+            [
+              {
+                "text": "cu elan de 3 – 5 pași; apoi de 7 – 9 pași desprinderi în pas săltat, cu efectuarea bătăii la marginea gropii; 2 min.; coloană câte 2;"
+              }
+            ],
+            [
+              {
+                "text": "elan de 3 – 5 pași, apoi de 7 – 9 pași desprinderi în pas sărit și aterizare pe piciorul de atac; 2 min.; coloană câte 2;"
+              }
+            ],
+            [
+              {
+                "text": "accelerare pe distanța de 10 – 15 m, cu simularea desprinderii în finalul alergării; 2 min.; coloană câte 4;"
+              }
+            ],
+            [
+              {
+                "text": "săritură pe lada de gimnastică (cu mai puține cutii); saltele suprapuse, cu elan de 4 – 6 – 8 pași, cu aterizare pe piciorul de bătaie; desprinderea se execută pe un prag fixat la aproximativ 1 – 3 m de aparat (în funcție de gradul de pregătire al elevilor); 3 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu fără prag; 3 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "sărituri pe saltele suprapuse, folosind un elan de 4 – 6 – 8 pași cu aterizare pe ambele picioare; 4 min.; coloană câte 1;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "c) Exerciții pentru învățarea zborului:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "din atârnat (la lecțiile desfășurate în sală – la bară, inele, paralele, iar la cele desfășurate în aer liber, de crengile copacilor sau ceva similar), se vor executa pași de alergare; 2 min.; 2, 3, sau 4 în funcție de condiții;"
+              }
+            ],
+            [
+              {
+                "text": "executarea amplă a mișcărilor de alergare în aer cu sprijin pe umerii a doi parteneri; 3 min.; coloană câte 3;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu, cu ajutorul a doi colegi care aleargă cu executantul, sprijinindu-l de coate; 2 min.; coloană câte 3;"
+              }
+            ],
+            [
+              {
+                "text": "elan de 4 – 6 pași, bătaie pe lada de gimnastică cu două cutii și aterizare pe piciorul de desprindere; indicații: piciorul de atac este puternic avântat înainte – sus, cel de desprindere rămâne întins înapoi, trunchiul drept; după ce piciorul de atac coboară, cel de bătaie este dus înainte (îndoit din genunchi), continuând alergarea și aterizare la groapa de nisip; 4x; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu fără ladă; 4x; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "sărituri de pe un obstacol mai înalt, cu elan de 6 pași; se urmărește prelungirea fazei de zbor; indicații: piciorul de bătaie să fie rapid așezat, trunchiul drept, iar piciorul de desprindere în timpul zborului să rămână înapoia trunchiului (ducerea piciorului de bătaie prea repede în față nu permite o extensie suficientă în aer); 6x; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "sărituri de pe un obstacol, cu desprindere, executarea a doi pași în aer și aterizare cu continuarea alergării; se urmărește obișnuirea cu continuarea alergării în timpul zborului; indicații: de regulă începătorii execută pași în aer mai mult la nivelul gambelor; pentru a-i învăța mișcarea corectă (din șold), îi obligăm să continue alergarea; 6x; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "elan 6 – 8 pași și sărituri cu efectuarea bătăii pe un postament mai înalt și a pașilor în aer; se urmărește ușurarea execuției mișcărilor în ansamblul lor; indicații: după desprindere (care trebuie să fie „explozivă”), se accentuează mișcarea pasului, în special al doilea, deoarece acesta pregătește aterizarea; 6x; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "pentru învățarea zborului se mai poate folosi trambulina elastică; aceasta aproape că dublează durata fazei de zbor, ceea ce permite săritorului să execute pași de „alergare” în aer; de asemenea, ea ajută la obișnuirea cu menținerea echilibrului; trambulina nu trebuie folosită prea des, deoarece dăunează desprinderii;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "d) Exerciții pentru învățarea aterizării:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "în general aceste exerciții vor urmări să-l oblige pe săritor să-și ridice cât mai mult picioarele în momentul aterizării;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "sărituri în lungime peste o bandă elastică (sfoară, bandă elastică, baston de gimnastică), așezate la o înălțime de aproximativ 20 cm, în zona de aterizare; săritorul este obligat să-și ridice picioarele pentru a putea ateriza dincolo de banda elastică; indicații: să evite căderea pe spate, prin împingerea rapidă a șoldurilor și a trunchiului înainte; 4x; coloană câte 2;"
+              }
+            ],
+            [
+              {
+                "text": "desprinderi cu piciorul de atac, aterizare pe o grămadă de nisip; 4x; coloană câte 2;"
+              }
+            ],
+            [
+              {
+                "text": "sărituri în lungime de pe loc, peste un anumit semn; se recomandă ca aceste exerciții să se desfășoare și sub formă de concurs, pentru a-i stimula pe elevi; 8x; coloană câte 2;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "atletism-inaltime-ventrala",
+          "text": "5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOLIRE VENTRALĂ"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Indicații metodice:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "tehnica probei impune trecerea unui obstacol – ștacheta și căderea de la o anumită înălțime pe o altă parte a corpului decât picioarele – aterizarea;"
+              }
+            ],
+            [
+              {
+                "text": "atât existența ștachetei cât și particularitățile aterizării pot produce o stare de inhibiție;"
+              }
+            ],
+            [
+              {
+                "text": "prima grijă a profesorului la învățarea săriturii trebuie să fie aceea de a pregăti cu atenție locul de antrenament și în special suprafața de aterizare;"
+              }
+            ],
+            [
+              {
+                "text": "înainte de a se trece la lucrul practic, se recomandă ca elevii să fie puși în temă cu tehnica procedeului, cu ajutorul diferitelor fotografii, chinograme, explicații verbale și în special demonstrații practice."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "a) Exerciții pentru învățarea bătăii:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "stând pe piciorul de atac îndoit: piciorul de bătaie se duce înainte și concomitent, brațele înapoi; se urmărește punerea activă a piciorului de bătaie pe sol și avântarea bazinului înainte, greutatea corpului fiind trecută pe piciorul de bătaie care se îndoaie, amortizând mișcarea; brațele rămân înapoi, iar piciorul de atac nu se desprinde de pe sol; 6 – 8 repetări; 3 linii x 10 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "stând: pendularea piciorului de atac înainte – sus, cât se poate de întins, fără însă a se lăsa corpul pe spate; 6 – 8 repetări; 3 linii x 10 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu ca la 1; dar cu pendularea piciorului de atac și desprindere de pe sol; brațele se avântă înainte – sus; se execută serii de 8 – 10 repetări; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "exercițiile 2 și 3 se pot efectua după aceea cu 1 – 3 pași de elan; trebuie să se urmărească sincronizarea perfectă între acțiunea piciorului de bătaie, a celui de atac și a brațelor; la aceste exerciții aterizarea se face pe piciorul de bătaie; 3 min.; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "elan de 3 – 5 pași, perpendicular pe ștachetă, cu execuția bătăii; piciorul de atac este coborât activ, după ce a trecut dincolo de ștachetă, iar cel de bătaie, îndoit din articulația genunchiului; 3 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu ca la 5, executat fără trecere peste ștachetă și fără elan; el se poate executa din mers; 3 min; în coloană câte 3;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu, cu sărituri succesive peste 6 – 10 garduri; înălțimea gardului va fi stabilită în funcție de vârstă, sexul și pregătirea elevilor; se urmărește execuția corectă a mișcării; 4 min.; coloană câte 1;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "b) Exerciții pentru învățarea atacului:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "sprijin la spalier cu un braț; balansarea înainte a piciorului de atac; 1 min.; 6 linii x 5 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu cu partener, executanții stând lateral față în față, sprijinindu-se cu mâinile unul pe umărul celuilalt; 2 min.; 15 grupe x 2 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "stând în fața spalierului, cu piciorul de atac înapoi sprijinit pe vârf: avântarea și așezarea acestuia pe spalier, cât mai sus deasupra capului; 2 min.; 6 linii x 5 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu cu o ușoară desprindere; se poate executa și cu 1 – 3 pași de elan; 3 min.; 6 linii x 5 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "elan de 1 – 2 – 5 pași: desprindere cu executarea atacului (piciorul de atac va fi dus întins din genunchi și cu vârful piciorului tras înapoi); se urmărește atingerea unui obiect suspendat, cu piciorul de atac; înălțimea la care va fi suspendat obiectul trebuie să fie în așa fel aleasă încât să-l solicite la maximum pe săritor; 3 min.; 6 linii x 5 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "la exercițiile de mai sus se lucrează și cu brațele, în sensul că ele sunt duse puternic în sus, odată cu avântarea piciorului de atac și cu impulsia celui de bătaie; 3 min.; 6 linii x 5 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "din poziția stând, pas cu piciorul de bătaie pe un semn marcat pe sol, bătaie, desprindere și întoarcere 180 grade, aterizare pe piciorul de atac, pe același semn, respectiv evitarea mișcării de translație; 3 min.; 6 linii x 5 elevi;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "c) Exerciții pentru învățarea trecerii peste ștachetă:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "elan de un pas, sărituri peste ștachetă cu întoarcere de 90 grade și aterizare pe piciorul de atac; înălțimea ștachetei va fi de 50 – 70 cm; 3 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu cu elan de 3 pași; 3 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "idem cu întoarcere de 145 grade; acest exercițiu se poate executa cu un elan de 3 – 5 pași; 3 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "executarea mișcării de învăluire a ștachetei din poziția sprijin culcat; 4 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "elan de 1 – 3 pași și săritură peste ștachetă cu ajutorul partenerului la executarea învăluirii; 4 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "sprijin cu brațele pe lada de gimnastică: imitarea mișcării de evitare a ștachetei cu piciorul de bătaie; 4 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "cu elan de 3 – 5 pași, sărituri la ștacheta oblică, fixată pe suporții stâlpilor, aterizare în groapa de nisip, sau pe o suprafață moale mai joasă; ștacheta se fixează la înălțimi ușor accesibile; 4 min.; coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "cu elan de 5 pași, sărituri în condiții de concurs; 6 min.; coloană câte 1;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "atletism-inaltime-dorsala",
+          "text": "6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Succesiunea învățării:"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "a) elanul și bătaia cu rotație în jurul axei longitudinale;"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "b) aterizarea și trecerea ștachetei prin răsturnare în jurul axului transversal;"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "c) elaborarea formei globale;"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "d) perfecționarea tehnicii;"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "a) Exerciții pentru învățarea elanului și a bătăii:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "succesiune de pași săltați, consecutiv numai pe piciorul de bătaie, avântarea cu piciorul de atac în diagonală spre cel de bătaie și cu ambele brațe; 20 m: 4x; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "de pe loc, avântarea piciorului de atac în diagonală și cu ambele brațe, pivotare 90 grade spre piciorul de impulsie; 10x; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu, dar cu desprindere și aterizare în același punct de pe loc, apoi cu elan de un pas, cu proiectarea în față a bazinului și așezarea rapidă pe sol a piciorului de impulsie; 10x; 5 linii x 6 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "din alergare pe un cerc cu raza de 10 – 15 m, bătaie și desprindere, întoarcere 90 grade spre piciorul de impulsie, aterizare pe locul desprinderii; sensul alergării spre partea piciorului de „bătaie”; la început bătaia se face la semnal, apoi după 3 – 5 – 7 pași de alergare; 3 min.; 3 cercuri x 10 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu, dar alergarea se face pe un traseu în formă de 8, bătaia făcându-se pe vârful buclei, unde sensul alergării este cel necesar (stânga sau dreapta, după caz); 3 min.; 2 grupe x 15 elevi;"
+              }
+            ],
+            [
+              {
+                "text": "cu elan de 3 – 5 pași, pe un traseu curb cu raza de 8 – 10 m, bătaie, întoarcere, cu 90 grade, aterizare pe locul desprinderii; 4 min.; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "cu elan de 3 – 5 pași rectiliniar, urmat de încă 3 – 5 pași efectuați pe un traseu curb, aceeași rază, bătaie, întoarcere cu 90 grade, aterizare pe locul desprinderii, liber și în fața ștachetei; 4 min.; în coloană câte 1;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "b) Exerciții pentru învățarea aterizării și trecerii ștachetei:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "din poziția stând, cu spatele la locul de aterizare (saltea), desprindere de pe ambele picioare spre în sus și înapoi, aterizare pe spate, regiunea toracală, cu corpul în echer; 4 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu se poate efectua de pe banca de gimnastică; de pe 1, 2, 3 cutii de la lada de gimnastică; de pe o trambulină elastică; 4 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "din stând, avântarea cu ambele brațe și desprindere de pe ambele picioare, cu trecere în extensie pronunțată la nivel lombar și coxo-femural; 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "din stând cu spatele, avântare cu ambele brațe, desprindere de pe ambele picioare, aterizare pe saltea, pe spate, cu gambele flexate și atârnând la marginea saltelei; 4 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu, pe saltele supraînălțate și cu desprindere de pe lada de gimnastică și apoi de pe trambulina elastică; 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu ca la 5, dar aterizarea se face pe o saltea specială, sub formă de plan înclinat (prefigurează coborârea trunchiului după trecerea ștachetei); 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "săritură „flop”, de pe ambele picioare, cu bătaie, progresiv pe bancă, ladă și trambulină elastică, peste ștachetă; 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu, cu accent pe extinderea gambelor pe coapse, evitarea ștachetei și trecere în poziția L; 3 min; în coloană câte 1;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "c) Exerciții pentru învățarea formei globale:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "săritură în înălțime cu „pășire”, cu elan de „flop”; 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "cu 3 – 5 pași („curba de impulsie”) și 5 pași accelerare în linie dreaptă; 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "cu 3 – 5 pași („curba de impulsie”), săritură cu aterizare pe spate, cu gambele flexate; 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "cu elan de 3 – 5 pași (curba de impulsie), săritură cu răsturnare dorsală la înălțimi mai accesibile și, progresiv, la înălțimi mai mari, care stimulează lucrul corect deasupra ștachetei; se va urmări și lucrul corect al brațului, opus piciorului de bătaie și al capului; 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "același exercițiu, dar elanul va fi complet, respectiv 5 + 3 – 5 (5 pași față de accelerare în linie dreaptă - 3 – 5 pași curbă de impulsie); 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "introducerea pașilor preliminari și stabilirea, în raport cu calitățile de viteză ale elevului, a variantelor optime privind numărul pașilor (3 sau 5), curbei de impulsie, ca și a celor din faza de accelerare; 3 min; în coloană câte 1;"
+              }
+            ],
+            [
+              {
+                "text": "trecerea ștachetei, în condiții de elan mic și în condiții de elan de concurs; 5 min; în coloană câte 1;"
+              }
+            ]
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Ritmul respirator la alergarea de rezistență",
+          "back": "Expirația va fi totdeauna mai lungă (ex. 1 pas inspirație, 2–3 pași expirație)."
+        },
+        {
+          "front": "Contactul cu solul la pasul alergător lansat de viteză",
+          "back": "Exclusiv și permanent pe pingea; trunchi drept, brațe îndoite din coate la unghi drept."
+        },
+        {
+          "front": "Trambulina elastică la săritura în lungime",
+          "back": "Dublează durata zborului, dar nu trebuie folosită prea des deoarece dăunează desprinderii."
+        },
+        {
+          "front": "Succesiunea la săritura în înălțime cu răsturnare dorsală",
+          "back": "Elan/bătaie cu rotație longitudinală; aterizare/trecere transversală; forma globală; perfecționare."
+        }
+      ],
+      "cloze": [
+        "1. La pasul alergător lansat de viteză, contactul cu solul se face exclusiv și permanent pe __________. [pingea]",
+        "2. La săritura în înălțime cu răsturnare dorsală, bătaia pe un traseu în formă de 8 se face pe vârful __________. [buclei]"
+      ],
+      "quiz": [
+        "1. La alergarea de rezistență, cum trebuie să fie raportul inspirație/expirație? a) Expirația totdeauna mai lungă; b) Inspirația totdeauna mai lungă; c) Fără respirație ritmică — Răspuns: a — Explicație: Textul precizează că expirația va fi totdeauna mai lungă.",
+        "2. La săritura în lungime, ce efect are folosirea prea deasă a trambulinei elastice? a) Dăunează desprinderii; b) Îmbunătățește elanul; c) Scurtează faza de zbor — Răspuns: a — Explicație: Este menționată expres ca o atenționare metodică."
+      ],
+      "mistakes": [
+        {
+          "question": "1. La alergarea de rezistență, cum trebuie să fie raportul inspirație/expirație? a) Expirația totdeauna mai lungă; b) Inspirația totdeauna mai lungă; c) Fără respirație ritmică",
+          "wrong_option": "b) Inspirația totdeauna mai lungă",
+          "correct_option": "a) Expirația totdeauna mai lungă",
+          "explanation": "Textul precizează că expirația va fi totdeauna mai lungă."
+        },
+        {
+          "question": "2. La săritura în lungime, ce efect are folosirea prea deasă a trambulinei elastice? a) Dăunează desprinderii; b) Îmbunătățește elanul; c) Scurtează faza de zbor",
+          "wrong_option": "c) Scurtează faza de zbor",
+          "correct_option": "a) Dăunează desprinderii",
+          "explanation": "Este menționată expres ca o atenționare metodică."
+        }
+      ]
+    },
+    {
+      "code": "37",
+      "title": "37. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+      "parentChapter": "37. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+      "theory": [
+        "37. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+        "DEFINIȚIE: este o activitate complexă predominant motrică și emoțională, desfășurată spontan sau organizat, după reguli bine stabilite, având scop recreativ, sportiv și de adaptare la realitatea socială.",
+        "CLASIFICARE:",
+        "- jocuri imitative, conținutul acestora reflectând diferite fenomene reale din lumea înconjurătoare;",
+        "- jocuri de mișcare (jocuri motrice, jocuri dinamice): individuale, fără împărțire în echipe; pe echipe;",
+        "- jocuri sportive;",
+        "1. Jocurile dinamice:",
+        "- au o valoare educativă foarte mare și corespund particularităților psihice ale preșcolarilor și școlarilor mici din care cauză au o pondere deosebită în conținutul educației fizice și aduc satisfacții deosebite copiilor.",
+        "Jocul dinamic îndeplinește o funcție triplă:",
+        "- metodă de instruire;",
+        "- mijloc care prin exersare asigură consolidarea deprinderilor și dezvoltarea capacității motrice;",
+        "- formă de organizare a exersării, copiii fiind împărțiți pe roluri individuale, colective, pe echipe;",
+        "SARCINILE JOCURILOR:",
+        "ele contribuie în mare măsură la întărirea sănătății și la dezvoltarea organismului copiilor;",
+        "în cadrul jocurilor se formează și se consolidează deprinderi motrice de bază și aplicative; sunt elemente pregătitoare pentru formarea deprinderilor sportive;",
+        "prin prezența elementului de întrecere se dezvoltă aptitudinile motrice dar în același timp se formează calitățile morale și de voință;",
+        "modificarea continuă a condițiilor și situațiilor de joc necesită orientare rapidă și evaluarea noilor situații create; dezvoltă spiritul de observație și facultatea de a percepe repede schimbările;",
+        "sunt eficiente pentru educarea spiritului de colectiv, respectul adversarului, subordonarea intereselor personale celor ale colectivului;",
+        "prin joc se formează o anume concepție despre lume și viață și contribuie la dezvoltarea personalității;",
+        "CERINȚE METODICE GENERALE:",
+        "În alegerea și organizarea jocurilor de mișcare trebuie respectate unele cerințe metodice care condiționează în mare măsură atingerea obiectivelor urmărite.",
+        "- Pregătirea materialelor pentru jocuri ca și rearanjarea lor, se recomandă a aparține elevilor.",
+        "- Conținutul jocului trebuie să corespundă particularităților somato-funcționale și psihice ale elevilor. Dacă jocul e prea simplu interesul elevilor va fi scăzut, ei participând din obligație. Dacă jocul e prea complicat ca structură și efort, depășind posibilitățile de înțelegere și execuție, reacția elevilor va fi identică.",
+        "Regulile trebuie să fie înțelese și reținute de elevi, elementele care-l compun să fie cunoscute, durata efortului și solicitarea organismului corespunzătoare vârstei și nivelului de pregătire.",
+        "- La alegerea jocului se va ține seama de:",
+        "scopul instructiv-educativ urmărit unde din numărul mare de jocuri se va alege cel care contribuie cu cea mai mare eficiență la realizarea obiectivelor de instruire prevăzute;",
+        "condițiile materiale și climaterice în care urmează să se desfășoare activitatea;",
+        "- Regulile jocului vor fi astfel stabilite, încât să-l oblige pe elev să execute acțiunile care pot contribui la realizarea obiectivelor instructiv-educative propuse;",
+        "- Formarea echipelor sau grupelor se face astfel încât să fie aproximativ egale ca valoare, pentru a fi competitive; în cadrul acțiunilor de formare a echipelor trebuie rezolvată și problema alegerii căpitanilor de echipă, aceștia pot fi numiți de către profesor, sarcina încredințându-se prin rotație, mai multor elevi;",
+        "- Explicarea și demonstrarea jocului cere ca acestea să fie scurte, dar complete, prezentând conținutul jocului, scopul urmărit, calitățile solicitate de joc, regulile de desfășurare etc.",
+        "Jocul poate fi demonstrat integral sau numai prin unele momente importante, când pretinde respectarea unui număr mare de reguli se poate recurge la executarea „încetinită” a jocului cu întregul colectiv, după care se va executa în ritm normal;",
+        "- Dozarea efortului în jocurile de mișcare trebuie să fie în concordanță cu veriga lecției în care se folosesc și cu obiectivele operaționale psihomotorice pe care le îndeplinesc; dozarea efortului este dependentă și de următoarele variabile:",
+        "*volumul, intensitatea și complexitatea efortului fizic implicat;",
+        "*numărul participanților, dimensiunile terenului de joc, volumul și calitatea materialelor folosite;",
+        "*formațiile de lucru și modalitățile concrete de exersare.",
+        "În realizarea jocurilor se impune respectarea următorului algoritm:",
+        "1. Alegerea jocului după: obiectivele urmărite în lecție; colectivul de elevi (efectiv, particularități de vârstă, sex, nivel de pregătire); locul de desfășurare (teren, sală); sezonul; durata jocului (4'-6', grupa mică; 7'-8', grupa mare; 8'-10', clasa I-IV); dotarea materială;",
+        "2. Pregătirea locului de desfășurare: igiena locului de desfășurare; dimensiune, marcajul terenului, sală;",
+        "3. Pregătirea materialelor necesare: materiale special construite; materiale improvizate;",
+        "4. Formarea echipelor: la alegere; după înălțime; prin numire de către profesor;",
+        "5. Dispunerea echipelor în spațiu (pe teren, sală); poziția profesorului;",
+        "6. Explicarea și demonstrarea jocului; joc probă;",
+        "7. Arbitrajul, vizează respectarea regulilor jocului privind: începerea jocului; desfășurarea; stabilirea câștigătorilor; sancțiuni și recompense;",
+        "2. Jocuri sportive",
+        "este izvorul principal al deprinderilor motrice specifice, are valențe multiple, influențând atât dezvoltarea aptitudinilor motrice cât și manifestarea trăsăturilor de personalitate. Absolventul ciclului gimnazial trebuie să știe să joace regulamentar și să organizeze aceste activități.",
+        "LOCUL JOCULUI ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+        "- este prezent în toate cele trei părți ale lecției îndeplinind anumite funcții și realizând anumite obiective. Astfel în învățământul preprimar și la clasele I-II, JOCUL reprezintă aproximativ 60-70 % din activitate, procentaj care scade treptat în celelalte cicluri. În învățământul preprimar jocul poate constitui temă de lecție (unitate de învățare) în timp ce în ciclul primar el devine mijloc și metodă de realizare a unor obiective."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "DEFINIȚIE:"
+            },
+            {
+              "text": " este o activitate complexă predominant motrică și emoțională, desfășurată spontan sau organizat, după reguli bine stabilite, având scop recreativ, sportiv și de adaptare la realitatea socială."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "clasificare-jocuri",
+          "text": "CLASIFICARE:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "jocuri imitative, conținutul acestora reflectând diferite fenomene reale din lumea înconjurătoare;"
+              }
+            ],
+            [
+              {
+                "text": "jocuri de mișcare (jocuri motrice, jocuri dinamice): individuale, fără împărțire în echipe; pe echipe;"
+              }
+            ],
+            [
+              {
+                "text": "jocuri sportive;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "jocurile-dinamice",
+          "text": "1. Jocurile dinamice:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "au o valoare educativă foarte mare și corespund particularităților psihice ale preșcolarilor și școlarilor mici din care cauză au o pondere deosebită în conținutul educației fizice și aduc satisfacții deosebite copiilor."
+              }
+            ],
+            {
+              "runs": [
+                {
+                  "text": "Jocul dinamic îndeplinește o funcție triplă:"
+                }
+              ],
+              "children": [
+                [
+                  {
+                    "text": "metodă de instruire;"
+                  }
+                ],
+                [
+                  {
+                    "text": "mijloc care prin exersare asigură consolidarea deprinderilor și dezvoltarea capacității motrice;"
+                  }
+                ],
+                [
+                  {
+                    "text": "formă de organizare a exersării, copiii fiind împărțiți pe roluri individuale, colective, pe echipe;"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "sarcinile-jocurilor",
+          "text": "SARCINILE JOCURILOR:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "ele contribuie în mare măsură la întărirea sănătății și la dezvoltarea organismului copiilor;"
+              }
+            ],
+            [
+              {
+                "text": "în cadrul jocurilor se formează și se consolidează deprinderi motrice de bază și aplicative; sunt elemente pregătitoare pentru formarea deprinderilor sportive;"
+              }
+            ],
+            [
+              {
+                "text": "prin prezența elementului de întrecere se dezvoltă aptitudinile motrice dar în același timp se formează calitățile morale și de voință;"
+              }
+            ],
+            [
+              {
+                "text": "modificarea continuă a condițiilor și situațiilor de joc necesită orientare rapidă și evaluarea noilor situații create; dezvoltă spiritul de observație și facultatea de a percepe repede schimbările;"
+              }
+            ],
+            [
+              {
+                "text": "sunt eficiente pentru educarea spiritului de colectiv, respectul adversarului, subordonarea intereselor personale celor ale colectivului;"
+              }
+            ],
+            [
+              {
+                "text": "prin joc se formează o anume concepție despre lume și viață și contribuie la dezvoltarea personalității;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "cerinte-metodice-generale",
+          "text": "CERINȚE METODICE GENERALE:"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "În alegerea și organizarea jocurilor de mișcare trebuie respectate unele cerințe metodice care condiționează în mare măsură atingerea obiectivelor urmărite."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "Pregătirea materialelor pentru jocuri ca și rearanjarea lor, se recomandă a aparține elevilor."
+              }
+            ],
+            {
+              "runs": [
+                {
+                  "text": "Conținutul jocului trebuie să corespundă particularităților somato-funcționale și psihice ale elevilor. Dacă jocul e prea simplu interesul elevilor va fi scăzut, ei participând din obligație. Dacă jocul e prea complicat ca structură și efort, depășind posibilitățile de înțelegere și execuție, reacția elevilor va fi identică."
+                }
+              ],
+              "children": [
+                [
+                  {
+                    "text": "Regulile trebuie să fie înțelese și reținute de elevi, elementele care-l compun să fie cunoscute, durata efortului și solicitarea organismului corespunzătoare vârstei și nivelului de pregătire."
+                  }
+                ]
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "La alegerea jocului se va ține seama de:"
+                }
+              ],
+              "children": [
+                [
+                  {
+                    "text": "scopul instructiv-educativ urmărit unde din numărul mare de jocuri se va alege cel care contribuie cu cea mai mare eficiență la realizarea obiectivelor de instruire prevăzute;"
+                  }
+                ],
+                [
+                  {
+                    "text": "condițiile materiale și climaterice în care urmează să se desfășoare activitatea;"
+                  }
+                ]
+              ]
+            },
+            [
+              {
+                "text": "Regulile jocului vor fi astfel stabilite, încât să-l oblige pe elev să execute acțiunile care pot contribui la realizarea obiectivelor instructiv-educative propuse;"
+              }
+            ],
+            [
+              {
+                "text": "Formarea echipelor sau grupelor se face astfel încât să fie aproximativ egale ca valoare, pentru a fi competitive; în cadrul acțiunilor de formare a echipelor trebuie rezolvată și problema alegerii căpitanilor de echipă, aceștia pot fi numiți de către profesor, sarcina încredințându-se prin rotație, mai multor elevi;"
+              }
+            ],
+            {
+              "runs": [
+                {
+                  "text": "Explicarea și demonstrarea jocului cere ca acestea să fie scurte, dar complete, prezentând conținutul jocului, scopul urmărit, calitățile solicitate de joc, regulile de desfășurare etc."
+                }
+              ],
+              "children": [
+                [
+                  {
+                    "text": "Jocul poate fi demonstrat integral sau numai prin unele momente importante, când pretinde respectarea unui număr mare de reguli se poate recurge la executarea „încetinită” a jocului cu întregul colectiv, după care se va executa în ritm normal;"
+                  }
+                ]
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Dozarea efortului în jocurile de mișcare trebuie să fie în concordanță cu veriga lecției în care se folosesc și cu obiectivele operaționale psihomotorice pe care le îndeplinesc; dozarea efortului este dependentă și de următoarele variabile:"
+                }
+              ],
+              "children": [
+                [
+                  {
+                    "text": "volumul, intensitatea și complexitatea efortului fizic implicat;"
+                  }
+                ],
+                [
+                  {
+                    "text": "numărul participanților, dimensiunile terenului de joc, volumul și calitatea materialelor folosite;"
+                  }
+                ],
+                [
+                  {
+                    "text": "formațiile de lucru și modalitățile concrete de exersare."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "În realizarea jocurilor se impune respectarea următorului algoritm:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            [
+              {
+                "text": "Alegerea jocului după: obiectivele urmărite în lecție; colectivul de elevi (efectiv, particularități de vârstă, sex, nivel de pregătire); locul de desfășurare (teren, sală); sezonul; durata jocului (4'-6', grupa mică; 7'-8', grupa mare; 8'-10', clasa I-IV); dotarea materială;"
+              }
+            ],
+            [
+              {
+                "text": "Pregătirea locului de desfășurare: igiena locului de desfășurare; dimensiune, marcajul terenului, sală;"
+              }
+            ],
+            [
+              {
+                "text": "Pregătirea materialelor necesare: materiale special construite; materiale improvizate;"
+              }
+            ],
+            [
+              {
+                "text": "Formarea echipelor: la alegere; după înălțime; prin numire de către profesor;"
+              }
+            ],
+            [
+              {
+                "text": "Dispunerea echipelor în spațiu (pe teren, sală); poziția profesorului;"
+              }
+            ],
+            [
+              {
+                "text": "Explicarea și demonstrarea jocului; joc probă;"
+              }
+            ],
+            [
+              {
+                "text": "Arbitrajul, vizează respectarea regulilor jocului privind: începerea jocului; desfășurarea; stabilirea câștigătorilor; sancțiuni și recompense;"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "jocuri-sportive",
+          "text": "2. Jocuri sportive"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "este izvorul principal al deprinderilor motrice specifice, are valențe multiple, influențând atât dezvoltarea aptitudinilor motrice cât și manifestarea trăsăturilor de personalitate. Absolventul ciclului gimnazial trebuie să știe să joace regulamentar și să organizeze aceste activități."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "id": "locul-jocului",
+          "text": "LOCUL JOCULUI ÎN LECȚIA DE EDUCAȚIE FIZICĂ"
+        },
+        {
+          "type": "ul",
+          "items": [
+            [
+              {
+                "text": "este prezent în toate cele trei părți ale lecției îndeplinind anumite funcții și realizând anumite obiective. Astfel în învățământul preprimar și la clasele I-II, JOCUL reprezintă aproximativ 60-70 % din activitate, procentaj care scade treptat în celelalte cicluri. În învățământul preprimar jocul poate constitui temă de lecție (unitate de învățare) în timp ce în ciclul primar el devine mijloc și metodă de realizare a unor obiective."
+              }
+            ]
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Ponderea jocului în ciclurile școlare",
+          "back": "Preprimar și clasele I–II: aprox. 60–70% din activitate, apoi scade treptat."
+        }
+      ],
+      "cloze": [
+        "1. În învățământul preprimar și la clasele I–II, jocul reprezintă aproximativ __________ din activitate. [60–70%]"
+      ],
+      "quiz": [
+        "1. Care este durata recomandată pentru jocul dinamic la clasa I–IV? a) 8'–10'; b) 1'–1,30'; c) 20'–30' — Răspuns: a — Explicație: Conform algoritmului de alegere din text.",
+        "2. Ce funcție triplă îndeplinește jocul dinamic? a) Metodă de instruire, mijloc, formă de organizare; b) Evaluare, arbitraj, refacere; c) Încălzire, concurs, cantonament — Răspuns: a — Explicație: Este menționată explicit în capitol."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care este durata recomandată pentru jocul dinamic la clasa I–IV? a) 8'–10'; b) 1'–1,30'; c) 20'–30'",
+          "wrong_option": "b) 1'–1,30'",
+          "correct_option": "a) 8'–10'",
+          "explanation": "Conform algoritmului de alegere din text."
+        },
+        {
+          "question": "2. Ce funcție triplă îndeplinește jocul dinamic? a) Metodă de instruire, mijloc, formă de organizare; b) Evaluare, arbitraj, refacere; c) Încălzire, concurs, cantonament",
+          "wrong_option": "b) Evaluare, arbitraj, refacere",
+          "correct_option": "a) Metodă de instruire, mijloc, formă de organizare",
+          "explanation": "Este menționată explicit în capitol."
+        }
+      ]
+    },
+    {
       "code": "34-28M",
-      "title": "28. Metodica gimnastică, Gimnastică acrobatică și Atletism — viteză / înălțime (material parțial — rezumat)",
+      "title": "35. Metodica gimnastică, Gimnastică acrobatică și Atletism — viteză / înălțime (material parțial — rezumat)",
       "theory": [
         "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL — ÎN PREGĂTIRE): Tema 34 («Stând pe cap din ghemuit», cap-32 și cap-33-sub-010), tema 28 («Alergarea de rezistență», cap-27) și subtemele temei 35 (35.1–35.5: cap-33-sub-019, cap-33-sub-020, cap-33-sub-021, cap-33-sub-022 și cap-33-sub-024) sunt acum active integral ca lecții separate. Restul de 36 de subteme din cap-33 (săritură peste ladă, poduri, sfori, cumpene, stând pe omoplați/mâini, rostogoliri din ghemuit / din săritură, alergare de viteză, săritura în lungime/înălțime, forme complementare) rămân «În pregătire».",
         "5. Gimnastică — Stând pe cap din ghemuit, Sărituri cu sprijin și Gimnastică acrobatică (pp. 142–147)",
         "34. EXERCIȚII PENTRU ÎNVĂȚAREA STANDULUI PE CAP DIN GHEMUIT (1–7, ajutor din lateral cu o mână la bazin și cealaltă la gleznă).",
-        "28. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ: Bazele metodice ale învățării săriturilor cu sprijin (succesiunea fazelor: aterizare, elan, pasul sărit și bătaia, primul zbor și sprijinul mâinilor, zborul al doilea), indicații metodice generale, 1. SĂRITURA ÎN SPRIJIN DEPĂRTAT PESTE CAPRĂ, 2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME.",
+        "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ: Bazele metodice ale învățării săriturilor cu sprijin (succesiunea fazelor: aterizare, elan, pasul sărit și bătaia, primul zbor și sprijinul mâinilor, zborul al doilea), indicații metodice generale, 1. SĂRITURA ÎN SPRIJIN DEPĂRTAT PESTE CAPRĂ, 2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME.",
         "GIMNASTICĂ ACROBATICĂ: 1. Elemente statice cu caracter de mare mobilitate — PODUL DE JOS (din culcat dorsal), PODUL DE SUS (din stând depărtat), PODUL DIN STÂND PE MÂINI, D) SFOARA ÎNAINTE (și semisfoara), E) SFOARA LATERALĂ; 3. Elemente acrobatice statice cu caracter de echilibru — A) CUMPĂNA ÎNAINTE, CUMPĂNA ÎNAPOI; 4. Elemente statice cu caracter de echilibru și forță — STÂND PE OMOPLAȚI, a) Stând pe cap, STÂND PE CAP DIN GHEMUIT.",
         "6. Continuare Gimnastică acrobatică, Atletism, Forme complementare și Jocuri de mișcare (pp. 148–161)",
         "Include transcrierea integrală a paginilor 148–161 (stând pe cap din ghemuit/pe un picior/din forță, stând pe mâini, rulări și rostogoliri, cilindrul, roata laterală, alergări de rezistență și viteză, săritura în lungime, săritura în înălțime prin rostogolire ventrală și Fosbury, gimnastica zilnică/compensatorie/de înviorare, recreația organizată, momentul de educație fizică, activități turistice, competiții, serbări și jocurile de mișcare).",
@@ -21378,7 +22958,7 @@ window.ITIT_CUPRINS_DATA = {
           "type": "p",
           "runs": [
             {
-              "text": "28. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ: Bazele metodice ale învățării săriturilor cu sprijin (succesiunea fazelor: aterizare, elan, pasul sărit și bătaia, primul zbor și sprijinul mâinilor, zborul al doilea), indicații metodice generale, 1. SĂRITURA ÎN SPRIJIN DEPĂRTAT PESTE CAPRĂ, 2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME."
+              "text": "35. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ: Bazele metodice ale învățării săriturilor cu sprijin (succesiunea fazelor: aterizare, elan, pasul sărit și bătaia, primul zbor și sprijinul mâinilor, zborul al doilea), indicații metodice generale, 1. SĂRITURA ÎN SPRIJIN DEPĂRTAT PESTE CAPRĂ, 2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME."
             }
           ]
         },
@@ -21660,7 +23240,7 @@ window.ITIT_CUPRINS_DATA = {
     },
     {
       "code": "23-FC",
-      "title": "Forme complementare și 23. Jocurile de mișcare (material parțial — rezumat)",
+      "title": "Forme complementare și 37. Jocurile de mișcare (rezumat istoric — vezi cap. 37)",
       "theory": [
         "NOTĂ: Material parțial din ultimelecapitole-v3.docx (nu reprezintă transcrierea integrală).",
         "6. Continuare Gimnastică acrobatică, Atletism, Forme complementare și Jocuri de mișcare (pp. 148–161)",
@@ -22171,7 +23751,12 @@ window.ITIT_CUPRINS_DATA = {
     "cap-33-sub-020": "35.2",
     "cap-33-sub-021": "35.3",
     "cap-33-sub-022": "35.4",
-    "cap-33-sub-024": "35.5"
+    "cap-33-sub-024": "35.5",
+    "cap-36": "36",
+    "cap-34": "37",
+    "cap-34-sub-001": "37",
+    "cap-34-sub-002": "37",
+    "cap-34-sub-003": "37"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
