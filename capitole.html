@@ -232,29 +232,242 @@ Dozare: ${document.getElementById("p-dozare").value}`;});
 
 <script>
 (function(){
-  const integ = window.ITIT_INTEGRAT;
-  if (!integ) return;
-  window.ITIT_CUPRINS_FULL = integ.cuprins;
-  window.ITIT_CAP1_FULL = integ.capitol_1_sections;
-  // Expose helper to render full Chapter 1 subchapters in Teorie/Flashcarduri/Grilă/Cuvinte lipsă
-  const mount = () => {
-    const tEl = document.getElementById("tab-teorie");
-    if (tEl && !document.getElementById("cap1-full-appendix")) {
-      const box = document.createElement("div");
-      box.id = "cap1-full-appendix";
-      box.style.marginTop = "18px";
-      box.innerHTML = "<hr/><h3>Transcriere integrală Capitolul 1 (1.1–1.22)</h3>" +
-        integ.capitol_1_sections.map(s =>
-          `<details style="margin:8px 0;border:1px solid #e2e8f0;border-radius:10px;padding:10px;background:#fff">
-            <summary style="font-weight:700;cursor:pointer">${s.title}</summary>
-            <div style="margin-top:8px;white-space:pre-line">${s.theory_lines.join("\n")}</div>
-          </details>`
-        ).join("");
-      tEl.appendChild(box);
+  const data = window.ITIT_ETAPA2;
+  if (!data) return;
+
+  function esc(s){ return String(s||"").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+
+  function parseQuizItem(raw){
+    // Format: "1. Întrebare? a) ...; b) ...; c) ...; d) ... — Răspuns: b. Explicație: ..."
+    const parts = raw.split("— Răspuns:");
+    const qPart = parts[0] || raw;
+    let ansLetter = "";
+    let explanation = "";
+    if (parts[1]){
+      const mAns = parts[1].match(/^\s*([a-d])\b/i);
+      if (mAns) ansLetter = mAns[1].toLowerCase();
+      const expIdx = parts[1].toLowerCase().indexOf("explicație:");
+      if (expIdx !== -1) explanation = parts[1].slice(expIdx + "explicație:".length).trim();
     }
-  };
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
-  else mount();
+    const opts = [];
+    const optMatches = [...qPart.matchAll(/([a-d])\)\s*([^;]+)/gi)];
+    optMatches.forEach(m => opts.push({key: m[1].toLowerCase(), label: m[2].trim()}));
+    const questionText = optMatches.length ? qPart.slice(0, optMatches[0].index).trim() : qPart.trim();
+    return {questionText, opts, ansLetter, explanation, raw};
+  }
+
+  function parseClozeItem(raw){
+    // Format: "1. Text ______ [răspuns] — Explicație: ..."
+    const ansMatch = raw.match(/\[([^\]]+)\]/);
+    const answer = ansMatch ? ansMatch[1].trim() : "";
+    const expMatch = raw.match(/Explicație:\s*(.+)$/i);
+    const explanation = expMatch ? expMatch[1].trim() : "";
+    const prompt = raw.replace(/\[[^\]]+\]/, "______").replace(/—\s*Explicație:.*$/i, "").trim();
+    return {prompt, answer, explanation};
+  }
+
+  function buildCuprinsPanel(){
+    if (document.getElementById("itit-cuprins-panel")) return;
+    const target = document.querySelector("main") || document.body;
+    const panel = document.createElement("section");
+    panel.id = "itit-cuprins-panel";
+    panel.style.cssText = "margin:16px 0;padding:14px;border:1px solid #cbd5e1;border-radius:14px;background:#fff;display:none;";
+    let html = '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">' +
+               '<h2 style="margin:0;font-size:18px;">Cuprins interactiv (1–34)</h2>' +
+               '<button type="button" id="itit-cuprins-close" class="btn" style="padding:6px 12px;">✕ Închide</button></div>';
+    data.cuprins.forEach(ch => {
+      html += '<details id="' + esc(ch.id) + '" style="margin:6px 0;border:1px solid #e2e8f0;border-radius:10px;padding:8px 12px;">' +
+              '<summary style="font-weight:700;cursor:pointer;">' + esc(ch.title) + '</summary>';
+      if (ch.subs && ch.subs.length){
+        html += '<ul style="margin:8px 0 0 18px;">';
+        ch.subs.forEach(sub => {
+          const m = sub.match(/^(1\.[1-5])\b/);
+          if (m){
+            html += '<li><a href="#sub-' + m[1] + '" data-sub="' + m[1] + '" class="itit-jump-sub" style="color:#1d4ed8;text-decoration:underline;font-weight:600;">' + esc(sub) + '</a></li>';
+          } else {
+            html += '<li><a href="#' + esc(ch.id) + '" data-cap="' + esc(ch.id) + '" class="itit-jump-cap" style="color:#0f172a;text-decoration:none;">' + esc(sub) + '</a></li>';
+          }
+        });
+        html += '</ul>';
+      }
+      html += '</details>';
+    });
+    panel.innerHTML = html;
+    target.prepend(panel);
+
+    document.getElementById("itit-cuprins-close").addEventListener("click", () => {
+      panel.style.display = "none";
+    });
+
+    document.querySelectorAll("button,a").forEach(el => {
+      if (/cuprins/i.test(el.textContent || "") && el.id !== "itit-cuprins-close"){
+        el.addEventListener("click", (e) => {
+          if (el.tagName === "BUTTON" || (el.getAttribute("href")||"").includes("cuprins")){
+            e.preventDefault();
+            const isOpen = panel.style.display === "block";
+            panel.style.display = isOpen ? "none" : "block";
+            if (!isOpen) panel.scrollIntoView({behavior:"smooth", block:"start"});
+          }
+        });
+      }
+    });
+
+    panel.querySelectorAll(".itit-jump-sub").forEach(a => {
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        renderSection(a.dataset.sub);
+        panel.style.display = "none";
+        document.getElementById("itit-etapa2-bar")?.scrollIntoView({behavior:"smooth"});
+      });
+    });
+
+    panel.querySelectorAll(".itit-jump-cap").forEach(a => {
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const det = document.getElementById(a.dataset.cap);
+        if (det) det.open = true;
+        renderSection("1.1");
+        panel.style.display = "none";
+      });
+    });
+  }
+
+  function renderSection(code){
+    const sec = data.capitol_1_1_5.find(s => s.code === code) || data.capitol_1_1_5[0];
+    if (!sec) return;
+
+    // Selector bar 1.1 - 1.5
+    const tEl = document.getElementById("tab-teorie") || document.querySelector("main") || document.body;
+    let bar = document.getElementById("itit-etapa2-bar");
+    if (!bar){
+      bar = document.createElement("div");
+      bar.id = "itit-etapa2-bar";
+      bar.style.cssText = "display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;";
+      tEl.prepend(bar);
+    }
+    bar.innerHTML = data.capitol_1_1_5.map(s =>
+      '<button type="button" class="btn' + (s.code===sec.code?' primary':'') + '" data-sec="' + s.code + '">' + esc(s.code) + '</button>'
+    ).join("");
+    bar.querySelectorAll("[data-sec]").forEach(b => b.addEventListener("click", () => renderSection(b.dataset.sec)));
+
+    // 1. Teorie
+    let th = document.getElementById("itit-theory-box");
+    if (!th){
+      th = document.createElement("div");
+      th.id = "itit-theory-box";
+      th.style.cssText = "padding:14px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;margin-bottom:14px;";
+      bar.after(th);
+    }
+    th.innerHTML = '<h3 style="margin-top:0;">' + esc(sec.title) + '</h3>' +
+                   '<div style="white-space:pre-line;line-height:1.6;">' + esc(sec.theory_lines.join("\n")) + '</div>';
+
+    // 2. Flashcards (flip interactive)
+    const fEl = document.getElementById("tab-flash");
+    if (fEl){
+      let fh = document.getElementById("itit-fc-box");
+      if (!fh){ fh = document.createElement("div"); fh.id = "itit-fc-box"; fEl.prepend(fh); }
+      fh.innerHTML = '<h3>Flashcarduri — ' + esc(sec.title) + '</h3>' +
+        sec.flashcards.map((fc, i) =>
+          '<div class="itit-fc-card" data-flipped="0" style="border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;background:#f8fafc;cursor:pointer;">' +
+          '<div style="font-size:12px;color:#64748b;margin-bottom:4px;">Card ' + (i+1) + ' (apasă pentru a întoarce)</div>' +
+          '<div class="fc-front" style="font-weight:700;">' + esc(fc.q) + '</div>' +
+          '<div class="fc-back" style="display:none;margin-top:8px;color:#0f172a;">' + esc(fc.a) + '</div>' +
+          '</div>'
+        ).join("");
+      fh.querySelectorAll(".itit-fc-card").forEach(card => {
+        card.addEventListener("click", () => {
+          const flipped = card.dataset.flipped === "1";
+          card.dataset.flipped = flipped ? "0" : "1";
+          card.querySelector(".fc-back").style.display = flipped ? "none" : "block";
+        });
+      });
+    }
+
+    // 3. Cuvinte lipsă (interactive check + feedback)
+    const cEl = document.getElementById("tab-cloze");
+    if (cEl){
+      let ch = document.getElementById("itit-cloze-box");
+      if (!ch){ ch = document.createElement("div"); ch.id = "itit-cloze-box"; cEl.prepend(ch); }
+      ch.innerHTML = '<h3>Completează cuvântul lipsă — ' + esc(sec.title) + '</h3>' +
+        sec.cloze.map((raw, i) => {
+          const item = parseClozeItem(raw);
+          return '<div style="border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin:10px 0;background:#fff;">' +
+                 '<div style="margin-bottom:8px;">' + esc(item.prompt) + '</div>' +
+                 '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">' +
+                 '<input type="text" class="cloze-input" placeholder="Scrie răspunsul..." style="padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;min-width:180px;"/>' +
+                 '<button type="button" class="btn cloze-check">Verifică</button>' +
+                 '<span class="cloze-fb" style="font-weight:600;"></span></div>' +
+                 '<div class="cloze-ans" data-ans="' + esc(item.answer.toLowerCase()) + '" data-exp="' + esc(item.explanation) + '" style="display:none;"></div>' +
+                 '</div>';
+        }).join("");
+      ch.querySelectorAll(".cloze-check").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const wrap = btn.closest("div").parentElement;
+          const inp = wrap.querySelector(".cloze-input");
+          const meta = wrap.querySelector(".cloze-ans");
+          const fb = wrap.querySelector(".cloze-fb");
+          const userVal = (inp.value || "").trim().toLowerCase();
+          const expected = meta.dataset.ans || "";
+          if (userVal && expected && (userVal === expected || expected.includes(userVal))){
+            fb.style.color = "#15803d";
+            fb.textContent = "Corect! (" + meta.dataset.ans + ") " + (meta.dataset.exp ? "— " + meta.dataset.exp : "");
+          } else {
+            fb.style.color = "#b91c1c";
+            fb.textContent = "Răspuns corect: " + meta.dataset.ans + (meta.dataset.exp ? " — " + meta.dataset.exp : "");
+          }
+        });
+      });
+    }
+
+    // 4. Grilă (interactive selection + check + explanation)
+    const gEl = document.getElementById("tab-grila");
+    if (gEl){
+      let gh = document.getElementById("itit-quiz-box");
+      if (!gh){ gh = document.createElement("div"); gh.id = "itit-quiz-box"; gEl.prepend(gh); }
+      gh.innerHTML = '<h3>Întrebări grilă — ' + esc(sec.title) + '</h3>' +
+        sec.quiz.map((raw, idx) => {
+          const q = parseQuizItem(raw);
+          const optsHtml = q.opts.length
+            ? q.opts.map(o => '<label style="display:block;margin:4px 0;cursor:pointer;"><input type="radio" name="q_' + code + '_' + idx + '" value="' + o.key + '"/> ' + o.key + ') ' + esc(o.label) + '</label>').join("")
+            : '<div style="white-space:pre-line;">' + esc(q.raw) + '</div>';
+          return '<div class="itit-q-card" data-ans="' + esc(q.ansLetter) + '" data-exp="' + esc(q.explanation) + '" style="border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin:10px 0;background:#fff;">' +
+                 '<div style="font-weight:700;margin-bottom:6px;">' + esc(q.questionText) + '</div>' +
+                 optsHtml +
+                 '<button type="button" class="btn q-check" style="margin-top:8px;">Verifică răspunsul</button>' +
+                 '<div class="q-fb" style="margin-top:8px;font-weight:600;"></div>' +
+                 '</div>';
+        }).join("");
+      gh.querySelectorAll(".q-check").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const card = btn.closest(".itit-q-card");
+          const sel = card.querySelector("input[type=radio]:checked");
+          const fb = card.querySelector(".q-fb");
+          const expected = (card.dataset.ans || "").toLowerCase();
+          const exp = card.dataset.exp || "";
+          if (!sel){
+            fb.style.color = "#b45309";
+            fb.textContent = "Selectează o variantă înainte de verificare.";
+            return;
+          }
+          if (expected && sel.value === expected){
+            fb.style.color = "#15803d";
+            fb.textContent = "Corect (" + expected + "). " + (exp ? "Explicație: " + exp : "");
+          } else {
+            fb.style.color = "#b91c1c";
+            fb.textContent = "Greșit. Răspuns corect: " + (expected || "vezi sursa") + ". " + (exp ? "Explicație: " + exp : "");
+          }
+        });
+      });
+    }
+  }
+
+  function init(){
+    buildCuprinsPanel();
+    renderSection("1.1");
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
 })();
 </script>
 
