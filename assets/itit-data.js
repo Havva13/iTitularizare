@@ -1771,30 +1771,30 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-15-sub-001",
           "title": "Statutul",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "14",
+          "status": "disponibil",
+          "lesson_code": "14"
         },
         {
           "id": "cap-15-sub-002",
           "title": "Rolul",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "14",
+          "status": "disponibil",
+          "lesson_code": "14"
         },
         {
           "id": "cap-15-sub-003",
           "title": "14.1 Competența profesională a profesorului de educație fizică",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "14",
+          "status": "disponibil",
+          "lesson_code": "14"
         },
         {
           "id": "cap-15-sub-004",
           "title": "14.2. Aptitudinea pedagogică",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "14",
+          "status": "disponibil",
+          "lesson_code": "14"
         },
         {
           "id": "cap-15-sub-005",
@@ -1806,23 +1806,23 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-15-sub-006",
           "title": "14.3. Autonomia și creativitatea profesională",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "14",
+          "status": "disponibil",
+          "lesson_code": "14"
         },
         {
           "id": "cap-15-sub-007",
           "title": "14.3.1. Autonomia profesională",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "14",
+          "status": "disponibil",
+          "lesson_code": "14"
         },
         {
           "id": "cap-15-sub-008",
           "title": "14.3.2. Creativitatea profesională",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "14",
+          "status": "disponibil",
+          "lesson_code": "14"
         }
       ]
     },
@@ -1833,9 +1833,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-16-sub-001",
           "title": "Caracteristicile lectiei de educatie fizica",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-002",
@@ -1861,72 +1861,72 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-16-sub-005",
           "title": "II. STRUCTURA LECTIEI DE EDUCATIE FIZICA",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-006",
           "title": "VERIGILE, OBIECTIVELE CONȚINUTUL ELEMENTELOR DE STRUCTURĂ ALE LECȚIEI DE EDUCAȚIE FIZICĂ si formatiile de lucru",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-007",
           "title": "1. Organizarea colectivului de elevi 1-5 min",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-008",
           "title": "2. Pregătirea organismului pentru efort 4-7 min",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-009",
           "title": "3. Influențarea selectivă a aparatului locomotor 8-10 min",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-010",
           "title": "4. Dezvoltarea calităților motrice viteza sau îndemânarea 7-10 min",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-011",
           "title": "5. Însușirea, consolidarea, perfecționarea sau verificarea deprinderilor și-sau priceperilor motrice 10-20 min",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-012",
           "title": "6. Dezvoltarea calităților motrice forța sau rezistența 5-10 min",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-013",
           "title": "7. Revenirea organismului după efort 3-4 min",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-014",
           "title": "8. Aprecieri și recomandări 1-2 min",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-015",
@@ -1938,16 +1938,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-16-sub-016",
           "title": "ORGANIZAREA ACTIVITĂȚII ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-017",
           "title": "1. METODELE ȘI PROCEDEELE DE ORGANIZARE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-018",
@@ -1959,30 +1959,30 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-16-sub-019",
           "title": "2. organizarea colectivului de elevi",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-020",
           "title": "3. organizarea exersării",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-021",
           "title": "Metoda frontală",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-022",
           "title": "Metoda lucrului pe grupe",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-023",
@@ -1994,9 +1994,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-16-sub-024",
           "title": "Metoda lucrului în circuit",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-025",
@@ -2008,23 +2008,23 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-16-sub-026",
           "title": "2. CONDUCEREA CLASEI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-027",
           "title": "PLASAMENTUL PROFESORULUI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-028",
           "title": "REZOLVAREA SITUAȚIILOR DE INDISCIPLINĂ",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-029",
@@ -2036,9 +2036,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-16-sub-030",
           "title": "4. PARTICULARITĂȚI ALE LECȚIEI DE EDUCAȚIE FIZICA",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-031",
@@ -2064,16 +2064,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-16-sub-034",
           "title": "4. Particularitățile ale lecției desfășurate în AER LIBER pe timp friguros( sezon rece)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         },
         {
           "id": "cap-16-sub-035",
           "title": "5. Particularitățile ale lecției desfășurată în spații improvizate din INTERIOR, pe timp friguros( sezon rece)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "15",
+          "status": "disponibil",
+          "lesson_code": "15"
         }
       ]
     },
@@ -2084,44 +2084,44 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-17-sub-001",
           "title": "1. PRINCIPIUL INTUIȚIEI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "16",
+          "status": "disponibil",
+          "lesson_code": "16"
         },
         {
           "id": "cap-17-sub-002",
           "title": "2. PRINCIPIUL PARTICIPĂRII ACTIVE ȘI CONȘTIENTE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "16",
+          "status": "disponibil",
+          "lesson_code": "16"
         },
         {
           "id": "cap-17-sub-003",
           "title": "3. PRINCIPIUL ACCESIBILITĂȚII",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "16",
+          "status": "disponibil",
+          "lesson_code": "16"
         },
         {
           "id": "cap-17-sub-004",
           "title": "4. PRINCIPIUL SISTEMATIZĂRII ȘI CONTINUITĂȚII",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "16",
+          "status": "disponibil",
+          "lesson_code": "16"
         },
         {
           "id": "cap-17-sub-005",
           "title": "5. PRINCIPIUL ÎNSUȘIRII TEMEINICE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "16",
+          "status": "disponibil",
+          "lesson_code": "16"
         },
         {
           "id": "cap-17-sub-006",
           "title": "6. Principiul legării instruirii de cerințele activității practice (MODELARII)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "16",
+          "status": "disponibil",
+          "lesson_code": "16"
         }
       ]
     },
@@ -2132,30 +2132,30 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-18-sub-001",
           "title": "Conceptul de metodă de învățământ",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-002",
           "title": "1. Metode de instruire propriu-zisă",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-003",
           "title": "1.1. Metode verbale",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-004",
           "title": "a) Expunerea verbală",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-005",
@@ -2181,16 +2181,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-18-sub-008",
           "title": "1.2. Metodele intuitive",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-009",
           "title": "a) Demonstrația",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-010",
@@ -2209,16 +2209,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-18-sub-012",
           "title": "1.3. Metodele practice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-013",
           "title": "1.3.1. Exersarea",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-014",
@@ -2237,9 +2237,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-18-sub-016",
           "title": "PROCEDEE METODICE DE DEZVOLTARE- EDUCARE A FORTEI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-017",
@@ -2258,16 +2258,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-18-sub-019",
           "title": "3. Procedeul izometriei",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-020",
           "title": "4. Procedeul Power – Trening",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-021",
@@ -2279,16 +2279,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-18-sub-022",
           "title": "6. Procedeul eforturilor repetate până la refuz",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         },
         {
           "id": "cap-18-sub-023",
           "title": "Procedee metodice de dezvoltare- educare a rezistentei",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "17",
+          "status": "disponibil",
+          "lesson_code": "17"
         }
       ]
     },
@@ -2299,16 +2299,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-19-sub-001",
           "title": "18.1. PROIECTAREA DIDACTICĂ",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-002",
           "title": "ETAPELE PROIECTĂRII DIDACTICE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-003",
@@ -2320,9 +2320,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-19-sub-004",
           "title": "18.1.2 Planul tematic anual (EȘALONAREA ANUALĂ a unitatii de invatare)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-005",
@@ -2334,37 +2334,37 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-19-sub-006",
           "title": "Teme abordate intr-o lectie",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-007",
           "title": "18.1.3 Planul calendaristic semestrial",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-008",
           "title": "18.1.4 UNITATEA DE ÎNVĂȚARE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-009",
           "title": "18.1.5 PROIECTUL DIDACTIC",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-010",
           "title": "Algoritmul procedural pentru proiectarea lecției pe baza unor întrebări(dupa Jinga I.)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-011",
@@ -2376,16 +2376,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-19-sub-012",
           "title": "ETAPA A II-A - CU CE VOI FACE ?",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-013",
           "title": "ETAPA A III-A - CUM VOI FACE ?",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-014",
@@ -2404,9 +2404,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-19-sub-016",
           "title": "REGULI PENTRU FORMULAREA OBIECTIVELOR OPERAȚIONALE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "18",
+          "status": "disponibil",
+          "lesson_code": "18"
         },
         {
           "id": "cap-19-sub-017",
@@ -2431,16 +2431,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-20-sub-001",
           "title": "Tipuri (forme)de evidență",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "19",
+          "status": "disponibil",
+          "lesson_code": "19"
         },
         {
           "id": "cap-20-sub-002",
           "title": "Documente de evidență",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "19",
+          "status": "disponibil",
+          "lesson_code": "19"
         }
       ]
     },
@@ -2472,9 +2472,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-21-sub-004",
           "title": "Functiile notarii",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "20",
+          "status": "disponibil",
+          "lesson_code": "20"
         },
         {
           "id": "cap-21-sub-005",
@@ -2507,9 +2507,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-21-sub-009",
           "title": "SISTEMUL NATIONAL DE EVALUARE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "20",
+          "status": "disponibil",
+          "lesson_code": "20"
         },
         {
           "id": "cap-21-sub-010",
@@ -2535,30 +2535,30 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-21-sub-013",
           "title": "Calitatea motrică – viteza",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "20",
+          "status": "disponibil",
+          "lesson_code": "20"
         },
         {
           "id": "cap-21-sub-014",
           "title": "La gimnastică",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "20",
+          "status": "disponibil",
+          "lesson_code": "20"
         },
         {
           "id": "cap-21-sub-015",
           "title": "La gimnastică acrobatică notarea se face astfel",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "20",
+          "status": "disponibil",
+          "lesson_code": "20"
         },
         {
           "id": "cap-21-sub-016",
           "title": "La jocurile sportive",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "20",
+          "status": "disponibil",
+          "lesson_code": "20"
         },
         {
           "id": "cap-21-sub-017",
@@ -2570,16 +2570,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-21-sub-018",
           "title": "DESCRIEREA PROBELOR ce se vor evalua",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "20",
+          "status": "disponibil",
+          "lesson_code": "20"
         },
         {
           "id": "cap-21-sub-019",
           "title": "Factorii perturbatori ai aprecierilor (NOTARILOR)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "20",
+          "status": "disponibil",
+          "lesson_code": "20"
         }
       ]
     },
@@ -12755,6 +12755,1852 @@ window.ITIT_CUPRINS_DATA = {
           ]
         }
       ]
+    },
+    {
+      "code": "14",
+      "title": "14. Statutul și rolul profesorului de educație fizică și sport",
+      "theory": [
+        "Statutul (D.E.X.) reprezintă poziția socială a unei persoane (prescrisă sau câștigată), iar cercetarea lui vizează poziția economică, situația politico-judiciară, caracterizarea profesională (Statutul cadrelor didactice), statutul cultural și profilul moral. Rolul reprezintă atribuția/sarcina îndeplinită pe baza competențelor (D'Hainaut, 1981; Potolea, 1989). Competența profesională cuprinde dimensiunile: de specialitate, psihopedagogică, psihosocială și managerială. Aptitudinea pedagogică se asociază cu empatia (predictivă și emoțională), autonomia profesională și creativitatea (noutatea și valoarea; Allport)."
+      ],
+      "flashcards": [
+        {
+          "q": "Statut / status (D.E.X.)",
+          "a": "Act sau ansamblu de dispoziții oficiale; în sociologie: locul ocupat într-un sistem social / poziția socială."
+        },
+        {
+          "q": "Statutul cadrelor didactice",
+          "a": "Document component al Legii învățământului care precizează drepturile și îndatoririle profesorilor."
+        },
+        {
+          "q": "Reperele cercetării statutului",
+          "a": "Poziția economică, politico-judiciară, profesională, culturală și profilul moral."
+        },
+        {
+          "q": "Rolul profesorului",
+          "a": "Atribuție/sarcină în cadrul unei acțiuni; D'Hainaut (1981) și Potolea (1989)."
+        },
+        {
+          "q": "Competența de specialitate",
+          "a": "Cunoașterea componentelor, legarea teoriei de practică, adaptarea la noutăți."
+        },
+        {
+          "q": "Competența psihopedagogică",
+          "a": "Cunoașterea elevilor, comunicare/motivare, proiectare, evaluare obiectivă, practicare independentă."
+        },
+        {
+          "q": "Competența psihosocială și managerială",
+          "a": "Organizarea grupurilor, climat de colaborare, coordonare și decizie."
+        },
+        {
+          "q": "Empatia predictivă vs. emoțională",
+          "a": "Predictivă: transpunere în psihologia elevului; emoțională: participare la emoțiile/sentimentele elevilor."
+        },
+        {
+          "q": "Autonomia profesorului",
+          "a": "Programa de specialitate, metodologia, planificarea activității (tematic, calendaristic, lecție)."
+        },
+        {
+          "q": "Creativitatea (Allport)",
+          "a": "Capacitatea de a genera noul; note definitorii: noutatea și valoarea."
+        }
+      ],
+      "cloze": [
+        "1. Statutul reprezintă de fapt ______ socială a unei persoane. [poziția] — Explicație: Aspect sociologic.",
+        "2. Statusul poate fi prescris sau ______. [câștigat] — Explicație: Capitolul 14.",
+        "3. Empatia ______ se referă la participarea profesorului la emoțiile și sentimentele elevilor. [emoțională] — Explicație: Definiție din 14.2.",
+        "4. Empatia ______ reprezintă capacitatea de transpunere în psihologia elevului. [predictivă] — Explicație: Definiție din 14.2.",
+        "5. Autonomia profesorului se discută în raport cu programa, metodologia și ______. [planificarea] — Explicație: Trei elemente din 14.3.1.",
+        "6. Notele definitorii ale creativității sunt noutatea și ______. [valoarea] — Explicație: Capitolul 14.3.2.",
+        "7. Măiestria pedagogică rezultă din experiență și pregătire ______. [continuă] — Explicație: Asociată talentului pedagogic.",
+        "8. Autonomia subiecților se poate manifesta prin ______ unui joc bilateral. [arbitrarea] — Explicație: Sub supravegherea profesorului.",
+        "9. Competența de specialitate include capacitatea de a lega teoria de ______. [practică] — Explicație: Capitolul 14.1."
+      ],
+      "quiz": [
+        "1. Documentul care precizează drepturile și îndatoririle cadrelor didactice este: a) Orarul; b) Catalogul; c) Statutul cadrelor didactice; d) Planul — Răspuns: c. Explicație: Este componentă a Legii învățământului.",
+        "2. În sociologie, statutul reprezintă: a) locul ocupat într-un sistem social; b) o probă; c) o notă; d) un orar — Răspuns: a. Explicație: Reflectă poziția socială a persoanei.",
+        "3. Statusul poate fi: a) doar financiar; b) doar ereditar; c) temporar; d) prescris sau câștigat — Răspuns: d. Explicație: Reflectă structura organizațională.",
+        "4. Empatia predictivă înseamnă: a) participarea la emoții; b) transpunerea în psihologia elevului; c) notarea; d) arbitrajul — Răspuns: b. Explicație: Permite îndeplinirea rolului elevului.",
+        "5. Empatia emoțională se referă la: a) cronometrare; b) planificare; c) participarea la emoțiile și sentimentele elevilor; d) igienă — Răspuns: c. Explicație: Dimensiune afectivă.",
+        "6. Notele definitorii ale creativității sunt: a) noutatea și valoarea; b) durata și pauza; c) forța și viteza; d) volumul — Răspuns: a. Explicație: Conform capitolului 14.3.2.",
+        "7. Termenul de creativitate a fost introdus în limbaj cu sensul de capacitate de a genera noul de: a) Adamson; b) Morgan; c) Potolea; d) Allport — Răspuns: d. Explicație: Dispoziție generală a personalității.",
+        "8. Competența psihopedagogică include: a) bugetul; b) evaluarea obiectivă pe criterii; c) curățenia; d) arbitrajul — Răspuns: b. Explicație: Punctul 4 al competenței psihopedagogice.",
+        "9. La nivelul planului calendaristic, autonomia vizează: a) salariile; b) clădirea; c) selecția mijloacelor, succesiunea, dozarea, probele; d) vacanțele — Răspuns: c. Explicație: Include și forma descriptivă sau grafică.",
+        "10. Autorul care clasifică rolurile după funcțiile asumate pe plan didactic este: a) D. Potolea; b) D'Hainaut; c) Jinga; d) Allport — Răspuns: a. Explicație: Potolea, 1989, p. 140.",
+        "11. Competența psihosocială și managerială vizează: a) acuitatea vizuală; b) dicția; c) suplețea; d) organizarea elevilor și climatul grupului — Răspuns: d. Explicație: Include luarea deciziilor.",
+        "12. Punctul de plecare într-un act de creație este: a) cronometrul; b) imaginația; c) catalogul; d) fluierul — Răspuns: b. Explicație: Strâns legată de inteligență.",
+        "13. Măiestria pedagogică rezultă din: a) noroc; b) absențe; c) experiență și pregătire continuă; d) improvizație — Răspuns: c. Explicație: Asociată talentului pedagogic.",
+        "14. Autonomia subiecților se poate manifesta prin: a) arbitrarea unui joc bilateral; b) modificarea programei; c) notare oficială; d) întocmirea bugetului — Răspuns: a. Explicație: Sub supravegherea profesorului."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Documentul care precizează drepturile și îndatoririle cadrelor didactice este: a) Orarul; b) Catalogul; c) Statutul cadrelor didactice; d) Planul",
+          "wrong_option": "b) Catalogul",
+          "correct_option": "c) Statutul cadrelor didactice",
+          "explanation": "Este componentă a Legii învățământului."
+        },
+        {
+          "question": "2. În sociologie, statutul reprezintă: a) locul ocupat într-un sistem social; b) o probă; c) o notă; d) un orar",
+          "wrong_option": "c) o notă",
+          "correct_option": "a) locul ocupat într-un sistem social",
+          "explanation": "Reflectă poziția socială a persoanei."
+        },
+        {
+          "question": "3. Statusul poate fi: a) doar financiar; b) doar ereditar; c) temporar; d) prescris sau câștigat",
+          "wrong_option": "b) doar ereditar",
+          "correct_option": "d) prescris sau câștigat",
+          "explanation": "Reflectă structura organizațională."
+        },
+        {
+          "question": "4. Empatia predictivă înseamnă: a) participarea la emoții; b) transpunerea în psihologia elevului; c) notarea; d) arbitrajul",
+          "wrong_option": "a) participarea la emoții",
+          "correct_option": "b) transpunerea în psihologia elevului",
+          "explanation": "Permite îndeplinirea rolului elevului."
+        },
+        {
+          "question": "5. Empatia emoțională se referă la: a) cronometrare; b) planificare; c) participarea la emoțiile și sentimentele elevilor; d) igienă",
+          "wrong_option": "b) planificare",
+          "correct_option": "c) participarea la emoțiile și sentimentele elevilor",
+          "explanation": "Dimensiune afectivă."
+        },
+        {
+          "question": "6. Notele definitorii ale creativității sunt: a) noutatea și valoarea; b) durata și pauza; c) forța și viteza; d) volumul",
+          "wrong_option": "c) forța și viteza",
+          "correct_option": "a) noutatea și valoarea",
+          "explanation": "Conform capitolului 14.3.2."
+        },
+        {
+          "question": "7. Termenul de creativitate a fost introdus în limbaj cu sensul de capacitate de a genera noul de: a) Adamson; b) Morgan; c) Potolea; d) Allport",
+          "wrong_option": "c) Potolea",
+          "correct_option": "d) Allport",
+          "explanation": "Dispoziție generală a personalității."
+        },
+        {
+          "question": "8. Competența psihopedagogică include: a) bugetul; b) evaluarea obiectivă pe criterii; c) curățenia; d) arbitrajul",
+          "wrong_option": "a) bugetul",
+          "correct_option": "b) evaluarea obiectivă pe criterii",
+          "explanation": "Punctul 4 al competenței psihopedagogice."
+        },
+        {
+          "question": "9. La nivelul planului calendaristic, autonomia vizează: a) salariile; b) clădirea; c) selecția mijloacelor, succesiunea, dozarea, probele; d) vacanțele",
+          "wrong_option": "a) salariile",
+          "correct_option": "c) selecția mijloacelor, succesiunea, dozarea, probele",
+          "explanation": "Include și forma descriptivă sau grafică."
+        },
+        {
+          "question": "10. Autorul care clasifică rolurile după funcțiile asumate pe plan didactic este: a) D. Potolea; b) D'Hainaut; c) Jinga; d) Allport",
+          "wrong_option": "b) D'Hainaut",
+          "correct_option": "a) D. Potolea",
+          "explanation": "Potolea, 1989, p. 140."
+        },
+        {
+          "question": "11. Competența psihosocială și managerială vizează: a) acuitatea vizuală; b) dicția; c) suplețea; d) organizarea elevilor și climatul grupului",
+          "wrong_option": "a) acuitatea vizuală",
+          "correct_option": "d) organizarea elevilor și climatul grupului",
+          "explanation": "Include luarea deciziilor."
+        },
+        {
+          "question": "12. Punctul de plecare într-un act de creație este: a) cronometrul; b) imaginația; c) catalogul; d) fluierul",
+          "wrong_option": "a) cronometrul",
+          "correct_option": "b) imaginația",
+          "explanation": "Strâns legată de inteligență."
+        },
+        {
+          "question": "13. Măiestria pedagogică rezultă din: a) noroc; b) absențe; c) experiență și pregătire continuă; d) improvizație",
+          "wrong_option": "a) noroc",
+          "correct_option": "c) experiență și pregătire continuă",
+          "explanation": "Asociată talentului pedagogic."
+        },
+        {
+          "question": "14. Autonomia subiecților se poate manifesta prin: a) arbitrarea unui joc bilateral; b) modificarea programei; c) notare oficială; d) întocmirea bugetului",
+          "wrong_option": "b) modificarea programei",
+          "correct_option": "a) arbitrarea unui joc bilateral",
+          "explanation": "Sub supravegherea profesorului."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Statutul (D.E.X.) reprezintă poziția socială a unei persoane (prescrisă sau câștigată), iar cercetarea lui vizează poziția economică, situația politico-judiciară, caracterizarea profesională (Statutul cadrelor didactice), statutul cultural și profilul moral. Rolul reprezintă atribuția/sarcina îndeplinită pe baza competențelor (D'Hainaut, 1981; Potolea, 1989). Competența profesională cuprinde dimensiunile: de specialitate, psihopedagogică, psihosocială și managerială. Aptitudinea pedagogică se asociază cu empatia (predictivă și emoțională), autonomia profesională și creativitatea (noutatea și valoarea; Allport)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Repere esențiale: statut, rol, competențe, empatie și creativitate"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Statut / status (D.E.X.):"
+                },
+                {
+                  "text": " Act sau ansamblu de dispoziții oficiale; în sociologie: locul ocupat într-un sistem social / poziția socială."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Statutul cadrelor didactice:"
+                },
+                {
+                  "text": " Document component al Legii învățământului care precizează drepturile și îndatoririle profesorilor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Reperele cercetării statutului:"
+                },
+                {
+                  "text": " Poziția economică, politico-judiciară, profesională, culturală și profilul moral."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Rolul profesorului:"
+                },
+                {
+                  "text": " Atribuție/sarcină în cadrul unei acțiuni; D'Hainaut (1981) și Potolea (1989)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Competența de specialitate:"
+                },
+                {
+                  "text": " Cunoașterea componentelor, legarea teoriei de practică, adaptarea la noutăți."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Competența psihopedagogică:"
+                },
+                {
+                  "text": " Cunoașterea elevilor, comunicare/motivare, proiectare, evaluare obiectivă, practicare independentă."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Competența psihosocială și managerială:"
+                },
+                {
+                  "text": " Organizarea grupurilor, climat de colaborare, coordonare și decizie."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Empatia predictivă vs. emoțională:"
+                },
+                {
+                  "text": " Predictivă: transpunere în psihologia elevului; emoțională: participare la emoțiile/sentimentele elevilor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Autonomia profesorului:"
+                },
+                {
+                  "text": " Programa de specialitate, metodologia, planificarea activității (tematic, calendaristic, lecție)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Creativitatea (Allport):"
+                },
+                {
+                  "text": " Capacitatea de a genera noul; note definitorii: noutatea și valoarea."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Sursă: "
+            },
+            {
+              "text": "capitole_14-20-v3.docx — Capitolul 14 (p. 76–80)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "15",
+      "title": "15. Lecția de educație fizică – aspecte teoretice",
+      "theory": [
+        "Lecția de educație fizică are durata de 50 de minute, caracter practic predominant, se desfășoară pe baza programei școlare și este structurată pe 8 verigi (dintre care IV, V, VI sunt tematice). Organizarea cuprinde metodele frontală, pe grupe și în circuit (Morgan & Adamson), conducerea clasei, motivarea și particularitățile pe niveluri/condiții (inclusiv sezon rece max. -10°C și spații improvizate)."
+      ],
+      "flashcards": [
+        {
+          "q": "Durata și baza lecției de EFS",
+          "a": "50 min, stabilită pe baza programei școlare, obligatorie în planul de învățământ."
+        },
+        {
+          "q": "Verigile tematice",
+          "a": "IV (viteză/îndemânare), V (deprinderi/priceperi), VI (forță/rezistență)."
+        },
+        {
+          "q": "Organizarea colectivului",
+          "a": "Grupe simple, omogene, temporare; echipe; perechi."
+        },
+        {
+          "q": "Metoda frontală",
+          "a": "Execuție simultană; avantaj disciplină, dezavantaj dozare diferențiată."
+        },
+        {
+          "q": "Grupele alternative",
+          "a": "Exerciții diferite sau asemănătoare la stații diferite."
+        },
+        {
+          "q": "Circuitul (Morgan & Adamson)",
+          "a": "Scurte 4–5, medii 6–8, lungi 9–15 stații; lucru 20–30 s, pauză 15–25 s."
+        },
+        {
+          "q": "Plasamentul profesorului",
+          "a": "Pe latura cea mai mare a formației de lucru; vizibilitate și supraveghere."
+        },
+        {
+          "q": "Aer liber pe timp friguros",
+          "a": "Max. -10°C, vânt până la 5 m/s, umiditate 35–65%, fără precipitații puternice."
+        },
+        {
+          "q": "Spații improvizate",
+          "a": "Evitarea vitezei de deplasare și a rezistenței aerobe; atenție la igienă."
+        }
+      ],
+      "cloze": [
+        "1. Verigile IV, V și VI se numesc verigi ______. [tematice] — Explicație: Vizează temele lecției.",
+        "2. Circuitul a fost creat de englezii Morgan și ______. [Adamson] — Explicație: Dezvoltarea forței/rezistenței.",
+        "3. Grupele constituite pe baza testării elevilor se numesc ______. [omogene] — Explicație: Strategii diferențiate.",
+        "4. În aer liber pe timp friguros, viteza vântului să fie până la ______ m/s. [5] — Explicație: Condiție climaterică.",
+        "5. Plasamentul profesorului la demonstrație se face pe latura cea mai ______. [mare] — Explicație: Vizibilitate optimă.",
+        "6. Veriga 8 cuprinde aprecieri și ______. [recomandări] — Explicație: Pentru lecția următoare și timpul liber.",
+        "7. Durata standard a lecției de educație fizică este de ______ minute. [50] — Explicație: Conform orarului școlar.",
+        "8. La veriga 7, obiectivul principal este ______ musculară. [relaxarea] — Explicație: Revenirea organismului după efort."
+      ],
+      "quiz": [
+        "1. Câte verigi are structura actuală a lecției de EFS? a) 5; b) 6; c) 8; d) 10 — Răspuns: c. Explicație: De la organizarea colectivului până la aprecieri și recomandări.",
+        "2. Verigile tematice sunt: a) 1, 2, 3; b) 4, 5, 6; c) 2, 7, 8; d) 1, 7, 8 — Răspuns: b. Explicație: Calități motrice și deprinderi/priceperi motrice.",
+        "3. Durata verigii 7 (Revenirea organismului după efort) este: a) 1–2 min; b) 3–4 min; c) 10–15 min; d) 20 min — Răspuns: b. Explicație: Scăderea indicilor funcționali și relaxare.",
+        "4. Un circuit mediu cuprinde: a) 4–5 stații; b) 6–8 stații; c) 9–15 stații; d) 20 stații — Răspuns: b. Explicație: Scurte 4–5, lungi 9–15.",
+        "5. Temperatura limită pentru lecția în aer liber în sezon rece este: a) -25°C; b) +5°C; c) 0°C; d) -10°C — Răspuns: d. Explicație: Cu vânt până la 5 m/s și umiditate 35–65%.",
+        "6. Metoda frontală are dezavantajul: a) dozare diferențiată dificilă; b) pauze lungi; c) lipsa comenzilor; d) lipsa disciplinei — Răspuns: a. Explicație: Toți execută simultan același exercițiu.",
+        "7. Observația verbală în situații de indisciplină se face: a) țipat în fața clasei; b) ignorând; c) calm și discret; d) prin amenințări — Răspuns: c. Explicație: Evită efectul de bravură.",
+        "8. În spații improvizate din interior se abordează mai puțin: a) postura; b) atenția; c) respirația; d) viteza de deplasare și rezistența aerobă — Răspuns: d. Explicație: Spațiu limitat.",
+        "9. La clasa I, organizarea colectivului poate ajunge la: a) 1 min; b) 8–10 min; c) 25 min; d) 30 min — Răspuns: b. Explicație: La început de an/semestru.",
+        "10. Grupele alternative se desfășoară: a) la stații diferite; b) individual; c) fără pauză; d) la aceeași stație — Răspuns: a. Explicație: Exerciții diferite sau asemănătoare.",
+        "11. Frecvența cardiacă orientativă în veriga 2 este: a) 90; b) 180–200; c) 120–140 bătăi/min; d) 60–70 — Răspuns: c. Explicație: Pregătirea organismului pentru efort.",
+        "12. Durata verigii 3 (Influențarea selectivă) este: a) 20 min; b) 1–2 min; c) 3 min; d) 8–10 min — Răspuns: d. Explicație: Complexe de dezvoltare fizică.",
+        "13. Lecțiile desfășurate la sfârșitul semestrului se numesc: a) bilanț; b) curente; c) organizare; d) introductive — Răspuns: a. Explicație: Pot fi și demonstrative/deschise."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Câte verigi are structura actuală a lecției de EFS? a) 5; b) 6; c) 8; d) 10",
+          "wrong_option": "a) 5",
+          "correct_option": "c) 8",
+          "explanation": "De la organizarea colectivului până la aprecieri și recomandări."
+        },
+        {
+          "question": "2. Verigile tematice sunt: a) 1, 2, 3; b) 4, 5, 6; c) 2, 7, 8; d) 1, 7, 8",
+          "wrong_option": "a) 1, 2, 3",
+          "correct_option": "b) 4, 5, 6",
+          "explanation": "Calități motrice și deprinderi/priceperi motrice."
+        },
+        {
+          "question": "3. Durata verigii 7 (Revenirea organismului după efort) este: a) 1–2 min; b) 3–4 min; c) 10–15 min; d) 20 min",
+          "wrong_option": "a) 1–2 min",
+          "correct_option": "b) 3–4 min",
+          "explanation": "Scăderea indicilor funcționali și relaxare."
+        },
+        {
+          "question": "4. Un circuit mediu cuprinde: a) 4–5 stații; b) 6–8 stații; c) 9–15 stații; d) 20 stații",
+          "wrong_option": "a) 4–5 stații",
+          "correct_option": "b) 6–8 stații",
+          "explanation": "Scurte 4–5, lungi 9–15."
+        },
+        {
+          "question": "5. Temperatura limită pentru lecția în aer liber în sezon rece este: a) -25°C; b) +5°C; c) 0°C; d) -10°C",
+          "wrong_option": "c) 0°C",
+          "correct_option": "d) -10°C",
+          "explanation": "Cu vânt până la 5 m/s și umiditate 35–65%."
+        },
+        {
+          "question": "6. Metoda frontală are dezavantajul: a) dozare diferențiată dificilă; b) pauze lungi; c) lipsa comenzilor; d) lipsa disciplinei",
+          "wrong_option": "d) lipsa disciplinei",
+          "correct_option": "a) dozare diferențiată dificilă",
+          "explanation": "Toți execută simultan același exercițiu."
+        },
+        {
+          "question": "7. Observația verbală în situații de indisciplină se face: a) țipat în fața clasei; b) ignorând; c) calm și discret; d) prin amenințări",
+          "wrong_option": "a) țipat în fața clasei",
+          "correct_option": "c) calm și discret",
+          "explanation": "Evită efectul de bravură."
+        },
+        {
+          "question": "8. În spații improvizate din interior se abordează mai puțin: a) postura; b) atenția; c) respirația; d) viteza de deplasare și rezistența aerobă",
+          "wrong_option": "a) postura",
+          "correct_option": "d) viteza de deplasare și rezistența aerobă",
+          "explanation": "Spațiu limitat."
+        },
+        {
+          "question": "9. La clasa I, organizarea colectivului poate ajunge la: a) 1 min; b) 8–10 min; c) 25 min; d) 30 min",
+          "wrong_option": "a) 1 min",
+          "correct_option": "b) 8–10 min",
+          "explanation": "La început de an/semestru."
+        },
+        {
+          "question": "10. Grupele alternative se desfășoară: a) la stații diferite; b) individual; c) fără pauză; d) la aceeași stație",
+          "wrong_option": "d) la aceeași stație",
+          "correct_option": "a) la stații diferite",
+          "explanation": "Exerciții diferite sau asemănătoare."
+        },
+        {
+          "question": "11. Frecvența cardiacă orientativă în veriga 2 este: a) 90; b) 180–200; c) 120–140 bătăi/min; d) 60–70",
+          "wrong_option": "d) 60–70",
+          "correct_option": "c) 120–140 bătăi/min",
+          "explanation": "Pregătirea organismului pentru efort."
+        },
+        {
+          "question": "12. Durata verigii 3 (Influențarea selectivă) este: a) 20 min; b) 1–2 min; c) 3 min; d) 8–10 min",
+          "wrong_option": "b) 1–2 min",
+          "correct_option": "d) 8–10 min",
+          "explanation": "Complexe de dezvoltare fizică."
+        },
+        {
+          "question": "13. Lecțiile desfășurate la sfârșitul semestrului se numesc: a) bilanț; b) curente; c) organizare; d) introductive",
+          "wrong_option": "c) organizare",
+          "correct_option": "a) bilanț",
+          "explanation": "Pot fi și demonstrative/deschise."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Lecția de educație fizică are durata de 50 de minute, caracter practic predominant, se desfășoară pe baza programei școlare și este structurată pe 8 verigi (dintre care IV, V, VI sunt tematice). Organizarea cuprinde metodele frontală, pe grupe și în circuit (Morgan & Adamson), conducerea clasei, motivarea și particularitățile pe niveluri/condiții (inclusiv sezon rece max. -10°C și spații improvizate)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Repere esențiale: structură, organizare, conducere și condiții speciale"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Durata și baza lecției de EFS:"
+                },
+                {
+                  "text": " 50 min, stabilită pe baza programei școlare, obligatorie în planul de învățământ."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Verigile tematice:"
+                },
+                {
+                  "text": " IV (viteză/îndemânare), V (deprinderi/priceperi), VI (forță/rezistență)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Organizarea colectivului:"
+                },
+                {
+                  "text": " Grupe simple, omogene, temporare; echipe; perechi."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Metoda frontală:"
+                },
+                {
+                  "text": " Execuție simultană; avantaj disciplină, dezavantaj dozare diferențiată."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Grupele alternative:"
+                },
+                {
+                  "text": " Exerciții diferite sau asemănătoare la stații diferite."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Circuitul (Morgan & Adamson):"
+                },
+                {
+                  "text": " Scurte 4–5, medii 6–8, lungi 9–15 stații; lucru 20–30 s, pauză 15–25 s."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Plasamentul profesorului:"
+                },
+                {
+                  "text": " Pe latura cea mai mare a formației de lucru; vizibilitate și supraveghere."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Aer liber pe timp friguros:"
+                },
+                {
+                  "text": " Max. -10°C, vânt până la 5 m/s, umiditate 35–65%, fără precipitații puternice."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Spații improvizate:"
+                },
+                {
+                  "text": " Evitarea vitezei de deplasare și a rezistenței aerobe; atenție la igienă."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Sursă: "
+            },
+            {
+              "text": "capitole_14-20-v3.docx — Capitolul 15 (p. 80–94)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "16",
+      "title": "16. Principiile didactice (de instruire)",
+      "theory": [
+        "Principiile didactice concentrează normele de realizare eficientă a instruirii: intuiției, participării active și conștiente, accesibilității, sistematizării și continuității, însușirii temeinice (durabile) și legării instruirii de cerințele activității practice (modelării)."
+      ],
+      "flashcards": [
+        {
+          "q": "Principiul intuiției",
+          "a": "Primul sistem de semnalizare; demonstrație, materiale, observație dirijată."
+        },
+        {
+          "q": "Participarea activă și conștientă",
+          "a": "Înțelegere, memorare, motivație, atitudine responsabilă, autoapreciere."
+        },
+        {
+          "q": "Regula simplu -> complex",
+          "a": "Criteriul îndemânării necesare (ex. baschet: aruncare de pe loc, apoi din deplasare)."
+        },
+        {
+          "q": "Regula ușor -> greu",
+          "a": "Eșalonarea pe baza solicitării forței (ex. înălțimea obstacolelor)."
+        },
+        {
+          "q": "Regula cunoscut -> necunoscut",
+          "a": "Sprijinirea noilor achiziții pe experiența anterioară."
+        },
+        {
+          "q": "Sistematizarea și continuitatea",
+          "a": "Baza planificării; absențele produc rupturi greu de recuperat."
+        },
+        {
+          "q": "Însușirea temeinică",
+          "a": "Număr suficient de repetări; evitarea volumului prea mare într-un timp scurt."
+        },
+        {
+          "q": "Principiul modelării",
+          "a": "Transfer în practica vieții și competiții; capacitatea de generalizare."
+        }
+      ],
+      "cloze": [
+        "1. Principiul ______ se bazează pe primul sistem de semnalizare. [intuiției] — Explicație: Simțuri și analizatori.",
+        "2. Regula trecerii de la ______ la necunoscut sprijină noul pe achiziții anterioare. [cunoscut] — Explicație: Capitolul 16.3.",
+        "3. Principiul legării instruirii de cerințele practice se numește și principiul ______. [modelării] — Explicație: Capitolul 16.6.",
+        "4. Participarea conștientă presupune înțelegerea și ______ actelor motrice. [memorarea] — Explicație: Capitolul 16.2.",
+        "5. Accesibilitatea cere diferențierea ______ randamentului. [evaluării] — Explicație: Capitolul 16.3.",
+        "6. Însușirea durabilă cere un număr ______ de repetări. [suficient] — Explicație: Capitolul 16.5.",
+        "7. Sistematizarea presupune gruparea, ordonarea și ______ materiei. [programarea] — Explicație: Capitolul 16.4."
+      ],
+      "quiz": [
+        "1. Regula bazată pe criteriul îndemânării necesare este: a) cunoscut la necunoscut; b) simplu la complex; c) ușor la greu; d) niciuna — Răspuns: b. Explicație: Capitolul 16.3.",
+        "2. Principiul cu cea mai mare importanță pentru planificare este: a) modelarea; b) notarea; c) intuiția; d) sistematizarea și continuitatea — Răspuns: d. Explicație: Capitolul 16.4.",
+        "3. Însușirea temeinică se mai numește: a) însușirii durabile; b) intuiției; c) excluderii; d) improvizației — Răspuns: a. Explicație: Capitolul 16.5.",
+        "4. La deficiențe vizuale, în intuiție se solicită preponderent analizatorul: a) vestibular; b) gustativ; c) tactil; d) olfactiv — Răspuns: c. Explicație: Compensează lipsa vederii.",
+        "5. Principiul modelării vizează: a) instruirea în sine; b) transferul în practica vieții; c) absența jocurilor; d) teorie pură — Răspuns: b. Explicație: Capitolul 16.6.",
+        "6. Autoaprecierea obiectivă este susținută de: a) arbitraj; b) absențe; c) pauze; d) participarea conștientă — Răspuns: d. Explicație: Capitolul 16.2.",
+        "7. Creșterea treptată a înălțimii obstacolelor ilustrează: a) ușor la greu; b) formală; c) simplu la complex; d) cunoscut la necunoscut — Răspuns: a. Explicație: Previne suprasolicitarea.",
+        "8. Accesibilitatea impune adaptarea la: a) orar; b) buget; c) vârstă, sex, nivel; d) culoare — Răspuns: c. Explicație: Capitolul 16.3.",
+        "9. Observarea execuției altor subiecți trebuie să fie: a) întâmplătoare; b) interzisă; c) cronometrată; d) dirijată — Răspuns: d. Explicație: Tematică stabilită de conducător.",
+        "10. Absențele repetate afectează direct: a) talia; b) continuitatea; c) grupa sanguină; d) acuitatea — Răspuns: b. Explicație: Capitolul 16.4.",
+        "11. Verificarea ritmică prin probe de control susține: a) însușirea temeinică; b) izolarea; c) improvizația; d) absenteismul — Răspuns: a. Explicație: Capitolul 16.5.",
+        "12. Regulatorii metodici (îngreuiere/ușurare) sunt acțiuni ale principiului: a) notării; b) evidenței; c) accesibilității; d) igienei — Răspuns: c. Explicație: Capitolul 16.3."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Regula bazată pe criteriul îndemânării necesare este: a) cunoscut la necunoscut; b) simplu la complex; c) ușor la greu; d) niciuna",
+          "wrong_option": "c) ușor la greu",
+          "correct_option": "b) simplu la complex",
+          "explanation": "Capitolul 16.3."
+        },
+        {
+          "question": "2. Principiul cu cea mai mare importanță pentru planificare este: a) modelarea; b) notarea; c) intuiția; d) sistematizarea și continuitatea",
+          "wrong_option": "c) intuiția",
+          "correct_option": "d) sistematizarea și continuitatea",
+          "explanation": "Capitolul 16.4."
+        },
+        {
+          "question": "3. Însușirea temeinică se mai numește: a) însușirii durabile; b) intuiției; c) excluderii; d) improvizației",
+          "wrong_option": "b) intuiției",
+          "correct_option": "a) însușirii durabile",
+          "explanation": "Capitolul 16.5."
+        },
+        {
+          "question": "4. La deficiențe vizuale, în intuiție se solicită preponderent analizatorul: a) vestibular; b) gustativ; c) tactil; d) olfactiv",
+          "wrong_option": "d) olfactiv",
+          "correct_option": "c) tactil",
+          "explanation": "Compensează lipsa vederii."
+        },
+        {
+          "question": "5. Principiul modelării vizează: a) instruirea în sine; b) transferul în practica vieții; c) absența jocurilor; d) teorie pură",
+          "wrong_option": "a) instruirea în sine",
+          "correct_option": "b) transferul în practica vieții",
+          "explanation": "Capitolul 16.6."
+        },
+        {
+          "question": "6. Autoaprecierea obiectivă este susținută de: a) arbitraj; b) absențe; c) pauze; d) participarea conștientă",
+          "wrong_option": "c) pauze",
+          "correct_option": "d) participarea conștientă",
+          "explanation": "Capitolul 16.2."
+        },
+        {
+          "question": "7. Creșterea treptată a înălțimii obstacolelor ilustrează: a) ușor la greu; b) formală; c) simplu la complex; d) cunoscut la necunoscut",
+          "wrong_option": "d) cunoscut la necunoscut",
+          "correct_option": "a) ușor la greu",
+          "explanation": "Previne suprasolicitarea."
+        },
+        {
+          "question": "8. Accesibilitatea impune adaptarea la: a) orar; b) buget; c) vârstă, sex, nivel; d) culoare",
+          "wrong_option": "b) buget",
+          "correct_option": "c) vârstă, sex, nivel",
+          "explanation": "Capitolul 16.3."
+        },
+        {
+          "question": "9. Observarea execuției altor subiecți trebuie să fie: a) întâmplătoare; b) interzisă; c) cronometrată; d) dirijată",
+          "wrong_option": "a) întâmplătoare",
+          "correct_option": "d) dirijată",
+          "explanation": "Tematică stabilită de conducător."
+        },
+        {
+          "question": "10. Absențele repetate afectează direct: a) talia; b) continuitatea; c) grupa sanguină; d) acuitatea",
+          "wrong_option": "a) talia",
+          "correct_option": "b) continuitatea",
+          "explanation": "Capitolul 16.4."
+        },
+        {
+          "question": "11. Verificarea ritmică prin probe de control susține: a) însușirea temeinică; b) izolarea; c) improvizația; d) absenteismul",
+          "wrong_option": "c) improvizația",
+          "correct_option": "a) însușirea temeinică",
+          "explanation": "Capitolul 16.5."
+        },
+        {
+          "question": "12. Regulatorii metodici (îngreuiere/ușurare) sunt acțiuni ale principiului: a) notării; b) evidenței; c) accesibilității; d) igienei",
+          "wrong_option": "b) evidenței",
+          "correct_option": "c) accesibilității",
+          "explanation": "Capitolul 16.3."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Principiile didactice concentrează normele de realizare eficientă a instruirii: intuiției, participării active și conștiente, accesibilității, sistematizării și continuității, însușirii temeinice (durabile) și legării instruirii de cerințele activității practice (modelării)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Repere esențiale: cele 6 principii didactice și regulile accesibilității"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Principiul intuiției:"
+                },
+                {
+                  "text": " Primul sistem de semnalizare; demonstrație, materiale, observație dirijată."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Participarea activă și conștientă:"
+                },
+                {
+                  "text": " Înțelegere, memorare, motivație, atitudine responsabilă, autoapreciere."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Regula simplu -> complex:"
+                },
+                {
+                  "text": " Criteriul îndemânării necesare (ex. baschet: aruncare de pe loc, apoi din deplasare)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Regula ușor -> greu:"
+                },
+                {
+                  "text": " Eșalonarea pe baza solicitării forței (ex. înălțimea obstacolelor)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Regula cunoscut -> necunoscut:"
+                },
+                {
+                  "text": " Sprijinirea noilor achiziții pe experiența anterioară."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Sistematizarea și continuitatea:"
+                },
+                {
+                  "text": " Baza planificării; absențele produc rupturi greu de recuperat."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Însușirea temeinică:"
+                },
+                {
+                  "text": " Număr suficient de repetări; evitarea volumului prea mare într-un timp scurt."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Principiul modelării:"
+                },
+                {
+                  "text": " Transfer în practica vieții și competiții; capacitatea de generalizare."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Sursă: "
+            },
+            {
+              "text": "capitole_14-20-v3.docx — Capitolul 16 (p. 94–96)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "17",
+      "title": "17. Metodele de învățământ",
+      "theory": [
+        "Metodele de învățământ cuprind metode verbale, intuitive și practice (exersarea grupată/separată, variabilă/constantă, globală/analitică, mentală; procedee pentru forță, rezistență, viteză, îndemânare, dezvoltare fizică și practicare independentă)."
+      ],
+      "flashcards": [
+        {
+          "q": "Etimologia metodei",
+          "a": "Metha (spre) + odos (cale, drum)."
+        },
+        {
+          "q": "Metode verbale",
+          "a": "Expunerea verbală (povestire, explicație, prelegere), conversația, brainstorming."
+        },
+        {
+          "q": "Metode intuitive",
+          "a": "Demonstrația (nemijlocită/mijlocită), materiale iconografice, observarea dirijată."
+        },
+        {
+          "q": "Exersarea grupată vs. separată",
+          "a": "Grupată = repetări succesive; separată (randomizată) = memorare mai bună."
+        },
+        {
+          "q": "Exersarea variabilă vs. constantă",
+          "a": "Variabilă = variații spațio-temporale; constantă = o singură dimensiune."
+        },
+        {
+          "q": "Power-Training",
+          "a": "Forța explozivă: haltere, minge medicinală, exerciții acrobatice."
+        },
+        {
+          "q": "Refuz (forță)",
+          "a": "35–40% începători; 55–60% avansați; eficiență la ultimele execuții."
+        },
+        {
+          "q": "Exersarea mentală",
+          "a": "Vizualizare; reduce stresul și pregătește musculatura."
+        }
+      ],
+      "cloze": [
+        "1. Etimologia metodei provine din grecescul metha și ______. [odos] — Explicație: Cale, drum.",
+        "2. Exersarea ______ fragmentează mecanismul tehnic în elemente constitutive. [analitică] — Explicație: Complementară celei globale.",
+        "3. Procedeul ______ se folosește pentru masa musculară, după 14–15 ani. [izometriei] — Explicație: Contracție statică.",
+        "4. Exersarea ______ presupune vizualizarea secvențelor de mișcare. [mentală] — Explicație: Pregătire cognitivă.",
+        "5. Eforturile ______ modifică intensitatea doar în sens de creștere. [progresive] — Explicație: Procedeu pentru rezistență.",
+        "6. Exersarea pentru capacitatea de organizare folosește preponderent exersarea ______. [frontală] — Explicație: Front și formații.",
+        "7. Demonstrația ______ se realizează cu ajutorul unui elev bine pregătit. [mijlocită] — Explicație: Capitolul 17.1.2."
+      ],
+      "quiz": [
+        "1. Povestirea se folosește cu precădere în: a) arbitraj; b) seniori; c) facultate; d) preșcolar și primar — Răspuns: d. Explicație: Plastică și accesibilă.",
+        "2. Exersarea separată (randomizată) are avantajul: a) izolării; b) memorării mai bune; c) oboselii; d) lipsei atenției — Răspuns: b. Explicație: Capitolul 17.1.3.",
+        "3. Power-Training vizează: a) suplețea; b) rezistența aerobă; c) forța explozivă; d) echilibrul — Răspuns: c. Explicație: Capitolul 17.1.3.II.",
+        "4. Exersarea mentală aparține metodelor: a) practice; b) medicale; c) igienice; d) contabile — Răspuns: a. Explicație: Vizualizarea execuției.",
+        "5. Demonstrația mijlocită este realizată de: a) o planșă; b) un video; c) un arbitru; d) un elev — Răspuns: d. Explicație: Care stăpânește bine tehnica.",
+        "6. Eforturile uniforme la rezistență au: a) pauze lungi; b) intensitate constantă și volum crescător; c) refuz; d) izometrie — Răspuns: b. Explicație: Capitolul 17.1.3.II.",
+        "7. Refuzul la începători folosește încărcături de: a) 80–90%; b) 10%; c) 35–40%; d) 100% — Răspuns: c. Explicație: Avansați: 55–60%.",
+        "8. Complexul de influențare selectivă are de regulă: a) 6–8 exerciții; b) 1–2; c) 0; d) 20 — Răspuns: a. Explicație: Capitolul 17.1.3.III.",
+        "9. Prelegerea se recomandă în: a) grădiniță; b) clase terminale și învățământ superior; c) clasa I; d) pauze — Răspuns: b. Explicație: Argumentare riguroasă.",
+        "10. Exersarea pentru independență se valorifică în: a) examen; b) catalog; c) apel; d) timpul liber — Răspuns: d. Explicație: Capitolul 17.1.3.VI.",
+        "11. Exersarea globală este potrivită pentru: a) pauză; b) structuri complexe; c) deprinderi simple; d) izometrie — Răspuns: c. Explicație: Se combină cu cea analitică.",
+        "12. Exersarea cu intervale la rezistență folosește: a) pauze incomplete; b) somn; c) fără efort; d) pauze de 24 h — Răspuns: a. Explicație: Stimulează adaptarea."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Povestirea se folosește cu precădere în: a) arbitraj; b) seniori; c) facultate; d) preșcolar și primar",
+          "wrong_option": "c) facultate",
+          "correct_option": "d) preșcolar și primar",
+          "explanation": "Plastică și accesibilă."
+        },
+        {
+          "question": "2. Exersarea separată (randomizată) are avantajul: a) izolării; b) memorării mai bune; c) oboselii; d) lipsei atenției",
+          "wrong_option": "d) lipsei atenției",
+          "correct_option": "b) memorării mai bune",
+          "explanation": "Capitolul 17.1.3."
+        },
+        {
+          "question": "3. Power-Training vizează: a) suplețea; b) rezistența aerobă; c) forța explozivă; d) echilibrul",
+          "wrong_option": "b) rezistența aerobă",
+          "correct_option": "c) forța explozivă",
+          "explanation": "Capitolul 17.1.3.II."
+        },
+        {
+          "question": "4. Exersarea mentală aparține metodelor: a) practice; b) medicale; c) igienice; d) contabile",
+          "wrong_option": "b) medicale",
+          "correct_option": "a) practice",
+          "explanation": "Vizualizarea execuției."
+        },
+        {
+          "question": "5. Demonstrația mijlocită este realizată de: a) o planșă; b) un video; c) un arbitru; d) un elev",
+          "wrong_option": "a) o planșă",
+          "correct_option": "d) un elev",
+          "explanation": "Care stăpânește bine tehnica."
+        },
+        {
+          "question": "6. Eforturile uniforme la rezistență au: a) pauze lungi; b) intensitate constantă și volum crescător; c) refuz; d) izometrie",
+          "wrong_option": "a) pauze lungi",
+          "correct_option": "b) intensitate constantă și volum crescător",
+          "explanation": "Capitolul 17.1.3.II."
+        },
+        {
+          "question": "7. Refuzul la începători folosește încărcături de: a) 80–90%; b) 10%; c) 35–40%; d) 100%",
+          "wrong_option": "a) 80–90%",
+          "correct_option": "c) 35–40%",
+          "explanation": "Avansați: 55–60%."
+        },
+        {
+          "question": "8. Complexul de influențare selectivă are de regulă: a) 6–8 exerciții; b) 1–2; c) 0; d) 20",
+          "wrong_option": "b) 1–2",
+          "correct_option": "a) 6–8 exerciții",
+          "explanation": "Capitolul 17.1.3.III."
+        },
+        {
+          "question": "9. Prelegerea se recomandă în: a) grădiniță; b) clase terminale și învățământ superior; c) clasa I; d) pauze",
+          "wrong_option": "a) grădiniță",
+          "correct_option": "b) clase terminale și învățământ superior",
+          "explanation": "Argumentare riguroasă."
+        },
+        {
+          "question": "10. Exersarea pentru independență se valorifică în: a) examen; b) catalog; c) apel; d) timpul liber",
+          "wrong_option": "b) catalog",
+          "correct_option": "d) timpul liber",
+          "explanation": "Capitolul 17.1.3.VI."
+        },
+        {
+          "question": "11. Exersarea globală este potrivită pentru: a) pauză; b) structuri complexe; c) deprinderi simple; d) izometrie",
+          "wrong_option": "b) structuri complexe",
+          "correct_option": "c) deprinderi simple",
+          "explanation": "Se combină cu cea analitică."
+        },
+        {
+          "question": "12. Exersarea cu intervale la rezistență folosește: a) pauze incomplete; b) somn; c) fără efort; d) pauze de 24 h",
+          "wrong_option": "d) pauze de 24 h",
+          "correct_option": "a) pauze incomplete",
+          "explanation": "Stimulează adaptarea."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Metodele de învățământ cuprind metode verbale, intuitive și practice (exersarea grupată/separată, variabilă/constantă, globală/analitică, mentală; procedee pentru forță, rezistență, viteză, îndemânare, dezvoltare fizică și practicare independentă)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Repere esențiale: metode verbale, intuitive și practice"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Etimologia metodei:"
+                },
+                {
+                  "text": " Metha (spre) + odos (cale, drum)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Metode verbale:"
+                },
+                {
+                  "text": " Expunerea verbală (povestire, explicație, prelegere), conversația, brainstorming."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Metode intuitive:"
+                },
+                {
+                  "text": " Demonstrația (nemijlocită/mijlocită), materiale iconografice, observarea dirijată."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Exersarea grupată vs. separată:"
+                },
+                {
+                  "text": " Grupată = repetări succesive; separată (randomizată) = memorare mai bună."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Exersarea variabilă vs. constantă:"
+                },
+                {
+                  "text": " Variabilă = variații spațio-temporale; constantă = o singură dimensiune."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Power-Training:"
+                },
+                {
+                  "text": " Forța explozivă: haltere, minge medicinală, exerciții acrobatice."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Refuz (forță):"
+                },
+                {
+                  "text": " 35–40% începători; 55–60% avansați; eficiență la ultimele execuții."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Exersarea mentală:"
+                },
+                {
+                  "text": " Vizualizare; reduce stresul și pregătește musculatura."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Sursă: "
+            },
+            {
+              "text": "capitole_14-20-v3.docx — Capitolul 17 (p. 96–101)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "18",
+      "title": "18. Proiectarea activității didactice la disciplina educație fizică",
+      "theory": [
+        "Proiectarea didactică anticipează demersurile instructiv-educative prin planul tematic anual (neobligatoriu), planul calendaristic semestrial (obligatoriu) și planul de lecție (obligatoriu până la definitivat), urmând algoritmul lui Jinga.",
+        "PROIECTAREA UNITĂȚII DE ÎNVĂȚARE (MODEL*) — p. 108",
+        "- În rubrica resurse se trece timpul alocat fiecarei lectii (10min) si materialele utilizate ( groapa cu nisip)",
+        "- La ultima rubrica se va nota Tipul de evaluare (exemplu: predictivă / observare sistematică; formativă / observare sistematică; sumativă / evaluare cu notare)",
+        "Unitatea de învățământ: .........................  Anul școlar: 2011-2012  Cadrul didactic: .........................",
+        "CLASA a VIII-a — UNITATEA DE ÎNVĂȚARE: - Săritura în lungime cu elan, cu 1 ½ pași"
+      ],
+      "flashcards": [
+        {
+          "q": "Documente de planificare",
+          "a": "Calendaristic = obligatoriu; plan lecție = până la definitivat; tematic = neobligatoriu."
+        },
+        {
+          "q": "Algoritmul Jinga",
+          "a": "Ce voi face? Cu ce? Cum? Cum voi ști dacă s-a realizat?"
+        },
+        {
+          "q": "Teme într-o lecție",
+          "a": "1–3 teme (2 teme cel mai frecvent); >3 la lecții demonstrative."
+        },
+        {
+          "q": "Timp verigi tematice",
+          "a": "Tema secundară 10–15 min; tema principală 20–25 min."
+        },
+        {
+          "q": "Cicluri tematice",
+          "a": "Jocuri sportive 60–80%; acrobatică 10–14; atletism 5–8; sărituri 6–8."
+        },
+        {
+          "q": "Alte consemnări",
+          "a": "Se completează după lecție: abateri și cauze."
+        },
+        {
+          "q": "Obiective operaționale",
+          "a": "Formulate prin verbe de acțiune; menținute maximum 2 lecții succesive."
+        }
+      ],
+      "cloze": [
+        "1. Planul ______ semestrial este document obligatoriu. [calendaristic] — Explicație: Capitolul 18.1.",
+        "2. Etapa a III-a a proiectării se numește ______ didactic. [scenariul] — Explicație: Strategii, metode, mijloace.",
+        "3. Ciclul de gimnastică acrobatică are orientativ ______ lecții. [10–14] — Explicație: Capitolul 18.1.2.",
+        "4. Obiectivele informative vizează ce trebuie să ______ elevii. [știe] — Explicație: Alături de cele formative.",
+        "5. La deplasări, dozarea poate folosi repere de lungime, lățime sau ______. [diagonale] — Explicație: Capitolul 18.1.5.",
+        "6. La început de ciclu se efectuează testări ______. [inițiale] — Explicație: Predictive.",
+        "7. Planul tematic anual nu este document ______. [obligatoriu] — Explicație: Capitolul 18.1."
+      ],
+      "quiz": [
+        "1. Documentul obligatoriu pe tot parcursul profesiei este: a) fișa de concurs; b) planul calendaristic semestrial; c) PV; d) planul tematic anual — Răspuns: b. Explicație: Capitolul 18.1.",
+        "2. Planul de lecție este obligatoriu până la: a) pensionare; b) vacanță; c) definitivat; d) gradul I — Răspuns: c. Explicație: Capitolul 18.1.",
+        "3. Jocurile sportive reprezintă: a) 10%; b) 100%; c) 5%; d) 60–80% din lecții — Răspuns: d. Explicație: Capitolul 18.1.2.",
+        "4. Tema principală are alocată de regulă: a) 20–25 min; b) 5 min; c) 45 min; d) 2 min — Răspuns: a. Explicație: Capitolul 18.1.2.",
+        "5. Rubrica „Alte consemnări” se completează: a) la inspecție; b) înainte de apel; c) după lecție; d) în catalog — Răspuns: c. Explicație: Capitolul 18.1.5.",
+        "6. Obiectivele operaționale se formulează prin: a) absențe; b) verbe de acțiune; c) cifre; d) note — Răspuns: b. Explicație: Comportament observabil.",
+        "7. Planul tematic anual se elaborează în formă: a) tabelară simplă; b) narativă; c) orală; d) grafică — Răspuns: d. Explicație: Săptămâni pe orizontală, unități pe verticală.",
+        "8. Resursa cea mai obiectivă în etapa a II-a este: a) condițiile concrete; b) talentul; c) motivația; d) intuiția — Răspuns: a. Explicație: Timp, spațiu, aparatură.",
+        "9. Vacanțele nu trebuie să întrerupă ciclurile, cu excepția: a) igienei; b) apelului; c) mersului; d) gimnasticii și jocurilor sportive — Răspuns: d. Explicație: Capitolul 18.1.2.F.",
+        "10. Același obiectiv operațional se menține maximum: a) un an; b) zece; c) două lecții succesive; d) niciodată — Răspuns: c. Explicație: Capitolul 18.1.5.",
+        "11. Tema secundară are alocată de regulă: a) 1 min; b) 10–15 min; c) 45 min; d) 30 min — Răspuns: b. Explicație: Capitolul 18.1.2.",
+        "12. Ciclul de atletism cuprinde orientativ: a) 5–8 lecții; b) 1–2; c) 50; d) 25–30 — Răspuns: a. Explicație: Capitolul 18.1.2."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Documentul obligatoriu pe tot parcursul profesiei este: a) fișa de concurs; b) planul calendaristic semestrial; c) PV; d) planul tematic anual",
+          "wrong_option": "d) planul tematic anual",
+          "correct_option": "b) planul calendaristic semestrial",
+          "explanation": "Capitolul 18.1."
+        },
+        {
+          "question": "2. Planul de lecție este obligatoriu până la: a) pensionare; b) vacanță; c) definitivat; d) gradul I",
+          "wrong_option": "d) gradul I",
+          "correct_option": "c) definitivat",
+          "explanation": "Capitolul 18.1."
+        },
+        {
+          "question": "3. Jocurile sportive reprezintă: a) 10%; b) 100%; c) 5%; d) 60–80% din lecții",
+          "wrong_option": "c) 5%",
+          "correct_option": "d) 60–80% din lecții",
+          "explanation": "Capitolul 18.1.2."
+        },
+        {
+          "question": "4. Tema principală are alocată de regulă: a) 20–25 min; b) 5 min; c) 45 min; d) 2 min",
+          "wrong_option": "d) 2 min",
+          "correct_option": "a) 20–25 min",
+          "explanation": "Capitolul 18.1.2."
+        },
+        {
+          "question": "5. Rubrica „Alte consemnări” se completează: a) la inspecție; b) înainte de apel; c) după lecție; d) în catalog",
+          "wrong_option": "b) înainte de apel",
+          "correct_option": "c) după lecție",
+          "explanation": "Capitolul 18.1.5."
+        },
+        {
+          "question": "6. Obiectivele operaționale se formulează prin: a) absențe; b) verbe de acțiune; c) cifre; d) note",
+          "wrong_option": "c) cifre",
+          "correct_option": "b) verbe de acțiune",
+          "explanation": "Comportament observabil."
+        },
+        {
+          "question": "7. Planul tematic anual se elaborează în formă: a) tabelară simplă; b) narativă; c) orală; d) grafică",
+          "wrong_option": "b) narativă",
+          "correct_option": "d) grafică",
+          "explanation": "Săptămâni pe orizontală, unități pe verticală."
+        },
+        {
+          "question": "8. Resursa cea mai obiectivă în etapa a II-a este: a) condițiile concrete; b) talentul; c) motivația; d) intuiția",
+          "wrong_option": "c) motivația",
+          "correct_option": "a) condițiile concrete",
+          "explanation": "Timp, spațiu, aparatură."
+        },
+        {
+          "question": "9. Vacanțele nu trebuie să întrerupă ciclurile, cu excepția: a) igienei; b) apelului; c) mersului; d) gimnasticii și jocurilor sportive",
+          "wrong_option": "c) mersului",
+          "correct_option": "d) gimnasticii și jocurilor sportive",
+          "explanation": "Capitolul 18.1.2.F."
+        },
+        {
+          "question": "10. Același obiectiv operațional se menține maximum: a) un an; b) zece; c) două lecții succesive; d) niciodată",
+          "wrong_option": "b) zece",
+          "correct_option": "c) două lecții succesive",
+          "explanation": "Capitolul 18.1.5."
+        },
+        {
+          "question": "11. Tema secundară are alocată de regulă: a) 1 min; b) 10–15 min; c) 45 min; d) 30 min",
+          "wrong_option": "d) 30 min",
+          "correct_option": "b) 10–15 min",
+          "explanation": "Capitolul 18.1.2."
+        },
+        {
+          "question": "12. Ciclul de atletism cuprinde orientativ: a) 5–8 lecții; b) 1–2; c) 50; d) 25–30",
+          "wrong_option": "d) 25–30",
+          "correct_option": "a) 5–8 lecții",
+          "explanation": "Capitolul 18.1.2."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Proiectarea didactică anticipează demersurile instructiv-educative prin planul tematic anual (neobligatoriu), planul calendaristic semestrial (obligatoriu) și planul de lecție (obligatoriu până la definitivat), urmând algoritmul lui Jinga."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Repere esențiale: documente, cicluri tematice și proiectare"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Documente de planificare:"
+                },
+                {
+                  "text": " Calendaristic = obligatoriu; plan lecție = până la definitivat; tematic = neobligatoriu."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Algoritmul Jinga:"
+                },
+                {
+                  "text": " Ce voi face? Cu ce? Cum? Cum voi ști dacă s-a realizat?"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Teme într-o lecție:"
+                },
+                {
+                  "text": " 1–3 teme (2 teme cel mai frecvent); >3 la lecții demonstrative."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Timp verigi tematice:"
+                },
+                {
+                  "text": " Tema secundară 10–15 min; tema principală 20–25 min."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Cicluri tematice:"
+                },
+                {
+                  "text": " Jocuri sportive 60–80%; acrobatică 10–14; atletism 5–8; sărituri 6–8."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Alte consemnări:"
+                },
+                {
+                  "text": " Se completează după lecție: abateri și cauze."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Obiective operaționale:"
+                },
+                {
+                  "text": " Formulate prin verbe de acțiune; menținute maximum 2 lecții succesive."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "PROIECTAREA UNITĂȚII DE ÎNVĂȚARE (MODEL*) — p. 108"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "În rubrica resurse se trece timpul alocat fiecarei lectii (10min) si materialele utilizate ( groapa cu nisip)"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "La ultima rubrica se va nota Tipul de evaluare (exemplu: predictivă / observare sistematică; formativă / observare sistematică; sumativă / evaluare cu notare)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Unitatea de învățământ: .........................  Anul școlar: 2011-2012  Cadrul didactic: ........................."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "CLASA a VIII-a — UNITATEA DE ÎNVĂȚARE: - Săritura în lungime cu elan, cu 1 ½ pași"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Proiectarea unității de învățare (MODEL*) — Clasa a VIII-a: Săritura în lungime cu elan, cu 1 ½ pași (p. 108)",
+          "headers": [
+            "Nr. lecției",
+            "Săpt. de aplicare",
+            "Obiective de referință",
+            "Conținuturi supuse instruirii",
+            "Activități de învățare",
+            "Timp alocat",
+            "Materiale utilizate",
+            "Tip de evaluare/instrumente de evaluare"
+          ],
+          "rows": [
+            [
+              "1.",
+              "2",
+              "1.1; 1.2; 2.3; 3.2; 3.3; 4.2; 5.1; 5.3",
+              "Elemente din școala săriturii. Săritura în lungime cu elan, cu 1 ½ pași în aer",
+              "- repetare pas săltat alternativ și pas săltat consecutiv;- repetare pas sărit legat - pentasalt;- exersare cu elan 7-9 pași ritmați de alergare, desprindere (lungă), pas sărit cu aterizare în ghemuit;. etalonarea elanului de 7-9 pași, bătaie într-un pătrat cu latura de 1/1m, săritură cu 1 ½ pași",
+              "10 min",
+              "- groapa cu nisip",
+              "• predictivă / observare sistematică"
+            ],
+            [
+              "2.",
+              "3",
+              "1.1; 1.2; 2.3; 3.2; 3.3; 4.2; 5.1; 5.3",
+              "Elemente din școala săriturii. Săritura în lungime cu elan, cu 1 ½ pași în aer",
+              "- repetare pas săltat alternativ și pas săltat consecutiv;- repetare pas sărit legat - pentasalt;- exersare cu elan 7-9 pași ritmați de alergare, desprindere (lungă), pas sărit cu aterizare în ghemuit;- etalonarea elanului de 7-9 pași, bătaie într-un pătrat cu latura de 1/1m, săritură cu 1 ½ pași, accent pe poziția de „pas sărit” în timpul zborului și aterizare corectă;",
+              "10 min",
+              "- groapa cu nisip",
+              "• formativă / observare sistematică"
+            ],
+            [
+              "3.",
+              "4",
+              "1.1; 1.2; 2.3; 3.2; 3.3; 4.2; 5.1; 5.3",
+              "Săritura în lungime cu elan, cu 1 ½ pași în aer",
+              "- exersarea săriturii în lungime cu 1 ½ pași, elan de 7-9 pași, bătaie în spațiu delimitat, accent pe ritmul ultimilor pași de elan, zbor și aterizare corectă;",
+              "10 min",
+              "- groapa cu nisip",
+              "• formativă / observare sistematică"
+            ],
+            [
+              "4.",
+              "5",
+              "1.1; 1.2; 2.3; 3.2; 3.3; 4.2; 5.1; 5.3",
+              "Săritura în lungime cu elan, cu 1 ½ pași în aer",
+              "- exersarea săriturii în lungime cu 1 ½ pași, elan de 7-9 pași, bătaie în spațiu delimitat - concurs",
+              "10 min",
+              "- groapa cu nisip",
+              "• sumativă / evaluare cu notare"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Sursă: "
+            },
+            {
+              "text": "capitole_14-20-v3.docx — Capitolul 18 (p. 102–112)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "19",
+      "title": "19. Evidența în domeniul educației fizice școlare",
+      "theory": [
+        "Evidența constă în înregistrarea obiectivă și la timp a rezultatelor: preliminară, curentă și bilanț. Documentul oficial este catalogul, iar documentele neoficiale sunt caietul profesorului și fișa individuală a elevului."
+      ],
+      "flashcards": [
+        {
+          "q": "Condițiile evidenței",
+          "a": "Să fie obiectivă și realizată la timp."
+        },
+        {
+          "q": "Evidența preliminară",
+          "a": "Sex, vârstă, sănătate, nivel bio-motric înainte de planificare."
+        },
+        {
+          "q": "Evidența curentă",
+          "a": "Absențe, scutiri, note/calificative, verificări, observații."
+        },
+        {
+          "q": "Evidența bilanț",
+          "a": "Rezultate sumative; alimentează evidența preliminară din anul următor."
+        },
+        {
+          "q": "Document oficial",
+          "a": "Catalogul (absențe, note, medii)."
+        },
+        {
+          "q": "Documente neoficiale",
+          "a": "Caietul profesorului și fișa individuală a elevului."
+        }
+      ],
+      "cloze": [
+        "1. Evidența trebuie să fie obiectivă și realizată la ______. [timp] — Explicație: Condiție de bază.",
+        "2. Documentul oficial de evidență este ______. [catalogul] — Explicație: Note, absențe, medii.",
+        "3. Evidența ______ cuprinde datele cunoscute anterior planificării. [preliminară] — Explicație: Punct de plecare.",
+        "4. Evidența ______ se realizează la sfârșit de semestru sau an. [bilanț] — Explicație: Caracter sumativ.",
+        "5. Caietul profesorului și fișa individuală sunt documente ______. [neoficiale] — Explicație: Capitolul 19.",
+        "6. Situația scutirilor medicale intră în evidența ______. [curentă] — Explicație: Pe parcursul anului.",
+        "7. Evidența permite compararea rezultatelor cu ______ stabilite. [obiectivele] — Explicație: Capitolul 19."
+      ],
+      "quiz": [
+        "1. Documentul oficial de evidență este: a) schița; b) caietul profesorului; c) catalogul; d) fișa individuală — Răspuns: c. Explicație: Capitolul 19.",
+        "2. Evidența preliminară se realizează: a) doar în concurs; b) la final de an; c) opțional; d) anterior planificării — Răspuns: d. Explicație: Stabilește punctul de plecare.",
+        "3. Condițiile evidenței sunt: a) secretizare; b) obiectivitate și actualitate/timp; c) subiectivism; d) aproximație — Răspuns: b. Explicație: Capitolul 19.",
+        "4. Fișa individuală a elevului este un document: a) neoficial; b) medical; c) contabil; d) oficial — Răspuns: a. Explicație: Capitolul 19.",
+        "5. Evidența bilanț oferă date pentru: a) arhivă; b) orar; c) buget; d) evidența preliminară din anul următor — Răspuns: d. Explicație: Continuitate informațională.",
+        "6. Scutirile medicale apar în evidența: a) preliminară; b) istorică; c) curentă; d) globală — Răspuns: c. Explicație: Pe parcursul semestrului/anului.",
+        "7. Componența echipelor reprezentative poate fi notată în: a) caietul profesorului; b) orar; c) programă; d) regulament — Răspuns: a. Explicație: Document neoficial.",
+        "8. Evidența este strâns legată de: a) arbitraj; b) planificare; c) transport; d) igienă — Răspuns: b. Explicație: Crește eficiența acesteia.",
+        "9. Notele și mediile din catalog reprezintă: a) o ipoteză; b) o pauză; c) exprimarea oficială; d) o probă — Răspuns: c. Explicație: Situația școlară.",
+        "10. Evidența bilanț se elaborează în perioadele: a) sumative; b) de pauză; c) de încălzire; d) de apel — Răspuns: a. Explicație: Sfârșit de semestru/an.",
+        "11. Împărțirea elevilor pe sexe și vârste face parte din: a) arbitraj; b) igienă; c) bilanț; d) evidența preliminară — Răspuns: d. Explicație: Capitolul 19.",
+        "12. Observațiile curente despre execuția elevilor intră în: a) arhivă; b) evidența curentă; c) programă; d) buget — Răspuns: b. Explicație: Capitolul 19."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Documentul oficial de evidență este: a) schița; b) caietul profesorului; c) catalogul; d) fișa individuală",
+          "wrong_option": "b) caietul profesorului",
+          "correct_option": "c) catalogul",
+          "explanation": "Capitolul 19."
+        },
+        {
+          "question": "2. Evidența preliminară se realizează: a) doar în concurs; b) la final de an; c) opțional; d) anterior planificării",
+          "wrong_option": "b) la final de an",
+          "correct_option": "d) anterior planificării",
+          "explanation": "Stabilește punctul de plecare."
+        },
+        {
+          "question": "3. Condițiile evidenței sunt: a) secretizare; b) obiectivitate și actualitate/timp; c) subiectivism; d) aproximație",
+          "wrong_option": "a) secretizare",
+          "correct_option": "b) obiectivitate și actualitate/timp",
+          "explanation": "Capitolul 19."
+        },
+        {
+          "question": "4. Fișa individuală a elevului este un document: a) neoficial; b) medical; c) contabil; d) oficial",
+          "wrong_option": "d) oficial",
+          "correct_option": "a) neoficial",
+          "explanation": "Capitolul 19."
+        },
+        {
+          "question": "5. Evidența bilanț oferă date pentru: a) arhivă; b) orar; c) buget; d) evidența preliminară din anul următor",
+          "wrong_option": "c) buget",
+          "correct_option": "d) evidența preliminară din anul următor",
+          "explanation": "Continuitate informațională."
+        },
+        {
+          "question": "6. Scutirile medicale apar în evidența: a) preliminară; b) istorică; c) curentă; d) globală",
+          "wrong_option": "a) preliminară",
+          "correct_option": "c) curentă",
+          "explanation": "Pe parcursul semestrului/anului."
+        },
+        {
+          "question": "7. Componența echipelor reprezentative poate fi notată în: a) caietul profesorului; b) orar; c) programă; d) regulament",
+          "wrong_option": "b) orar",
+          "correct_option": "a) caietul profesorului",
+          "explanation": "Document neoficial."
+        },
+        {
+          "question": "8. Evidența este strâns legată de: a) arbitraj; b) planificare; c) transport; d) igienă",
+          "wrong_option": "a) arbitraj",
+          "correct_option": "b) planificare",
+          "explanation": "Crește eficiența acesteia."
+        },
+        {
+          "question": "9. Notele și mediile din catalog reprezintă: a) o ipoteză; b) o pauză; c) exprimarea oficială; d) o probă",
+          "wrong_option": "a) o ipoteză",
+          "correct_option": "c) exprimarea oficială",
+          "explanation": "Situația școlară."
+        },
+        {
+          "question": "10. Evidența bilanț se elaborează în perioadele: a) sumative; b) de pauză; c) de încălzire; d) de apel",
+          "wrong_option": "c) de încălzire",
+          "correct_option": "a) sumative",
+          "explanation": "Sfârșit de semestru/an."
+        },
+        {
+          "question": "11. Împărțirea elevilor pe sexe și vârste face parte din: a) arbitraj; b) igienă; c) bilanț; d) evidența preliminară",
+          "wrong_option": "c) bilanț",
+          "correct_option": "d) evidența preliminară",
+          "explanation": "Capitolul 19."
+        },
+        {
+          "question": "12. Observațiile curente despre execuția elevilor intră în: a) arhivă; b) evidența curentă; c) programă; d) buget",
+          "wrong_option": "d) buget",
+          "correct_option": "b) evidența curentă",
+          "explanation": "Capitolul 19."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Evidența constă în înregistrarea obiectivă și la timp a rezultatelor: preliminară, curentă și bilanț. Documentul oficial este catalogul, iar documentele neoficiale sunt caietul profesorului și fișa individuală a elevului."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Repere esențiale: condițiile, tipurile și documentele evidenței"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Condițiile evidenței:"
+                },
+                {
+                  "text": " Să fie obiectivă și realizată la timp."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Evidența preliminară:"
+                },
+                {
+                  "text": " Sex, vârstă, sănătate, nivel bio-motric înainte de planificare."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Evidența curentă:"
+                },
+                {
+                  "text": " Absențe, scutiri, note/calificative, verificări, observații."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Evidența bilanț:"
+                },
+                {
+                  "text": " Rezultate sumative; alimentează evidența preliminară din anul următor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Document oficial:"
+                },
+                {
+                  "text": " Catalogul (absențe, note, medii)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Documente neoficiale:"
+                },
+                {
+                  "text": " Caietul profesorului și fișa individuală a elevului."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Sursă: "
+            },
+            {
+              "text": "capitole_14-20-v3.docx — Capitolul 19 (p. 113–114)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "20",
+      "title": "20. Evaluarea la disciplina educație fizică",
+      "theory": [
+        "Evaluarea are rol reglator și cuprinde verificarea, aprecierea, autoaprecierea și notarea (6 note/an la 2 ore/săpt., 4 note/an la 1 oră/săpt.). Factorii perturbatori includ efectul halo, efectul de contaminare, eroarea de generozitate și efectul Pygmalion/Oedipian."
+      ],
+      "flashcards": [
+        {
+          "q": "Funcțiile notării",
+          "a": "Didactică (nivel însușire), educativă (atitudine/motivație), socială (orientare)."
+        },
+        {
+          "q": "Note obligatorii SNSE",
+          "a": "6 note/an la 2 ore/săpt.; 4 note/an la 1 oră/săpt."
+        },
+        {
+          "q": "Gimnastică / Jocuri sportive",
+          "a": "Acrobatică: izolate din 9, sol din 10. Jocuri: procedee din 8, structură din 9, bilateral din 10."
+        },
+        {
+          "q": "Startul la 50 m",
+          "a": "Din picioare (cls. V–VI); de jos (cls. VII–VIII); cronometru la mișcarea piciorului din spate."
+        },
+        {
+          "q": "Efectul halo / contaminare",
+          "a": "Halo: impresia generală. Contaminare: cunoașterea notelor altor profesori."
+        },
+        {
+          "q": "Pygmalion / Oedipian",
+          "a": "Convingerea profesorului influențează comportamentul și poate duce la eșec."
+        },
+        {
+          "q": "Eroarea de generozitate",
+          "a": "Acordarea de note foarte mari pe baza unor probe ușoare."
+        }
+      ],
+      "cloze": [
+        "1. Evaluarea are preponderent un rol ______. [reglator] — Explicație: Capitolul 20.",
+        "2. La 2 ore/săptămână se acordă obligatoriu ______ note pe an. [6] — Explicație: Capitolul 20, p. 118.",
+        "3. Efectul ______ constă în supraaprecierea sau subaprecierea pe baza impresiei generale. [halo] — Explicație: Capitolul 20, p. 120.",
+        "4. La 50 m, cronometrul se pornește la mișcarea piciorului din ______. [spate] — Explicație: Capitolul 20, p. 119.",
+        "5. Efectul de ______ apare când evaluatorul cunoaște notele altor profesori. [contaminare] — Explicație: Capitolul 20, p. 120.",
+        "6. Eroarea de ______ duce la note foarte mari pe probe ușoare. [generozitate] — Explicație: Capitolul 20, p. 120.",
+        "7. Baremul minim din SNSE echivalează cu nota ______. [5] — Explicație: Capitolul 20."
+      ],
+      "quiz": [
+        "1. La 2 ore/săptămână, câte note obligatorii se acordă anual? a) 4; b) 6; c) 8; d) 2 — Răspuns: b. Explicație: 2 forță + 1 viteză + 1 atletism + 1 gimnastică + 1 joc.",
+        "2. La jocuri sportive, procedeele tehnice izolate se apreciază din: a) 8; b) 9; c) 10; d) 7 — Răspuns: a. Explicație: Structura din 9, bilateral din 10.",
+        "3. La gimnastică acrobatică, exercițiul la sol se apreciază din: a) 8; b) 9; c) 10; d) 6 — Răspuns: c. Explicație: Elementele izolate din 9.",
+        "4. Startul de jos la 50 m se aplică din clasele: a) liceu; b) V–VI; c) III–IV; d) VII–VIII — Răspuns: d. Explicație: V–VI folosesc startul din picioare.",
+        "5. Supraaprecierea pe baza impresiei generale este: a) generozitate; b) efectul halo; c) contaminare; d) Pygmalion — Răspuns: b. Explicație: Capitolul 20, p. 120.",
+        "6. Efectul de contaminare apare când: a) lipsește mingea; b) este cald; c) plouă; d) se cunosc notele altor profesori — Răspuns: d. Explicație: Influențează obiectivitatea.",
+        "7. Eroarea de generozitate înseamnă: a) note foarte mari pe probe ușoare; b) note mici; c) exigență maximă; d) absențe — Răspuns: a. Explicație: Lipsa rigorii.",
+        "8. Măsurarea la săritura în lungime cu elan se face de la: a) linie; b) prag; c) urma piciorului de bătaie la prima urmă la aterizare; d) nisip — Răspuns: c. Explicație: Capitolul 20, p. 119.",
+        "9. Baremul minim din SNSE echivalează cu nota: a) 8; b) 3; c) 10; d) 5 — Răspuns: d. Explicație: Criteriu de promovabilitate.",
+        "10. Condiție a evaluării eficiente: a) note secrete; b) criterii cunoscute de elevi; c) absența probelor; d) improvizație — Răspuns: b. Explicație: Transparență și obiectivitate.",
+        "11. La 1 oră/săptămână, câte note obligatorii se acordă anual? a) 2; b) 6; c) 4; d) 8 — Răspuns: c. Explicație: Conform SNSE.",
+        "12. Evaluarea are preponderent un rol: a) reglator; b) punitiv; c) statistic; d) decorativ — Răspuns: a. Explicație: Capitolul 20."
+      ],
+      "mistakes": [
+        {
+          "question": "1. La 2 ore/săptămână, câte note obligatorii se acordă anual? a) 4; b) 6; c) 8; d) 2",
+          "wrong_option": "a) 4",
+          "correct_option": "b) 6",
+          "explanation": "2 forță + 1 viteză + 1 atletism + 1 gimnastică + 1 joc."
+        },
+        {
+          "question": "2. La jocuri sportive, procedeele tehnice izolate se apreciază din: a) 8; b) 9; c) 10; d) 7",
+          "wrong_option": "b) 9",
+          "correct_option": "a) 8",
+          "explanation": "Structura din 9, bilateral din 10."
+        },
+        {
+          "question": "3. La gimnastică acrobatică, exercițiul la sol se apreciază din: a) 8; b) 9; c) 10; d) 6",
+          "wrong_option": "a) 8",
+          "correct_option": "c) 10",
+          "explanation": "Elementele izolate din 9."
+        },
+        {
+          "question": "4. Startul de jos la 50 m se aplică din clasele: a) liceu; b) V–VI; c) III–IV; d) VII–VIII",
+          "wrong_option": "c) III–IV",
+          "correct_option": "d) VII–VIII",
+          "explanation": "V–VI folosesc startul din picioare."
+        },
+        {
+          "question": "5. Supraaprecierea pe baza impresiei generale este: a) generozitate; b) efectul halo; c) contaminare; d) Pygmalion",
+          "wrong_option": "c) contaminare",
+          "correct_option": "b) efectul halo",
+          "explanation": "Capitolul 20, p. 120."
+        },
+        {
+          "question": "6. Efectul de contaminare apare când: a) lipsește mingea; b) este cald; c) plouă; d) se cunosc notele altor profesori",
+          "wrong_option": "c) plouă",
+          "correct_option": "d) se cunosc notele altor profesori",
+          "explanation": "Influențează obiectivitatea."
+        },
+        {
+          "question": "7. Eroarea de generozitate înseamnă: a) note foarte mari pe probe ușoare; b) note mici; c) exigență maximă; d) absențe",
+          "wrong_option": "b) note mici",
+          "correct_option": "a) note foarte mari pe probe ușoare",
+          "explanation": "Lipsa rigorii."
+        },
+        {
+          "question": "8. Măsurarea la săritura în lungime cu elan se face de la: a) linie; b) prag; c) urma piciorului de bătaie la prima urmă la aterizare; d) nisip",
+          "wrong_option": "b) prag",
+          "correct_option": "c) urma piciorului de bătaie la prima urmă la aterizare",
+          "explanation": "Capitolul 20, p. 119."
+        },
+        {
+          "question": "9. Baremul minim din SNSE echivalează cu nota: a) 8; b) 3; c) 10; d) 5",
+          "wrong_option": "a) 8",
+          "correct_option": "d) 5",
+          "explanation": "Criteriu de promovabilitate."
+        },
+        {
+          "question": "10. Condiție a evaluării eficiente: a) note secrete; b) criterii cunoscute de elevi; c) absența probelor; d) improvizație",
+          "wrong_option": "a) note secrete",
+          "correct_option": "b) criterii cunoscute de elevi",
+          "explanation": "Transparență și obiectivitate."
+        },
+        {
+          "question": "11. La 1 oră/săptămână, câte note obligatorii se acordă anual? a) 2; b) 6; c) 4; d) 8",
+          "wrong_option": "b) 6",
+          "correct_option": "c) 4",
+          "explanation": "Conform SNSE."
+        },
+        {
+          "question": "12. Evaluarea are preponderent un rol: a) reglator; b) punitiv; c) statistic; d) decorativ",
+          "wrong_option": "d) decorativ",
+          "correct_option": "a) reglator",
+          "explanation": "Capitolul 20."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Evaluarea are rol reglator și cuprinde verificarea, aprecierea, autoaprecierea și notarea (6 note/an la 2 ore/săpt., 4 note/an la 1 oră/săpt.). Factorii perturbatori includ efectul halo, efectul de contaminare, eroarea de generozitate și efectul Pygmalion/Oedipian."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Repere esențiale: notarea, SNSE și factorii perturbatori"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Funcțiile notării:"
+                },
+                {
+                  "text": " Didactică (nivel însușire), educativă (atitudine/motivație), socială (orientare)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Note obligatorii SNSE:"
+                },
+                {
+                  "text": " 6 note/an la 2 ore/săpt.; 4 note/an la 1 oră/săpt."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Gimnastică / Jocuri sportive:"
+                },
+                {
+                  "text": " Acrobatică: izolate din 9, sol din 10. Jocuri: procedee din 8, structură din 9, bilateral din 10."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Startul la 50 m:"
+                },
+                {
+                  "text": " Din picioare (cls. V–VI); de jos (cls. VII–VIII); cronometru la mișcarea piciorului din spate."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Efectul halo / contaminare:"
+                },
+                {
+                  "text": " Halo: impresia generală. Contaminare: cunoașterea notelor altor profesori."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Pygmalion / Oedipian:"
+                },
+                {
+                  "text": " Convingerea profesorului influențează comportamentul și poate duce la eșec."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Eroarea de generozitate:"
+                },
+                {
+                  "text": " Acordarea de note foarte mari pe baza unor probe ușoare."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Sursă: "
+            },
+            {
+              "text": "capitole_14-20-v3.docx — Capitolul 20 (p. 114–120)."
+            }
+          ]
+        }
+      ]
     }
   ],
   "lesson_item_map": {
@@ -12935,7 +14781,78 @@ window.ITIT_CUPRINS_DATA = {
     "cap-14-sub-008": "13.2",
     "cap-14-sub-009": "13.2",
     "cap-14-sub-010": "13.2",
-    "cap-14-sub-011": "13.2"
+    "cap-14-sub-011": "13.2",
+    "cap-15-sub-001": "14",
+    "cap-15-sub-002": "14",
+    "cap-15-sub-003": "14",
+    "cap-15-sub-004": "14",
+    "cap-15-sub-006": "14",
+    "cap-15-sub-007": "14",
+    "cap-15-sub-008": "14",
+    "cap-16-sub-001": "15",
+    "cap-16-sub-005": "15",
+    "cap-16-sub-006": "15",
+    "cap-16-sub-007": "15",
+    "cap-16-sub-008": "15",
+    "cap-16-sub-009": "15",
+    "cap-16-sub-010": "15",
+    "cap-16-sub-011": "15",
+    "cap-16-sub-012": "15",
+    "cap-16-sub-013": "15",
+    "cap-16-sub-014": "15",
+    "cap-16-sub-016": "15",
+    "cap-16-sub-017": "15",
+    "cap-16-sub-019": "15",
+    "cap-16-sub-020": "15",
+    "cap-16-sub-021": "15",
+    "cap-16-sub-022": "15",
+    "cap-16-sub-024": "15",
+    "cap-16-sub-026": "15",
+    "cap-16-sub-027": "15",
+    "cap-16-sub-028": "15",
+    "cap-16-sub-030": "15",
+    "cap-16-sub-034": "15",
+    "cap-16-sub-035": "15",
+    "cap-17-sub-001": "16",
+    "cap-17-sub-002": "16",
+    "cap-17-sub-003": "16",
+    "cap-17-sub-004": "16",
+    "cap-17-sub-005": "16",
+    "cap-17-sub-006": "16",
+    "cap-18-sub-001": "17",
+    "cap-18-sub-002": "17",
+    "cap-18-sub-003": "17",
+    "cap-18-sub-004": "17",
+    "cap-18-sub-008": "17",
+    "cap-18-sub-009": "17",
+    "cap-18-sub-012": "17",
+    "cap-18-sub-013": "17",
+    "cap-18-sub-016": "17",
+    "cap-18-sub-019": "17",
+    "cap-18-sub-020": "17",
+    "cap-18-sub-022": "17",
+    "cap-18-sub-023": "17",
+    "cap-19-sub-001": "18",
+    "cap-19-sub-002": "18",
+    "cap-19-sub-004": "18",
+    "cap-19-sub-006": "18",
+    "cap-19-sub-007": "18",
+    "cap-19-sub-008": "18",
+    "cap-19-sub-009": "18",
+    "cap-19-sub-010": "18",
+    "cap-19-sub-012": "18",
+    "cap-19-sub-013": "18",
+    "cap-19-sub-016": "18",
+    "cap-20-sub-001": "19",
+    "cap-20-sub-002": "19",
+    "cap-21-sub-004": "20",
+    "cap-21-sub-009": "20",
+    "cap-21-sub-013": "20",
+    "cap-21-sub-014": "20",
+    "cap-21-sub-015": "20",
+    "cap-21-sub-016": "20",
+    "cap-21-sub-018": "20",
+    "cap-21-sub-019": "20"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -13705,5 +15622,6 @@ window.ITIT_CUPRINS_DATA = {
   "source_content_extra_cap7_9": "capitole7-9.docx",
   "source_content_extra_cap10": "capitol10.docx",
   "source_content_extra_cap11": "capitol11_V2.docx",
-  "source_content_extra_cap12_13": "capitolele_12_13.docx"
+  "source_content_extra_cap12_13": "capitolele_12_13.docx",
+  "source_content_extra_cap14_20": "capitole_14-20-v3.docx"
 };
