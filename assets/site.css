@@ -18,7 +18,7 @@
 }
 
 * { box-sizing: border-box; }
-html, body { max-width: 100%; overflow-x: clip; }
+html, body { max-width: 100%; }
 body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; }
 a { color: var(--accent-dark); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -157,77 +157,21 @@ textarea { min-height: 110px; resize: vertical; }
 .preview-opt.correct { border-color: var(--ok); background: var(--free-bg); color: var(--free-text); font-weight: 700; }
 .preview-opt.wrong { border-color: var(--bad); background: #fee2e2; color: var(--bad); }
 
-@media (max-width: 900px) {
-  .nav-links { display: none; }
-  .hamburger-btn { display: inline-flex; }
-  .grid2, .grid3, .countdown-grid, .score-strip { grid-template-columns: 1fr; }
-}
-
-/* ITIT Cuprins & Study UI Alignment Fixes */
-#tab-grila .itit-q .actions,
-#tab-grila .itit-q-card .actions {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: stretch !important;
-  gap: 8px !important;
-  margin-left: 0 !important;
-  padding-left: 0 !important;
-}
-#tab-grila .itit-q .itit-opt,
-#tab-grila .itit-q-card .itit-opt-btn {
-  width: 100% !important;
-  text-align: left !important;
-  justify-content: flex-start !important;
-  margin-left: 0 !important;
-  transform: none !important;
-}
-.itit-fc-stage {
-  border: 1px solid #cbd5e1;
-  border-radius: 14px;
-  padding: 18px;
-  background: #ffffff;
-}
-.itit-fc-card-box {
-  border: 1px solid #94a3b8;
-  border-radius: 12px;
-  padding: 20px;
-  background: #f8fafc;
-  cursor: pointer;
-  min-height: 140px;
+/* Non-home pages keep flex hero; .home-page .hero uses 2-column grid */
+body:not(.home-page) .hero {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 10px;
-}
-.itit-fc-nav {
-  display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 10px;
-  margin-top: 14px;
+  gap: 18px;
   flex-wrap: wrap;
 }
-#itit-cuprins-menu {
-  display: none;
-  position: fixed;
-  top: 64px;
-  left: 0;
-  right: 0;
-  max-height: 80vh;
-  overflow: auto;
-  z-index: 9999;
-  background: #ffffff;
-  border-bottom: 2px solid #cbd5e1;
-  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18);
-  padding: 16px;
+
+/* Shrinkage protection on grid/flex children */
+.grid2 > *, .grid3 > *, .hero > *, .topbar > *, .topbar-left > *,
+.home-page .pillar-list > *, .home-page .sub-compact > *, .home-page .preview-strip > * {
+  min-width: 0;
 }
-@media (max-width: 768px) {
-  #itit-cuprins-menu {
-    top: 56px;
-    max-height: 84vh;
-    padding: 12px;
-  }
-}
+
 /* Quiz answer highlights */
 #tab-grila .itit-q .itit-opt.is-correct,
 #tab-grila .itit-q .itit-opt.primary.is-correct {
@@ -241,7 +185,7 @@ textarea { min-height: 110px; resize: vertical; }
   color: #ffffff;
 }
 
-/* Home page airy editorial rhythm (no heavy nested boxes) */
+/* Home page editorial layout */
 .home-page .hero {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -255,16 +199,6 @@ textarea { min-height: 110px; resize: vertical; }
 .home-page .hero-note {
   padding-left: 20px;
   border-left: 2px solid var(--border);
-}
-.home-page .hero .pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: rgba(37, 99, 235, 0.09);
-  color: #1d4ed8;
-  font-weight: 600;
-  font-size: 13px;
 }
 .home-page .section-flat {
   padding: 22px 0;
@@ -313,7 +247,30 @@ textarea { min-height: 110px; resize: vertical; }
   min-width: 0;
 }
 
+/* Unified responsive structure */
 @media (max-width: 900px) {
+  .topbar {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  .nav-links {
+    display: none;
+  }
+  .hamburger-btn {
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+  #mobile-drawer {
+    display: none;
+  }
+  #mobile-drawer.open {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .grid2, .grid3, .countdown-grid, .score-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .home-page .hero {
     grid-template-columns: minmax(0, 1fr);
     padding: 20px 18px;
@@ -330,5 +287,16 @@ textarea { min-height: 110px; resize: vertical; }
   .home-page .preview-strip {
     grid-template-columns: minmax(0, 1fr);
     gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-title {
+    white-space: normal;
+    line-height: 1.15;
+    font-size: 15px;
+  }
+  .wrap {
+    padding: 14px 14px 36px;
   }
 }

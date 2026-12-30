@@ -1,7 +1,5 @@
 // Date și configurație integrală iTitularizare (slug-uri curate, fără t2012-)
-const EXAM_DURATION_SEC = 4 * 60 * 60;
 const READ_DURATION_SEC = 30 * 60;
-const SIM_KEY = "itit_sim_30_4h_v1";
 const PROGRESS_KEY = "itit_read_progress_v1";
 const LAST_SLUG_KEY = "itit_last_slug_v1";
 const VIP_KEY = "itit_vip_unlocked_v1";
