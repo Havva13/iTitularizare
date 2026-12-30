@@ -1,68 +1,143 @@
 <!DOCTYPE html>
 <html lang="ro">
-<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Capitole &amp; Simulări 4h — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/>
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Capitole — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/>
+
 <style>
-.cap-layout{display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px;align-items:start;}
-.cap-sidebar{position:sticky;top:74px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;max-height:calc(100vh - 94px);overflow-y:auto;}
-.sidebar-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;}
-.chap-item{width:100%;text-align:left;background:var(--card);color:var(--text);border:1px solid transparent;border-radius:10px;padding:8px 10px;font-size:13px;cursor:pointer;margin-bottom:5px;display:flex;justify-content:space-between;gap:6px;}
-.chap-item.active{border-color:var(--accent);background:var(--accent-soft);font-weight:700;}
-.tabs-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:12px 0 16px;border-bottom:1px solid var(--border);padding-bottom:10px;}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;}
-button.tab{background:transparent;color:var(--muted);border:1px solid transparent;border-radius:9px;padding:7px 12px;font-size:13px;cursor:pointer;font-weight:600;}
-button.tab.active{background:var(--accent);color:#fff;}
-.hidden{display:none !important;}
-.flash,.cloze-box,.quiz-item,.sim-box,.history-item,.err-item{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:10px;}
-.flash{cursor:pointer;padding:20px;}
-.cloze-inp{display:inline-block;width:160px;background:#fff;margin:0 4px;}
-label.check{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer;}
-label.check input[type="checkbox"]{width:18px;height:18px;margin:0;}
-.mobile-toc-btn{display:none;}
-@media(max-width:920px){
-  .mobile-toc-btn{display:inline-flex;}
-  .cap-layout{grid-template-columns:1fr;}
-  .cap-sidebar{display:none;position:fixed;inset:60px 12px 12px 12px;z-index:60;max-height:none;box-shadow:0 20px 50px rgba(15,41,66,.28);}
-  .cap-sidebar.open{display:block;}
-  .toc-backdrop{display:none;position:fixed;inset:0;background:rgba(15,41,66,.45);z-index:55;}
-  .toc-backdrop.open{display:block;}
+.toc-panel {
+  display: none;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 16px; margin-bottom: 18px;
 }
+.toc-panel.open { display: block; }
+.toc-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.chap-item {
+  width: 100%; text-align: left; background: var(--card); color: var(--text);
+  border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px;
+  font-size: 13.5px; cursor: pointer; margin-bottom: 6px;
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+}
+.chap-item:hover { border-color: var(--accent); background: var(--accent-soft); }
+.chap-item.active { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
+.tabs-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 12px 0 16px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+button.tab { background: transparent; color: var(--muted); border: 1px solid transparent; border-radius: 9px; padding: 7px 12px; font-size: 13px; cursor: pointer; font-weight: 600; }
+button.tab.active { background: var(--accent); color: #fff; }
+.hidden { display: none !important; }
+.flash,.cloze-box,.quiz-item,.sim-box,.history-item,.err-item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+.flash { cursor: pointer; padding: 20px; }
+.cloze-inp { display: inline-block; width: 160px; background: #fff; margin: 0 4px; }
+label.check { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; cursor: pointer; }
+label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
 </style></head>
-<body><header class="topbar"><div class="topbar-left"><a class="brand-mark" href="index.html">iT</a><a class="brand-title" href="index.html">iTitularizare</a></div><nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Capitole &amp; 4h</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont &amp; VIP</a></nav></header>
-<div id="toc-backdrop" class="toc-backdrop"></div>
-<main class="wrap">
-  <section class="hero" id="cap-top"><div><div class="breadcrumb" id="cap-crumb">Capitole</div><h1 id="cap-title">Se încarcă...</h1><p id="cap-sub"></p></div><div class="actions"><button class="btn mobile-toc-btn" id="open-toc-btn" type="button">Cuprins</button><button class="btn" id="mark-read-btn" type="button">Marchează citit</button><a class="btn primary" href="cont.html">Cont &amp; VIP</a></div></section>
-  <div class="cap-layout">
-    <aside class="cap-sidebar" id="cap-sidebar">
-      <div class="sidebar-head"><strong>Cuprins</strong><button class="close-x" id="close-toc-btn" type="button" aria-label="Închide cuprinsul">×</button></div>
-      <input id="cap-search" type="search" placeholder="Caută capitol..." style="margin-bottom:10px;"/><div id="cap-list"></div>
-    </aside>
-    <section class="panel">
-      <div id="vip-lock-notice" class="theory-sec hidden"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;"><h3 style="margin:0;">Capitol VIP (cu plată)</h3><button class="close-x" id="close-vip-notice" type="button" aria-label="Închide">×</button></div><p class="status">Autentifică-te și activează abonamentul PayPal din <a href="cont.html">Cont &amp; VIP</a>.</p></div>
-      <div class="tabs-bar">
-        <div class="tabs" id="cap-tabs">
-          <button class="tab active" data-tab="teorie" type="button">Teorie</button><button class="tab" data-tab="flash" type="button">Flashcarduri</button><button class="tab" data-tab="cloze" type="button">Cuvinte lipsă</button>
-          <button class="tab" data-tab="grila" type="button">Grilă</button><button class="tab" data-tab="ordine" type="button">Ordine metodică</button><button class="tab" data-tab="fisa" type="button">Greșeli</button>
-          <button class="tab" data-tab="barem" type="button">Barem</button><button class="tab" data-tab="proiect" type="button">Șablon lecție</button><button class="tab" data-tab="simulare" type="button">Simulări 4h (30)</button>
-        </div>
-        <button class="close-x" id="close-active-tab" type="button" title="Închide tab-ul activ" aria-label="Închide tab-ul activ">×</button>
-      </div>
-      <div id="tab-teorie"></div><div id="tab-flash" class="hidden"></div><div id="tab-cloze" class="hidden"></div><div id="tab-grila" class="hidden"></div>
-      <div id="tab-ordine" class="hidden"></div><div id="tab-fisa" class="hidden"></div><div id="tab-barem" class="hidden"></div>
-      <div id="tab-proiect" class="hidden">
-        <div class="grid2"><div><label class="status">Clasa</label><input id="p-clasa" value="a VI-a"/></div><div><label class="status">Veriga</label><input id="p-veriga" value="Dezvoltarea calităților motrice / Învățare"/></div><div><label class="status">Dozare</label><input id="p-dozare" value="12 min • 3–4 serii x 2–3 execuții"/></div><div><label class="status">Formație</label><input id="p-formatie" value="Pe șiruri / pe echipe"/></div></div>
-        <div class="actions"><button class="btn primary" id="gen-proiect" type="button">Generează schița</button></div><textarea id="p-output" readonly style="margin-top:10px;"></textarea>
-      </div>
-      <div id="tab-simulare" class="hidden">
-        <div class="actions" style="margin-top:0;margin-bottom:10px;"><strong id="sim-timer">04:00:00</strong><button class="btn primary" id="sim-toggle" type="button">Pornește</button><button class="btn" id="sim-reset" type="button">Resetează 4h</button><button class="btn" id="sim-submit" type="button">Predă testul</button></div>
-        <div class="grid2" style="margin-bottom:10px;"><select id="sim-area-filter"><option value="ALL">Toate ariile (30 teste)</option><option value="TEFS">TEFS (10 teste)</option><option value="Didactică & Metodică">Didactică &amp; Metodică (10 teste)</option><option value="Metodica Ramuri">Metodica Ramuri (10 teste)</option></select><select id="sim-select"></select></div>
-        <div id="sim-body"></div><h3 style="margin-top:14px;">Istoric simulări</h3><div id="sim-history"></div>
-      </div>
-    </section>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <a class="brand-mark" href="index.html">iT</a>
+    <a class="brand-title" href="index.html">iTitularizare</a>
   </div>
-</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></nav>
+  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+</header>
+<div class="mobile-drawer" id="mobile-drawer"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
+<main class="wrap">
+  <section class="hero" id="cap-top">
+    <div>
+      <div class="breadcrumb" id="cap-crumb">Capitole</div>
+      <h1 id="cap-title">Se încarcă...</h1>
+      <p id="cap-sub"></p>
+    </div>
+    <div class="actions">
+      <button class="btn primary" id="toggle-toc-btn" type="button" aria-expanded="false" aria-controls="toc-panel">☰ Cuprins</button>
+      <button class="btn" id="mark-read-btn" type="button">Marchează citit</button>
+      <a class="btn" href="cont.html">Cont VIP</a>
+    </div>
+  </section>
+
+  <section class="toc-panel" id="toc-panel" aria-label="Cuprins capitole">
+    <div class="toc-head">
+      <h2 style="margin:0;font-size:18px;">Cuprins complet</h2>
+      <button class="close-x" id="close-toc-btn" type="button" aria-label="Închide cuprinsul">×</button>
+    </div>
+    <input id="cap-search" type="search" placeholder="Caută capitol sau temă..." style="margin-bottom:12px;"/>
+    <div id="cap-list"></div>
+  </section>
+
+  <section class="panel">
+    <div id="vip-lock-notice" class="theory-sec hidden">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+        <h3 style="margin:0;">Capitol VIP (cu plată)</h3>
+        <button class="close-x" id="close-vip-notice" type="button" aria-label="Închide">×</button>
+      </div>
+      <p class="status">Autentifică-te și activează abonamentul PayPal din <a href="cont.html">Cont VIP</a>.</p>
+    </div>
+
+    <div class="tabs-bar">
+      <div class="tabs" id="cap-tabs">
+        <button class="tab active" data-tab="teorie" type="button">Teorie</button>
+        <button class="tab" data-tab="flash" type="button">Flashcarduri</button>
+        <button class="tab" data-tab="cloze" type="button">Cuvinte lipsă</button>
+        <button class="tab" data-tab="grila" type="button">Grilă</button>
+        <button class="tab" data-tab="ordine" type="button">Ordine metodică</button>
+        <button class="tab" data-tab="fisa" type="button">Greșeli</button>
+        <button class="tab" data-tab="barem" type="button">Barem</button>
+        <button class="tab" data-tab="proiect" type="button">Șablon lecție</button>
+        <button class="tab" data-tab="simulare" type="button">Simulări 4h (30)</button>
+      </div>
+      <button class="close-x" id="close-active-tab" type="button" title="Închide tab-ul activ" aria-label="Închide tab-ul activ">×</button>
+    </div>
+
+    <div id="tab-teorie"></div>
+    <div id="tab-flash" class="hidden"></div>
+    <div id="tab-cloze" class="hidden"></div>
+    <div id="tab-grila" class="hidden"></div>
+    <div id="tab-ordine" class="hidden"></div>
+    <div id="tab-fisa" class="hidden"></div>
+    <div id="tab-barem" class="hidden"></div>
+    <div id="tab-proiect" class="hidden">
+      <div class="grid2">
+        <div><label class="status">Clasa</label><input id="p-clasa" value="a VI-a"/></div>
+        <div><label class="status">Veriga</label><input id="p-veriga" value="Dezvoltarea calităților motrice / Învățare"/></div>
+        <div><label class="status">Dozare</label><input id="p-dozare" value="12 min • 3–4 serii x 2–3 execuții"/></div>
+        <div><label class="status">Formație</label><input id="p-formatie" value="Pe șiruri / pe echipe"/></div>
+      </div>
+      <div class="actions"><button class="btn primary" id="gen-proiect" type="button">Generează schița</button></div>
+      <textarea id="p-output" readonly style="margin-top:10px;"></textarea>
+    </div>
+    <div id="tab-simulare" class="hidden">
+      <div class="actions" style="margin-top:0;margin-bottom:10px;">
+        <strong id="sim-timer">04:00:00</strong>
+        <button class="btn primary" id="sim-toggle" type="button">Pornește</button>
+        <button class="btn" id="sim-reset" type="button">Resetează 4h</button>
+        <button class="btn" id="sim-submit" type="button">Predă testul</button>
+      </div>
+      <div class="grid2" style="margin-bottom:10px;">
+        <select id="sim-area-filter">
+          <option value="ALL">Toate ariile (30 teste)</option>
+          <option value="TEFS">TEFS (10 teste)</option>
+          <option value="Didactică & Metodică">Didactică &amp; Metodică (10 teste)</option>
+          <option value="Metodica Ramuri">Metodica Ramuri (10 teste)</option>
+        </select>
+        <select id="sim-select"></select>
+      </div>
+      <div id="sim-body"></div>
+      <h3 style="margin-top:14px;">Istoric simulări</h3>
+      <div id="sim-history"></div>
+    </div>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="assets/itit-data.js"></script>
 <script>
 (function(){
+  const hb = document.getElementById("hamburger-btn");
+  const dr = document.getElementById("mobile-drawer");
+  if(hb && dr){
+    hb.addEventListener("click", ()=>{
+      const open = dr.classList.toggle("open");
+      hb.setAttribute("aria-expanded", String(open));
+      hb.textContent = open ? "✕" : "☰";
+    });
+  }
   const sb = (LIVE_CONFIG.supabaseUrl && LIVE_CONFIG.supabaseAnonKey && window.supabase?.createClient)
     ? window.supabase.createClient(LIVE_CONFIG.supabaseUrl, LIVE_CONFIG.supabaseAnonKey) : null;
   window.__ititSb = sb;
@@ -92,14 +167,21 @@ label.check input[type="checkbox"]{width:18px;height:18px;margin:0;}
   let slug=norm(qs.get("slug")||localStorage.getItem(LAST_SLUG_KEY)||"calitati-motrice");
   let filterText="",flashIdx=0,flashFlipped=false,quizSel={},baremChecked=[],orderIds=[];
   let sim=loadSim(),simInterval=null,simArea="ALL",simTestId=SIM_TESTS[0].id;
-  const sidebarEl=document.getElementById("cap-sidebar"),backdropEl=document.getElementById("toc-backdrop");
-  const openToc=()=>{sidebarEl.classList.add("open");backdropEl.classList.add("open");};
-  const closeToc=()=>{sidebarEl.classList.remove("open");backdropEl.classList.remove("open");};
+
+  const tocPanel=document.getElementById("toc-panel");
+  const toggleTocBtn=document.getElementById("toggle-toc-btn");
+  function setTocOpen(open){
+    tocPanel.classList.toggle("open", open);
+    toggleTocBtn.setAttribute("aria-expanded", String(open));
+    toggleTocBtn.textContent = open ? "✕ Închide cuprinsul" : "☰ Cuprins";
+  }
+
   function loadSim(){try{const p=JSON.parse(localStorage.getItem(SIM_KEY)||"null");if(p)return{remaining:p.remaining??EXAM_DURATION_SEC,running:false,answers:p.answers||{},checks:p.checks||{},history:p.history||[]};}catch(_){}return{remaining:EXAM_DURATION_SEC,running:false,answers:{},checks:{},history:[]};}
   function saveSim(){localStorage.setItem(SIM_KEY,JSON.stringify({remaining:sim.remaining,answers:sim.answers,checks:sim.checks,history:sim.history}));}
   function fmtHMS(s){s=Math.max(0,s);return`${String(Math.floor(s/3600)).padStart(2,"0")}:${String(Math.floor((s%3600)/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`;}
   const isLocked=s=>!FREE_SLUGS.has(s)&&!window.isVipUnlocked();
   const getCh=s=>CHAPTERS_MAP[s]||{slug:s,title:s,sub:"Secțiune din cuprinsul complet.",theorySections:[{heading:"Notă",paragraphs:["Capitol indexat în cuprinsul complet."]}],flashcards:[],cloze:{segments:[]},quiz:[],cards:[],errors:[],barem:["Definire","Structură","Aplicații"]};
+
   function renderSidebar(){
     const q=filterText.trim().toLowerCase(),groups=["Start","TEFS","Didactică","Ramuri","Instrumente"];
     let html="";
@@ -109,22 +191,24 @@ label.check input[type="checkbox"]{width:18px;height:18px;margin:0;}
       html+=`<div style="font-size:11px;font-weight:800;color:var(--accent-dark);text-transform:uppercase;letter-spacing:.06em;margin:10px 0 5px;">${grp}</div>`;
       items.forEach(c=>{
         const cSlug=norm(c.slug),lk=isLocked(cSlug);
-        html+=`<button class="chap-item${cSlug===slug?" active":""}" data-slug="${cSlug}"><span><strong>${c.num}</strong> ${c.title}</span><span class="badge ${lk?"vip":"free"}">${lk?"VIP":"Free"}</span></button>`;
+        html+=`<button class="chap-item${cSlug===slug?" active":""}" data-slug="${cSlug}" type="button"><span><strong>${c.num}</strong> ${c.title}</span><span class="badge ${lk?"vip":"free"}">${lk?"VIP":"Free"}</span></button>`;
         if(Array.isArray(c.pages)&&c.pages.length){
-          html+=`<div style="margin:-2px 0 8px 10px;padding-left:8px;border-left:2px solid var(--border);">`;
+          html+=`<div style="margin:-2px 0 8px 10px;padding-left:10px;border-left:2px solid var(--border);">`;
           c.pages.forEach(p=>{
             const pSlug=norm(p.slug),plk=isLocked(pSlug);
-            html+=`<button class="chap-item${pSlug===slug?" active":""}" data-slug="${pSlug}" style="font-size:12px;padding:6px 8px;"><span><strong>${p.num}</strong> ${p.title}</span><span class="badge ${plk?"vip":"free"}">${plk?"VIP":"Free"}</span></button>`;
+            html+=`<button class="chap-item${pSlug===slug?" active":""}" data-slug="${pSlug}" type="button" style="font-size:12.5px;padding:7px 10px;"><span><strong>${p.num}</strong> ${p.title}</span><span class="badge ${plk?"vip":"free"}">${plk?"VIP":"Free"}</span></button>`;
           });
           html+=`</div>`;
         }
       });
     });
     document.getElementById("cap-list").innerHTML=html;
-    document.querySelectorAll("[data-slug]").forEach(b=>{b.type="button";b.addEventListener("click",e=>{e.preventDefault();selectSlug(b.dataset.slug,{fromToc:true});});});
+    document.querySelectorAll("[data-slug]").forEach(b=>b.addEventListener("click",()=>selectSlug(b.dataset.slug,{fromToc:true})));
   }
+
   function closeAllTabs(){document.querySelectorAll("#cap-tabs .tab").forEach(b=>b.classList.remove("active"));ALL_TABS.forEach(id=>document.getElementById("tab-"+id).classList.add("hidden"));}
   function switchTab(t){document.querySelectorAll("#cap-tabs .tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===t));ALL_TABS.forEach(id=>document.getElementById("tab-"+id).classList.toggle("hidden",id!==t));if(t==="simulare")renderSim();}
+
   function selectSlug(s,opts={}){
     slug=norm(s);localStorage.setItem(LAST_SLUG_KEY,slug);
     const url=new URL(location.href);url.searchParams.set("slug",slug);history.replaceState(null,"",url.toString());
@@ -136,8 +220,9 @@ label.check input[type="checkbox"]{width:18px;height:18px;margin:0;}
     const readSet=new Set(JSON.parse(localStorage.getItem(PROGRESS_KEY)||"[]"));
     document.getElementById("mark-read-btn").textContent=readSet.has(slug)?"✓ Citit":"Marchează citit";
     renderSidebar();renderTabs(ch);switchTab("teorie");
-    if(opts.fromToc){closeToc();document.getElementById("cap-top").scrollIntoView({behavior:"smooth",block:"start"});}
+    if(opts.fromToc){setTocOpen(false);document.getElementById("cap-top").scrollIntoView({behavior:"smooth",block:"start"});}
   }
+
   function renderTabs(ch){
     document.getElementById("tab-teorie").innerHTML=(ch.theorySections||[]).map(sec=>`<div class="theory-sec"><h3>${sec.heading}</h3>${(sec.paragraphs||[]).map(p=>`<p>${p}</p>`).join("")}${sec.bullets?`<ul>${sec.bullets.map(b=>`<li>${b}</li>`).join("")}</ul>`:""}</div>`).join("");
     const fc=ch.flashcards||[];
@@ -160,6 +245,7 @@ label.check input[type="checkbox"]{width:18px;height:18px;margin:0;}
     document.getElementById("tab-barem").innerHTML=b.map((txt,i)=>`<label class="check"><input type="checkbox" data-bi="${i}" ${baremChecked.includes(i)?"checked":""}/><span>${txt}</span></label>`).join("")+`<div class="status" id="barem-res">Bifate: ${baremChecked.length} / ${b.length}</div>`;
     document.querySelectorAll("[data-bi]").forEach(cb=>cb.addEventListener("change",e=>{const i=Number(e.target.dataset.bi);if(e.target.checked){if(!baremChecked.includes(i))baremChecked.push(i);}else baremChecked=baremChecked.filter(x=>x!==i);localStorage.setItem("itit_"+slug,JSON.stringify({barem:baremChecked}));document.getElementById("barem-res").textContent=`Bifate: ${baremChecked.length} / ${b.length}`;}));
   }
+
   function renderSim(){
     document.getElementById("sim-timer").textContent=fmtHMS(sim.remaining);
     const sel=document.getElementById("sim-select"),list=simArea==="ALL"?SIM_TESTS:SIM_TESTS.filter(t=>t.area===simArea);
@@ -171,12 +257,12 @@ label.check input[type="checkbox"]{width:18px;height:18px;margin:0;}
     document.querySelectorAll("[data-sc]").forEach(cb=>cb.addEventListener("change",e=>{const i=Number(e.target.dataset.sc);const s=new Set(sim.checks[test.id]||[]);if(e.target.checked)s.add(i);else s.delete(i);sim.checks[test.id]=[...s];saveSim();}));
     document.getElementById("sim-history").innerHTML=sim.history.length?sim.history.map(h=>`<div class="history-item"><strong>${h.testTitle}</strong> • ${h.date} • Barem: ${h.pct}% • Cuvinte: ${h.words}</div>`).join(""):`<div class="status">Niciun test predat.</div>`;
   }
-  document.getElementById("open-toc-btn").addEventListener("click",openToc);
-  document.getElementById("close-toc-btn").addEventListener("click",closeToc);
-  backdropEl.addEventListener("click",closeToc);
+
+  toggleTocBtn.addEventListener("click",()=>setTocOpen(!tocPanel.classList.contains("open")));
+  document.getElementById("close-toc-btn").addEventListener("click",()=>setTocOpen(false));
   document.getElementById("close-active-tab").addEventListener("click",closeAllTabs);
   document.getElementById("close-vip-notice").addEventListener("click",()=>document.getElementById("vip-lock-notice").classList.add("hidden"));
-  document.addEventListener("keydown",e=>{if(e.key==="Escape")closeToc();});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")setTocOpen(false);});
   document.querySelectorAll("#cap-tabs .tab").forEach(b=>b.addEventListener("click",()=>switchTab(b.dataset.tab)));
   document.getElementById("cap-search").addEventListener("input",e=>{filterText=e.target.value;renderSidebar();});
   document.getElementById("gen-proiect").addEventListener("click",()=>{document.getElementById("p-output").value=`Capitol: ${getCh(slug).title}
@@ -193,4 +279,5 @@ Dozare: ${document.getElementById("p-dozare").value}`;});
   window.addEventListener("itit:auth-ready",()=>{renderSidebar();document.getElementById("vip-lock-notice").classList.toggle("hidden",!isLocked(slug));});
   selectSlug(slug);
 })();
-</script></body></html>
+</script>
+</body></html>

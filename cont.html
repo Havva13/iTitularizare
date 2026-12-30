@@ -1,20 +1,39 @@
 <!DOCTYPE html>
 <html lang="ro">
-<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Cont &amp; VIP — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
-<body><header class="topbar"><div class="topbar-left"><a class="brand-mark" href="index.html">iT</a><a class="brand-title" href="index.html">iTitularizare</a></div><nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole &amp; 4h</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link active" href="cont.html">Cont &amp; VIP</a></nav></header>
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Cont VIP — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <a class="brand-mark" href="index.html">iT</a>
+    <a class="brand-title" href="index.html">iTitularizare</a>
+  </div>
+  <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link active" href="cont.html">Cont VIP</a></nav>
+  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+</header>
+<div class="mobile-drawer" id="mobile-drawer"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link active" href="cont.html">Cont VIP</a></div>
 <main class="wrap">
   <section class="hero"><div><div class="breadcrumb">Cont &amp; Abonament VIP</div><h1>Autentificare, Înregistrare &amp; PayPal</h1><p>Contul proprietarului are acces VIP activ automat. Abonamentul PayPal este configurat pe EUR.</p></div></section>
   <section class="panel">
     <div id="vip-status" class="status" style="font-weight:700;margin-bottom:12px;">Verificare sesiune...</div>
     <div class="grid2"><input id="c-name" type="text" placeholder="Nume și prenume"/><input id="c-bday" type="date"/><input id="c-email" type="email" placeholder="Email"/><input id="c-pass" type="password" placeholder="Parolă (min. 6 caractere)"/></div>
-    <div class="actions"><button class="btn primary" id="c-signup">Creează cont</button><button class="btn" id="c-login">Autentificare</button><button class="btn" id="c-logout">Ieșire</button></div>
+    <div class="actions"><button class="btn primary" id="c-signup" type="button">Creează cont</button><button class="btn" id="c-login" type="button">Autentificare</button><button class="btn" id="c-logout" type="button">Ieșire</button></div>
     <div id="c-msg" class="status" style="margin-top:10px;"></div>
     <div id="paypal-button-container" style="margin-top:18px;"></div>
   </section>
-</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="assets/itit-data.js"></script>
 <script>
 (function(){
+  const hb = document.getElementById("hamburger-btn");
+  const dr = document.getElementById("mobile-drawer");
+  if(hb && dr){
+    hb.addEventListener("click", ()=>{
+      const open = dr.classList.toggle("open");
+      hb.setAttribute("aria-expanded", String(open));
+      hb.textContent = open ? "✕" : "☰";
+    });
+  }
   const sb = (LIVE_CONFIG.supabaseUrl && LIVE_CONFIG.supabaseAnonKey && window.supabase?.createClient)
     ? window.supabase.createClient(LIVE_CONFIG.supabaseUrl, LIVE_CONFIG.supabaseAnonKey) : null;
   window.__ititSb = sb;
@@ -59,4 +78,5 @@
   document.getElementById("c-logout").addEventListener("click",async()=>{await sb.auth.signOut();msg("Deconectat.");syncUI();});
   window.addEventListener("itit:auth-ready",syncUI);
 })();
-</script></body></html>
+</script>
+</body></html>

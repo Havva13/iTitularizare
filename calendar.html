@@ -1,7 +1,16 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Calendar examene — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
-<body><header class="topbar"><div class="topbar-left"><a class="brand-mark" href="index.html">iT</a><a class="brand-title" href="index.html">iTitularizare</a></div><nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole &amp; 4h</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link active" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont &amp; VIP</a></nav></header>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <a class="brand-mark" href="index.html">iT</a>
+    <a class="brand-title" href="index.html">iTitularizare</a>
+  </div>
+  <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link active" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></nav>
+  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+</header>
+<div class="mobile-drawer" id="mobile-drawer"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link active" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
 <main class="wrap">
   <section class="hero"><div><div class="breadcrumb">Calendar examene</div><h1>Calendar Titularizare și Definitivat</h1><p>Repere orientative — verifică ordinul anual al Ministerului Educației.</p></div></section>
   <section class="panel">
@@ -20,10 +29,20 @@
       <tr><td>Rezultate &amp; contestații</td><td>Iulie – August</td><td>Afișare note și contestații.</td></tr>
     </tbody></table>
   </section>
-</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="assets/itit-data.js"></script>
 <script>
 (function(){
+  const hb = document.getElementById("hamburger-btn");
+  const dr = document.getElementById("mobile-drawer");
+  if(hb && dr){
+    hb.addEventListener("click", ()=>{
+      const open = dr.classList.toggle("open");
+      hb.setAttribute("aria-expanded", String(open));
+      hb.textContent = open ? "✕" : "☰";
+    });
+  }
   const sb = (LIVE_CONFIG.supabaseUrl && LIVE_CONFIG.supabaseAnonKey && window.supabase?.createClient)
     ? window.supabase.createClient(LIVE_CONFIG.supabaseUrl, LIVE_CONFIG.supabaseAnonKey) : null;
   window.__ititSb = sb;
@@ -44,4 +63,5 @@
   window.isVipUnlocked = () => Boolean(window.__ititDbVipActive) || isOwnerEmail(window.__ititCurrentUser?.email||"");
   document.addEventListener("DOMContentLoaded", ()=>refreshSession().then(info=>window.dispatchEvent(new CustomEvent("itit:auth-ready",{detail:info}))));
 })();
-</script></body></html>
+</script>
+</body></html>
