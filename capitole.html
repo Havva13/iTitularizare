@@ -1,38 +1,8 @@
 <!DOCTYPE html>
 <html lang="ro">
-<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Capitole — iTitularizare</title><link rel="stylesheet" href="assets/site.css?v=20261230v10"/>
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Capitole — iTitularizare</title><link rel="stylesheet" href="assets/site.css?v=20261230v13"/>
 
 <style>
-.cuprins-panel {
-  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-  padding: 16px; margin-bottom: 18px;
-}
-.cuprins-panel details {
-  margin: 6px 0; border: 1px solid var(--border); border-radius: 10px;
-  padding: 8px 12px; background: var(--card);
-}
-.cuprins-panel summary {
-  font-weight: 700; cursor: pointer; font-size: 14px; list-style: none;
-  display: flex; justify-content: space-between; align-items: center; gap: 8px;
-}
-.cuprins-panel summary::-webkit-details-marker { display: none; }
-.cuprins-panel summary::after { content: "▾"; font-size: 12px; opacity: .7; }
-.cuprins-panel details[open] summary::after { content: "▴"; }
-.cuprins-lessons {
-  margin: 10px 0 2px; padding: 0; list-style: none; display: grid; gap: 6px;
-}
-.cuprins-badge {
-  font-size: 11.5px; opacity: .78; white-space: nowrap; flex-shrink: 0;
-}
-.toc-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-.chap-item {
-  width: 100%; text-align: left; background: var(--card); color: var(--text);
-  border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px;
-  font-size: 13.5px; cursor: pointer; margin-bottom: 6px;
-  display: flex; justify-content: space-between; align-items: center; gap: 8px;
-}
-.chap-item:hover { border-color: var(--accent); background: var(--accent-soft); }
-.chap-item.active { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
 .tabs-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 12px 0 16px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
 .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 button.tab { background: transparent; color: var(--muted); border: 1px solid transparent; border-radius: 9px; padding: 7px 12px; font-size: 13px; cursor: pointer; font-weight: 600; }
@@ -70,7 +40,7 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     <a class="nav-link" href="despre.html">Despre noi</a>
     <a class="nav-link" href="examene.html">Examene</a>
     <a class="nav-link" href="cont.html">Cont</a>
-  </nav><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Cuprins</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
+  </nav>
 <main class="wrap">
   <section class="hero" id="cap-top">
     <div>
@@ -83,17 +53,6 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
       <button class="btn" id="mark-read-btn" type="button">Marchează citit</button>
       <a class="btn" href="cont.html">Cont</a>
     </div>
-  </section>
-
-  <section class="cuprins-panel" id="cuprins-panel" aria-label="Cuprins capitole și lecții">
-    <div class="toc-head">
-      <div>
-        <h2 style="margin:0;font-size:18px;">Cuprins</h2>
-        <p class="status" style="margin:2px 0 0;">Capitolele și lecțiile numerotate (Titularizare Educație Fizică și Sport)</p>
-      </div>
-      <button type="button" class="btn" id="toggle-cuprins-btn" aria-expanded="true">Ascunde cuprinsul</button>
-    </div>
-    <div id="cuprins-list"></div>
   </section>
 
   <section class="panel">
@@ -461,87 +420,14 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   }
 
   const IS_NUMBERED_CHAPTER = (title) => /^\s*\d+\./.test(String(title || ""));
-  const IS_NUMBERED_LESSON = (title) => /^\s*\d+(?:\.\d+)+\.?\s*/.test(String(title || ""));
-
-  const filteredChapters = (payload.cuprins || [])
-    .filter(ch => IS_NUMBERED_CHAPTER(ch.title))
-    .map(ch => ({
-      id: ch.id,
-      title: ch.title,
-      items: (Array.isArray(ch.items) ? ch.items : []).filter(it => IS_NUMBERED_LESSON(it.title))
-    }));
-
-  let activeItemId = null;
+  const filteredChapters = (payload.cuprins || []).filter(ch => IS_NUMBERED_CHAPTER(ch.title));
 
   function highlightActiveCuprins(id){
-    activeItemId = id || null;
-    document.querySelectorAll("#cuprins-list .chap-item").forEach(btn => {
-      const isAct = btn.getAttribute("data-item-id") === activeItemId;
-      btn.classList.toggle("active", isAct);
-      if (isAct){
-        const det = btn.closest("details");
-        if (det) det.open = true;
-      }
-    });
-  }
-
-  function renderCuprins(){
-    const wrap = document.getElementById("cuprins-list");
-    if (!wrap) return;
-    wrap.innerHTML = "";
-    filteredChapters.forEach((ch, idx) => {
-      if (ch.items.length){
-        const det = document.createElement("details");
-        if (idx === 0) det.open = true;
-        const sum = document.createElement("summary");
-        sum.innerHTML = '<span>' + esc(ch.title) + '</span><span class="cuprins-badge">' + ch.items.length + ' lecții</span>';
-        det.appendChild(sum);
-
-        const ul = document.createElement("ul");
-        ul.className = "cuprins-lessons";
-        ch.items.forEach(it => {
-          const li = document.createElement("li");
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "chap-item";
-          btn.setAttribute("data-item-id", it.id);
-          const isAvail = it.status === "disponibil" && !!it.lesson_code;
-          const badge = isAvail ? "Disponibil" : "În pregătire";
-          btn.innerHTML = '<span>' + esc(it.title) + '</span><span class="cuprins-badge">' + badge + '</span>';
-          btn.addEventListener("click", () => {
-            window.__ITIT_SELECT_ITEM(it);
-            const topEl = document.getElementById("cap-top");
-            if (topEl) topEl.scrollIntoView({ behavior: "smooth", block: "start" });
-          });
-          li.appendChild(btn);
-          ul.appendChild(li);
-        });
-        det.appendChild(ul);
-        wrap.appendChild(det);
-      } else {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "chap-item";
-        btn.setAttribute("data-item-id", ch.id);
-        btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="cuprins-badge">În pregătire</span>';
-        btn.addEventListener("click", () => {
-          window.__ITIT_SELECT_ITEM({ id: ch.id, title: ch.title, status: "in_pregatire", lesson_code: null });
-          const topEl = document.getElementById("cap-top");
-          if (topEl) topEl.scrollIntoView({ behavior: "smooth", block: "start" });
-        });
-        wrap.appendChild(btn);
-      }
-    });
-  }
-
-  const toggleCuprinsBtn = document.getElementById("toggle-cuprins-btn");
-  const cuprinsListEl = document.getElementById("cuprins-list");
-  if (toggleCuprinsBtn && cuprinsListEl){
-    toggleCuprinsBtn.addEventListener("click", () => {
-      const hidden = cuprinsListEl.classList.toggle("hidden");
-      toggleCuprinsBtn.textContent = hidden ? "Afișează cuprinsul" : "Ascunde cuprinsul";
-      toggleCuprinsBtn.setAttribute("aria-expanded", String(!hidden));
-    });
+    const activeItemId = id || null;
+    window.__ITIT_ACTIVE_ITEM_ID = activeItemId;
+    if (typeof window.__ITIT_SET_ACTIVE_CUPRINS === "function"){
+      window.__ITIT_SET_ACTIVE_CUPRINS(activeItemId);
+    }
   }
 
   window.__ITIT_SELECT_ITEM = function(item){
@@ -563,7 +449,6 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     showTab("teorie");
   };
 
-  renderCuprins();
 
   const SLUG_MAP = {
     "notiuni-fundamentale": "cap-02-sub-001",
@@ -578,6 +463,10 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   if (itemParam && itemMap[itemParam] && lessonByCode[itemMap[itemParam]]){
     const meta = itemMetaById[itemParam];
     renderLesson(lessonByCode[itemMap[itemParam]], meta ? meta.chapter.title : "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
+    highlightActiveCuprins(itemParam);
+    showTab("teorie");
+  } else if (itemParam && theoryMap[itemParam] && itemMetaById[itemParam]){
+    renderTheoryOnly(itemParam, theoryMap[itemParam], itemMetaById[itemParam].item, itemMetaById[itemParam].chapter.title);
     highlightActiveCuprins(itemParam);
     showTab("teorie");
   } else if (itemParam && itemMetaById[itemParam]){
@@ -595,6 +484,215 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     highlightActiveCuprins("cap-02-sub-001");
     showTab("teorie");
   }
+})();
+</script>
+
+<script>
+(function(){
+  if (document.getElementById("itit-cuprins-menu")) return;
+
+  const payload = window.ITIT_CUPRINS_DATA;
+  const IS_NUMBERED_CHAPTER = function(title){
+    return /^\s*\d+\./.test(String(title || ""));
+  };
+  const IS_NUMBERED_LESSON = function(title){
+    return /^\s*\d+(?:\.\d+)+\.?\s*/.test(String(title || ""));
+  };
+
+  function esc(s){
+    return String(s || "").replace(/[&<>"']/g, function(m){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];
+    });
+  }
+
+  function closeMobileDrawer(){
+    const dr = document.getElementById("mobile-drawer");
+    const hb = document.getElementById("hamburger-btn");
+    if (dr) dr.classList.remove("open");
+    if (hb){
+      hb.setAttribute("aria-expanded", "false");
+      hb.textContent = "⋮";
+    }
+  }
+
+  const triggers = Array.from(document.querySelectorAll("header .nav-links a.nav-link, .mobile-drawer a.nav-link")).filter(function(a){
+    const href = (a.getAttribute("href") || "").toLowerCase();
+    const txt = (a.textContent || "").trim();
+    return href.indexOf("capitole.html") !== -1 || /^cuprins$/i.test(txt);
+  });
+
+  triggers.forEach(function(a){
+    a.textContent = "Cuprins";
+    a.setAttribute("data-cuprins-trigger", "1");
+    a.setAttribute("role", "button");
+    a.setAttribute("aria-expanded", "false");
+    a.setAttribute("aria-controls", "itit-cuprins-menu");
+  });
+
+  if (!payload || !Array.isArray(payload.cuprins)) return;
+
+  const chapters = payload.cuprins
+    .filter(function(ch){ return IS_NUMBERED_CHAPTER(ch.title); })
+    .map(function(ch){
+      const lessons = (Array.isArray(ch.items) ? ch.items : []).filter(function(it){
+        return IS_NUMBERED_LESSON(it.title);
+      });
+      return { id: ch.id, title: ch.title, items: lessons };
+    });
+
+  const totalLessons = chapters.reduce(function(sum, ch){ return sum + ch.items.length; }, 0);
+
+  const backdrop = document.createElement("div");
+  backdrop.id = "itit-cuprins-backdrop";
+  backdrop.setAttribute("aria-hidden", "true");
+
+  const panel = document.createElement("aside");
+  panel.id = "itit-cuprins-menu";
+  panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-modal", "true");
+  panel.setAttribute("aria-hidden", "true");
+  panel.setAttribute("aria-label", "Cuprins capitole și lecții");
+
+  const head = document.createElement("div");
+  head.className = "itit-cuprins-head";
+  head.innerHTML =
+    '<div>' +
+      '<h2 class="itit-cuprins-title">Cuprins</h2>' +
+      '<p class="itit-cuprins-sub">' + chapters.length + ' capitole • ' + totalLessons + ' lecții numerotate</p>' +
+    '</div>' +
+    '<button type="button" class="close-x" id="itit-cuprins-close-btn" aria-label="Închide cuprinsul">×</button>';
+  panel.appendChild(head);
+
+  const body = document.createElement("div");
+  body.className = "itit-cuprins-body";
+
+  let lastTrigger = null;
+
+  function setDrawerOpen(nextOpen){
+    const open = Boolean(nextOpen);
+    panel.classList.toggle("open", open);
+    backdrop.classList.toggle("open", open);
+    document.body.classList.toggle("itit-cuprins-open", open);
+    panel.setAttribute("aria-hidden", open ? "false" : "true");
+    backdrop.setAttribute("aria-hidden", open ? "false" : "true");
+    triggers.forEach(function(el){
+      el.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    if (open){
+      const closeBtn = document.getElementById("itit-cuprins-close-btn");
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+    } else if (lastTrigger && typeof lastTrigger.focus === "function"){
+      lastTrigger.focus({ preventScroll: true });
+      lastTrigger = null;
+    }
+  }
+
+  function setActiveItem(id){
+    const targetId = id || "";
+    const allBtns = body.querySelectorAll(".itit-cuprins-item");
+    let matched = false;
+    allBtns.forEach(function(btn){
+      const isAct = Boolean(targetId) && btn.getAttribute("data-item-id") === targetId;
+      btn.classList.toggle("active", isAct);
+      if (isAct){
+        matched = true;
+        const det = btn.closest("details");
+        if (det) det.open = true;
+      }
+    });
+    return matched;
+  }
+
+  function handleSelect(itemObj){
+    setDrawerOpen(false);
+    const id = itemObj && itemObj.id ? itemObj.id : "";
+    const url = "capitole.html?item=" + encodeURIComponent(id) + "#" + encodeURIComponent(id);
+    const onCapitole = /(^|\/)capitole\.html$/i.test(location.pathname);
+    if (onCapitole && typeof window.__ITIT_SELECT_ITEM === "function"){
+      window.__ITIT_SELECT_ITEM(itemObj);
+      setActiveItem(id);
+      try {
+        history.replaceState(null, "", url);
+      } catch (_){}
+      const topEl = document.getElementById("cap-top");
+      if (topEl) topEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else {
+      location.href = url;
+    }
+  }
+
+  chapters.forEach(function(ch, idx){
+    if (ch.items.length){
+      const det = document.createElement("details");
+      if (idx === 0) det.open = true;
+      const sum = document.createElement("summary");
+      const countLbl = ch.items.length === 1 ? "1 lecție" : (ch.items.length + " lecții");
+      sum.innerHTML = '<span>' + esc(ch.title) + '</span><span class="itit-cuprins-summary-meta"><span class="itit-cuprins-badge">' + countLbl + '</span></span>';
+      det.appendChild(sum);
+
+      const ul = document.createElement("ul");
+      ul.className = "itit-cuprins-lessons";
+      ch.items.forEach(function(it){
+        const li = document.createElement("li");
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "itit-cuprins-item";
+        btn.setAttribute("data-item-id", it.id);
+        const isAvail = it.status === "disponibil" && Boolean(it.lesson_code);
+        const badgeCls = isAvail ? "itit-cuprins-badge is-avail" : "itit-cuprins-badge";
+        const badgeTxt = isAvail ? "Disponibil" : "În pregătire";
+        btn.innerHTML = '<span>' + esc(it.title) + '</span><span class="' + badgeCls + '">' + badgeTxt + '</span>';
+        btn.addEventListener("click", function(){ handleSelect(it); });
+        li.appendChild(btn);
+        ul.appendChild(li);
+      });
+      det.appendChild(ul);
+      body.appendChild(det);
+    } else {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "itit-cuprins-item itit-cuprins-item-standalone";
+      btn.setAttribute("data-item-id", ch.id);
+      btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="itit-cuprins-badge">În pregătire</span>';
+      btn.addEventListener("click", function(){
+        handleSelect({ id: ch.id, title: ch.title, status: "in_pregatire", lesson_code: null });
+      });
+      body.appendChild(btn);
+    }
+  });
+
+  panel.appendChild(body);
+  document.body.appendChild(backdrop);
+  document.body.appendChild(panel);
+
+  window.__ITIT_SET_ACTIVE_CUPRINS = setActiveItem;
+  window.__ITIT_OPEN_CUPRINS = function(){ closeMobileDrawer(); setDrawerOpen(true); };
+  window.__ITIT_CLOSE_CUPRINS = function(){ setDrawerOpen(false); };
+
+  if (window.__ITIT_ACTIVE_ITEM_ID){
+    setActiveItem(window.__ITIT_ACTIVE_ITEM_ID);
+  }
+
+  triggers.forEach(function(el){
+    el.addEventListener("click", function(e){
+      e.preventDefault();
+      const willOpen = !panel.classList.contains("open");
+      if (willOpen){
+        lastTrigger = el;
+        closeMobileDrawer();
+      }
+      setDrawerOpen(willOpen);
+    });
+  });
+
+  const closeBtn = document.getElementById("itit-cuprins-close-btn");
+  if (closeBtn) closeBtn.addEventListener("click", function(){ setDrawerOpen(false); });
+  backdrop.addEventListener("click", function(){ setDrawerOpen(false); });
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && panel.classList.contains("open")){
+      setDrawerOpen(false);
+    }
+  });
 })();
 </script>
 

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ro">
-<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Examene — iTitularizare</title><link rel="stylesheet" href="assets/site.css?v=20261230v10"/></head>
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Examene — iTitularizare</title><link rel="stylesheet" href="assets/site.css?v=20261230v13"/></head>
 <body>
 <header class="topbar">
     <div class="topbar-left">
@@ -27,7 +27,7 @@
     <a class="nav-link" href="despre.html">Despre noi</a>
     <a class="nav-link active" href="examene.html">Examene</a>
     <a class="nav-link" href="cont.html">Cont</a>
-  </nav><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Cuprins</a><a class="nav-link active" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
+  </nav>
 <main class="wrap">
   <section class="hero">
     <div>
@@ -123,6 +123,215 @@
     });
   }
   tick(); setInterval(tick,1000);
+})();
+</script>
+
+<script>
+(function(){
+  if (document.getElementById("itit-cuprins-menu")) return;
+
+  const payload = window.ITIT_CUPRINS_DATA;
+  const IS_NUMBERED_CHAPTER = function(title){
+    return /^\s*\d+\./.test(String(title || ""));
+  };
+  const IS_NUMBERED_LESSON = function(title){
+    return /^\s*\d+(?:\.\d+)+\.?\s*/.test(String(title || ""));
+  };
+
+  function esc(s){
+    return String(s || "").replace(/[&<>"']/g, function(m){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];
+    });
+  }
+
+  function closeMobileDrawer(){
+    const dr = document.getElementById("mobile-drawer");
+    const hb = document.getElementById("hamburger-btn");
+    if (dr) dr.classList.remove("open");
+    if (hb){
+      hb.setAttribute("aria-expanded", "false");
+      hb.textContent = "⋮";
+    }
+  }
+
+  const triggers = Array.from(document.querySelectorAll("header .nav-links a.nav-link, .mobile-drawer a.nav-link")).filter(function(a){
+    const href = (a.getAttribute("href") || "").toLowerCase();
+    const txt = (a.textContent || "").trim();
+    return href.indexOf("capitole.html") !== -1 || /^cuprins$/i.test(txt);
+  });
+
+  triggers.forEach(function(a){
+    a.textContent = "Cuprins";
+    a.setAttribute("data-cuprins-trigger", "1");
+    a.setAttribute("role", "button");
+    a.setAttribute("aria-expanded", "false");
+    a.setAttribute("aria-controls", "itit-cuprins-menu");
+  });
+
+  if (!payload || !Array.isArray(payload.cuprins)) return;
+
+  const chapters = payload.cuprins
+    .filter(function(ch){ return IS_NUMBERED_CHAPTER(ch.title); })
+    .map(function(ch){
+      const lessons = (Array.isArray(ch.items) ? ch.items : []).filter(function(it){
+        return IS_NUMBERED_LESSON(it.title);
+      });
+      return { id: ch.id, title: ch.title, items: lessons };
+    });
+
+  const totalLessons = chapters.reduce(function(sum, ch){ return sum + ch.items.length; }, 0);
+
+  const backdrop = document.createElement("div");
+  backdrop.id = "itit-cuprins-backdrop";
+  backdrop.setAttribute("aria-hidden", "true");
+
+  const panel = document.createElement("aside");
+  panel.id = "itit-cuprins-menu";
+  panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-modal", "true");
+  panel.setAttribute("aria-hidden", "true");
+  panel.setAttribute("aria-label", "Cuprins capitole și lecții");
+
+  const head = document.createElement("div");
+  head.className = "itit-cuprins-head";
+  head.innerHTML =
+    '<div>' +
+      '<h2 class="itit-cuprins-title">Cuprins</h2>' +
+      '<p class="itit-cuprins-sub">' + chapters.length + ' capitole • ' + totalLessons + ' lecții numerotate</p>' +
+    '</div>' +
+    '<button type="button" class="close-x" id="itit-cuprins-close-btn" aria-label="Închide cuprinsul">×</button>';
+  panel.appendChild(head);
+
+  const body = document.createElement("div");
+  body.className = "itit-cuprins-body";
+
+  let lastTrigger = null;
+
+  function setDrawerOpen(nextOpen){
+    const open = Boolean(nextOpen);
+    panel.classList.toggle("open", open);
+    backdrop.classList.toggle("open", open);
+    document.body.classList.toggle("itit-cuprins-open", open);
+    panel.setAttribute("aria-hidden", open ? "false" : "true");
+    backdrop.setAttribute("aria-hidden", open ? "false" : "true");
+    triggers.forEach(function(el){
+      el.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    if (open){
+      const closeBtn = document.getElementById("itit-cuprins-close-btn");
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+    } else if (lastTrigger && typeof lastTrigger.focus === "function"){
+      lastTrigger.focus({ preventScroll: true });
+      lastTrigger = null;
+    }
+  }
+
+  function setActiveItem(id){
+    const targetId = id || "";
+    const allBtns = body.querySelectorAll(".itit-cuprins-item");
+    let matched = false;
+    allBtns.forEach(function(btn){
+      const isAct = Boolean(targetId) && btn.getAttribute("data-item-id") === targetId;
+      btn.classList.toggle("active", isAct);
+      if (isAct){
+        matched = true;
+        const det = btn.closest("details");
+        if (det) det.open = true;
+      }
+    });
+    return matched;
+  }
+
+  function handleSelect(itemObj){
+    setDrawerOpen(false);
+    const id = itemObj && itemObj.id ? itemObj.id : "";
+    const url = "capitole.html?item=" + encodeURIComponent(id) + "#" + encodeURIComponent(id);
+    const onCapitole = /(^|\/)capitole\.html$/i.test(location.pathname);
+    if (onCapitole && typeof window.__ITIT_SELECT_ITEM === "function"){
+      window.__ITIT_SELECT_ITEM(itemObj);
+      setActiveItem(id);
+      try {
+        history.replaceState(null, "", url);
+      } catch (_){}
+      const topEl = document.getElementById("cap-top");
+      if (topEl) topEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else {
+      location.href = url;
+    }
+  }
+
+  chapters.forEach(function(ch, idx){
+    if (ch.items.length){
+      const det = document.createElement("details");
+      if (idx === 0) det.open = true;
+      const sum = document.createElement("summary");
+      const countLbl = ch.items.length === 1 ? "1 lecție" : (ch.items.length + " lecții");
+      sum.innerHTML = '<span>' + esc(ch.title) + '</span><span class="itit-cuprins-summary-meta"><span class="itit-cuprins-badge">' + countLbl + '</span></span>';
+      det.appendChild(sum);
+
+      const ul = document.createElement("ul");
+      ul.className = "itit-cuprins-lessons";
+      ch.items.forEach(function(it){
+        const li = document.createElement("li");
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "itit-cuprins-item";
+        btn.setAttribute("data-item-id", it.id);
+        const isAvail = it.status === "disponibil" && Boolean(it.lesson_code);
+        const badgeCls = isAvail ? "itit-cuprins-badge is-avail" : "itit-cuprins-badge";
+        const badgeTxt = isAvail ? "Disponibil" : "În pregătire";
+        btn.innerHTML = '<span>' + esc(it.title) + '</span><span class="' + badgeCls + '">' + badgeTxt + '</span>';
+        btn.addEventListener("click", function(){ handleSelect(it); });
+        li.appendChild(btn);
+        ul.appendChild(li);
+      });
+      det.appendChild(ul);
+      body.appendChild(det);
+    } else {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "itit-cuprins-item itit-cuprins-item-standalone";
+      btn.setAttribute("data-item-id", ch.id);
+      btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="itit-cuprins-badge">În pregătire</span>';
+      btn.addEventListener("click", function(){
+        handleSelect({ id: ch.id, title: ch.title, status: "in_pregatire", lesson_code: null });
+      });
+      body.appendChild(btn);
+    }
+  });
+
+  panel.appendChild(body);
+  document.body.appendChild(backdrop);
+  document.body.appendChild(panel);
+
+  window.__ITIT_SET_ACTIVE_CUPRINS = setActiveItem;
+  window.__ITIT_OPEN_CUPRINS = function(){ closeMobileDrawer(); setDrawerOpen(true); };
+  window.__ITIT_CLOSE_CUPRINS = function(){ setDrawerOpen(false); };
+
+  if (window.__ITIT_ACTIVE_ITEM_ID){
+    setActiveItem(window.__ITIT_ACTIVE_ITEM_ID);
+  }
+
+  triggers.forEach(function(el){
+    el.addEventListener("click", function(e){
+      e.preventDefault();
+      const willOpen = !panel.classList.contains("open");
+      if (willOpen){
+        lastTrigger = el;
+        closeMobileDrawer();
+      }
+      setDrawerOpen(willOpen);
+    });
+  });
+
+  const closeBtn = document.getElementById("itit-cuprins-close-btn");
+  if (closeBtn) closeBtn.addEventListener("click", function(){ setDrawerOpen(false); });
+  backdrop.addEventListener("click", function(){ setDrawerOpen(false); });
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && panel.classList.contains("open")){
+      setDrawerOpen(false);
+    }
+  });
 })();
 </script>
 
