@@ -183,6 +183,95 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
 .itit-tb-table tbody tr:nth-child(even) td {
   background: #f9fcff;
 }
+.itit-tb-table-block.is-wide {
+  margin: 12px 0 18px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.itit-tb-table-cap-out {
+  border-bottom: 1px solid var(--border);
+}
+.itit-tb-scroll-hint {
+  display: none;
+  margin: 0;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+  background: #f8fbff;
+  border-bottom: 1px solid #e2edf6;
+}
+.itit-tb-table-wrap.is-wide {
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  box-shadow: inset -12px 0 12px -12px rgba(11, 90, 168, 0.22);
+}
+.itit-tb-table.is-wide {
+  min-width: 960px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.itit-tb-table.is-wide th,
+.itit-tb-table.is-wide td {
+  font-size: 13.5px;
+  padding: 9px 11px;
+  word-break: break-word;
+  border-bottom: 1px solid #e2edf6;
+  border-right: 1px solid #e2edf6;
+}
+.itit-tb-table.is-wide thead th {
+  border-bottom: 2px solid var(--accent);
+}
+.itit-tb-table.is-wide th:last-child,
+.itit-tb-table.is-wide td:last-child {
+  border-right: none;
+}
+.itit-tb-table.is-wide tbody tr:last-child td {
+  border-bottom: none;
+}
+@media (max-width: 1024px) {
+  .itit-tb-scroll-hint {
+    display: block;
+  }
+  .itit-tb-table.is-wide th:first-child,
+  .itit-tb-table.is-wide td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: #eef6fd;
+    font-weight: 700;
+    box-shadow: 2px 0 6px -4px rgba(11, 50, 90, 0.28);
+    border-right: 1px solid #cfe0ef;
+  }
+  .itit-tb-table.is-wide tbody tr:nth-child(even) td:first-child {
+    background: #e9f3fc;
+  }
+  .itit-tb-table.is-wide thead th:first-child {
+    z-index: 3;
+  }
+}
+@media (max-width: 768px) {
+  .itit-tb-table th,
+  .itit-tb-table td {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  .itit-tb-table.is-wide {
+    min-width: 820px;
+  }
+  .itit-tb-table.is-wide th,
+  .itit-tb-table.is-wide td {
+    padding: 8px 9px;
+    font-size: 12.75px;
+  }
+}
 .itit-tb-figure {
   margin: 18px 0 22px;
   padding: 16px 18px 14px;
@@ -488,14 +577,26 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
           return '<' + tag + ' class="' + cls + '"' + startAttr + '>' + itemsHtml + '</' + tag + '>';
         }
         if (b.type === "table"){
-          const cap = b.caption ? '<caption class="itit-tb-table-cap">' + esc(b.caption) + '</caption>' : "";
-          const thead = (Array.isArray(b.headers) && b.headers.length)
-            ? '<thead><tr>' + b.headers.map(h => '<th>' + renderRunsHtml(h) + '</th>').join("") + '</tr></thead>'
+          const tblHeaders = Array.isArray(b.headers) ? b.headers : [];
+          const tblRows = Array.isArray(b.rows) ? b.rows : [];
+          const colCount = tblRows.reduce((mx, row) => Math.max(mx, Array.isArray(row) ? row.length : 0), tblHeaders.length);
+          const isWideTbl = colCount >= 6;
+          const capHtml = b.caption
+            ? (isWideTbl
+              ? '<div class="itit-tb-table-cap itit-tb-table-cap-out">' + esc(b.caption) + '</div>'
+              : '<caption class="itit-tb-table-cap">' + esc(b.caption) + '</caption>')
             : "";
-          const tbody = (Array.isArray(b.rows) && b.rows.length)
-            ? '<tbody>' + b.rows.map(row => '<tr>' + (Array.isArray(row) ? row : []).map(cell => '<td>' + renderRunsHtml(cell) + '</td>').join("") + '</tr>').join("") + '</tbody>'
+          const thead = tblHeaders.length
+            ? '<thead><tr>' + tblHeaders.map(h => '<th>' + renderRunsHtml(h) + '</th>').join("") + '</tr></thead>'
             : "";
-          return '<div class="itit-tb-table-wrap"><table class="itit-tb-table">' + cap + thead + tbody + '</table></div>';
+          const tbody = tblRows.length
+            ? '<tbody>' + tblRows.map(row => '<tr>' + (Array.isArray(row) ? row : []).map(cell => '<td>' + renderRunsHtml(cell) + '</td>').join("") + '</tr>').join("") + '</tbody>'
+            : "";
+          if (isWideTbl){
+            const hint = '<p class="itit-tb-scroll-hint">↔ Glisează orizontal tabelul pentru a vizualiza toate cele ' + colCount + ' coloane.</p>';
+            return '<div class="itit-tb-table-block is-wide">' + capHtml + hint + '<div class="itit-tb-table-wrap is-wide"><table class="itit-tb-table is-wide">' + thead + tbody + '</table></div></div>';
+          }
+          return '<div class="itit-tb-table-wrap"><table class="itit-tb-table">' + capHtml + thead + tbody + '</table></div>';
         }
         if (b.type === "trend_chart"){
           const ticks = Array.isArray(b.xTicks) ? b.xTicks : ["5 ani", "10 ani", "15 ani", "20 ani"];
@@ -566,6 +667,9 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
       const sec = document.getElementById("tab-" + t);
       if (sec) sec.classList.toggle("hidden", t !== target);
     });
+    if (target === "fisa" && typeof window.__ITIT_REFRESH_MISTAKES === "function"){
+      window.__ITIT_REFRESH_MISTAKES();
+    }
   }
 
   if (tabsBar){
@@ -601,6 +705,8 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   }
 
   function renderLesson(lesson, chapterTitle){
+    window.__ITIT_REFRESH_MISTAKES = null;
+    window.__ITIT_WRONG_QUIZ_SET = new Set();
     const crumb = document.getElementById("cap-crumb");
     const title = document.getElementById("cap-title");
     const sub = document.getElementById("cap-sub");
@@ -854,6 +960,9 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
       const renderQuizSet = () => {
         const answers = {};
         window.__ITIT_WRONG_QUIZ_SET = new Set();
+        if (typeof window.__ITIT_REFRESH_MISTAKES === "function"){
+          window.__ITIT_REFRESH_MISTAKES();
+        }
         gEl.innerHTML = '<div class="theory-sec"><h3 style="margin-top:0;">Grile — ' + esc(lesson.title) + '</h3>' +
           (qs.length ? qs.map((raw, qIdx) => {
             const q = parseQuiz(raw);
@@ -907,6 +1016,9 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
                   (exp ? ' — ' + esc(exp) : '');
               }
               updateSummary();
+              if (typeof window.__ITIT_REFRESH_MISTAKES === "function"){
+                window.__ITIT_REFRESH_MISTAKES();
+              }
             });
           });
         });
@@ -920,9 +1032,11 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     const mEl = document.getElementById("tab-fisa");
     if (mEl){
       const ms = Array.isArray(lesson.mistakes) ? lesson.mistakes : [];
+      let currentOnlyWrong = false;
       const renderMistakes = (onlySessionWrong) => {
+        currentOnlyWrong = Boolean(onlySessionWrong);
         const wrongSet = window.__ITIT_WRONG_QUIZ_SET || new Set();
-        const filtered = onlySessionWrong
+        const filtered = currentOnlyWrong
           ? ms.filter((_, idx) => wrongSet.has(idx))
           : ms;
         mEl.innerHTML = '<div class="theory-sec"><h3 style="margin-top:0;">Greșeli frecvente — ' + esc(lesson.title) + '</h3>' +
@@ -943,11 +1057,14 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
         if (bAll) bAll.addEventListener("click", () => renderMistakes(false));
         if (bWrong) bWrong.addEventListener("click", () => renderMistakes(true));
       };
+      window.__ITIT_REFRESH_MISTAKES = () => renderMistakes(currentOnlyWrong);
       renderMistakes(false);
     }
   }
 
   function renderInPreparation(item){
+    window.__ITIT_REFRESH_MISTAKES = null;
+    window.__ITIT_WRONG_QUIZ_SET = new Set();
     const crumb = document.getElementById("cap-crumb");
     const title = document.getElementById("cap-title");
     const sub = document.getElementById("cap-sub");
@@ -967,6 +1084,8 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   const theoryMap = payload.theory_item_map || {};
   const theorySections = payload.theory_sections || {};
   function renderTheoryOnly(itemId, refCode, itemObj, chapterTitle){
+    window.__ITIT_REFRESH_MISTAKES = null;
+    window.__ITIT_WRONG_QUIZ_SET = new Set();
     const sec = itemId && theorySections[itemId] ? theorySections[itemId] : null;
     const parent = lessonByCode[refCode];
     if (!sec && !parent){ renderInPreparation(itemObj); return; }
@@ -1023,7 +1142,7 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   const SLUG_MAP = {
     "notiuni-fundamentale": "cap-02-sub-001",
     "calitati-motrice": "cap-02-sub-016",
-    "lectia-efs": "cap-16",
+    "lectia-efs": "cap-16-sub-001",
     "atletism-lungime": "cap-26"
   };
 
