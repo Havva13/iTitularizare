@@ -134,6 +134,55 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   color: var(--muted);
   font-size: 15px;
 }
+.itit-tb-table-wrap {
+  margin: 10px 0 18px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #ffffff;
+}
+.itit-tb-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #18324b;
+}
+.itit-tb-table-cap {
+  caption-side: top;
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-deep);
+  background: #f2f8fe;
+  border-bottom: 1px solid var(--border);
+}
+.itit-tb-table th,
+.itit-tb-table td {
+  padding: 11px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #e2edf6;
+  border-right: 1px solid #e2edf6;
+}
+.itit-tb-table th:last-child,
+.itit-tb-table td:last-child {
+  border-right: none;
+}
+.itit-tb-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.itit-tb-table thead th {
+  background: #eef6fd;
+  color: var(--accent-deep);
+  font-weight: 800;
+  border-bottom: 2px solid var(--accent);
+}
+.itit-tb-table tbody tr:nth-child(even) td {
+  background: #f9fcff;
+}
 @media (max-width: 768px) {
   .itit-textbook {
     padding: 20px 18px 24px;
@@ -167,6 +216,13 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   }
   .itit-tb-sublist {
     padding-left: 18px;
+  }
+  .itit-tb-table {
+    font-size: 14px;
+  }
+  .itit-tb-table th,
+  .itit-tb-table td {
+    padding: 9px 10px;
   }
 }
 @media (max-width: 480px) {
@@ -357,6 +413,16 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
             return '<li>' + renderRunsHtml(runs) + children + '</li>';
           }).join("");
           return '<' + tag + ' class="' + cls + '"' + startAttr + '>' + itemsHtml + '</' + tag + '>';
+        }
+        if (b.type === "table"){
+          const cap = b.caption ? '<caption class="itit-tb-table-cap">' + esc(b.caption) + '</caption>' : "";
+          const thead = (Array.isArray(b.headers) && b.headers.length)
+            ? '<thead><tr>' + b.headers.map(h => '<th>' + renderRunsHtml(h) + '</th>').join("") + '</tr></thead>'
+            : "";
+          const tbody = (Array.isArray(b.rows) && b.rows.length)
+            ? '<tbody>' + b.rows.map(row => '<tr>' + (Array.isArray(row) ? row : []).map(cell => '<td>' + renderRunsHtml(cell) + '</td>').join("") + '</tr>').join("") + '</tbody>'
+            : "";
+          return '<div class="itit-tb-table-wrap"><table class="itit-tb-table">' + cap + thead + tbody + '</table></div>';
         }
         return "";
       }).join("");
