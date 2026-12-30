@@ -1,163 +1,254 @@
-[
-  {
-    "num": "0",
-    "slug": "concepte-legaturi",
-    "title": "Concepte & legături",
-    "group": "Start",
-    "status": "ready"
-  },
-  {
-    "num": "1",
-    "slug": "notiuni-fundamentale",
-    "title": "Noțiuni fundamentale în EFS",
-    "group": "TEFS",
-    "status": "draft"
-  },
-  {
-    "num": "2–4",
-    "slug": "ideal-functii-obiective",
-    "title": "Ideal, funcții, concepții și obiective",
-    "group": "TEFS",
-    "status": "draft"
-  },
-  {
-    "num": "5–6",
-    "slug": "subsisteme-organizare",
-    "title": "Subsisteme și forme de organizare",
-    "group": "TEFS",
-    "status": "draft"
-  },
-  {
-    "num": "7–8",
-    "slug": "varste-invatare",
-    "title": "Vârstele școlare și învățarea motrică",
-    "group": "TEFS",
-    "status": "draft"
-  },
-  {
-    "num": "9–10",
-    "slug": "deprinderi-priceperi",
-    "title": "Cunoștințe, deprinderi și priceperi",
-    "group": "TEFS",
-    "status": "draft"
-  },
-  {
-    "num": "11",
-    "slug": "calitati-motrice",
-    "title": "Calități motrice",
-    "group": "TEFS",
-    "status": "ready"
-  },
-  {
-    "num": "11.0",
-    "slug": "calitati-motrice-general",
-    "title": "Generalități",
-    "group": "TEFS",
-    "parent": "calitati-motrice",
-    "status": "ready"
-  },
-  {
-    "num": "11.1",
-    "slug": "cm-viteza",
-    "title": "Viteza",
-    "group": "TEFS",
-    "parent": "calitati-motrice",
-    "status": "ready"
-  },
-  {
-    "num": "11.2",
-    "slug": "cm-indemanarea",
-    "title": "Îndemânarea",
-    "group": "TEFS",
-    "parent": "calitati-motrice",
-    "status": "ready"
-  },
-  {
-    "num": "11.3",
-    "slug": "cm-rezistenta",
-    "title": "Rezistența",
-    "group": "TEFS",
-    "parent": "calitati-motrice",
-    "status": "ready"
-  },
-  {
-    "num": "11.4",
-    "slug": "cm-forta",
-    "title": "Forța",
-    "group": "TEFS",
-    "parent": "calitati-motrice",
-    "status": "ready"
-  },
-  {
-    "num": "11.5",
-    "slug": "cm-supletea",
-    "title": "Suplețea",
-    "group": "TEFS",
-    "parent": "calitati-motrice",
-    "status": "ready"
-  },
-  {
-    "num": "11.6",
-    "slug": "cm-jocuri-miscare",
-    "title": "Jocuri de mișcare",
-    "group": "TEFS",
-    "parent": "calitati-motrice",
-    "status": "ready"
-  },
-  {
-    "num": "12–13",
-    "slug": "mijloace-efort",
-    "title": "Exercițiul fizic, mijloace și efort",
-    "group": "TEFS",
-    "status": "draft"
-  },
-  {
-    "num": "14–15",
-    "slug": "profesor-lectie",
-    "title": "Profesorul și lecția de EFS",
-    "group": "Didactică",
-    "status": "draft"
-  },
-  {
-    "num": "15+",
-    "slug": "lectia-efs",
-    "title": "Lecția de educație fizică (pagină dedicată)",
-    "group": "Didactică",
-    "status": "ready"
-  },
-  {
-    "num": "16–17",
-    "slug": "organizare-principii-metode",
-    "title": "Organizare, principii și metode",
-    "group": "Didactică",
-    "status": "draft"
-  },
-  {
-    "num": "18–20",
-    "slug": "proiectare-evidenta-evaluare",
-    "title": "Proiectare, evidență și evaluare",
-    "group": "Didactică",
-    "status": "draft"
-  },
-  {
-    "num": "21–24",
-    "slug": "curriculum-cds",
-    "title": "Curriculum național și CDS",
-    "group": "Didactică",
-    "status": "draft"
-  },
-  {
-    "num": "25–34",
-    "slug": "metodica-ramuri",
-    "title": "Metodica ramurilor și gimnastică/atletism",
-    "group": "Ramuri",
-    "status": "draft"
-  },
-  {
-    "num": "34+",
-    "slug": "atletism-lungime",
-    "title": "Atletism — Lungime (1 ½ pași)",
-    "group": "Ramuri",
-    "status": "ready"
-  }
-]
+{
+  "source": "cuprins-fara-pagini.docx",
+  "note": "Cuprins integral păstrat fără micșorarea materiei; Supabase/info/cont păstrate.",
+  "chapters": [
+    {
+      "id": "1",
+      "title": "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)",
+      "subs": [
+        "1.1 Educația fizică (caracteristici fundamentale, Particularități, subsisteme, Alte caracteristici)",
+        "1.2. Sportul (Ca structura, Ca funcții ale sportului)",
+        "1.3. Antrenamentul Sportiv",
+        "1.4. Dezvoltarea fizică (Categorii de indici, obiective principale)",
+        "1.5. Capacitatea motrică",
+        "1.6. Deprinderile motrice",
+        "1.7. Priceperile motrice",
+        "1.8. Calitățile motrice",
+        "1.9. Exercițiul fizic",
+        "1.10. Mișcarea omului (motricitatea)",
+        "1.11. Cultura fizică",
+        "1.12. Efort fizic",
+        "1.13. Act motric",
+        "1.14. Acțiunea motrica",
+        "1.15. Activitatea motrica",
+        "1.16. Psihomotricitatea",
+        "1.17. Performanta",
+        "1.18. Capacitatea de performanta",
+        "1.19. Competiția sportiva",
+        "1.20 Aptitudinile",
+        "1.21 Antrenamentul sportiv",
+        "1.22 DEPRINDERILE MOTRICE"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "2. IDEALUL ȘI FUNCȚIILE EDUCAȚIEI FIZICE ȘI SPORTULUI",
+      "subs": [
+        "Idealul educației fizice",
+        "idei fundamentale care definesc conceptia pe plan național",
+        "Funcțiile educației fizice",
+        "ȘCOLI DE GÂNDIRE care au influentat evolutia educatiei fizice"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "3. CONCEPȚII ACTUALE DESPRE EDUCAȚIE FIZICĂ ȘI SPORT ȘCOLAR",
+      "subs": [
+        "Concepția de bază a educației fizice școlare"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "4. OBIECTIVELE EDUCAȚIEI FIZICĂ ȘI SPORTULUI",
+      "subs": [
+        "clasificare a obiectivelor",
+        "A. DUPĂ GRADUL DE GENERALITATE (A1. OBIECTIVE GENERALE, A2. OBIECTIVE SPECIFICE(DE REFERINTA), A3. OBIECTIVE OPERAȚIONALE)",
+        "B. DUPĂ SFERA DE INFLUENȚĂ ȘI TIPUL DE COMPORTAMENT VIZAT (B1–B5)"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "5. SUBSISTEMELE EDUCAȚIEI FIZICE",
+      "subs": [
+        "A) Subsistemul educației fizice a generației tinere",
+        "b) Subsistemul educației fizice profesionale",
+        "c) Subsistemul educației fizice militare",
+        "d) Subsistemului educației fizice a vârstnicilor",
+        "e) Subsistemul activităților fizice independente (autoeducației fizice)"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "6. FORMELE DE ORGANIZARE A EDUCAȚIEI FIZICE ȘI SPORTULUI ȘCOLAR",
+      "subs": [
+        "Formele de organizare a activității de educatie fizica in ciclul primar",
+        "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL GIMNAZIAL",
+        "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL LICEAL"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "7. CARACTERISTICILE MOTRICITĂȚII LA VÂRSTELE ȘCOLARITĂȚII",
+      "subs": [
+        "1. Vârsta antepubertară (școlară mică-clasele I-V; 6-11 ani)",
+        "2. Vârsta pubertară (școlară mijlocie-clasele V-IX; 11-14 ani)",
+        "3. Vârsta postpubertară (școlară mare-clasele IX-XII; 14-18)"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "8. ÎNVĂȚAREA MOTRICĂ (FORMAREA DEPRINDERILOR MOTRICE)",
+      "subs": [
+        "Definitie, sarcini formative concrete, tipuri de învățare motrică",
+        "1. ETAPA INITIERII, 2. ETAPA CONSOLIDĂRII, 3. ETAPA PERFECȚIONĂRII",
+        "Transferul și interferenta în învățarea motrică"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "9. CUNOȘTINȚELE DE SPECIALITATE",
+      "subs": [
+        "Definiție, Tipuri, Metodologia formarii, Metode, Cerințe"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "10. DEPRINDERILE ȘI PRICEPERILE MOTRICE",
+      "subs": [
+        "10.1. Deprinderile motrice (DEFINITIE, Caracteristici, Etape, Tipuri, Transfer/Interferență, Bază, Aplicativ-utilitare, Parcursuri)",
+        "10.2. PRICEPERILE motrice (DEFINITIE, Caracteristici, Clasificare, factori)"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "11. APTITUDINILE/ CALITĂȚILE MOTRICE",
+      "subs": [
+        "11.1. VITEZA",
+        "11.2. CAPACITĂȚILE COORDINATIVE (ÎNDEMÂNAREA)",
+        "11.3 FORȚA",
+        "11.4 REZISTENȚA",
+        "11.5. SUPLEȚEA"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "12. EXERCIȚIUL FIZIC ȘI CELELALTE MIJLOACE ALE EDUCAȚIEI FIZICE ȘCOLARE",
+      "subs": [
+        "I. Mijloace specifice (A. exercițiul fizic, B. Aparatura, C. Refacere)",
+        "II. Mijloace nespecifice"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "13. EFORTUL ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+      "subs": [
+        "1. Parametrii, 2. Dinamica, 3. Dirijarea, 4. Reglarea, 5. Densitatea, 6. Oboseala, 7. Odihna"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "14. STATUTUL ȘI ROLUL PROFESORULUI DE EDUCAȚIE FIZICĂ ȘI SPORT",
+      "subs": [
+        "14.1 Competența profesională, 14.2. Aptitudinea pedagogică, 14.3. Autonomia și creativitatea profesională"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "15. LECȚIA DE EDUCAȚIE FIZICĂ – ASPECTE TEORETICE",
+      "subs": [
+        "Tipologie, Structura (1-8 verigi), Organizarea activității, Conducerea clasei, Motivarea, Particularități"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "16. PRINCIPIILE DIDACTICE (DE INSTRUIRE)",
+      "subs": [
+        "Intuiției, Participării active și conștiente, Accesibilității, Sistematizării și continuității, Însușirii temeinice, Modelării"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "17. METODELE DE ÎNVĂȚĂMÂNT",
+      "subs": [
+        "1.1. Metode verbale, 1.2. Metodele intuitive, 1.3. Metodele practice (Exersarea)"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "18. PROIECTAREA ACTIVITĂȚII DIDACTICE LA DISCIPLINA EDUCAȚIE FIZICĂ",
+      "subs": [
+        "18.1. PROIECTAREA DIDACTICĂ, Plan anual, Plan calendaristic, Unitatea de învățare, Proiectul didactic"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "19. EVIDENȚA ÎN DOMENIUL EDUCAȚIEI FIZICĂ ȘCOLARE",
+      "subs": [
+        "Tipuri (forme)de evidență, Documente de evidență"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "20. EVALUAREA LA DISCIPLINA EDUCAȚIE FIZICĂ",
+      "subs": [
+        "Funcții, Tipologie, Conținut, Metode, Sistemul național de evaluare, Factori perturbatori"
+      ]
+    },
+    {
+      "id": "21",
+      "title": "21. COMPONENTELE CURRICULUMU-LUI NAȚIONAL",
+      "subs": [
+        "Planuri-cadru, Cicluri curriculare, Programa școlară (primar, gimnazial, liceal)"
+      ]
+    },
+    {
+      "id": "23",
+      "title": "23. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+      "subs": [
+        "Sarcinile jocurilor, Cerințe metodice generale, Locul jocului"
+      ]
+    },
+    {
+      "id": "24",
+      "title": "24. II. CURRICULUMULUI LA DECIZIA ȘCOLII, LA EFS - ELABORAREA ȘI UTILIZAREA",
+      "subs": [
+        "Primar/gimnazial, Liceal, Programa de opțional, Calendar"
+      ]
+    },
+    {
+      "id": "25",
+      "title": "25. LOVITURA DE ATAC PE DIRECȚIA ELANULUI(VOLEI) - ÎNSUȘIREA UNUI PROCEDEU TEHNIC DE ATAC",
+      "subs": []
+    },
+    {
+      "id": "26",
+      "title": "26. BLOCAJUL(volei) - ÎNSUȘIREA UNUI PROCEDEU TEHNIC DE APARARE",
+      "subs": []
+    },
+    {
+      "id": "27",
+      "title": "27. SĂRITURa ÎN LUNGIME CU ELAN CU 1 ½ PASI - INVATARE",
+      "subs": []
+    },
+    {
+      "id": "28",
+      "title": "28. EXERCIȚII, PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ / METODICA GIMNASTICĂ",
+      "subs": []
+    },
+    {
+      "id": "29",
+      "title": "29. SĂRITURA CU SPRIJIN DEPĂRTAT LA CAPRA DE GIMNASTICĂ - invatare",
+      "subs": []
+    },
+    {
+      "id": "30",
+      "title": "30. EXERCIȚII, PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ",
+      "subs": []
+    },
+    {
+      "id": "31",
+      "title": "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII)",
+      "subs": []
+    },
+    {
+      "id": "33",
+      "title": "33. EXERCITII, PENTRU DEZVOLTAREA FIZICA ARMONIOASA, EXECUTATE LA SCARA FIXA",
+      "subs": []
+    },
+    {
+      "id": "34",
+      "title": "34. EXERCITII, PENTRU INVATAREA STANDULUI PE CAP DIN GHEMUIT",
+      "subs": []
+    }
+  ]
+}
