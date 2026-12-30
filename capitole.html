@@ -183,6 +183,72 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
 .itit-tb-table tbody tr:nth-child(even) td {
   background: #f9fcff;
 }
+.itit-tb-figure {
+  margin: 18px 0 22px;
+  padding: 16px 18px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fbfdff;
+}
+.itit-tb-fig-head {
+  margin: 0 0 10px;
+}
+.itit-tb-fig-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--accent-deep);
+  line-height: 1.35;
+}
+.itit-tb-fig-sub {
+  margin-top: 3px;
+  font-size: 12.75px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.itit-tb-svg-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.itit-tb-trend-svg {
+  display: block;
+  width: 100%;
+  min-width: 300px;
+  height: auto;
+  background: #ffffff;
+  border: 1px solid #e2edf6;
+  border-radius: 8px;
+}
+.itit-tb-fig-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 8px 14px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #18324b;
+}
+.itit-tb-fig-legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.itit-tb-fig-swatch {
+  display: inline-block;
+  flex: 0 0 24px;
+  height: 0;
+  border-top: 3px solid var(--accent);
+}
+.itit-tb-figcaption {
+  margin: 10px 0 0;
+  padding-top: 8px;
+  border-top: 1px dashed #d7e5f0;
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: var(--muted);
+}
 @media (max-width: 768px) {
   .itit-textbook {
     padding: 20px 18px 24px;
@@ -223,6 +289,13 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   .itit-tb-table th,
   .itit-tb-table td {
     padding: 9px 10px;
+  }
+  .itit-tb-figure {
+    padding: 13px 12px 12px;
+  }
+  .itit-tb-fig-legend {
+    grid-template-columns: 1fr;
+    gap: 6px;
   }
 }
 @media (max-width: 480px) {
@@ -423,6 +496,48 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
             ? '<tbody>' + b.rows.map(row => '<tr>' + (Array.isArray(row) ? row : []).map(cell => '<td>' + renderRunsHtml(cell) + '</td>').join("") + '</tr>').join("") + '</tbody>'
             : "";
           return '<div class="itit-tb-table-wrap"><table class="itit-tb-table">' + cap + thead + tbody + '</table></div>';
+        }
+        if (b.type === "trend_chart"){
+          const ticks = Array.isArray(b.xTicks) ? b.xTicks : ["5 ani", "10 ani", "15 ani", "20 ani"];
+          const series = Array.isArray(b.series) ? b.series : [];
+          const xMin = 88, xMax = 480, yTop = 44, yBot = 262;
+          const gridLines = ticks.map((lbl, idx) => {
+            const frac = ticks.length > 1 ? idx / (ticks.length - 1) : 0;
+            const x = Math.round(xMin + frac * (xMax - xMin));
+            return '<line x1="' + x + '" y1="' + yTop + '" x2="' + x + '" y2="' + yBot + '" stroke="#e6eff7" stroke-dasharray="4,4" stroke-width="1"/>' +
+                   '<text x="' + x + '" y="' + (yBot + 20) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#35536e">' + esc(lbl) + '</text>';
+          }).join("");
+          const hGuides = [68, 115, 162, 209, 250].map(gy => '<line x1="' + xMin + '" y1="' + gy + '" x2="' + xMax + '" y2="' + gy + '" stroke="#f0f5fa" stroke-width="1"/>').join("");
+          const pathsHtml = series.map(s => {
+            const col = esc(s.color || "#0b63b6");
+            const dash = s.dash ? ' stroke-dasharray="' + esc(s.dash) + '"' : "";
+            const ex = Number(s.endX || xMax), ey = Number(s.endY || 150), ly = Number(s.labelY || ey);
+            const d = esc(s.d || "");
+            return '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="3" stroke-linecap="round"' + dash + '/>' +
+                   '<circle cx="' + ex + '" cy="' + ey + '" r="4.5" fill="' + col + '" stroke="#ffffff" stroke-width="1.5"/>' +
+                   '<text x="' + (ex + 11) + '" y="' + (ly - 4) + '" font-size="12.5" font-weight="800" fill="' + col + '">' + esc(s.label) + '</text>' +
+                   '<text x="' + (ex + 11) + '" y="' + (ly + 10) + '" font-size="10.8" font-weight="500" fill="#4b657e">' + esc(s.trend) + '</text>';
+          }).join("");
+          const svg = '<svg class="itit-tb-trend-svg" viewBox="0 0 676 312" role="img" aria-labelledby="' + esc(b.id || "fig-trend") + '-t">' +
+            '<title id="' + esc(b.id || "fig-trend") + '-t">' + esc(b.title || "Evoluția calităților motrice") + '</title>' +
+            '<defs><marker id="itit-arr-up" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 10 L 5 0 L 10 10 z" fill="#6b88a3"/></marker>' +
+            '<marker id="itit-arr-rt" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 8 5 L 0 9 z" fill="#6b88a3"/></marker></defs>' +
+            hGuides + gridLines +
+            '<line x1="' + xMin + '" y1="' + yBot + '" x2="' + xMin + '" y2="' + (yTop - 10) + '" stroke="#6b88a3" stroke-width="1.6" marker-end="url(#itit-arr-up)"/>' +
+            '<line x1="' + xMin + '" y1="' + yBot + '" x2="' + (xMax + 10) + '" y2="' + yBot + '" stroke="#6b88a3" stroke-width="1.6" marker-end="url(#itit-arr-rt)"/>' +
+            '<text transform="translate(28,153) rotate(-90)" text-anchor="middle" font-size="11.5" font-weight="700" fill="#35536e">Nivel orientativ (fără valori numerice)</text>' +
+            '<text x="' + (xMin - 10) + '" y="' + (yTop + 8) + '" text-anchor="end" font-size="10.5" fill="#5d7a94">↑ mai ridicat</text>' +
+            '<text x="' + (xMin - 10) + '" y="' + (yBot - 2) + '" text-anchor="end" font-size="10.5" fill="#5d7a94">↓ mai scăzut</text>' +
+            '<text x="' + Math.round((xMin + xMax) / 2) + '" y="301" text-anchor="middle" font-size="11.8" font-weight="700" fill="#35536e">' + esc(b.xAxisLabel || "Vârsta") + '</text>' +
+            pathsHtml +
+          '</svg>';
+          const legendItems = series.map(s => {
+            const styleType = s.dash ? (s.dash.indexOf(",4") !== -1 && s.dash.split(",").length > 2 ? "dashed" : (s.dash.indexOf("3,4") === 0 ? "dotted" : "dashed")) : "solid";
+            return '<li><span class="itit-tb-fig-swatch" style="border-top-color:' + esc(s.color || "#0b63b6") + ';border-top-style:' + styleType + '"></span><span><strong>' + esc(s.label) + '</strong> — ' + esc(s.trend) + '</span></li>';
+          }).join("");
+          const head = (b.title || b.subtitle) ? '<div class="itit-tb-fig-head">' + (b.title ? '<div class="itit-tb-fig-title">' + esc(b.title) + '</div>' : "") + (b.subtitle ? '<div class="itit-tb-fig-sub">' + esc(b.subtitle) + '</div>' : "") + '</div>' : "";
+          const cap = b.caption ? '<figcaption class="itit-tb-figcaption">' + esc(b.caption) + '</figcaption>' : "";
+          return '<figure class="itit-tb-figure" id="' + esc(b.id || "") + '">' + head + '<div class="itit-tb-svg-wrap">' + svg + '</div><ul class="itit-tb-fig-legend">' + legendItems + '</ul>' + cap + '</figure>';
         }
         return "";
       }).join("");
