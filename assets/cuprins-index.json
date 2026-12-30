@@ -1,8 +1,10 @@
 {
-  "source": "cuprins-fara-pagini_2.docx",
+  "source": "cuprins-fara-pagini.docx",
+  "stage": "etapa-2-cuprins-si-1.1-1.5",
   "chapters": [
     {
-      "id": "1",
+      "id": "cap-1-1",
+      "num": "1",
       "title": "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)",
       "subs": [
         "1.1 Educația fizică",
@@ -38,7 +40,8 @@
       ]
     },
     {
-      "id": "2",
+      "id": "cap-2-2",
+      "num": "2",
       "title": "2. IDEALUL ȘI FUNCȚIILE EDUCAȚIEI FIZICE ȘI SPORTULUI",
       "subs": [
         "Idealul educației fizice",
@@ -48,14 +51,16 @@
       ]
     },
     {
-      "id": "3",
+      "id": "cap-3-3",
+      "num": "3",
       "title": "3. CONCEPȚII ACTUALE DESPRE EDUCAȚIE FIZICĂ ȘI SPORT ȘCOLAR",
       "subs": [
         "Concepția de bază a educației fizice școlare"
       ]
     },
     {
-      "id": "4",
+      "id": "cap-4-4",
+      "num": "4",
       "title": "4. OBIECTIVELE EDUCAȚIEI FIZICĂ ȘI SPORTULUI",
       "subs": [
         "clasificare a obiectivelor",
@@ -72,7 +77,8 @@
       ]
     },
     {
-      "id": "5",
+      "id": "cap-5-5",
+      "num": "5",
       "title": "5. SUBSISTEMELE EDUCAȚIEI FIZICE",
       "subs": [
         "A) Subsistemul educației fizice a generației tinere",
@@ -88,7 +94,8 @@
       ]
     },
     {
-      "id": "6",
+      "id": "cap-6-6",
+      "num": "6",
       "title": "6. FORMELE DE ORGANIZARE A EDUCAȚIEI FIZICE ȘI SPORTULUI ȘCOLAR",
       "subs": [
         "Formele de organizare a activității de educatie fizica in ciclul primar",
@@ -97,12 +104,14 @@
       ]
     },
     {
-      "id": "7",
+      "id": "cap-7-7",
+      "num": "7",
       "title": "7. CARACTERISTICILE MOTRICITĂȚII LA VÂRSTELE ȘCOLARITĂȚII",
       "subs": []
     },
     {
-      "id": "1",
+      "id": "cap-1-8",
+      "num": "1",
       "title": "1. Vârsta antepubertară (școlară mică-clasele I-V; 6-11 ani)",
       "subs": [
         "1.1. Particularități morfologice (somatice)",
@@ -113,7 +122,8 @@
       ]
     },
     {
-      "id": "2",
+      "id": "cap-2-9",
+      "num": "2",
       "title": "2. Vârsta pubertară (școlară mijlocie-clasele V-IX; 11-14 ani)",
       "subs": [
         "2.1. Particularități morfologice (somatice)",
@@ -124,7 +134,8 @@
       ]
     },
     {
-      "id": "3",
+      "id": "cap-3-10",
+      "num": "3",
       "title": "3. Vârsta postpubertară (școlară mare-clasele IX-XII; 14-18)",
       "subs": [
         "3.1. Particularități morfologice (somatice)",
@@ -135,7 +146,8 @@
       ]
     },
     {
-      "id": "8",
+      "id": "cap-8-11",
+      "num": "8",
       "title": "8. ÎNVĂȚAREA MOTRICĂ (FORMAREA DEPRINDERILOR MOTRICE)",
       "subs": [
         "Definitie",
@@ -148,24 +160,28 @@
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-12",
+      "num": "1",
       "title": "1. ETAPA INITIERII",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-13",
+      "num": "2",
       "title": "2. ETAPA CONSOLIDĂRII DEPRINDERILOR MOTRICE",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-14",
+      "num": "3",
       "title": "3. ETAPA PERFECȚIONĂRII DEPRINDERILOR MOTRICE",
       "subs": [
         "Transferul și interferenta în învățarea motrică"
       ]
     },
     {
-      "id": "9",
+      "id": "cap-9-15",
+      "num": "9",
       "title": "9. CUNOȘTINȚELE DE SPECIALITATE",
       "subs": [
         "Definiție",
@@ -176,7 +192,8 @@
       ]
     },
     {
-      "id": "10",
+      "id": "cap-10-16",
+      "num": "10",
       "title": "10. DEPRINDERILE ȘI PRICEPERILE MOTRICE",
       "subs": [
         "10.1. Deprinderile motrice",
@@ -186,17 +203,20 @@
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-17",
+      "num": "1",
       "title": "1. Etapa inițierii în bazele tehnice de execuție a deprinderii motrice",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-18",
+      "num": "2",
       "title": "2. Etapa consolidării deprinderii motric",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-19",
+      "num": "3",
       "title": "3. Etapa perfecționării deprinderii motrice",
       "subs": [
         "Tipurile sau categoriile de deprinderi motrice - se pot stabili după mai multe criterii",
@@ -235,7 +255,8 @@
       ]
     },
     {
-      "id": "11",
+      "id": "cap-11-20",
+      "num": "11",
       "title": "11. APTITUDINILE/ CALITĂȚILE MOTRICE",
       "subs": [
         "DEFINITIE",
@@ -274,32 +295,38 @@
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-21",
+      "num": "1",
       "title": "1. Procedeul „ cu greutăți” ( inclusiv propriul corp)",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-22",
+      "num": "2",
       "title": "2. Procedeul în circuit",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-23",
+      "num": "3",
       "title": "3. Procedeul izometriei",
       "subs": []
     },
     {
-      "id": "4",
+      "id": "cap-4-24",
+      "num": "4",
       "title": "4. Procedeul Power – Trening",
       "subs": []
     },
     {
-      "id": "5",
+      "id": "cap-5-25",
+      "num": "5",
       "title": "5. Procedeul contracțiilor musculare izotonice intense și rapide",
       "subs": []
     },
     {
-      "id": "6",
+      "id": "cap-6-26",
+      "num": "6",
       "title": "6. Procedeul eforturilor repetate până la refuz",
       "subs": [
         "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV. F.",
@@ -323,7 +350,8 @@
       ]
     },
     {
-      "id": "12",
+      "id": "cap-12-27",
+      "num": "12",
       "title": "12. EXERCIȚIUL FIZIC ȘI CELELALTE MIJLOACE ALE EDUCAȚIEI FIZICE ȘCOLARE",
       "subs": [
         "I. Mijloace specifice",
@@ -346,34 +374,40 @@
       ]
     },
     {
-      "id": "13",
+      "id": "cap-13-28",
+      "num": "13",
       "title": "13. EFORTUL ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
       "subs": []
     },
     {
-      "id": "1",
+      "id": "cap-1-29",
+      "num": "1",
       "title": "1. Parametrii efortului",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-30",
+      "num": "2",
       "title": "2. Dinamica efortului în lecția de educație fizică",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-31",
+      "num": "3",
       "title": "3. Dirijarea efortului în lecția de educație fizică",
       "subs": [
         "Modalitățile principale de dirijare a efortului în lecție"
       ]
     },
     {
-      "id": "4",
+      "id": "cap-4-32",
+      "num": "4",
       "title": "4. Reglarea efortului în lecția de educație fizică",
       "subs": []
     },
     {
-      "id": "5",
+      "id": "cap-5-33",
+      "num": "5",
       "title": "5. Densitatea in lectia de educatie fizica",
       "subs": [
         "Tipuri (forme)de densitate și criteriile corespunzătoare",
@@ -382,17 +416,20 @@
       ]
     },
     {
-      "id": "6",
+      "id": "cap-6-34",
+      "num": "6",
       "title": "6. Oboseala",
       "subs": []
     },
     {
-      "id": "7",
+      "id": "cap-7-35",
+      "num": "7",
       "title": "7. Odihna",
       "subs": []
     },
     {
-      "id": "14",
+      "id": "cap-14-36",
+      "num": "14",
       "title": "14. STATUTUL ȘI ROLUL PROFESORULUI DE EDUCAȚIE FIZICĂ ȘI SPORT",
       "subs": [
         "Statutul",
@@ -406,7 +443,8 @@
       ]
     },
     {
-      "id": "15",
+      "id": "cap-15-37",
+      "num": "15",
       "title": "15. LECȚIA DE EDUCAȚIE FIZICĂ – ASPECTE TEORETICE",
       "subs": [
         "Caracteristicile lectiei de educatie fizica",
@@ -418,42 +456,50 @@
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-38",
+      "num": "1",
       "title": "1. Organizarea colectivului de elevi 1-5 min",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-39",
+      "num": "2",
       "title": "2. Pregătirea organismului pentru efort 4-7 min",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-40",
+      "num": "3",
       "title": "3. Influențarea selectivă a aparatului locomotor 8-10 min",
       "subs": []
     },
     {
-      "id": "4",
+      "id": "cap-4-41",
+      "num": "4",
       "title": "4. Dezvoltarea calităților motrice viteza sau îndemânarea 7-10 min",
       "subs": []
     },
     {
-      "id": "5",
+      "id": "cap-5-42",
+      "num": "5",
       "title": "5. Însușirea, consolidarea, perfecționarea sau verificarea deprinderilor și-sau priceperilor motrice 10-20 min",
       "subs": []
     },
     {
-      "id": "6",
+      "id": "cap-6-43",
+      "num": "6",
       "title": "6. Dezvoltarea calităților motrice forța sau rezistența 5-10 min",
       "subs": []
     },
     {
-      "id": "7",
+      "id": "cap-7-44",
+      "num": "7",
       "title": "7. Revenirea organismului după efort 3-4 min",
       "subs": []
     },
     {
-      "id": "8",
+      "id": "cap-8-45",
+      "num": "8",
       "title": "8. Aprecieri și recomandări 1-2 min",
       "subs": [
         "Reusita lectiei de efs",
@@ -461,22 +507,26 @@
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-46",
+      "num": "1",
       "title": "1. METODELE ȘI PROCEDEELE DE ORGANIZARE",
       "subs": []
     },
     {
-      "id": "1",
+      "id": "cap-1-47",
+      "num": "1",
       "title": "1. organizare materială",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-48",
+      "num": "2",
       "title": "2. organizarea colectivului de elevi",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-49",
+      "num": "3",
       "title": "3. organizarea exersării",
       "subs": [
         "Metoda frontală",
@@ -487,7 +537,8 @@
       ]
     },
     {
-      "id": "2",
+      "id": "cap-2-50",
+      "num": "2",
       "title": "2. CONDUCEREA CLASEI",
       "subs": [
         "PLASAMENTUL PROFESORULUI",
@@ -495,84 +546,100 @@
       ]
     },
     {
-      "id": "3",
+      "id": "cap-3-51",
+      "num": "3",
       "title": "3. MOTIVAREA ELEVILOR PENTRU PARTICIPAREA LA LECȚII",
       "subs": []
     },
     {
-      "id": "4",
+      "id": "cap-4-52",
+      "num": "4",
       "title": "4. PARTICULARITĂȚI ALE LECȚIEI DE EDUCAȚIE FIZICA",
       "subs": []
     },
     {
-      "id": "1",
+      "id": "cap-1-53",
+      "num": "1",
       "title": "1. Particularități ale lecției de educație fizică în învățământul primar",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-54",
+      "num": "2",
       "title": "2. Particularitățile lecției de educație fizică în învățământul gimnazial",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-55",
+      "num": "3",
       "title": "3. Particularitățile lecției de educație fizică în învățământul liceal",
       "subs": []
     },
     {
-      "id": "4",
+      "id": "cap-4-56",
+      "num": "4",
       "title": "4. Particularitățile ale lecției desfășurate în AER LIBER pe timp friguros( sezon rece)",
       "subs": []
     },
     {
-      "id": "5",
+      "id": "cap-5-57",
+      "num": "5",
       "title": "5. Particularitățile ale lecției desfășurată în spații improvizate din INTERIOR, pe timp friguros( sezon rece)",
       "subs": []
     },
     {
-      "id": "16",
+      "id": "cap-16-58",
+      "num": "16",
       "title": "16. PRINCIPIILE DIDACTICE (DE INSTRUIRE)",
       "subs": []
     },
     {
-      "id": "1",
+      "id": "cap-1-59",
+      "num": "1",
       "title": "1. PRINCIPIUL INTUIȚIEI",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-60",
+      "num": "2",
       "title": "2. PRINCIPIUL PARTICIPĂRII ACTIVE ȘI CONȘTIENTE",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-61",
+      "num": "3",
       "title": "3. PRINCIPIUL ACCESIBILITĂȚII",
       "subs": []
     },
     {
-      "id": "4",
+      "id": "cap-4-62",
+      "num": "4",
       "title": "4. PRINCIPIUL SISTEMATIZĂRII ȘI CONTINUITĂȚII",
       "subs": []
     },
     {
-      "id": "5",
+      "id": "cap-5-63",
+      "num": "5",
       "title": "5. PRINCIPIUL ÎNSUȘIRII TEMEINICE",
       "subs": []
     },
     {
-      "id": "6",
+      "id": "cap-6-64",
+      "num": "6",
       "title": "6. Principiul legării instruirii de cerințele activității practice (MODELARII)",
       "subs": []
     },
     {
-      "id": "17",
+      "id": "cap-17-65",
+      "num": "17",
       "title": "17. METODELE DE ÎNVĂȚĂMÂNT",
       "subs": [
         "Conceptul de metodă de învățământ"
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-66",
+      "num": "1",
       "title": "1. Metode de instruire propriu-zisă",
       "subs": [
         "1.1. Metode verbale",
@@ -592,39 +659,46 @@
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-67",
+      "num": "1",
       "title": "1. Procedeul „ cu greutăți” ( inclusiv propriul corp)",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-68",
+      "num": "2",
       "title": "2. Procedeul în circuit",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-69",
+      "num": "3",
       "title": "3. Procedeul izometriei",
       "subs": []
     },
     {
-      "id": "4",
+      "id": "cap-4-70",
+      "num": "4",
       "title": "4. Procedeul Power – Trening",
       "subs": []
     },
     {
-      "id": "5",
+      "id": "cap-5-71",
+      "num": "5",
       "title": "5. Procedeul contracțiilor musculare izotonice intense și rapide",
       "subs": []
     },
     {
-      "id": "6",
+      "id": "cap-6-72",
+      "num": "6",
       "title": "6. Procedeul eforturilor repetate până la refuz",
       "subs": [
         "Procedee metodice de dezvoltare- educare a rezistentei"
       ]
     },
     {
-      "id": "18",
+      "id": "cap-18-73",
+      "num": "18",
       "title": "18. PROIECTAREA ACTIVITĂȚII DIDACTICE LA DISCIPLINA EDUCAȚIE FIZICĂ",
       "subs": [
         "18.1. PROIECTAREA DIDACTICĂ",
@@ -648,7 +722,8 @@
       ]
     },
     {
-      "id": "19",
+      "id": "cap-19-74",
+      "num": "19",
       "title": "19. EVIDENȚA ÎN DOMENIUL EDUCAȚIEI FIZICE ȘCOLARE",
       "subs": [
         "Tipuri (forme)de evidență",
@@ -656,7 +731,8 @@
       ]
     },
     {
-      "id": "20",
+      "id": "cap-20-75",
+      "num": "20",
       "title": "20. EVALUAREA LA DISCIPLINA EDUCAȚIE FIZICĂ",
       "subs": [
         "funcțiile evaluării",
@@ -666,7 +742,8 @@
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-76",
+      "num": "1",
       "title": "1. Criteriile de evaluare",
       "subs": [
         "Metode de evaluare",
@@ -686,7 +763,8 @@
       ]
     },
     {
-      "id": "21",
+      "id": "cap-21-77",
+      "num": "21",
       "title": "21. COMPONENTELE CURRICULUMU-LUI NAȚIONAL",
       "subs": [
         "Conceptul de curriculum",
@@ -735,7 +813,8 @@
       ]
     },
     {
-      "id": "24",
+      "id": "cap-24-78",
+      "num": "24",
       "title": "24. II. CURRICULUMULUI LA DECIZIA ȘCOLII, LA EFS - ELABORAREA ȘI UTILIZAREA",
       "subs": [
         "CURRICULUM-UL LA DECIZIA ȘCOLII CUPRINDE",
@@ -744,49 +823,58 @@
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-79",
+      "num": "1",
       "title": "1. Curriculum aprofundat",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-80",
+      "num": "2",
       "title": "2. Curriculum extins",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-81",
+      "num": "3",
       "title": "3. Opțional la nivelul disciplinei",
       "subs": []
     },
     {
-      "id": "4",
+      "id": "cap-4-82",
+      "num": "4",
       "title": "4. Opțional la nivelul ariei curriculare",
       "subs": []
     },
     {
-      "id": "5",
+      "id": "cap-5-83",
+      "num": "5",
       "title": "5. Opțional la nivelul mai multor arii curriculare",
       "subs": [
         "II. CURRICULUM LA DECIZIA ȘCOLII ÎN Învățământul liceal"
       ]
     },
     {
-      "id": "1",
+      "id": "cap-1-84",
+      "num": "1",
       "title": "1. Curriculum aprofundat",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-85",
+      "num": "2",
       "title": "2. Curriculum extins",
       "subs": []
     },
     {
-      "id": "3",
+      "id": "cap-3-86",
+      "num": "3",
       "title": "3. Opțional ca disciplină nouă",
       "subs": []
     },
     {
-      "id": "4",
+      "id": "cap-4-87",
+      "num": "4",
       "title": "4. Opțional integrat",
       "subs": [
         "III. Programa de opțional",
@@ -795,57 +883,68 @@
       ]
     },
     {
-      "id": "25",
+      "id": "cap-25-88",
+      "num": "25",
       "title": "25. LOVITURA DE ATAC PE DIRECȚIA ELANULUI(VOLEI) - ÎNSUȘIREA UNUI PROCEDEU TEHNIC DE ATAC",
       "subs": []
     },
     {
-      "id": "26",
+      "id": "cap-26-89",
+      "num": "26",
       "title": "26. BLOCAJUL(volei) - ÎNSUȘIREA UNUI PROCEDEU TEHNIC DE APARARE",
       "subs": []
     },
     {
-      "id": "27",
+      "id": "cap-27-90",
+      "num": "27",
       "title": "27. SĂRITURa ÎN LUNGIME CU ELAN CU 1 ½ PASI - INVATARE",
       "subs": []
     },
     {
-      "id": "28",
+      "id": "cap-28-91",
+      "num": "28",
       "title": "28. EXERCIȚII, PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ",
       "subs": []
     },
     {
-      "id": "29",
+      "id": "cap-29-92",
+      "num": "29",
       "title": "29. SĂRITURA CU SPRIJIN DEPĂRTAT LA CAPRA DE GIMNASTICĂ - invatare",
       "subs": []
     },
     {
-      "id": "30",
+      "id": "cap-30-93",
+      "num": "30",
       "title": "30. EXERCIȚII, PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ",
       "subs": []
     },
     {
-      "id": "31",
+      "id": "cap-31-94",
+      "num": "31",
       "title": "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII)",
       "subs": []
     },
     {
-      "id": "33",
+      "id": "cap-33-95",
+      "num": "33",
       "title": "33. EXERCITII, PENTRU DEZVOLTAREA FIZICA ARMONIOASA, EXECUTATE LA SCARA FIXA",
       "subs": []
     },
     {
-      "id": "34",
+      "id": "cap-34-96",
+      "num": "34",
       "title": "34. EXERCITII, PENTRU INVATAREA STANDULUI PE CAP DIN GHEMUIT",
       "subs": []
     },
     {
-      "id": "28",
+      "id": "cap-28-97",
+      "num": "28",
       "title": "28. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
       "subs": []
     },
     {
-      "id": "2",
+      "id": "cap-2-98",
+      "num": "2",
       "title": "2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME",
       "subs": [
         "Podul de jos ( din culcat dorsal )",
@@ -881,17 +980,20 @@
       ]
     },
     {
-      "id": "4",
+      "id": "cap-4-99",
+      "num": "4",
       "title": "4. SĂRITURA ÎN LUNGIME",
       "subs": []
     },
     {
-      "id": "5",
+      "id": "cap-5-100",
+      "num": "5",
       "title": "5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOURE VENTRALĂ",
       "subs": []
     },
     {
-      "id": "6",
+      "id": "cap-6-101",
+      "num": "6",
       "title": "6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ",
       "subs": [
         "GIMNASTICA ZILNICĂ",
@@ -905,7 +1007,8 @@
       ]
     },
     {
-      "id": "23",
+      "id": "cap-23-102",
+      "num": "23",
       "title": "23. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
       "subs": [
         "SARCINILE JOCURILOR",
