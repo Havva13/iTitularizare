@@ -1158,128 +1158,128 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-12-sub-001",
           "title": "DEFINITIE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11",
+          "status": "disponibil",
+          "lesson_code": "11"
         },
         {
           "id": "cap-12-sub-002",
           "title": "Dezvoltarea calităților motrice – rol și importanță",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11",
+          "status": "disponibil",
+          "lesson_code": "11"
         },
         {
           "id": "cap-12-sub-003",
           "title": "11.1. VITEZA",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-004",
           "title": "Definiție",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-005",
           "title": "Forme de manifestare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-006",
           "title": "a) Viteza de reacție",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-007",
           "title": "b) Viteza de execuție",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-008",
           "title": "c) Viteza de repetiție(frecvența mișcărilor)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-009",
           "title": "d) Viteza de deplasare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-010",
           "title": "e) Viteza de accelerare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-011",
           "title": "f) Viteza in regimul altor calități motrice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-012",
           "title": "Factori ce condiționează viteza",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-013",
           "title": "Factorul nervos",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-014",
           "title": "Factorul muscular",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-015",
           "title": "Factor osos",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-016",
           "title": "Factorul psihic",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-017",
           "title": "Factorul motric",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-018",
           "title": "Procedee metodice de dezvoltare – educare a vitezei",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-019",
@@ -1291,30 +1291,30 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-12-sub-020",
           "title": "Cerințe în instruire",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.1",
+          "status": "disponibil",
+          "lesson_code": "11.1"
         },
         {
           "id": "cap-12-sub-021",
           "title": "11.2. CAPACITĂȚILE COORDINATIVE (ÎNDEMÂNAREA)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.2",
+          "status": "disponibil",
+          "lesson_code": "11.2"
         },
         {
           "id": "cap-12-sub-022",
           "title": "Definiție",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.2",
+          "status": "disponibil",
+          "lesson_code": "11.2"
         },
         {
           "id": "cap-12-sub-023",
           "title": "elemente componente",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.2",
+          "status": "disponibil",
+          "lesson_code": "11.2"
         },
         {
           "id": "cap-12-sub-024",
@@ -1326,16 +1326,16 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-12-sub-025",
           "title": "Factorii de condiționare a capacităților coordinaative",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.2",
+          "status": "disponibil",
+          "lesson_code": "11.2"
         },
         {
           "id": "cap-12-sub-026",
           "title": "Procedee metodice de dezvoltare-educare a indemanarii",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.2",
+          "status": "disponibil",
+          "lesson_code": "11.2"
         },
         {
           "id": "cap-12-sub-027",
@@ -1347,30 +1347,30 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-12-sub-028",
           "title": "Cerințe în instruire",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.2",
+          "status": "disponibil",
+          "lesson_code": "11.2"
         },
         {
           "id": "cap-12-sub-029",
           "title": "11.3 FORȚA",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-030",
           "title": "Definiție",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-031",
           "title": "FORMELE DE MANIFESTARE ALE FORȚEI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-032",
@@ -1382,37 +1382,37 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-12-sub-033",
           "title": "PROCEDEE METODICE DE DEZVOLTARE- EDUCARE A FORTEI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-034",
           "title": "1. Procedeul „ cu greutăți” ( inclusiv propriul corp)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-035",
           "title": "2. Procedeul în circuit",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-036",
           "title": "3. Procedeul izometriei",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-037",
           "title": "4. Procedeul Power – Trening",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-038",
@@ -1424,9 +1424,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-12-sub-039",
           "title": "6. Procedeul eforturilor repetate până la refuz",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-040",
@@ -1438,30 +1438,30 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-12-sub-041",
           "title": "Cerințe în instruire",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.3",
+          "status": "disponibil",
+          "lesson_code": "11.3"
         },
         {
           "id": "cap-12-sub-042",
           "title": "11.4 REZISTENȚA",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.4",
+          "status": "disponibil",
+          "lesson_code": "11.4"
         },
         {
           "id": "cap-12-sub-043",
           "title": "Definiție",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.4",
+          "status": "disponibil",
+          "lesson_code": "11.4"
         },
         {
           "id": "cap-12-sub-044",
           "title": "Forme de manifestare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.4",
+          "status": "disponibil",
+          "lesson_code": "11.4"
         },
         {
           "id": "cap-12-sub-045",
@@ -1473,58 +1473,58 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-12-sub-046",
           "title": "Procedee metodice de dezvoltare- educare a rezistentei",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.4",
+          "status": "disponibil",
+          "lesson_code": "11.4"
         },
         {
           "id": "cap-12-sub-047",
           "title": "Cerințe în instruire",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.4",
+          "status": "disponibil",
+          "lesson_code": "11.4"
         },
         {
           "id": "cap-12-sub-048",
           "title": "Cerinte ce trebuie avute in vedere când prin jocul sportiv se urmărește educarea rezistenței",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.4",
+          "status": "disponibil",
+          "lesson_code": "11.4"
         },
         {
           "id": "cap-12-sub-049",
           "title": "Principii",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.4",
+          "status": "disponibil",
+          "lesson_code": "11.4"
         },
         {
           "id": "cap-12-sub-050",
           "title": "Rolul respirației în educarea rezistenței",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.4",
+          "status": "disponibil",
+          "lesson_code": "11.4"
         },
         {
           "id": "cap-12-sub-051",
           "title": "11.5. SUPLEȚEA",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.5",
+          "status": "disponibil",
+          "lesson_code": "11.5"
         },
         {
           "id": "cap-12-sub-052",
           "title": "DEFINIȚIE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.5",
+          "status": "disponibil",
+          "lesson_code": "11.5"
         },
         {
           "id": "cap-12-sub-053",
           "title": "Formele de manifestare ale supleței",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.5",
+          "status": "disponibil",
+          "lesson_code": "11.5"
         },
         {
           "id": "cap-12-sub-054",
@@ -1536,23 +1536,23 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-12-sub-055",
           "title": "Metodica dezvoltării supleței in educatie fizica",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.5",
+          "status": "disponibil",
+          "lesson_code": "11.5"
         },
         {
           "id": "cap-12-sub-056",
           "title": "Metode, procedee metodice și mijloace pentru dezvoltarea supleței",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.5",
+          "status": "disponibil",
+          "lesson_code": "11.5"
         },
         {
           "id": "cap-12-sub-057",
           "title": "Cerințe in instruire",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "11.5",
+          "status": "disponibil",
+          "lesson_code": "11.5"
         }
       ]
     },
@@ -10127,6 +10127,1480 @@ window.ITIT_CUPRINS_DATA = {
           ]
         }
       ]
+    },
+    {
+      "code": "11",
+      "title": "11. APTITUDINILE / CALITĂȚILE MOTRICE",
+      "theory": [
+        "Însușiri ale organismului uman educabile în ontogeneză („calități fizice”), concretizate în indici de forță, viteză, îndemânare și rezistență (I. Șiclovan). Se împart în calități motrice de bază și specifice ramurilor sportive, implicând efort sistematic nervos și muscular, cu transfer sau interferență între ele și evoluție diferențiată pe sexe și vârste (Figura nr. 1: viteză constantă, forță/rezistență ascendente, îndemânare ușor descendentă, mobilitate descendentă).",
+        "Figura nr. 1 — Evoluția aptitudinilor / calităților motrice (5–20 ani, orientativ): viteza – relativ constantă; forța – ascendentă; rezistența – ascendentă; îndemânarea – ușor descendentă; mobilitatea – descendentă."
+      ],
+      "flashcards": [
+        {
+          "q": "Definiție (I. Șiclovan)",
+          "a": "Însușiri educabile în ontogeneză, concretizate în forță, viteză, îndemânare, rezistență."
+        },
+        {
+          "q": "Categorii",
+          "a": "De bază și specifice ramurilor sportive (combinații cu ponderi diferite)."
+        },
+        {
+          "q": "Transfer vs. interferență",
+          "a": "Transfer = influență favorabilă; interferență = influență nefavorabilă."
+        },
+        {
+          "q": "Figura nr. 1 (5–20 ani)",
+          "a": "Forța și rezistența cresc; viteza e constantă; mobilitatea scade."
+        },
+        {
+          "q": "Baza dezvoltării",
+          "a": "Mobilizarea resurselor energetice prin efort nervos și muscular."
+        }
+      ],
+      "cloze": [
+        "1. Calitățile motrice se pot dezvolta în ______. [ontogeneză] — Explicație: Educabilitate pe parcursul vieții.",
+        "2. Influența favorabilă dintre calități se numește ______. [transfer] — Explicație: Efect pozitiv.",
+        "3. Calitățile de bază includ viteza, forța, rezistența, îndemânarea și ______. [suplețea] — Explicație: Cele cinci calități de bază.",
+        "4. Mobilizarea resurselor se face prin efort nervos și ______. [muscular] — Explicație: Baza fiziologică.",
+        "5. Tendința rezistenței în Figura nr. 1 este ______. [ascendentă] — Explicație: Evoluție favorabilă."
+      ],
+      "quiz": [
+        "1. Care autor este citat pentru definiția calităților motrice? a) A. Dragnea; b) I. Șiclovan; c) Gh. Cârstea; d) L. Baroga — Răspuns: b. Explicație: Repere din debutul capitolului.",
+        "2. Care NU este calitate motrică de bază? a) viteza; b) forța; c) precizia; d) rezistența — Răspuns: c. Explicație: Precizia este element component al îndemânării.",
+        "3. Influența nefavorabilă dintre două calități motrice se numește: a) transfer; b) interferență; c) compensare; d) ambilateralitate — Răspuns: b. Explicație: Interdependența poate fi favorabilă sau nefavorabilă.",
+        "4. Conform Figurii nr. 1, forța are tendință: a) descendentă; b) ascendentă; c) constantă; d) oscilantă — Răspuns: b. Explicație: Crește pe parcursul ontogenezei.",
+        "5. Orice act motric implică calitățile motrice: a) doar pe cele de bază; b) cu ponderi diferite; c) fără suplețe; d) doar la adulți — Răspuns: b. Explicație: Ponderile variază după sarcină.",
+        "6. Corectarea deficiențelor fizice prin acțiune segmentară este: a) o limită; b) un rol/importanță; c) o formă de viteză; d) o excepție — Răspuns: b. Explicație: Permite intervenția pe calități deficitare.",
+        "7. Calitățile motrice specifice sunt: a) identice la toate sporturile; b) combinații ale celor de bază; c) doar izometrice; d) ineducabile — Răspuns: b. Explicație: Adaptate ramurilor sportive.",
+        "8. Viteza în Figura nr. 1 are tendință preponderent: a) ascendentă; b) descendentă; c) orizontală; d) variabilă — Răspuns: c. Explicație: Rămâne relativ constantă în grafic.",
+        "9. Educarea calităților motrice presupune efort: a) întâmplător; b) sistematic; c) exclusiv pasiv; d) fără SNC — Răspuns: b. Explicație: Solicită atenție, memorie și musculatură.",
+        "10. Interdependența cu deprinderile motrice înseamnă: a) excludere reciprocă; b) sprijin reciproc; c) doar interferență; d) lipsa transferului — Răspuns: b. Explicație: Se favorizează reciproc."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care autor este citat pentru definiția calităților motrice? a) A. Dragnea; b) I. Șiclovan; c) Gh. Cârstea; d) L. Baroga",
+          "wrong_option": "a) A. Dragnea",
+          "correct_option": "b) I. Șiclovan",
+          "explanation": "Repere din debutul capitolului."
+        },
+        {
+          "question": "2. Care NU este calitate motrică de bază? a) viteza; b) forța; c) precizia; d) rezistența",
+          "wrong_option": "a) viteza",
+          "correct_option": "c) precizia",
+          "explanation": "Precizia este element component al îndemânării."
+        },
+        {
+          "question": "3. Influența nefavorabilă dintre două calități motrice se numește: a) transfer; b) interferență; c) compensare; d) ambilateralitate",
+          "wrong_option": "a) transfer",
+          "correct_option": "b) interferență",
+          "explanation": "Interdependența poate fi favorabilă sau nefavorabilă."
+        },
+        {
+          "question": "4. Conform Figurii nr. 1, forța are tendință: a) descendentă; b) ascendentă; c) constantă; d) oscilantă",
+          "wrong_option": "a) descendentă",
+          "correct_option": "b) ascendentă",
+          "explanation": "Crește pe parcursul ontogenezei."
+        },
+        {
+          "question": "5. Orice act motric implică calitățile motrice: a) doar pe cele de bază; b) cu ponderi diferite; c) fără suplețe; d) doar la adulți",
+          "wrong_option": "a) doar pe cele de bază",
+          "correct_option": "b) cu ponderi diferite",
+          "explanation": "Ponderile variază după sarcină."
+        },
+        {
+          "question": "6. Corectarea deficiențelor fizice prin acțiune segmentară este: a) o limită; b) un rol/importanță; c) o formă de viteză; d) o excepție",
+          "wrong_option": "a) o limită",
+          "correct_option": "b) un rol/importanță",
+          "explanation": "Permite intervenția pe calități deficitare."
+        },
+        {
+          "question": "7. Calitățile motrice specifice sunt: a) identice la toate sporturile; b) combinații ale celor de bază; c) doar izometrice; d) ineducabile",
+          "wrong_option": "a) identice la toate sporturile",
+          "correct_option": "b) combinații ale celor de bază",
+          "explanation": "Adaptate ramurilor sportive."
+        },
+        {
+          "question": "8. Viteza în Figura nr. 1 are tendință preponderent: a) ascendentă; b) descendentă; c) orizontală; d) variabilă",
+          "wrong_option": "a) ascendentă",
+          "correct_option": "c) orizontală",
+          "explanation": "Rămâne relativ constantă în grafic."
+        },
+        {
+          "question": "9. Educarea calităților motrice presupune efort: a) întâmplător; b) sistematic; c) exclusiv pasiv; d) fără SNC",
+          "wrong_option": "a) întâmplător",
+          "correct_option": "b) sistematic",
+          "explanation": "Solicită atenție, memorie și musculatură."
+        },
+        {
+          "question": "10. Interdependența cu deprinderile motrice înseamnă: a) excludere reciprocă; b) sprijin reciproc; c) doar interferență; d) lipsa transferului",
+          "wrong_option": "a) excludere reciprocă",
+          "correct_option": "b) sprijin reciproc",
+          "explanation": "Se favorizează reciproc."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Însușiri ale organismului uman "
+            },
+            {
+              "b": "educabile în ontogeneză"
+            },
+            {
+              "text": " („calități fizice”), concretizate în indici de "
+            },
+            {
+              "b": "forță, viteză, îndemânare și rezistență (I. Șiclovan)"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Categorii, mecanisme și tendințe de evoluție"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Se împart în "
+            },
+            {
+              "b": "calități motrice de bază și specifice ramurilor sportive"
+            },
+            {
+              "text": ", implicând "
+            },
+            {
+              "b": "efort sistematic nervos și muscular"
+            },
+            {
+              "text": ", cu "
+            },
+            {
+              "b": "transfer"
+            },
+            {
+              "text": " sau "
+            },
+            {
+              "b": "interferență"
+            },
+            {
+              "text": " între ele și evoluție diferențiată pe sexe și vârste ("
+            },
+            {
+              "b": "Figura nr. 1"
+            },
+            {
+              "text": ": viteză constantă, forță/rezistență ascendente, îndemânare ușor descendentă, mobilitate descendentă)."
+            }
+          ]
+        },
+        {
+          "type": "trend_chart",
+          "id": "figura-1-cap-11",
+          "title": "Figura nr. 1 — Evoluția aptitudinilor / calităților motrice (5–20 ani)",
+          "subtitle": "Reprezentare grafică orientativă a tendințelor descrise în material (fără valori numerice sau procente care nu apar în sursă).",
+          "caption": "Tendințe orientative 5–20 ani: viteza rămâne relativ constantă (orizontală), forța și rezistența au evoluție ascendentă, îndemânarea ușor descendentă, iar mobilitatea descendentă. Grafic reconstituit ca schemă calitativă — nu conține valori sau procente inventate.",
+          "xAxisLabel": "Vârsta (interval orientativ: 5–20 ani)",
+          "xTicks": [
+            "5 ani",
+            "10 ani",
+            "15 ani",
+            "20 ani"
+          ],
+          "yTopLabel": "Tendință mai ridicată",
+          "yBottomLabel": "Tendință mai scăzută",
+          "series": [
+            {
+              "label": "Forța",
+              "trend": "ascendentă",
+              "color": "#0b63b6",
+              "dash": "",
+              "d": "M 88 228 C 195 212, 315 150, 480 62",
+              "endX": 480,
+              "endY": 62,
+              "labelY": 65
+            },
+            {
+              "label": "Rezistența",
+              "trend": "ascendentă",
+              "color": "#0d9488",
+              "dash": "9,4",
+              "d": "M 88 242 C 200 226, 325 170, 480 96",
+              "endX": 480,
+              "endY": 96,
+              "labelY": 100
+            },
+            {
+              "label": "Viteza",
+              "trend": "relativ constantă",
+              "color": "#b45309",
+              "dash": "3,4",
+              "d": "M 88 158 L 480 158",
+              "endX": 480,
+              "endY": 158,
+              "labelY": 162
+            },
+            {
+              "label": "Îndemânarea",
+              "trend": "ușor descendentă",
+              "color": "#6d28d9",
+              "dash": "12,4,3,4",
+              "d": "M 88 134 C 215 148, 345 172, 480 198",
+              "endX": 480,
+              "endY": 198,
+              "labelY": 202
+            },
+            {
+              "label": "Mobilitatea",
+              "trend": "descendentă",
+              "color": "#c5221f",
+              "dash": "6,4",
+              "d": "M 88 92 C 210 132, 340 190, 480 244",
+              "endX": 480,
+              "endY": 244,
+              "labelY": 248
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Sinteza tendințelor ilustrate în Figura nr. 1 (5–20 ani)"
+        },
+        {
+          "type": "table",
+          "caption": null,
+          "headers": [
+            "Calitate / aptitudine motrică",
+            "Tendință de evoluție (orientativ)"
+          ],
+          "rows": [
+            [
+              "Viteza",
+              "relativ constantă (orizontală)"
+            ],
+            [
+              "Forța",
+              "ascendentă"
+            ],
+            [
+              "Rezistența",
+              "ascendentă"
+            ],
+            [
+              "Îndemânarea",
+              "ușor descendentă"
+            ],
+            [
+              "Mobilitatea",
+              "descendentă"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "code": "11.1",
+      "title": "11.1. Viteza",
+      "theory": [
+        "Capacitatea de a executa acte sau acțiuni motrice cu întregul corp sau segmente într-un timp cât mai scurt. Forme: reacție (simplă, complexă; analiza semnalului durează cel mai mult), execuție, repetiție/frecvență (tempou, ritm), deplasare, accelerare (I. Șiclovan), în regimul altor calități (detentă etc.). Factori: nervos, muscular (fibre albe, ATP/CP), osos, psihic, motric. Procedee: tempouri maximale, supramaximale, submaximale, alternative; durată 5–6 s până la 40–43 s; se planifică la începutul lecției."
+      ],
+      "flashcards": [
+        {
+          "q": "Viteza de reacție",
+          "a": "Simplă sau complexă; analiza semnalului durează cel mai mult."
+        },
+        {
+          "q": "Tempou vs. ritm",
+          "a": "Tempoul = densitatea pe unitatea de timp; ritmul = periodicitatea."
+        },
+        {
+          "q": "Factor muscular",
+          "a": "Fibre albe (rapide), ATP/CP, forță și elasticitate."
+        },
+        {
+          "q": "Procedee metodice",
+          "a": "Maxime (normale), supramaximale (ușurate), submaximale (îngreuiate), alternative."
+        },
+        {
+          "q": "Cerințe în lecție",
+          "a": "Durată ~5–6 s până la 40–43 s; la început, după încălzire."
+        }
+      ],
+      "cloze": [
+        "1. ______ mișcării reprezintă densitatea pe unitatea de timp. [Tempoul] — Explicație: Definiție din subcapitol.",
+        "2. ______ mișcării reprezintă periodicitatea repetării. [Ritmul] — Explicație: Condiție a vitezei de repetiție.",
+        "3. Sursele fosfagene la nivel muscular sunt ATP și ______. [CP] — Explicație: Factor muscular.",
+        "4. Tempourile ______ folosesc condiții ușurate de lucru. [supramaximale] — Explicație: Ex. alergare „la vale”.",
+        "5. Viteza se planifică la ______ lecției. [începutul] — Explicație: Pe fond odihnit, după încălzire."
+      ],
+      "quiz": [
+        "1. Reacția la startul din probele de alergare este: a) complexă; b) simplă; c) de deplasare; d) de accelerare — Răspuns: b. Explicație: Răspuns la excitant cunoscut, inopinant.",
+        "2. Procedeul cel mai frecvent folosit pentru viteză este: a) tempouri submaximale; b) tempouri maximale; c) izometria; d) refuzul — Răspuns: b. Explicație: În condiții normale de lucru.",
+        "3. Alergarea cu împingerea unui partener este exemplu de: a) supramaximal; b) submaximal; c) maximal; d) pasiv — Răspuns: b. Explicație: Condiții ușor îngreuiate.",
+        "4. Coordonarea intermusculară vizează: a) fibrele albe; b) mușchii agoniști și antagoniști; c) lungimea oaselor; d) pauza activă — Răspuns: b. Explicație: Relația dintre grupele musculare.",
+        "5. Durata exercițiilor de viteză este indicată până la: a) 10 s; b) 40–43 s; c) 2 min; d) 10 min — Răspuns: b. Explicație: Limită menționată în cerințe.",
+        "6. Viteza de accelerare este definită de: a) I. Șiclovan; b) A. Dragnea; c) L. Baroga; d) S. Mate-Teodorescu — Răspuns: a. Explicație: Repere din text.",
+        "7. Tempourile alternative combină, de exemplu: a) statice și izometrice; b) maxime și submaximale; c) aerobe și lente; d) pasive și active — Răspuns: b. Explicație: Alternarea intensităților.",
+        "8. Între 10 și 14/15 ani, viteza de reacție poate atinge indici apropiați de: a) preșcolari; b) adulți; c) vârstnici; d) sugari — Răspuns: b. Explicație: Cu instruire adecvată.",
+        "9. Alergarea pe teren plat cu echipament mai ușor aparține tempourilor: a) submaximale; b) supramaximale; c) statice; d) de refacere — Răspuns: b. Explicație: Condiții ușurate.",
+        "10. Pauzele la viteză trebuie să mențină: a) oboseala maximă; b) excitabilitatea optimă a SNC; c) acidoza; d) hipoxia — Răspuns: b. Explicație: Fără scăderea stării de excitabilitate."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Reacția la startul din probele de alergare este: a) complexă; b) simplă; c) de deplasare; d) de accelerare",
+          "wrong_option": "a) complexă",
+          "correct_option": "b) simplă",
+          "explanation": "Răspuns la excitant cunoscut, inopinant."
+        },
+        {
+          "question": "2. Procedeul cel mai frecvent folosit pentru viteză este: a) tempouri submaximale; b) tempouri maximale; c) izometria; d) refuzul",
+          "wrong_option": "a) tempouri submaximale",
+          "correct_option": "b) tempouri maximale",
+          "explanation": "În condiții normale de lucru."
+        },
+        {
+          "question": "3. Alergarea cu împingerea unui partener este exemplu de: a) supramaximal; b) submaximal; c) maximal; d) pasiv",
+          "wrong_option": "a) supramaximal",
+          "correct_option": "b) submaximal",
+          "explanation": "Condiții ușor îngreuiate."
+        },
+        {
+          "question": "4. Coordonarea intermusculară vizează: a) fibrele albe; b) mușchii agoniști și antagoniști; c) lungimea oaselor; d) pauza activă",
+          "wrong_option": "a) fibrele albe",
+          "correct_option": "b) mușchii agoniști și antagoniști",
+          "explanation": "Relația dintre grupele musculare."
+        },
+        {
+          "question": "5. Durata exercițiilor de viteză este indicată până la: a) 10 s; b) 40–43 s; c) 2 min; d) 10 min",
+          "wrong_option": "a) 10 s",
+          "correct_option": "b) 40–43 s",
+          "explanation": "Limită menționată în cerințe."
+        },
+        {
+          "question": "6. Viteza de accelerare este definită de: a) I. Șiclovan; b) A. Dragnea; c) L. Baroga; d) S. Mate-Teodorescu",
+          "wrong_option": "b) A. Dragnea",
+          "correct_option": "a) I. Șiclovan",
+          "explanation": "Repere din text."
+        },
+        {
+          "question": "7. Tempourile alternative combină, de exemplu: a) statice și izometrice; b) maxime și submaximale; c) aerobe și lente; d) pasive și active",
+          "wrong_option": "a) statice și izometrice",
+          "correct_option": "b) maxime și submaximale",
+          "explanation": "Alternarea intensităților."
+        },
+        {
+          "question": "8. Între 10 și 14/15 ani, viteza de reacție poate atinge indici apropiați de: a) preșcolari; b) adulți; c) vârstnici; d) sugari",
+          "wrong_option": "a) preșcolari",
+          "correct_option": "b) adulți",
+          "explanation": "Cu instruire adecvată."
+        },
+        {
+          "question": "9. Alergarea pe teren plat cu echipament mai ușor aparține tempourilor: a) submaximale; b) supramaximale; c) statice; d) de refacere",
+          "wrong_option": "a) submaximale",
+          "correct_option": "b) supramaximale",
+          "explanation": "Condiții ușurate."
+        },
+        {
+          "question": "10. Pauzele la viteză trebuie să mențină: a) oboseala maximă; b) excitabilitatea optimă a SNC; c) acidoza; d) hipoxia",
+          "wrong_option": "a) oboseala maximă",
+          "correct_option": "b) excitabilitatea optimă a SNC",
+          "explanation": "Fără scăderea stării de excitabilitate."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Capacitatea de a executa acte sau acțiuni motrice cu întregul corp sau segmente într-un "
+            },
+            {
+              "b": "timp cât mai scurt"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Forme, factori și procedee metodice"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Forme:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "reacție"
+                },
+                {
+                  "text": " (simplă, complexă; analiza semnalului durează cel mai mult), "
+                },
+                {
+                  "b": "execuție"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "repetiție/frecvență"
+                },
+                {
+                  "text": " (tempou, ritm), "
+                },
+                {
+                  "b": "deplasare"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "accelerare (I. Șiclovan)"
+                },
+                {
+                  "text": ", în regimul altor calități (detentă etc.)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Factori:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "nervos"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "muscular"
+                },
+                {
+                  "text": " (fibre albe, ATP/CP), "
+                },
+                {
+                  "b": "osos"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "psihic"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "motric"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Procedee:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "tempouri maximale, supramaximale, submaximale, alternative"
+                },
+                {
+                  "text": "; durată "
+                },
+                {
+                  "b": "5–6 s până la 40–43 s"
+                },
+                {
+                  "text": "; se planifică la "
+                },
+                {
+                  "b": "începutul lecției"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "11.2",
+      "title": "11.2. Capacitățile coordinative (îndemânarea)",
+      "theory": [
+        "Capacitatea de a efectua acte/acțiuni motrice în condiții variate și neobișnuite, cu eficiență maximă și consum minim de energie. Elemente: coordonare, combinare, diferențiere, echilibru, precizie, orientare spațială/temporală, amplitudine, ambilateralitate. Factori (A. Dragnea, 1993): biologici, motrici, psihologici. Procedee: condiții constante, complexe, variabile. Cerințe: imediat după încălzire, pauze active pentru SNC."
+      ],
+      "flashcards": [
+        {
+          "q": "Condiții constante",
+          "a": "Număr mare de repetări; crește bagajul motric."
+        },
+        {
+          "q": "Condiții complexe",
+          "a": "Sporirea dificultății (spațiu redus, poziții, ritm, adversari)."
+        },
+        {
+          "q": "Condiții variabile",
+          "a": "Săli/suprafețe diferite, jocuri, ștafete, parcursuri aplicative."
+        },
+        {
+          "q": "Locul în lecție",
+          "a": "Imediat după încălzire; pauze cu caracter activ."
+        },
+        {
+          "q": "Particularități de vârstă",
+          "a": "3–6 deprinderi simple; 6–10 coordonare segmentară; 14–18 scădere temporară la complexe."
+        }
+      ],
+      "cloze": [
+        "1. Condițiile ______ se realizează prin număr mare de repetări. [constante] — Explicație: Consolidare inițială.",
+        "2. Condițiile ______ presupun sporirea treptată a dificultății. [complexe] — Explicație: Structuri mai dificile.",
+        "3. Pauzele trebuie să aibă caracter ______ pentru SNC. [activ] — Explicație: Menține starea optimă.",
+        "4. Îndemânarea se abordează imediat după ______. [încălzire] — Explicație: Stare funcțională optimă.",
+        "5. Capacitatea de ______ a mișcării este un factor psihologic. [anticipare] — Explicație: Factor psihologic."
+      ],
+      "quiz": [
+        "1. Exersarea în săli cu dimensiuni diferite aparține procedeului în condiții: a) constante; b) complexe; c) variabile; d) izometrice — Răspuns: c. Explicație: Adaptează la medii variate.",
+        "2. Autorul clasificării factorilor coordinativi menționat în text este: a) I. Șiclovan; b) A. Dragnea; c) Gh. Cârstea; d) L. Baroga — Răspuns: b. Explicație: Clasificare din 1993.",
+        "3. Limitarea spațiului de joc este o variantă a condițiilor: a) constante; b) complexe; c) pasive; d) de refacere — Răspuns: b. Explicație: Crește dificultatea de execuție.",
+        "4. Între 3 și 6 ani se insistă pe: a) forță maximă; b) deprinderi motrice simple; c) rezistență anaerobă; d) izometrie — Răspuns: b. Explicație: Bază motrică timpurie.",
+        "5. Pauzele la îndemânare trebuie să fie: a) pasive și lungi; b) active; c) absente; d) doar după oboseală — Răspuns: b. Explicație: Mențin excitabilitatea SNC.",
+        "6. Orientarea temporală vizează în special: a) forța; b) ritmul și tempoul; c) masa musculară; d) goniometria — Răspuns: b. Explicație: Element component.",
+        "7. Execuția cu segmentul neîndemânatic este exemplu de condiții: a) constante; b) complexe; c) uniforme; d) statice — Răspuns: b. Explicație: Solicită adaptare sporită.",
+        "8. Factorii biologici includ: a) memoria; b) analizatorii; c) motivația; d) voința — Răspuns: b. Explicație: Recepționarea informațiilor.",
+        "9. Perioada 10–14 ani se remarcă prin: a) regres total; b) ameliorarea învățării motrice; c) evitarea jocului; d) numai izometrie — Răspuns: b. Explicație: Stocare și diferențiere temporală.",
+        "10. Consumul energetic la îndemânare trebuie să fie: a) maxim; b) minim; c) constant; d) inexistent — Răspuns: b. Explicație: Eficiență maximă."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Exersarea în săli cu dimensiuni diferite aparține procedeului în condiții: a) constante; b) complexe; c) variabile; d) izometrice",
+          "wrong_option": "a) constante",
+          "correct_option": "c) variabile",
+          "explanation": "Adaptează la medii variate."
+        },
+        {
+          "question": "2. Autorul clasificării factorilor coordinativi menționat în text este: a) I. Șiclovan; b) A. Dragnea; c) Gh. Cârstea; d) L. Baroga",
+          "wrong_option": "a) I. Șiclovan",
+          "correct_option": "b) A. Dragnea",
+          "explanation": "Clasificare din 1993."
+        },
+        {
+          "question": "3. Limitarea spațiului de joc este o variantă a condițiilor: a) constante; b) complexe; c) pasive; d) de refacere",
+          "wrong_option": "a) constante",
+          "correct_option": "b) complexe",
+          "explanation": "Crește dificultatea de execuție."
+        },
+        {
+          "question": "4. Între 3 și 6 ani se insistă pe: a) forță maximă; b) deprinderi motrice simple; c) rezistență anaerobă; d) izometrie",
+          "wrong_option": "a) forță maximă",
+          "correct_option": "b) deprinderi motrice simple",
+          "explanation": "Bază motrică timpurie."
+        },
+        {
+          "question": "5. Pauzele la îndemânare trebuie să fie: a) pasive și lungi; b) active; c) absente; d) doar după oboseală",
+          "wrong_option": "a) pasive și lungi",
+          "correct_option": "b) active",
+          "explanation": "Mențin excitabilitatea SNC."
+        },
+        {
+          "question": "6. Orientarea temporală vizează în special: a) forța; b) ritmul și tempoul; c) masa musculară; d) goniometria",
+          "wrong_option": "a) forța",
+          "correct_option": "b) ritmul și tempoul",
+          "explanation": "Element component."
+        },
+        {
+          "question": "7. Execuția cu segmentul neîndemânatic este exemplu de condiții: a) constante; b) complexe; c) uniforme; d) statice",
+          "wrong_option": "a) constante",
+          "correct_option": "b) complexe",
+          "explanation": "Solicită adaptare sporită."
+        },
+        {
+          "question": "8. Factorii biologici includ: a) memoria; b) analizatorii; c) motivația; d) voința",
+          "wrong_option": "a) memoria",
+          "correct_option": "b) analizatorii",
+          "explanation": "Recepționarea informațiilor."
+        },
+        {
+          "question": "9. Perioada 10–14 ani se remarcă prin: a) regres total; b) ameliorarea învățării motrice; c) evitarea jocului; d) numai izometrie",
+          "wrong_option": "a) regres total",
+          "correct_option": "b) ameliorarea învățării motrice",
+          "explanation": "Stocare și diferențiere temporală."
+        },
+        {
+          "question": "10. Consumul energetic la îndemânare trebuie să fie: a) maxim; b) minim; c) constant; d) inexistent",
+          "wrong_option": "a) maxim",
+          "correct_option": "b) minim",
+          "explanation": "Eficiență maximă."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Capacitatea de a efectua acte/acțiuni motrice în "
+            },
+            {
+              "b": "condiții variate și neobișnuite"
+            },
+            {
+              "text": ", cu "
+            },
+            {
+              "b": "eficiență maximă"
+            },
+            {
+              "text": " și "
+            },
+            {
+              "b": "consum minim de energie"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Elemente, factori, procedee și cerințe metodice"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Elemente:"
+                },
+                {
+                  "text": " coordonare, combinare, diferențiere, echilibru, precizie, orientare spațială/temporală, amplitudine, ambilateralitate."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Factori (A. Dragnea, 1993):"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "biologici, motrici, psihologici"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Procedee:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "condiții constante, complexe, variabile"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Cerințe:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "imediat după încălzire"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "pauze active pentru SNC"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "11.3",
+      "title": "11.3. Forța",
+      "theory": [
+        "Capacitatea de a învinge o rezistență internă sau externă prin contracție musculară (A. Dragnea, 1993). Forme: generală/locală; dinamică (maximă, forță-viteză, rezistență), statică, mixtă; izometrică, pliometrică (cedare), miometrică (învingere); absolută/relativă. Procedee: greutăți/propriul corp (în trepte, în val), circuit (scurt 4–6, mediu 8–9, lung 10–12; contratimp), izometrie (după 14–15 ani, 10–12 s), Power-Training (nu în EFS), eforturi repetate până la refuz. Cerințe (L. Baroga): 11–13 ani max. 30% greutate corporală."
+      ],
+      "flashcards": [
+        {
+          "q": "Pliometrică vs. miometrică",
+          "a": "Pliometrică = cedare (alungire); miometrică = învingere (scurtare)."
+        },
+        {
+          "q": "Circuitul în EFS",
+          "a": "Contratimp (lucru < pauză); scurt 4–6, mediu 8–9, lung 10–12 exerciții."
+        },
+        {
+          "q": "Izometria",
+          "a": "După 14–15 ani; 10–12 s contracție, pauză activă 90–120 s."
+        },
+        {
+          "q": "Varianta „în val”",
+          "a": "Rata de creștere este întotdeauna mai mare decât descreșterea."
+        },
+        {
+          "q": "Cerințe de vârstă",
+          "a": "Preșcolari: fără forță pură; 11–13 ani: max. 30% din greutatea corporală."
+        }
+      ],
+      "cloze": [
+        "1. Forța ______ presupune scurtarea lungimii fibrelor. [miometrică] — Explicație: Regim de învingere.",
+        "2. În circuitul din EFS, timpul de lucru este de regulă ______ decât pauza. [mai mic] — Explicație: Lucru „contratimp”.",
+        "3. Izometria se recomandă de regulă după ______ ani. [14–15] — Explicație: Maturizare adecvată.",
+        "4. La varianta în val, rata de creștere este ______ decât descreșterea. [mai mare] — Explicație: Regula de bază.",
+        "5. Forța ______ ia în considerare greutatea corporală. [relativă] — Explicație: Raportare la greutate."
+      ],
+      "quiz": [
+        "1. Contracția în regim de cedare se numește: a) miometrică; b) pliometrică; c) izometrică; d) statică — Răspuns: b. Explicație: Creșterea lungimii fibrelor.",
+        "2. Un circuit scurt are: a) 4–6 exerciții; b) 8–9 exerciții; c) 10–12 exerciții; d) 15–20 exerciții — Răspuns: a. Explicație: Clasificare după număr.",
+        "3. Pauza maximă la izometrie (90–120 s) trebuie să fie: a) pasivă; b) activă; c) absentă; d) de 10 s — Răspuns: b. Explicație: Susține refacerea.",
+        "4. La 11–13 ani, greutățile sunt de maximum: a) 10%; b) 30% din greutatea corporală; c) 80%; d) 100% — Răspuns: b. Explicație: Normă menționată.",
+        "5. Circuitul pe stații schimbă locul în sensul: a) invers acelor; b) acelor de ceasornic; c) aleator; d) pe diagonală — Răspuns: b. Explicație: Rotație standard.",
+        "6. Procedeul eforturilor repetate până la refuz folosește la începători: a) 35–40%; b) 80–90%; c) 100%; d) 5% — Răspuns: a. Explicație: Încărcare accesibilă.",
+        "7. Forța relativă este raportată la: a) înălțime; b) greutatea corporală; c) vârstă; d) VO2 max — Răspuns: b. Explicație: Indice raportat la masă.",
+        "8. Varianta „valuri mari” apare când ratele sunt: a) foarte diferite; b) apropiate valoric; c) nule; d) negative — Răspuns: b. Explicație: Diferență mică între creștere și descreștere.",
+        "9. La vârsta preșcolară se evită: a) jocul; b) antrenamentul de forță pură; c) alergarea; d) săriturile — Răspuns: b. Explicație: Protejează aparatul locomotor.",
+        "10. Forța generală este vizată preponderent prin: a) izometrie; b) circuit; c) Power-Training; d) refuz — Răspuns: b. Explicație: Angrenează principalele grupe musculare."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Contracția în regim de cedare se numește: a) miometrică; b) pliometrică; c) izometrică; d) statică",
+          "wrong_option": "a) miometrică",
+          "correct_option": "b) pliometrică",
+          "explanation": "Creșterea lungimii fibrelor."
+        },
+        {
+          "question": "2. Un circuit scurt are: a) 4–6 exerciții; b) 8–9 exerciții; c) 10–12 exerciții; d) 15–20 exerciții",
+          "wrong_option": "b) 8–9 exerciții",
+          "correct_option": "a) 4–6 exerciții",
+          "explanation": "Clasificare după număr."
+        },
+        {
+          "question": "3. Pauza maximă la izometrie (90–120 s) trebuie să fie: a) pasivă; b) activă; c) absentă; d) de 10 s",
+          "wrong_option": "a) pasivă",
+          "correct_option": "b) activă",
+          "explanation": "Susține refacerea."
+        },
+        {
+          "question": "4. La 11–13 ani, greutățile sunt de maximum: a) 10%; b) 30% din greutatea corporală; c) 80%; d) 100%",
+          "wrong_option": "a) 10%",
+          "correct_option": "b) 30% din greutatea corporală",
+          "explanation": "Normă menționată."
+        },
+        {
+          "question": "5. Circuitul pe stații schimbă locul în sensul: a) invers acelor; b) acelor de ceasornic; c) aleator; d) pe diagonală",
+          "wrong_option": "a) invers acelor",
+          "correct_option": "b) acelor de ceasornic",
+          "explanation": "Rotație standard."
+        },
+        {
+          "question": "6. Procedeul eforturilor repetate până la refuz folosește la începători: a) 35–40%; b) 80–90%; c) 100%; d) 5%",
+          "wrong_option": "b) 80–90%",
+          "correct_option": "a) 35–40%",
+          "explanation": "Încărcare accesibilă."
+        },
+        {
+          "question": "7. Forța relativă este raportată la: a) înălțime; b) greutatea corporală; c) vârstă; d) VO2 max",
+          "wrong_option": "a) înălțime",
+          "correct_option": "b) greutatea corporală",
+          "explanation": "Indice raportat la masă."
+        },
+        {
+          "question": "8. Varianta „valuri mari” apare când ratele sunt: a) foarte diferite; b) apropiate valoric; c) nule; d) negative",
+          "wrong_option": "a) foarte diferite",
+          "correct_option": "b) apropiate valoric",
+          "explanation": "Diferență mică între creștere și descreștere."
+        },
+        {
+          "question": "9. La vârsta preșcolară se evită: a) jocul; b) antrenamentul de forță pură; c) alergarea; d) săriturile",
+          "wrong_option": "a) jocul",
+          "correct_option": "b) antrenamentul de forță pură",
+          "explanation": "Protejează aparatul locomotor."
+        },
+        {
+          "question": "10. Forța generală este vizată preponderent prin: a) izometrie; b) circuit; c) Power-Training; d) refuz",
+          "wrong_option": "a) izometrie",
+          "correct_option": "b) circuit",
+          "explanation": "Angrenează principalele grupe musculare."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Capacitatea de a învinge o "
+            },
+            {
+              "b": "rezistență internă sau externă"
+            },
+            {
+              "text": " prin "
+            },
+            {
+              "b": "contracție musculară"
+            },
+            {
+              "text": " "
+            },
+            {
+              "b": "(A. Dragnea, 1993)"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Forme, procedee metodice și cerințe de vârstă"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Forme:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "generală/locală"
+                },
+                {
+                  "text": "; "
+                },
+                {
+                  "b": "dinamică"
+                },
+                {
+                  "text": " (maximă, forță-viteză, rezistență), "
+                },
+                {
+                  "b": "statică, mixtă"
+                },
+                {
+                  "text": "; "
+                },
+                {
+                  "b": "izometrică, pliometrică (cedare), miometrică (învingere)"
+                },
+                {
+                  "text": "; "
+                },
+                {
+                  "b": "absolută/relativă"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Procedee:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "greutăți/propriul corp"
+                },
+                {
+                  "text": " (în trepte, în val), "
+                },
+                {
+                  "b": "circuit"
+                },
+                {
+                  "text": " (scurt 4–6, mediu 8–9, lung 10–12; contratimp), "
+                },
+                {
+                  "b": "izometrie"
+                },
+                {
+                  "text": " (după 14–15 ani, 10–12 s), "
+                },
+                {
+                  "b": "Power-Training (nu în EFS)"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "eforturi repetate până la refuz"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Cerințe (L. Baroga):"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "11–13 ani max. 30% greutate corporală"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "11.4",
+      "title": "11.4. Rezistența",
+      "theory": [
+        "Capacitatea de a depune eforturi de durată și intensitate relativ mare fără oboseală sau prin învingerea acesteia (Gh. Cârstea, 2000). Forme: generală (~70%), specifică (regională 1/3–2/3, locală <1/3); anaerobă (alactacidă <10 s, lactacidă 10 s–2 min), aerobă (>2 min). Procedee: volum (uniforme, repetate), intensitate (variabile, progresive), cu intervale. Principii: continuitate, variația volumului, creșterea duratei/distanței, aprecierea progresului; respirație ritmică, expirație amplă."
+      ],
+      "flashcards": [
+        {
+          "q": "Aerobă vs. anaerobă",
+          "a": "Aerobă >2 min; anaerobă alactacidă <10 s, lactacidă 10 s–2 min."
+        },
+        {
+          "q": "Generală / regională / locală",
+          "a": "Generală ~70%; regională 1/3–2/3; locală <1/3 din musculatură."
+        },
+        {
+          "q": "Variabile vs. progresive",
+          "a": "Variabile = creștere și descreștere; progresive = doar creștere."
+        },
+        {
+          "q": "Cerințe la copii",
+          "a": "Prioritate efortului aerob și continuu; evitare glicoliză anaerobă."
+        },
+        {
+          "q": "Respirația",
+          "a": "Ritmică, cu expirație deplină și intensă."
+        }
+      ],
+      "cloze": [
+        "1. Rezistența ______ este specifică eforturilor peste două minute. [aerobă] — Explicație: Filieră oxidativă.",
+        "2. Rezistența regională angrenează între 1/3 și ______ din grupele musculare. [2/3] — Explicație: Pondere musculară.",
+        "3. Eforturile ______ modifică intensitatea în creștere și descreștere. [variabile] — Explicație: Alternanță de intensitate.",
+        "4. La copii se prioritizează efortul ______. [aerob] — Explicație: Adaptare fiziologică.",
+        "5. Principiul ______ presupune planificare pe semestre și ani. [continuității] — Explicație: Programare susținută."
+      ],
+      "quiz": [
+        "1. Rezistența lactacidă corespunde eforturilor între: a) 0–10 s; b) 10 s și 2 min; c) 2–10 min; d) peste 30 min — Răspuns: b. Explicație: Filieră glicolitică.",
+        "2. Rezistența locală angrenează: a) peste 70%; b) 1/3–2/3; c) mai puțin de 1/3; d) 100% — Răspuns: c. Explicație: Grupă musculară restrânsă.",
+        "3. Fibre favorabile rezistenței aerobe sunt: a) albe; b) lente (roșii); c) intermediare; d) niciunele — Răspuns: b. Explicație: Bogate în mioglobină și mitocondrii.",
+        "4. Eforturile progresive modifică intensitatea: a) doar în sens de creștere; b) doar în sens de descreștere; c) alternativ; d) nu o modifică — Răspuns: a. Explicație: Creștere treptată.",
+        "5. Capacitatea aerobă crește progresiv până la: a) 6–7 ani; b) 10–12 ani; c) 18–20 ani; d) 30 ani — Răspuns: b. Explicație: Repere de vârstă.",
+        "6. Principiul care impune evidență strictă a efectelor este: a) continuitatea; b) aprecierea continuă a progresului; c) izometria; d) transferul — Răspuns: b. Explicație: Ajustează planificarea.",
+        "7. Rezistența de durată lungă depășește: a) 10 min; b) 20 min; c) 30 min; d) 2 min — Răspuns: c. Explicație: Clasificare după durată.",
+        "8. În jocul sportiv, pentru rezistență se pot folosi: a) reprize mai scurte și ritm crescut; b) pauze de 30 min; c) lipsa mingii; d) doar statice — Răspuns: a. Explicație: Menține intensitatea.",
+        "9. Factorul metabolic al rezistenței aerobe include: a) glicogen și lipide; b) ATP exclusiv; c) acid uric; d) calciu — Răspuns: a. Explicație: Rezerve energetice.",
+        "10. La copii se evită solicitarea intensă a: a) sistemului cardiovascular; b) glicolizei anaerobe; c) respirației; d) mersului — Răspuns: b. Explicație: Metodă continuă preferată."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Rezistența lactacidă corespunde eforturilor între: a) 0–10 s; b) 10 s și 2 min; c) 2–10 min; d) peste 30 min",
+          "wrong_option": "a) 0–10 s",
+          "correct_option": "b) 10 s și 2 min",
+          "explanation": "Filieră glicolitică."
+        },
+        {
+          "question": "2. Rezistența locală angrenează: a) peste 70%; b) 1/3–2/3; c) mai puțin de 1/3; d) 100%",
+          "wrong_option": "a) peste 70%",
+          "correct_option": "c) mai puțin de 1/3",
+          "explanation": "Grupă musculară restrânsă."
+        },
+        {
+          "question": "3. Fibre favorabile rezistenței aerobe sunt: a) albe; b) lente (roșii); c) intermediare; d) niciunele",
+          "wrong_option": "a) albe",
+          "correct_option": "b) lente (roșii)",
+          "explanation": "Bogate în mioglobină și mitocondrii."
+        },
+        {
+          "question": "4. Eforturile progresive modifică intensitatea: a) doar în sens de creștere; b) doar în sens de descreștere; c) alternativ; d) nu o modifică",
+          "wrong_option": "b) doar în sens de descreștere",
+          "correct_option": "a) doar în sens de creștere",
+          "explanation": "Creștere treptată."
+        },
+        {
+          "question": "5. Capacitatea aerobă crește progresiv până la: a) 6–7 ani; b) 10–12 ani; c) 18–20 ani; d) 30 ani",
+          "wrong_option": "a) 6–7 ani",
+          "correct_option": "b) 10–12 ani",
+          "explanation": "Repere de vârstă."
+        },
+        {
+          "question": "6. Principiul care impune evidență strictă a efectelor este: a) continuitatea; b) aprecierea continuă a progresului; c) izometria; d) transferul",
+          "wrong_option": "a) continuitatea",
+          "correct_option": "b) aprecierea continuă a progresului",
+          "explanation": "Ajustează planificarea."
+        },
+        {
+          "question": "7. Rezistența de durată lungă depășește: a) 10 min; b) 20 min; c) 30 min; d) 2 min",
+          "wrong_option": "a) 10 min",
+          "correct_option": "c) 30 min",
+          "explanation": "Clasificare după durată."
+        },
+        {
+          "question": "8. În jocul sportiv, pentru rezistență se pot folosi: a) reprize mai scurte și ritm crescut; b) pauze de 30 min; c) lipsa mingii; d) doar statice",
+          "wrong_option": "b) pauze de 30 min",
+          "correct_option": "a) reprize mai scurte și ritm crescut",
+          "explanation": "Menține intensitatea."
+        },
+        {
+          "question": "9. Factorul metabolic al rezistenței aerobe include: a) glicogen și lipide; b) ATP exclusiv; c) acid uric; d) calciu",
+          "wrong_option": "b) ATP exclusiv",
+          "correct_option": "a) glicogen și lipide",
+          "explanation": "Rezerve energetice."
+        },
+        {
+          "question": "10. La copii se evită solicitarea intensă a: a) sistemului cardiovascular; b) glicolizei anaerobe; c) respirației; d) mersului",
+          "wrong_option": "a) sistemului cardiovascular",
+          "correct_option": "b) glicolizei anaerobe",
+          "explanation": "Metodă continuă preferată."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Capacitatea de a depune "
+            },
+            {
+              "b": "eforturi de durată și intensitate relativ mare"
+            },
+            {
+              "text": " fără oboseală sau prin învingerea acesteia "
+            },
+            {
+              "b": "(Gh. Cârstea, 2000)"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Forme, procedee metodice și principii"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Forme:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "generală (~70%)"
+                },
+                {
+                  "text": ", specifică ("
+                },
+                {
+                  "b": "regională 1/3–2/3"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "locală <1/3"
+                },
+                {
+                  "text": "); "
+                },
+                {
+                  "b": "anaerobă"
+                },
+                {
+                  "text": " (alactacidă <10 s, lactacidă 10 s–2 min), "
+                },
+                {
+                  "b": "aerobă (>2 min)"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Procedee:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "volum"
+                },
+                {
+                  "text": " (uniforme, repetate), "
+                },
+                {
+                  "b": "intensitate"
+                },
+                {
+                  "text": " (variabile, progresive), "
+                },
+                {
+                  "b": "cu intervale"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Principii:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "continuitate"
+                },
+                {
+                  "text": ", variația volumului, creșterea duratei/distanței, aprecierea progresului; "
+                },
+                {
+                  "b": "respirație ritmică, expirație amplă"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Repere de clasificare (pondere musculară și filieră energetică)"
+        },
+        {
+          "type": "table",
+          "caption": null,
+          "headers": [
+            "Criteriu / Formă",
+            "Reper din material"
+          ],
+          "rows": [
+            [
+              "Generală",
+              "~70%"
+            ],
+            [
+              "Specifică — regională",
+              "1/3–2/3"
+            ],
+            [
+              "Specifică — locală",
+              "<1/3"
+            ],
+            [
+              "Anaerobă alactacidă",
+              "<10 s"
+            ],
+            [
+              "Anaerobă lactacidă",
+              "10 s–2 min"
+            ],
+            [
+              "Aerobă",
+              ">2 min"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "code": "11.5",
+      "title": "11.5. Suplețea",
+      "theory": [
+        "Capacitatea de a efectua acte motrice cu amplitudine mare (activ sau pasiv), la granița dintre aptitudinile condiționale și coordinative; cuprinde mobilitatea articulară (grade) și elasticitatea musculară. Forme: generală, specifică, activă, pasivă, mixtă. Metode: active, pasive (3–10 s), antrenament autogen, stretching (3 trepte, respirație lentă și continuă). Cerințe: întâi pasiv apoi activ; serii de 10–15 repetări; încălzire prealabilă; fără oboseală; valori maxime menționate la 15–16 ani."
+      ],
+      "flashcards": [
+        {
+          "q": "Componență",
+          "a": "Mobilitate articulară (grade) și elasticitate musculară."
+        },
+        {
+          "q": "Ordinea în instruire",
+          "a": "Mai întâi aspectele pasive, apoi cele active."
+        },
+        {
+          "q": "Stretching",
+          "a": "3 trepte (contracție statică, relaxare, întindere lentă); respirație continuă."
+        },
+        {
+          "q": "Dozare și limite",
+          "a": "Serii de 10–15 repetări; fără oboseală; oprire la dureri persistente."
+        },
+        {
+          "q": "Măsurare",
+          "a": "Goniometru, bandă metrică, raportor."
+        }
+      ],
+      "cloze": [
+        "1. Mobilitatea articulară se măsoară în ______. [grade] — Explicație: Unitate de măsură.",
+        "2. Mai întâi se urmărește prelucrarea aspectelor ______ și apoi a celor active. [pasive] — Explicație: Cerință în instruire.",
+        "3. Seriile includ de regulă ______ repetări. [10–15] — Explicație: Dozare orientativă.",
+        "4. Exercițiile nu se fac pe fond de ______. [oboseală] — Explicație: Previne întinderile/ruperile.",
+        "5. Stretching-ul are la bază acțiunea musculară în ______ trepte. [trei] — Explicație: Contracție, relaxare, întindere."
+      ],
+      "quiz": [
+        "1. Ordinea corectă în instruire este: a) active apoi pasive; b) pasive apoi active; c) doar stretching; d) doar izometrie — Răspuns: b. Explicație: Pregătește amplitudinea.",
+        "2. Seriile pentru dezvoltarea supleței includ de regulă: a) 2–3 repetări; b) 10–15 repetări; c) 50–100 repetări; d) 1 repetare — Răspuns: b. Explicație: Creștere treptată a amplitudinii.",
+        "3. Exercițiile de suplețe NU se administrează: a) cu încălzire; b) pe fond de oboseală; c) zilnic; d) în sezon cald — Răspuns: b. Explicație: Evită leziunile musculare.",
+        "4. Valori mai mari ale mobilității se întâlnesc la: a) sexul masculin; b) sexul feminin; c) vârstnici; d) dimineața devreme — Răspuns: b. Explicație: Diferență de sex.",
+        "5. Metodele pasive mențin poziția, în general: a) 3–10 s; b) 2 min; c) 5 min; d) 0 s — Răspuns: a. Explicație: Cu partener, aparat sau propriul corp.",
+        "6. În timpul stretching-ului, respirația este: a) apnee; b) lentă, profundă, continuă; c) sacadată; d) blocată — Răspuns: b. Explicație: Fără apnee.",
+        "7. Care este un efect al lipsei de suplețe? a) creșterea vitezei; b) apariția accidentărilor; c) scăderea oboselii; d) forță maximă — Răspuns: b. Explicație: Limitează amplitudinea.",
+        "8. Între 6 și 10 ani se recomandă mobilitatea articulațiilor: a) gleznei; b) coxo-femurale și scapulo-humerale; c) pumnului; d) mandibulei — Răspuns: b. Explicație: Articulații mari.",
+        "9. Limita dozării în lecție este până la: a) durere acută; b) ușoară durere; c) refuz; d) epuizare — Răspuns: b. Explicație: Depășirea duce la sistare.",
+        "10. Mobilitatea articulară se măsoară în: a) kg; b) grade; c) jouli; d) wați — Răspuns: b. Explicație: Unghiuri articulare."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Ordinea corectă în instruire este: a) active apoi pasive; b) pasive apoi active; c) doar stretching; d) doar izometrie",
+          "wrong_option": "a) active apoi pasive",
+          "correct_option": "b) pasive apoi active",
+          "explanation": "Pregătește amplitudinea."
+        },
+        {
+          "question": "2. Seriile pentru dezvoltarea supleței includ de regulă: a) 2–3 repetări; b) 10–15 repetări; c) 50–100 repetări; d) 1 repetare",
+          "wrong_option": "a) 2–3 repetări",
+          "correct_option": "b) 10–15 repetări",
+          "explanation": "Creștere treptată a amplitudinii."
+        },
+        {
+          "question": "3. Exercițiile de suplețe NU se administrează: a) cu încălzire; b) pe fond de oboseală; c) zilnic; d) în sezon cald",
+          "wrong_option": "a) cu încălzire",
+          "correct_option": "b) pe fond de oboseală",
+          "explanation": "Evită leziunile musculare."
+        },
+        {
+          "question": "4. Valori mai mari ale mobilității se întâlnesc la: a) sexul masculin; b) sexul feminin; c) vârstnici; d) dimineața devreme",
+          "wrong_option": "a) sexul masculin",
+          "correct_option": "b) sexul feminin",
+          "explanation": "Diferență de sex."
+        },
+        {
+          "question": "5. Metodele pasive mențin poziția, în general: a) 3–10 s; b) 2 min; c) 5 min; d) 0 s",
+          "wrong_option": "b) 2 min",
+          "correct_option": "a) 3–10 s",
+          "explanation": "Cu partener, aparat sau propriul corp."
+        },
+        {
+          "question": "6. În timpul stretching-ului, respirația este: a) apnee; b) lentă, profundă, continuă; c) sacadată; d) blocată",
+          "wrong_option": "a) apnee",
+          "correct_option": "b) lentă, profundă, continuă",
+          "explanation": "Fără apnee."
+        },
+        {
+          "question": "7. Care este un efect al lipsei de suplețe? a) creșterea vitezei; b) apariția accidentărilor; c) scăderea oboselii; d) forță maximă",
+          "wrong_option": "a) creșterea vitezei",
+          "correct_option": "b) apariția accidentărilor",
+          "explanation": "Limitează amplitudinea."
+        },
+        {
+          "question": "8. Între 6 și 10 ani se recomandă mobilitatea articulațiilor: a) gleznei; b) coxo-femurale și scapulo-humerale; c) pumnului; d) mandibulei",
+          "wrong_option": "a) gleznei",
+          "correct_option": "b) coxo-femurale și scapulo-humerale",
+          "explanation": "Articulații mari."
+        },
+        {
+          "question": "9. Limita dozării în lecție este până la: a) durere acută; b) ușoară durere; c) refuz; d) epuizare",
+          "wrong_option": "a) durere acută",
+          "correct_option": "b) ușoară durere",
+          "explanation": "Depășirea duce la sistare."
+        },
+        {
+          "question": "10. Mobilitatea articulară se măsoară în: a) kg; b) grade; c) jouli; d) wați",
+          "wrong_option": "a) kg",
+          "correct_option": "b) grade",
+          "explanation": "Unghiuri articulare."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Capacitatea de a efectua acte motrice cu "
+            },
+            {
+              "b": "amplitudine mare (activ sau pasiv)"
+            },
+            {
+              "text": ", la granița dintre aptitudinile condiționale și coordinative; cuprinde "
+            },
+            {
+              "b": "mobilitatea articulară (grade)"
+            },
+            {
+              "text": " și "
+            },
+            {
+              "b": "elasticitatea musculară"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Forme, metode și cerințe metodice"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Forme:"
+                },
+                {
+                  "text": " generală, specifică, activă, pasivă, mixtă."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Metode:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "active"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "pasive (3–10 s)"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "antrenament autogen"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "stretching"
+                },
+                {
+                  "text": " (3 trepte, respirație lentă și continuă)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Cerințe:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "întâi pasiv apoi activ"
+                },
+                {
+                  "text": "; serii de "
+                },
+                {
+                  "b": "10–15 repetări"
+                },
+                {
+                  "text": "; "
+                },
+                {
+                  "b": "încălzire prealabilă"
+                },
+                {
+                  "text": "; "
+                },
+                {
+                  "b": "fără oboseală"
+                },
+                {
+                  "text": "; valori maxime menționate la "
+                },
+                {
+                  "b": "15–16 ani"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "lesson_item_map": {
@@ -10231,7 +11705,56 @@ window.ITIT_CUPRINS_DATA = {
     "cap-11-sub-037": "10.2",
     "cap-11-sub-038": "10.2",
     "cap-11-sub-039": "10.2",
-    "cap-11-sub-040": "10.2"
+    "cap-11-sub-040": "10.2",
+    "cap-12-sub-001": "11",
+    "cap-12-sub-002": "11",
+    "cap-12-sub-003": "11.1",
+    "cap-12-sub-004": "11.1",
+    "cap-12-sub-005": "11.1",
+    "cap-12-sub-006": "11.1",
+    "cap-12-sub-007": "11.1",
+    "cap-12-sub-008": "11.1",
+    "cap-12-sub-009": "11.1",
+    "cap-12-sub-010": "11.1",
+    "cap-12-sub-011": "11.1",
+    "cap-12-sub-012": "11.1",
+    "cap-12-sub-013": "11.1",
+    "cap-12-sub-014": "11.1",
+    "cap-12-sub-015": "11.1",
+    "cap-12-sub-016": "11.1",
+    "cap-12-sub-017": "11.1",
+    "cap-12-sub-018": "11.1",
+    "cap-12-sub-020": "11.1",
+    "cap-12-sub-021": "11.2",
+    "cap-12-sub-022": "11.2",
+    "cap-12-sub-023": "11.2",
+    "cap-12-sub-025": "11.2",
+    "cap-12-sub-026": "11.2",
+    "cap-12-sub-028": "11.2",
+    "cap-12-sub-029": "11.3",
+    "cap-12-sub-030": "11.3",
+    "cap-12-sub-031": "11.3",
+    "cap-12-sub-033": "11.3",
+    "cap-12-sub-034": "11.3",
+    "cap-12-sub-035": "11.3",
+    "cap-12-sub-036": "11.3",
+    "cap-12-sub-037": "11.3",
+    "cap-12-sub-039": "11.3",
+    "cap-12-sub-041": "11.3",
+    "cap-12-sub-042": "11.4",
+    "cap-12-sub-043": "11.4",
+    "cap-12-sub-044": "11.4",
+    "cap-12-sub-046": "11.4",
+    "cap-12-sub-047": "11.4",
+    "cap-12-sub-048": "11.4",
+    "cap-12-sub-049": "11.4",
+    "cap-12-sub-050": "11.4",
+    "cap-12-sub-051": "11.5",
+    "cap-12-sub-052": "11.5",
+    "cap-12-sub-053": "11.5",
+    "cap-12-sub-055": "11.5",
+    "cap-12-sub-056": "11.5",
+    "cap-12-sub-057": "11.5"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -10999,5 +12522,6 @@ window.ITIT_CUPRINS_DATA = {
   "source_content_extra": "Idealul si functiile educatiei fizice.docx",
   "source_content_extra_cap3_6": "Capitole 3-6.docx",
   "source_content_extra_cap7_9": "capitole7-9.docx",
-  "source_content_extra_cap10": "capitol10.docx"
+  "source_content_extra_cap10": "capitol10.docx",
+  "source_content_extra_cap11": "capitol11_V2.docx"
 };
