@@ -3510,6 +3510,348 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "b) se adresează tuturor oamenilor",
           "explanation": "Nu depinde de vârstă, sex, rasă etc."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "\"activitatea care valorifică sistematic ansamblul formelor de practicare a exercițiilor fizice în scopul măririi, în principal, a potențialului biologic al omului conform cerințelor sociale\"."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "CARACTERISTICI FUNDAMENTALE:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "este "
+                },
+                {
+                  "b": "fiziologică"
+                },
+                {
+                  "text": " prin natura exercițiilor;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "este "
+                },
+                {
+                  "b": "pedagogică"
+                },
+                {
+                  "text": " prin metodă;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "este "
+                },
+                {
+                  "b": "biologică"
+                },
+                {
+                  "text": " prin efecte;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "este "
+                },
+                {
+                  "b": "socială"
+                },
+                {
+                  "text": " prin organizare."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "PARTICULARITĂȚI:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Se desfășoară în două modalități: ca "
+                },
+                {
+                  "b": "proces instructiv educativ bilateral"
+                },
+                {
+                  "text": " și ca "
+                },
+                {
+                  "b": "activitate independentă"
+                },
+                {
+                  "text": " unde este necesară prezența celor doi factori: educatorul și educații;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Cele mai multe referiri teoretico-metodice vizează educația fizică ca "
+                },
+                {
+                  "b": "proces instructiv-educativ bilateral"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Ca proces instructiv-educativ bilateral,"
+            },
+            {
+              "text": " educația fizică se desfășoară în timp, permanent și sistematic. Acest proces are o \"intrare\" și o \"ieșire\", între care se desfășoară activitatea propriu-zisă, adică are loc prelucrarea subiecților."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Prelucrarea este realizată de către cel care conduce procesul instructiv-educativ, în majoritatea cazurilor acesta fiind profesor de specialitate. "
+            },
+            {
+              "b": "Conducătorul"
+            },
+            {
+              "text": " are responsabilități precise asupra acestui proces. El trebuie să fie competent, să fie capacitat cu cunoștințe și metodologie pentru a putea să facă o prelucrare cât mai corectă a subiecților intrați în procesul respectiv."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Elevii,"
+            },
+            {
+              "text": " trebuie să fie atenți și să încerce prin efort fizic și intelectual să-și însușească ceea ce este transmis de conducătorul procesului instructiv-educativ. Aceasta nu se poate realiza decât prin "
+            },
+            {
+              "b": "participarea conștientă și activă"
+            },
+            {
+              "text": " a subiecților."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Ca activitate independentă realizată individual sau în grup,"
+            },
+            {
+              "text": " educația fizică se desfășoară numai în timpul liber al subiecților și în absența fizică a conducătorului procesului bilateral. Această activitate independentă de educație fizică trebuie, însă, să fie bine pregătită în cadrul procesului instructiv-educativ ."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "urmărește \"cultivarea\", creșterea, educarea, formarea, învățarea, consolidarea, perfecționarea "
+                },
+                {
+                  "b": "capacităților fizice ale oamenilor"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Educatia fizica are un "
+                },
+                {
+                  "b": "caracter predominant formativ"
+                },
+                {
+                  "text": " (în sensul ca, face pregatire pentru \"viata\"), nefiind exclus - ba chiar recomandat, din ce în ce mai mult - "
+                },
+                {
+                  "b": "caracterul competitiv"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "SUBSISTEME"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Educația fizică are mai multe subsisteme, determinate, în principal, de "
+            },
+            {
+              "b": "ontogeneza umană"
+            },
+            {
+              "text": ". Este vorba de:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "educația fizică a tinerei generații "
+                },
+                {
+                  "text": "(preșcolară, școlară și universitară);"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică militară"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică profesională"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică a adulților"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică a vârstei a treia"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică independent "
+                },
+                {
+                  "text": "(autoeducatia)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "ALTE CARACTERISTICI"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Alte câteva caracteristici ale educației fizice trebuie să fie menționate, pentru o analiză comparativă cu celelalte activități motrice fundamentale din domeniu (antrenament sportiv, activități competițional-sportive, activități specifice de timp liber, activități motrice recuperatorii sau, mai bine preventive etc.)."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Educația fizică este "
+                },
+                {
+                  "b": "accesibilă tuturor oamenilor"
+                },
+                {
+                  "text": ", indiferent de starea de sănătate, vârstă, ocupație, sex, rasă, credință religioasă, apartenență politică, etnie, zonă social-economică sau geografică etc."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Educația fizică are un "
+                },
+                {
+                  "b": "predominant caracter formativ"
+                },
+                {
+                  "text": ", în sensul că pregătește subiecții pentru viață, pentru necesitățile existenței cotidiene din ontogeneză. Ea se adresează, cu precădere, corpului uman (în sens de armonie a dezvoltării, rezistenței cardio-respiratorii la eforturile fizice etc.), calităților motrice ale practicantului exercițiilor fizice, deprinderilor și priceperilor motrice de bază și utilitar-aplicative, sau probelor sportive"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Educația fizică dispune de un "
+                },
+                {
+                  "b": "număr foarte mare de exerciții fizice"
+                },
+                {
+                  "text": ". În diferitele sale forme de organizare, educația fizică \"operează\" cu: exerciții pentru influențarea dezvoltării corecte și armonioase a corpului subiecților, exerciții pentru dezvoltarea calităților motrice, exerciții din deprinderile și priceperile motrice, exerciții din gimnastica aerobică, exerciții de stretching, exerciții din dansuri populare sau sportive etc."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -3638,6 +3980,310 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "b) sporturi pentru femei",
           "explanation": "Menționată în clasificarea după sex."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Este "
+            },
+            {
+              "b": "activitatea de întrecere"
+            },
+            {
+              "text": " constituita dintr-un ansamblu de acțiuni motrice diferențiate pe ramuri de sport, desfasurata intr-un cadru instituționalizat sau independent, prin care se caută perfecționarea posibilităților morfo-funcționale si psihice, concretizate in performante obținute in competiții, ca: "
+            },
+            {
+              "b": "record, depășire proprie sau a partenerilor"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Sportul este deosebit de complex, atât sub aspectul structurii cat și al funcțiilor:"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "CA STRUCTURA:"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "remarcăm cele patru subsisteme ale sale:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "start": 1,
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "sportul pentru tineret"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sportul pentru toti"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sportul de competitie"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sportul de inalt nivel (profesionist)"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Intre cele patru subsisteme exista legături evidențe și logice, dar și Diferențe specifice, inclusiv din punct de vedere al caracteristicilor competitiei."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "CA FUNCȚII ALE SPORTULUI:"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "mentionam următoarele:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "contribuțiile la "
+                },
+                {
+                  "b": "dezvoltarea fizică armoniaosa"
+                },
+                {
+                  "text": " a practicantilor (daca fenomenul este dirijat științific);"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "contributie la "
+                },
+                {
+                  "b": "dezvoltarea gustului specific și specializat"
+                },
+                {
+                  "text": " al omului – practicant sau spectator – pentru mișcare și practicare a unor ramuri sau probe sportive;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "contributie la "
+                },
+                {
+                  "b": "integrarea socială"
+                },
+                {
+                  "text": " a practicantilor."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Sportul are ca trăsătura fundamentala "
+            },
+            {
+              "b": "competitia"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "El are prin aceasta un "
+            },
+            {
+              "b": "caracter preponderent competitiv"
+            },
+            {
+              "text": ", nefiind exclus însă "
+            },
+            {
+              "b": "caracterul formativ"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Competitia este prezentă în toate subsistemele sau eșaloanele sportului, având caracteristici diferențiale."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Sportul se clasifica"
+            },
+            {
+              "text": " în multe feluri, dupăcriterii diferite și numeroase. Nici o alta clasificare nu poate și absolutizata și nu exista o ierarhizare a acestor clasificari. Iata de exemplu, cateva clasificari:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "sportul "
+                },
+                {
+                  "b": "pentru barbati"
+                },
+                {
+                  "text": " (asa cum au fost initial concepute), "
+                },
+                {
+                  "b": "pentru femei"
+                },
+                {
+                  "text": " (gimnastica ritmica, inotul sincronic, etc.) și "
+                },
+                {
+                  "b": "pentru ambele sexe"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sporturi clasice, moderne și contemporane"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sporturi olimpice și neolimpice"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sporturi naționale"
+                },
+                {
+                  "text": " (la noi oina și tranta) și "
+                },
+                {
+                  "b": "internaționale"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sporturi individuale, pe echipe și mixte"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "sporturi cu "
+                },
+                {
+                  "b": "carcater motric"
+                },
+                {
+                  "text": " (majoritatea) și cu "
+                },
+                {
+                  "b": "caracter amotric"
+                },
+                {
+                  "text": " (sah, aeromodelism, etc.)."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -3749,6 +4395,155 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) doar igiena",
           "correct_option": "a) rezultate înalte competitive",
           "explanation": "Performanța competitivă."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Antrenamentul sportiv"
+            },
+            {
+              "text": " este \"procesul instructiv - educativ bilateral, desfășurat sistematic și continuu gradat de adaptare a organismului omenesc la eforturi fizice și psihice intense, în scopul obținerii de rezultate înalte într-una din formele de practicare competitivă a exercițiilor fizice \"."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "se adresează unui număr mic de indivizi;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "beneficiază de un număr redus de exerciții, dar aceste mijloace sunt specifice, perfecționate uneori până la virtuozitate;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "calitățile și deprinderile și priceperile motrice, parametrii efortului fizic se desfășoară la un înalt nivel față de educația fizică;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "are două laturi: "
+                },
+                {
+                  "b": "instruirea"
+                },
+                {
+                  "text": " și "
+                },
+                {
+                  "b": "educația"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Tendințe manifestate în cadrul antrenamentelor în sportul contemporan"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "menținerea unor "
+                },
+                {
+                  "b": "volume de efort raționale (optime)"
+                },
+                {
+                  "text": " care să asigure progresul și, mai ales, caracterul relativ extensiv necesar acumulărilor pentru stabilitatea formei sportive;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "perfecționarea "
+                },
+                {
+                  "b": "strategiilor de selecție"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "creșterea considerabilă a "
+                },
+                {
+                  "b": "intensității eforturilor de antrenament"
+                },
+                {
+                  "text": ","
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "creșterea ponderii "
+                },
+                {
+                  "b": "pregătirii integrale a sportivilor"
+                },
+                {
+                  "text": " în dauna pregătirii cu mijloace de bază și specifice."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "utilizarea în mai mare măsură a "
+                },
+                {
+                  "b": "trenajoarelor, dispozitivelor, simulatoarelor"
+                },
+                {
+                  "text": " etc."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "conducerea antrenamentului și competițiilor de către o "
+                },
+                {
+                  "b": "echipă de specialiști"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3864,6 +4659,159 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "b) organismul sănătos la diferite vârste",
           "explanation": "Cât mai apropiate de valorile vârstei."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Prin "
+            },
+            {
+              "b": "dezvoltarea fizică"
+            },
+            {
+              "text": " se înțelege \"rezultatul, precum și acțiunea îndreptată spre influențarea creșterii corecte și armonioase a organismului uman, concretizată în indici morfologici (somatici) și funcționali calitativ și proporționali, cât mai apropiați de valorile atribuite în acest sens organismului sănătos la diferite vârste \"."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "CATEGORII DE INDICI:"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Dezvoltarea fizică/corporală presupune, două categorii de indici:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "start": 1,
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "somatici/morfologici"
+                },
+                {
+                  "text": " - care se văd, se observă cu \"ochiul liber\" sau se obțin prin măsurare: înălțimea corporală, greutatea corporală, perimetrele și diametrele la anumite niveluri corporale, lungimea segmentelor corpului etc.;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "funcționali/fiziologici"
+                },
+                {
+                  "text": " - care nu se văd cu \"ochiul liber\", dar care constituie \"motorul\" organismului uman (dacă pe ceilalți indici îi acceptăm, metodologic vorbind, în postura de \"caroserie\" a organismului uman!) și care se obțin numai prin măsurare: frecvența cardiacă, frecvența respiratorie, capacitatea vitală/respiratorie, tensiunea arterială etc."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "OBIECTIVE PRINCIPALE:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "armonie între cele două categoric de indici"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "armonie/proporționalitate"
+                },
+                {
+                  "text": " în interiorul indicilor somatici/morfologici (raportul dintre înălțimea și greutatea corporală);"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "armonie între indicii funcționali/fiziologici"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "menținerea unui "
+                },
+                {
+                  "b": "tonus muscular optim"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "obținerea și menținerea unei "
+                },
+                {
+                  "b": "atitudini corporale corecte"
+                },
+                {
+                  "text": ", atât în actele motrice statice, cât și în cele dinamice;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "prevenirea"
+                },
+                {
+                  "text": " atitudinilor și deficiențelor fizice;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "corectarea"
+                },
+                {
+                  "text": " tuturor atitudinilor fizice deficiente și a unor deficiențe fizice"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educarea marilor funcții ale organismului"
+                },
+                {
+                  "text": ", dar în mod special a "
+                },
+                {
+                  "b": "funcției respiratorii"
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -3915,6 +4863,49 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) capacitate psiho-motrică",
           "explanation": "Menționată în text."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Prin "
+            },
+            {
+              "b": "capacitatea motrică"
+            },
+            {
+              "text": " se înțelege ansamblul posibilităților motrice naturale și dobândite prin care se pot realiza eforturi variate că structură și dozare. Capacitatea motrică este un "
+            },
+            {
+              "b": "potențial uman dinamic"
+            },
+            {
+              "text": " (progresiv sau regresiv în ontogeneză) dat de unitatea dialectică dintre calitățile și deprinderile sau priceperile motrice \"."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Capacitatea motrică mai este denumită și "
+            },
+            {
+              "b": "“capacitate fizică”"
+            },
+            {
+              "text": " sau "
+            },
+            {
+              "b": "capacitate psiho-motrică"
+            }
+          ]
+        }
       ]
     },
     {
@@ -3962,6 +4953,58 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "b) pe parcursul vieții individuale",
           "explanation": "Dezvoltare individuală."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Sunt "
+            },
+            {
+              "b": "acțiuni motrice umane"
+            },
+            {
+              "text": " însușite pe parcursul vieții individuale ("
+            },
+            {
+              "b": "ontogeneză"
+            },
+            {
+              "text": "), prin "
+            },
+            {
+              "b": "exersare conștientă și sistematică"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Se formează/însușesc atât în "
+            },
+            {
+              "b": "practica vieții"
+            },
+            {
+              "text": " (mai ales unele din deprinderile de bază și utilitar-aplicative: mers, alergare, transport de obiecte/ \"greutăți\", săritură etc.), dar și în "
+            },
+            {
+              "b": "procese instructiv-educative special organizate"
+            },
+            {
+              "text": ", de tip educație fizică sau antrenament sportiv (mai ales deprinderile specifice sporturilor: pase, dribling, rostogoliri, aruncări la poartă sau la coș, șuturi la poartă, lovituri de atac la volei etc.)."
+            }
+          ]
+        }
       ]
     },
     {
@@ -4008,6 +5051,55 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) forța maximă",
           "correct_option": "a) măiestria motrică",
           "explanation": "Mai ales în situații competitive."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Priceperile motrice"
+            },
+            {
+              "text": " denumite și "
+            },
+            {
+              "b": "“abilitati”"
+            },
+            {
+              "text": " sunt actiuni motrice insusite in ontogeneza umana, prin exersare sistemamtica, constand in capacitatea de folosire eficienta a deprinderilor motrice cunoscute in "
+            },
+            {
+              "b": "conditii variabile si neprevazute"
+            },
+            {
+              "text": ". Exprima maiestria motrica a indivizilor umani, mai ales in situatii competitive."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Priceperile motrice sunt "
+            },
+            {
+              "b": "componente neautomatizate"
+            },
+            {
+              "text": " ale activității motrice voluntare umane, deoarece sunt dependente de condiții variabile, nestandardizate. Principala cale de formare a priceperilor motrice este de tip euristic, modalitatea cea mai frecvent folosită fiind "
+            },
+            {
+              "b": "problematizarea"
+            },
+            {
+              "text": "."
+            }
+          ]
         }
       ]
     },
@@ -4058,6 +5150,77 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) de bază și specifice",
           "explanation": "Două categorii."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Sunt "
+            },
+            {
+              "b": "însușiri ale organismului uman"
+            },
+            {
+              "text": ", care se pot dezvolta/educa în ontogeneză. Se mai numesc și "
+            },
+            {
+              "b": "\"calități fizice\""
+            },
+            {
+              "text": ". Sunt de două categorii: "
+            },
+            {
+              "b": "de bază"
+            },
+            {
+              "text": " și "
+            },
+            {
+              "b": "specifice"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Calitățile motrice sunt de două feluri:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "de bază:"
+                },
+                {
+                  "text": " viteza, îndemânarea, rezistența și forța (codificat V1RF!); unii autori adaugă mobilitatea și suplețea; alți autori (puțini ca număr și fragili în stăpânirea terminologiei românești!) nu includ îndemânarea în această categorie"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "specifice"
+                },
+                {
+                  "text": " cele implicate prioritar în practicarea ramurilor și probelor sportive."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -4104,6 +5267,55 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) oboseala",
           "correct_option": "a) realizarea obiectivelor EFS",
           "explanation": "Subordonat obiectivelor."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Se mai numește și "
+            },
+            {
+              "b": "\"gest motric\""
+            },
+            {
+              "text": ", el este un act motric repetat sistematic si constient in vererea realizarii obiectivelor educatiei fizice si sportului "
+            },
+            {
+              "b": "(Carstea)"
+            },
+            {
+              "text": " sau actiunea motrica cu valoare instrumental conceputa si programata in vederea realizarii obiectivelor educatiei fizice si sportului "
+            },
+            {
+              "b": "(Dragnea)"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Exercițiul fizic, pentru a fi deosebit de alte acte motrice umane, se efectuează "
+            },
+            {
+              "b": "conștient și sistematic"
+            },
+            {
+              "text": ", după "
+            },
+            {
+              "b": "reguli metodologice riguros științifice"
+            },
+            {
+              "text": ", numai pentru a fi îndeplinite obiectivele specifice activităților motrice din domeniu."
+            }
+          ]
         }
       ]
     },
@@ -4161,6 +5373,128 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) somnul",
           "correct_option": "a) educația fizică",
           "explanation": "Printre activitățile fundamentale."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "Definitie:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Se mai numește și "
+            },
+            {
+              "b": "\"motricitatea omului\""
+            },
+            {
+              "text": ". Este un termen ce desemneaza o schimbare de pozitie si transformare suferita de un corp sau de una din partile sale, o iesire din starea de imobilitate, stabilitate, o schimbare a pozitiei corpului in spatiu in raport cu unele repere fixe "
+            },
+            {
+              "b": "(Dragnea)"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Mișcarea sau motricitatea omului"
+            },
+            {
+              "text": " este de diferite tipuri (ciclică, aciclică, activă, pasivă, voluntară, involuntară, uniformă, neuniformă etc.) și are caracteristici spațiale, temporale, energetice etc."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Elementele componente ale mișcării/motricității omului au fost grupate următoarele trei categorii:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "start": 1,
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Actele motrice"
+                },
+                {
+                  "text": ", care sunt fapte simple de comportare realizate în mod voluntar pentru îndeplinirea unor acțiuni sau activități motrice. Un act motric special este exercițiul fizic."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Acțiunile motrice"
+                },
+                {
+                  "text": ", care sunt ansambluri de acte motrice astfel structurate încât realizează toturi unitare în scopul realizării unor sarcini imediate. (de exemplu - deprinderile și priceperile motrice, , sunt acțiuni motrice reprezentative.)"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Activitățile motrice"
+                },
+                {
+                  "text": ", care sunt ansambluri de acțiuni motrice încadrate într-un sistem coerent de idei, reguli și forme de organizare în vederea obținerii unui efect complex de adaptare a organismului uman și de perfecționare a dinamicii acestuia, în concordanță cu obiective bine precizate."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Activitățile motrice fundamentale din domeniu sunt:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "educația fizică,"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "antrenamentul sportiv,"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "activitatea competițional/sportivă,"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "activitatea motrică recuperatorie și alte"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "alte activități motrice de timp liber."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -4220,6 +5554,127 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) gânduri și reflecții scrise",
           "explanation": "Categoria d."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Este o componentă deosebit de importantă și interesantă a "
+            },
+            {
+              "b": "culturii universal e"
+            },
+            {
+              "text": ", care sintetizează toate "
+            },
+            {
+              "b": "valorile materiale și spirituale"
+            },
+            {
+              "text": " puse în slujba dezvoltării personalității umane. Ea sintetizează toate valorile (legități, instituții, bunuri materiale, etc.) menite a fructifica exercițiile fizice în scopul perfecționării potențialului biologic, spiritual și motric al omului."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Sfera culturii este deosebit de larga."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "In aceasta sfera, după opinia majoritatii specialistilor, intra următoarele categorii de valori:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "a)"
+                },
+                {
+                  "text": "valori create în scopul organizării superioare a practicării exercițiilor fizice de-a lungul istoriei sociale, concretizate în urmatoarele elemente:"
+                }
+              ],
+              "children": [
+                [
+                  {
+                    "text": "discipline științifice în domeniu;"
+                  }
+                ],
+                [
+                  {
+                    "text": "regulamente competiționale (îmbunătățite permanent);"
+                  }
+                ],
+                [
+                  {
+                    "text": "performanțe motrice (unele în postura de recorduri);"
+                  }
+                ],
+                [
+                  {
+                    "text": "măiestria tehnică și tactică; etc."
+                  }
+                ]
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "b)"
+                },
+                {
+                  "text": "Valori create în dezvoltarea filogenetica a omului, concretizate în următoarele elemente:"
+                }
+              ],
+              "children": [
+                [
+                  {
+                    "text": "armonioasa și corecta dezvoltare fizică a ființei umane, practicante a exercițiilor fizice;"
+                  }
+                ],
+                [
+                  {
+                    "text": "idealul despre dezvoltarea armonioasă corporală umană"
+                  }
+                ]
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "c)"
+                },
+                {
+                  "text": "Valori create în procesul direct de practicare a exercițiilor fizice , care sunt de natură materială sau create prin spectacolul sportiv."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "d)"
+                },
+                {
+                  "text": "Valori de ordin spiritual, gânduri și reflecții scrise despre practicarea exercițiilor fizice, despre unele proiecte de bate materiale sau instalați sportive etc."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -4261,6 +5716,29 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) financiară",
           "correct_option": "a) psiho-fizică",
           "explanation": "De a presta activități cu indici superiori."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Efortul"
+            },
+            {
+              "text": " este un proces de învingere conștientă a solicitărilor, în vederea atingerii unui bun nivel de pregătire "
+            },
+            {
+              "b": "(A.Dragnea)"
+            },
+            {
+              "text": "; componentă a activității fizice sau intelectuale, reprezintă capacitatea psiho-fizică a omului de a presta activități caracterizate prin indici superiori de solicitare."
+            }
+          ]
         }
       ]
     },
@@ -4309,6 +5787,43 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) mușchii scheletici",
           "explanation": "Definiția din text."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "reprezintă "
+            },
+            {
+              "b": "faptul simplu de comportare"
+            },
+            {
+              "text": " realizat prin mușchii scheletici in vederea obținerii unui efect elementar de adaptare sau de construire a unei acțiuni motrice. Producerea unui act motric voluntar se bazează pe trei sisteme mari: "
+            },
+            {
+              "b": "informațional, reglator, efector"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "exemple de acte motrice:"
+            },
+            {
+              "text": " extensia gambei pe coapsa, flexia antebratului pe brat, strangerea degetelor in pumn etc"
+            }
+          ]
+        }
       ]
     },
     {
@@ -4354,6 +5869,32 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) recordurilor",
           "correct_option": "a) deprinderilor motrice",
           "explanation": "Structuri bine definite."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "este un "
+            },
+            {
+              "b": "ansamblu de acte motrice"
+            },
+            {
+              "text": " astfel structurate încât realizează un "
+            },
+            {
+              "b": "tot unitar"
+            },
+            {
+              "text": " in scopul rezolvării unor sarcini imediate care pot fi izolate sau înglobate în cadrul unei activitati motrice. Acțiunile motrice se „clădesc” pe acte motrice precise si automatizate. Dezvoltarea acțiunilor motrice se bazează pe: combinarea actelor motrice, exersarea si coordonarea actelor motrice in condiții standard si apoi schimbătoare. Acțiunile motrice au structuri bine definite, fiind grupate sub forma deprinderilor motrice."
+            }
+          ]
         }
       ]
     },
@@ -4402,6 +5943,43 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) complex de adaptare",
           "explanation": "Perfecționarea dinamismului organismului."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "desemnează "
+            },
+            {
+              "b": "ansamblul de acțiuni motrice"
+            },
+            {
+              "text": " încadrate într-un "
+            },
+            {
+              "b": "sistem de idei, reguli si forme de organizare"
+            },
+            {
+              "text": ", în vederea obținerii unui efect complex de adaptare a organismului si de perfecționare a dinamismului acestuia. Activitatea motrica releva forma de organizare, conținutul si finalitățile pe care le au de îndeplinit E.F.S."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "exemple de activitati motrice:"
+            },
+            {
+              "text": " educatia fizica, antrenamentul sportive, activitatea competitionala, etc."
+            }
+          ]
+        }
       ]
     },
     {
@@ -4449,6 +6027,80 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) somatică și psihică",
           "explanation": "Definiția din text."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "explică importanta motricitatii in dezvoltarea somatica si psihica. Manifestarea psihica si cea motrica reprezintă elementele fundamentale ale adaptării sistemului. "
+            },
+            {
+              "b": "Dezvoltarea psihomotricității"
+            },
+            {
+              "text": " este un proces extrem de complex ce are ca factori determinanți "
+            },
+            {
+              "b": "predispozițiile si plasticitatea S.N.C"
+            },
+            {
+              "text": " (moștenite genetic) si "
+            },
+            {
+              "b": "educația"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Dupa Dragnea"
+            },
+            {
+              "text": " motricitatea poate fi privita din doua perspective:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "ca "
+                },
+                {
+                  "b": "fenomen observant din exterior"
+                },
+                {
+                  "text": " ai caror fapte si procese sunt explorate descriptiv si explicativ printr-un demers interdisciplinar, si"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "ca "
+                },
+                {
+                  "b": "process privit din interior"
+                },
+                {
+                  "text": " de catre subiectul implicat, care simte, allege, decide, comunica, ataca, riposteaza."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -4490,6 +6142,32 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) hazardului",
           "correct_option": "a) unor criterii sau baremuri riguroase",
           "explanation": "Evaluare obiectivă."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "este un "
+            },
+            {
+              "b": "rezultat valoros individual sau colectiv"
+            },
+            {
+              "text": ", obținut intr-o competiție, sportiva si exprimata in cifre absolute, după sistemul locurilor oficiale sau prin locul ocupat in clasament. Performanta sportiva mai poate fi definita ca o "
+            },
+            {
+              "b": "valoare bio-psiho-sociala"
+            },
+            {
+              "text": " realizata in cadrul unor competiții oficiale, ca rezultat a unei capacitați multiplu determinate si apreciate pe baza unor criterii sau baremuri riguros stabilite."
+            }
+          ]
         }
       ]
     },
@@ -4536,6 +6214,32 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) viteza",
           "correct_option": "a) tradițiile",
           "explanation": "Fără acțiune directă."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "rezultatul interacțiunii operaționale a unor "
+            },
+            {
+              "b": "sisteme bio-psiho-educagene"
+            },
+            {
+              "text": ", concretizata in valori recunoscute si clasificate pe baza unor criterii elaborate social istoric. Capacitatea de performanta este manifestarea complexa a disponibilităților individului, materializata in valori obiective sau obiectivitatea in pct. locuri, clasamente, etc. capacitatea de performanta este determinata de interacțiunea a patru factori: "
+            },
+            {
+              "b": "aptitudinile, atitudinile, ambianta si antrenament"
+            },
+            {
+              "text": ". La aceștia se adaugă si alți factori mai îndepărtați fără acțiune directă, cum ar fi: religia, tradițiile, etc."
+            }
+          ]
         }
       ]
     },
@@ -4590,6 +6294,125 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) economic",
           "explanation": "Factor de profit pentru cei implicați."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "este o "
+            },
+            {
+              "b": "forma de organizare a întrecerii"
+            },
+            {
+              "text": ", intre sportivii de diferite categorii, ce are ca obiect principal "
+            },
+            {
+              "b": "compararea performantelor (rezultatelor)"
+            },
+            {
+              "text": " conform unor reguli precise si unor normative stabilite anterior."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Caracteristici ale competiției:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "sunt "
+                },
+                {
+                  "b": "forme de organizare stimulative"
+                },
+                {
+                  "text": " pt. sportivi, încununându-le întreaga activitate de pregătire."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "sunt "
+                },
+                {
+                  "b": "puncte nodale"
+                },
+                {
+                  "text": " ale întregului proces de antrenament programat pe termen lung;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "competiția constituie mijloace de "
+                },
+                {
+                  "b": "dezvoltare integrala a capacității de performanta"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "competițiile fac posibil "
+                },
+                {
+                  "b": "schimbul de informații"
+                },
+                {
+                  "text": " în numeroase direcții (antrenor, sportiv, adversar, public, media), motiv pt. care sunt considerate ca adevărați "
+                },
+                {
+                  "b": "factori de reglare si dezvoltare sociala"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "competiția se constituie ca părți componente ale "
+                },
+                {
+                  "b": "vieții social-culturale"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "competiția la care participa sportivii de cel mai înalt nivel se constituie ca "
+                },
+                {
+                  "b": "factori economici, de profit"
+                },
+                {
+                  "text": " pt. cei implicați."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -4631,6 +6454,29 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) Lafon",
           "correct_option": "a) Dragnea (1996)",
           "explanation": "Menționat în definiție."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINITIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Aptitudinile"
+            },
+            {
+              "text": " sunt sisteme de procese fizice și psihice organizate în mod original pentru efectuarea cu rezultate înalte a activității "
+            },
+            {
+              "b": "(Dragnea, 1996)"
+            },
+            {
+              "text": "."
+            }
+          ]
         }
       ]
     },
@@ -4674,6 +6520,26 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) adaptarea organismului",
           "explanation": "Pentru participarea la concursuri."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINIȚIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "„proces pedagogic desfășurat sistematic cu scopul creșterii adaptării organismului la eforturi psihofizice intense implicate la participarea la concursuri” "
+            },
+            {
+              "b": "(Dragnea, 1996)"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
       ]
     },
     {
@@ -4716,6 +6582,58 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) noroc",
           "correct_option": "a) exersare conștientă și sistematică",
           "explanation": "În ontogeneză."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "DEFINIȚIE:"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Sunt "
+            },
+            {
+              "b": "acțiuni motrice umane"
+            },
+            {
+              "text": " însușite pe parcursul vieții individuale ("
+            },
+            {
+              "b": "ontogeneză"
+            },
+            {
+              "text": "), prin "
+            },
+            {
+              "b": "exersare conștientă și sistematică"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Se formează/însușesc atât în "
+            },
+            {
+              "b": "practica vieții"
+            },
+            {
+              "text": " (mai ales unele din deprinderile de bază și utilitar-aplicative: mers, alergare, transport de obiecte/ \"greutăți\", săritură etc.), dar și în "
+            },
+            {
+              "b": "procese instructiv-educative special organizate"
+            },
+            {
+              "text": ", de tip educație fizică sau antrenament sportiv (mai ales deprinderile specifice sporturilor: pase, dribling, rostogoliri, aruncări la poartă sau la coș, șuturi la poartă, lovituri de atac la volei etc.)."
+            }
+          ]
         }
       ]
     },
@@ -4832,6 +6750,182 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "a) anatomie",
           "correct_option": "b) chimie anorganică",
           "explanation": "Chimia anorganică nu este enumerată."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "Anatomie"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Cunoașterea "
+            },
+            {
+              "b": "indicatorilor morfo-funcționali"
+            },
+            {
+              "text": " de bază (puls, respirație), a "
+            },
+            {
+              "b": "igienei personale"
+            },
+            {
+              "text": " (echipament adecvat) și a măsurilor de "
+            },
+            {
+              "b": "autoprotecție"
+            },
+            {
+              "text": " împotriva accidentărilor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Integrarea cunoștințelor de biologie pentru conștientizarea "
+            },
+            {
+              "b": "posturii corecte"
+            },
+            {
+              "text": " în activități statice și dinamice, precum și "
+            },
+            {
+              "b": "prevenirea deficiențelor de postură"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Însușirea principiilor și procedeelor de "
+            },
+            {
+              "b": "dezvoltare a musculaturii"
+            },
+            {
+              "text": " pentru menținerea unei posturi corecte pe tot parcursul vieții."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Fiziologie"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Înțelegerea legilor "
+            },
+            {
+              "b": "activității nervoase superioare"
+            },
+            {
+              "text": ", a mecanismelor de formare a deprinderilor, priceperilor și calităților motrice, a "
+            },
+            {
+              "b": "adaptării la efort"
+            },
+            {
+              "text": " și a corelației dintre "
+            },
+            {
+              "b": "sistemele de semnalizare"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Comunicare în limba maternă"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Utilizarea "
+            },
+            {
+              "b": "metodelor verbale"
+            },
+            {
+              "text": " (expunerea/explicația și conversația) privind obiectivele, evaluarea, cauzele greșelilor și procedeele didactice."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Dezvoltarea "
+            },
+            {
+              "b": "terminologiei specifice"
+            },
+            {
+              "text": " (tehnică, tactică, bio-fiziologică, psihologică, igienică, organizatorică, metodică), a regulamentelor și a informațiilor sportive."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Matematică"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Aplicarea "
+            },
+            {
+              "b": "unităților de măsură"
+            },
+            {
+              "text": " (masă, spațiu, timp), a direcției, amplitudinii și unghiurilor, precum și a "
+            },
+            {
+              "b": "formulelor de calcul"
+            },
+            {
+              "text": " pentru indici de proporționalitate."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Muzică / Artă"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Exercițiile pe fond muzical susțin "
+            },
+            {
+              "b": "educația muzicală și estetică"
+            },
+            {
+              "text": ", stimulând "
+            },
+            {
+              "b": "creativitatea"
+            },
+            {
+              "text": " prin varietatea execuțiilor și a legărilor de elemente."
+            }
+          ]
         }
       ]
     },
@@ -4954,6 +7048,209 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) evoluția social-istorică",
           "explanation": "Reflectă dinamica societății."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "Idealul educației fizice"
+        },
+        {
+          "type": "h4",
+          "text": "Definiție și concept"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Reprezintă un "
+            },
+            {
+              "b": "reper prospectiv"
+            },
+            {
+              "text": ", orientat spre viitor, care ghidează întreaga activitate teoretică și practică din domeniu, fiind ancorat în "
+            },
+            {
+              "b": "comanda socială"
+            },
+            {
+              "text": " și în actele normative naționale."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Idei fundamentale la nivel național"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Integrarea activităților motrice în "
+                },
+                {
+                  "b": "dezvoltarea armonioasă"
+                },
+                {
+                  "text": " și menținerea "
+                },
+                {
+                  "b": "sănătății populației"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Subordonarea "
+                },
+                {
+                  "b": "pregătirii pentru muncă și viață"
+                },
+                {
+                  "text": ", cu susținerea "
+                },
+                {
+                  "b": "performanței competitive"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Valorificarea "
+                },
+                {
+                  "b": "timpului liber"
+                },
+                {
+                  "text": " prin forme organizate utile și recreative."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Prioritizarea educației fizice și sportive a "
+                },
+                {
+                  "b": "tinerei generații"
+                },
+                {
+                  "text": " (în special școlare)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Coordonarea instituțională și normativă"
+                },
+                {
+                  "text": " a domeniului în acord cu idealul educațional general al societății."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Elemente de referință"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Dezvoltarea fizică armonioasă, calitățile motrice și deprinderile/priceperile motrice."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Competențe de autoorganizare, autoconducere, autoevaluare și refacere."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Trăsături și comportamente pozitive (moral, intelectual, estetic, tehnico-profesional)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Funcțiile educației fizice"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Funcțiile sunt "
+            },
+            {
+              "b": "direcții constante de acțiune"
+            },
+            {
+              "text": " derivate din ideal, eficiente doar atunci când funcționează "
+            },
+            {
+              "b": "sistemic și complementar"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Funcții specifice:"
+                },
+                {
+                  "text": " perfecționarea dezvoltării fizice armonioase (optimizarea potențialului biologic) și perfecționarea capacității motrice."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Funcții asociate:"
+                },
+                {
+                  "text": " igienică (sanogenetică), recreativă, de emulație și educativă (cu laturile intelectuală, morală, estetică și tehnico-profesională)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Detaliere:"
+            },
+            {
+              "text": " dezvoltarea fizică și capacitatea motrică susțin sănătatea și randamentul; igiena previne și corectează; recreerea valorifică timpul liber; emulația cultivă spiritul competitiv și fair-play-ul; funcția educativă integrează cunoașterea, conduita, estetica și pregătirea profesională."
+            }
+          ]
+        }
       ]
     },
     {
@@ -5056,6 +7353,57 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) financiar",
           "correct_option": "a) psihologic",
           "explanation": "La metoda lui Amoros."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Evoluția domeniului a fost marcată de trei orientări majore: "
+            },
+            {
+              "b": "franceză, suedeză și germană"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Școala franceză (Francesco Amoros):"
+                },
+                {
+                  "text": " fundamentează exercițiile pe anatomie, fiziologie, biomecanică și individualizare; îmbină principiul psihologic (senzații kinestezice) cu cel utilitarist (depășirea obstacolelor)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Școala suedeză (Per Henrik Ling):"
+                },
+                {
+                  "text": " promovează exerciții libere și analitice, cu sau fără aparate, completate de jocuri dinamice; a avut o largă răspândire școlară în Europa (în România, înlocuită în 1948 de gimnastica sportivă)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Școala germană (Fr. Ludwig Jahn):"
+                },
+                {
+                  "text": " recunoscută pentru rolul în gimnastica sportivă, susținând exercițiul pentru toate vârstele și desfășurarea în aer liber, în condiții variate."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -5169,6 +7517,203 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "a) impresiilor",
           "correct_option": "b) probelor și criteriilor precise",
           "explanation": "Obiectivitate pedagogică."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Concepția despre educația fizică"
+            },
+            {
+              "text": " reprezintă valorificarea conceptului de educație fizică, prin aplicarea lui la condițiile concrete ale unor societăți."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "În România, expresia acestei concepții se materializează în "
+            },
+            {
+              "b": "„Legea educației fizice și sportului”"
+            },
+            {
+              "text": ". Conform acestui document, educația fizică și sportul sunt "
+            },
+            {
+              "b": "activități de interes național, sprijinite de stat"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "CONCEPȚIA DE BAZĂ A EDUCAȚIEI FIZICE ȘCOLARE"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "La etapa actuală este formarea la elevi a unui "
+            },
+            {
+              "b": "sistem de cunoștințe și motivații"
+            },
+            {
+              "text": ", care vor contribui la formarea deprinderilor "
+            },
+            {
+              "b": "practicării sistematice a exercițiului fizic"
+            },
+            {
+              "text": " pe parcursul vieții."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Conceptul de E.F. trebuie să sublinieze influențele multiple ale acestei activități asupra vieții individului:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "start": 1,
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "E.F. este un tip de "
+                },
+                {
+                  "b": "activitate motrică"
+                },
+                {
+                  "text": ", constituită din acțiuni motrice sistematizate conform unor criterii specifice subiective."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "E.F. este o "
+                },
+                {
+                  "b": "componentă a educației integrale"
+                },
+                {
+                  "text": ", realizată în cadrul procesului instructiv-educativ."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "E.F. se constituie într-un "
+                },
+                {
+                  "b": "ansamblu de forme de organizare"
+                },
+                {
+                  "text": ", ce valorifică sistematic exercițiile fizice în scopul realizării obiectivelor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "E.F. este un "
+                },
+                {
+                  "b": "sistem de instrumente"
+                },
+                {
+                  "text": " care acționează asupra individului."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Educația fizică și sportivă școlară"
+            },
+            {
+              "text": " constituie în concepția actuală una din verigile cele mai importante ale educației fizice și sportului în țara noastră."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Educația fizică este "
+                },
+                {
+                  "b": "accesibilă tuturor vârstelor"
+                },
+                {
+                  "text": ", are obiective generale și diferențiate pentru fiecare subsistem, iar ca "
+                },
+                {
+                  "b": "autoeducație"
+                },
+                {
+                  "text": " este o activitate deliberată pentru perfecționarea dezvoltării fizice și a capacității motrice, în funcție de vârstă, sex și integrare socială."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Are un "
+                },
+                {
+                  "b": "pronunțat caracter formativ"
+                },
+                {
+                  "text": " și dispune de un număr foarte mare de exerciții fizice adaptate subsistemelor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Educația fizică școlară reprezintă "
+                },
+                {
+                  "b": "subsistemul cel mai bine organizat"
+                },
+                {
+                  "text": ": cadre de specialitate, programe școlare, obligativitatea participării la lecție (plus gimnastica zilnică, momentul de educație fizică, activitatea sportivă/educativă) și evaluare pe probe și criterii precise."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Subordonează idealul și funcțiile generale printr-un proces desfășurat în timp, impunând "
+                },
+                {
+                  "b": "modernizarea permanentă"
+                },
+                {
+                  "text": " a metodelor, procedeelor și mijloacelor."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -5284,6 +7829,159 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) cunoașterea logică (B6)",
           "explanation": "Orientare și reținere spațială."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Tipologie, specificul acestora pentru subsistemele educației fizice și sportului. Obiectivele evidențiază modul de realizare a funcțiilor sociale și delimitarea efectelor pe sferele "
+            },
+            {
+              "b": "biomotrică, psihomotrică și sociomotrică"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "CLASIFICARE A OBIECTIVELOR (Ierarhie pe ranguri)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "A. Obiective de rangul I"
+                },
+                {
+                  "text": " (generale)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "B. Obiective de ultim rang"
+                },
+                {
+                  "text": " (operaționale / „sarcini”, specifice lecției)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "A. Clasificare după gradul de generalitate"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "A1. Obiective generale:"
+                },
+                {
+                  "text": " sănătate, dezvoltare fizică armonioasă, capacitate motrică generală, practicare independentă, dezvoltarea armonioasă a personalității."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "A2. Obiective specifice (de referință) și intermediare:"
+                },
+                {
+                  "text": " particularizare la subsisteme, cicluri de învățământ și ani de studiu."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "A3. Obiective operaționale:"
+                },
+                {
+                  "text": " comportamente imediate, observabile și măsurabile în cursul lecției."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "B. Clasificare după sfera de influență și tipul de comportament vizat"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "B1. Obiective de dezvoltare structural-funcțională:"
+                },
+                {
+                  "text": " armonia indicilor somatici/funcționali, tonus muscular optim, lateralitate, atitudine corporală corectă, prevenirea/corectarea deficiențelor, combaterea obezității."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "B2. Obiective în plan motric:"
+                },
+                {
+                  "text": " fitness fiziologic și motor, sistem de deprinderi/priceperi, capacitatea de efort."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "B3. Obiective psihomotorii:"
+                },
+                {
+                  "text": " schema corporală, coordonări senzori-motorii, echilibru, ritm/tempou/durată, lateralitate, reprezentări ideomotorii, relaxare, diferențiere kinestezică."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "B4. Obiective cognitive:"
+                },
+                {
+                  "text": " cunoaștere, analiză/interpretare, evaluare/decizie, atenție, memorie, creativitate motrică („producție divergentă”)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "B5. Obiective motivaționale și afectiv-volitive:"
+                },
+                {
+                  "text": " convingeri, reglare emoțională, fair-play, emoții estetice, autoreglare (curaj, disciplină, perseverență)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "B6. Obiective prin mijloace strict specifice E.F.:"
+                },
+                {
+                  "text": " cunoaștere senzorială (propriocepție), atenție (concentrare, distribuție, volum), cunoaștere logică (memorie motrică/topografică, inteligență motrică, gândire, creativitate)."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -5388,6 +8086,78 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "b) doar militar",
           "correct_option": "a) autoeducație și profesional",
           "explanation": "Compensare și refacere."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Determinate în principal de "
+            },
+            {
+              "b": "ontogeneza umană"
+            },
+            {
+              "text": ":"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "start": 1,
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Generația tânără:"
+                },
+                {
+                  "text": " preșcolar, primar, gimnazial, liceal, profesional, superior (temelia celorlalte subsisteme; caracter formativ)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Educația fizică profesională:"
+                },
+                {
+                  "text": " specialități solicitante (aviatori, scafandri, geologi, cosmonauți; caracter stimulativ, compensator)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Educația fizică militară:"
+                },
+                {
+                  "text": " arme (aviație, infanterie, marină; caracter formativ-utilitar)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Educația permanentă / vârstnicilor:"
+                },
+                {
+                  "text": " menținerea condiției, calității vieții și încrederii în forțele proprii."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Activități fizice independente (autoeducația):"
+                },
+                {
+                  "text": " caracter stimulativ, recreativ, de menținere și refacere."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -5496,6 +8266,96 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) orientare pe opțiunea elevului",
           "explanation": "Flexibilitate curriculară."
         }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Organizarea pe clase și lecții oferă diversitate, caracter obligatoriu, gratuitate și acces la baze sportive. Cele două forme distincte sunt: a) "
+            },
+            {
+              "b": "proces instituționalizat"
+            },
+            {
+              "text": " (lecții, programe) și b) "
+            },
+            {
+              "b": "activitate independentă de timp liber"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Clasificare pe cicluri de învățământ"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Primar:"
+                },
+                {
+                  "text": " lecția, extensia, opționalul, momentul de E.F., recreația organizată, plimbări/excursii, serbări/demonstrații (2–3 ore/săpt. + opțional)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Gimnazial:"
+                },
+                {
+                  "text": " lecția (trunchi comun), aprofundarea, extensia, opționalul, ansamblul sportiv, plimbări/excursii, serbări/demonstrații, competiții."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Liceal:"
+                },
+                {
+                  "text": " trunchi comun, C.D.S. (aprofundare, extindere, disciplină nouă, integrat), ansamblu sportiv."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Structura programei pentru opțional"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Până la clasa a IX-a:"
+                },
+                {
+                  "text": " argument, obiectiv cadru (dacă e multianual), obiective de referință (5–6 pentru 1 oră/săpt.), activități de învățare, conținuturi, evaluare, bibliografie."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Clasele X–XII:"
+                },
+                {
+                  "text": " argument (½–1 pag.), competențe specifice (6–8), conținut, valori și atitudini, sugestii metodologice (și competențe generale dacă e pe tot liceul)."
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ],
@@ -5573,6 +8433,69 @@ window.ITIT_CUPRINS_DATA = {
         "este pedagogică prin metodă;",
         "este biologică prin efecte;",
         "este socială prin organizare."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "CARACTERISTICI FUNDAMENTALE:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "este "
+                },
+                {
+                  "b": "fiziologică"
+                },
+                {
+                  "text": " prin natura exercițiilor;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "este "
+                },
+                {
+                  "b": "pedagogică"
+                },
+                {
+                  "text": " prin metodă;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "este "
+                },
+                {
+                  "b": "biologică"
+                },
+                {
+                  "text": " prin efecte;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "este "
+                },
+                {
+                  "b": "socială"
+                },
+                {
+                  "text": " prin organizare."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     "cap-02-sub-003": {
@@ -5586,6 +8509,136 @@ window.ITIT_CUPRINS_DATA = {
         "Ca activitate independentă realizată individual sau în grup, educația fizică se desfășoară numai în timpul liber al subiecților și în absența fizică a conducătorului procesului bilateral. Această activitate independentă de educație fizică trebuie, însă, să fie bine pregătită în cadrul procesului instructiv-educativ .",
         "- urmărește \"cultivarea\", creșterea, educarea, formarea, învățarea, consolidarea, perfecționarea capacităților fizice ale oamenilor;",
         "- Educatia fizica are un caracter predominant formativ (în sensul ca, face pregatire pentru \"viata\"), nefiind exclus - ba chiar recomandat, din ce în ce mai mult - caracterul competitiv"
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "PARTICULARITĂȚI:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Se desfășoară în două modalități: ca "
+                },
+                {
+                  "b": "proces instructiv educativ bilateral"
+                },
+                {
+                  "text": " și ca "
+                },
+                {
+                  "b": "activitate independentă"
+                },
+                {
+                  "text": " unde este necesară prezența celor doi factori: educatorul și educații;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Cele mai multe referiri teoretico-metodice vizează educația fizică ca "
+                },
+                {
+                  "b": "proces instructiv-educativ bilateral"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Ca proces instructiv-educativ bilateral,"
+            },
+            {
+              "text": " educația fizică se desfășoară în timp, permanent și sistematic. Acest proces are o \"intrare\" și o \"ieșire\", între care se desfășoară activitatea propriu-zisă, adică are loc prelucrarea subiecților."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Prelucrarea este realizată de către cel care conduce procesul instructiv-educativ, în majoritatea cazurilor acesta fiind profesor de specialitate. "
+            },
+            {
+              "b": "Conducătorul"
+            },
+            {
+              "text": " are responsabilități precise asupra acestui proces. El trebuie să fie competent, să fie capacitat cu cunoștințe și metodologie pentru a putea să facă o prelucrare cât mai corectă a subiecților intrați în procesul respectiv."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Elevii,"
+            },
+            {
+              "text": " trebuie să fie atenți și să încerce prin efort fizic și intelectual să-și însușească ceea ce este transmis de conducătorul procesului instructiv-educativ. Aceasta nu se poate realiza decât prin "
+            },
+            {
+              "b": "participarea conștientă și activă"
+            },
+            {
+              "text": " a subiecților."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Ca activitate independentă realizată individual sau în grup,"
+            },
+            {
+              "text": " educația fizică se desfășoară numai în timpul liber al subiecților și în absența fizică a conducătorului procesului bilateral. Această activitate independentă de educație fizică trebuie, însă, să fie bine pregătită în cadrul procesului instructiv-educativ ."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "urmărește \"cultivarea\", creșterea, educarea, formarea, învățarea, consolidarea, perfecționarea "
+                },
+                {
+                  "b": "capacităților fizice ale oamenilor"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Educatia fizica are un "
+                },
+                {
+                  "b": "caracter predominant formativ"
+                },
+                {
+                  "text": " (în sensul ca, face pregatire pentru \"viata\"), nefiind exclus - ba chiar recomandat, din ce în ce mai mult - "
+                },
+                {
+                  "b": "caracterul competitiv"
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     "cap-02-sub-004": {
@@ -5600,6 +8653,91 @@ window.ITIT_CUPRINS_DATA = {
         "educația fizică a adulților;",
         "educația fizică a vârstei a treia;",
         "educația fizică independent (autoeducatia)."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "SUBSISTEME"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Educația fizică are mai multe subsisteme, determinate, în principal, de "
+            },
+            {
+              "b": "ontogeneza umană"
+            },
+            {
+              "text": ". Este vorba de:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "educația fizică a tinerei generații "
+                },
+                {
+                  "text": "(preșcolară, școlară și universitară);"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică militară"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică profesională"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică a adulților"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică a vârstei a treia"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educația fizică independent "
+                },
+                {
+                  "text": "(autoeducatia)."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     "cap-02-sub-005": {
@@ -5611,6 +8749,64 @@ window.ITIT_CUPRINS_DATA = {
         "-Educația fizică este accesibilă tuturor oamenilor, indiferent de starea de sănătate, vârstă, ocupație, sex, rasă, credință religioasă, apartenență politică, etnie, zonă social-economică sau geografică etc.",
         "-Educația fizică are un predominant caracter formativ, în sensul că pregătește subiecții pentru viață, pentru necesitățile existenței cotidiene din ontogeneză. Ea se adresează, cu precădere, corpului uman (în sens de armonie a dezvoltării, rezistenței cardio-respiratorii la eforturile fizice etc.), calităților motrice ale practicantului exercițiilor fizice, deprinderilor și priceperilor motrice de bază și utilitar-aplicative, sau probelor sportive",
         "-Educația fizică dispune de un număr foarte mare de exerciții fizice. În diferitele sale forme de organizare, educația fizică \"operează\" cu: exerciții pentru influențarea dezvoltării corecte și armonioase a corpului subiecților, exerciții pentru dezvoltarea calităților motrice, exerciții din deprinderile și priceperile motrice, exerciții din gimnastica aerobică, exerciții de stretching, exerciții din dansuri populare sau sportive etc."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "ALTE CARACTERISTICI"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Alte câteva caracteristici ale educației fizice trebuie să fie menționate, pentru o analiză comparativă cu celelalte activități motrice fundamentale din domeniu (antrenament sportiv, activități competițional-sportive, activități specifice de timp liber, activități motrice recuperatorii sau, mai bine preventive etc.)."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Educația fizică este "
+                },
+                {
+                  "b": "accesibilă tuturor oamenilor"
+                },
+                {
+                  "text": ", indiferent de starea de sănătate, vârstă, ocupație, sex, rasă, credință religioasă, apartenență politică, etnie, zonă social-economică sau geografică etc."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Educația fizică are un "
+                },
+                {
+                  "b": "predominant caracter formativ"
+                },
+                {
+                  "text": ", în sensul că pregătește subiecții pentru viață, pentru necesitățile existenței cotidiene din ontogeneză. Ea se adresează, cu precădere, corpului uman (în sens de armonie a dezvoltării, rezistenței cardio-respiratorii la eforturile fizice etc.), calităților motrice ale practicantului exercițiilor fizice, deprinderilor și priceperilor motrice de bază și utilitar-aplicative, sau probelor sportive"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Educația fizică dispune de un "
+                },
+                {
+                  "b": "număr foarte mare de exerciții fizice"
+                },
+                {
+                  "text": ". În diferitele sale forme de organizare, educația fizică \"operează\" cu: exerciții pentru influențarea dezvoltării corecte și armonioase a corpului subiecților, exerciții pentru dezvoltarea calităților motrice, exerciții din deprinderile și priceperile motrice, exerciții din gimnastica aerobică, exerciții de stretching, exerciții din dansuri populare sau sportive etc."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     "cap-02-sub-007": {
@@ -5625,6 +8821,82 @@ window.ITIT_CUPRINS_DATA = {
         "3. sportul de competitie;",
         "4. sportul de inalt nivel (profesionist).",
         "Intre cele patru subsisteme exista legături evidențe și logice, dar și Diferențe specifice, inclusiv din punct de vedere al caracteristicilor competitiei."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Sportul este deosebit de complex, atât sub aspectul structurii cat și al funcțiilor:"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "CA STRUCTURA:"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "remarcăm cele patru subsisteme ale sale:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "start": 1,
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "sportul pentru tineret"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sportul pentru toti"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sportul de competitie"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "sportul de inalt nivel (profesionist)"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Intre cele patru subsisteme exista legături evidențe și logice, dar și Diferențe specifice, inclusiv din punct de vedere al caracteristicilor competitiei."
+            }
+          ]
+        }
       ]
     },
     "cap-02-sub-008": {
@@ -5639,6 +8911,106 @@ window.ITIT_CUPRINS_DATA = {
         "Sportul are ca trăsătura fundamentala competitia.",
         "El are prin aceasta un caracter preponderent competitiv, nefiind exclus însă caracterul formativ.",
         "Competitia este prezentă în toate subsistemele sau eșaloanele sportului, având caracteristici diferențiale."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "CA FUNCȚII ALE SPORTULUI:"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "mentionam următoarele:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "contribuțiile la "
+                },
+                {
+                  "b": "dezvoltarea fizică armoniaosa"
+                },
+                {
+                  "text": " a practicantilor (daca fenomenul este dirijat științific);"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "contributie la "
+                },
+                {
+                  "b": "dezvoltarea gustului specific și specializat"
+                },
+                {
+                  "text": " al omului – practicant sau spectator – pentru mișcare și practicare a unor ramuri sau probe sportive;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "contributie la "
+                },
+                {
+                  "b": "integrarea socială"
+                },
+                {
+                  "text": " a practicantilor."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Sportul are ca trăsătura fundamentala "
+            },
+            {
+              "b": "competitia"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "El are prin aceasta un "
+            },
+            {
+              "b": "caracter preponderent competitiv"
+            },
+            {
+              "text": ", nefiind exclus însă "
+            },
+            {
+              "b": "caracterul formativ"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Competitia este prezentă în toate subsistemele sau eșaloanele sportului, având caracteristici diferențiale."
+            }
+          ]
+        }
       ]
     },
     "cap-02-sub-010": {
@@ -5649,6 +9021,46 @@ window.ITIT_CUPRINS_DATA = {
         "Dezvoltarea fizică/corporală presupune, două categorii de indici:",
         "1. somatici/morfologici - care se văd, se observă cu \"ochiul liber\" sau se obțin prin măsurare: înălțimea corporală, greutatea corporală, perimetrele și diametrele la anumite niveluri corporale, lungimea segmentelor corpului etc.;",
         "2. funcționali/fiziologici - care nu se văd cu \"ochiul liber\", dar care constituie \"motorul\" organismului uman (dacă pe ceilalți indici îi acceptăm, metodologic vorbind, în postura de \"caroserie\" a organismului uman!) și care se obțin numai prin măsurare: frecvența cardiacă, frecvența respiratorie, capacitatea vitală/respiratorie, tensiunea arterială etc."
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "CATEGORII DE INDICI:"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Dezvoltarea fizică/corporală presupune, două categorii de indici:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "start": 1,
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "somatici/morfologici"
+                },
+                {
+                  "text": " - care se văd, se observă cu \"ochiul liber\" sau se obțin prin măsurare: înălțimea corporală, greutatea corporală, perimetrele și diametrele la anumite niveluri corporale, lungimea segmentelor corpului etc.;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "funcționali/fiziologici"
+                },
+                {
+                  "text": " - care nu se văd cu \"ochiul liber\", dar care constituie \"motorul\" organismului uman (dacă pe ceilalți indici îi acceptăm, metodologic vorbind, în postura de \"caroserie\" a organismului uman!) și care se obțin numai prin măsurare: frecvența cardiacă, frecvența respiratorie, capacitatea vitală/respiratorie, tensiunea arterială etc."
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     "cap-02-sub-011": {
@@ -5664,6 +9076,103 @@ window.ITIT_CUPRINS_DATA = {
         "prevenirea atitudinilor și deficiențelor fizice;",
         "corectarea tuturor atitudinilor fizice deficiente și a unor deficiențe fizice",
         "educarea marilor funcții ale organismului, dar în mod special a funcției respiratorii"
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "OBIECTIVE PRINCIPALE:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "armonie între cele două categoric de indici"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "armonie/proporționalitate"
+                },
+                {
+                  "text": " în interiorul indicilor somatici/morfologici (raportul dintre înălțimea și greutatea corporală);"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "armonie între indicii funcționali/fiziologici"
+                },
+                {
+                  "text": ";"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "menținerea unui "
+                },
+                {
+                  "b": "tonus muscular optim"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "obținerea și menținerea unei "
+                },
+                {
+                  "b": "atitudini corporale corecte"
+                },
+                {
+                  "text": ", atât în actele motrice statice, cât și în cele dinamice;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "prevenirea"
+                },
+                {
+                  "text": " atitudinilor și deficiențelor fizice;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "corectarea"
+                },
+                {
+                  "text": " tuturor atitudinilor fizice deficiente și a unor deficiențe fizice"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "educarea marilor funcții ale organismului"
+                },
+                {
+                  "text": ", dar în mod special a "
+                },
+                {
+                  "b": "funcției respiratorii"
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   },
