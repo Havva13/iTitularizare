@@ -36,8 +36,52 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     <a class="brand-title" href="index.html">iTitularizare</a>
   </div>
   <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></nav>
-  
-        
+  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+</header>
+<div class="mobile-drawer" id="mobile-drawer"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link active" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
+<main class="wrap">
+  <section class="hero" id="cap-top">
+    <div>
+      <div class="breadcrumb" id="cap-crumb">Capitole</div>
+      <h1 id="cap-title">Se încarcă...</h1>
+      <p id="cap-sub"></p>
+    </div>
+    <div class="actions">
+      <button class="btn primary" id="toggle-toc-btn" type="button" aria-expanded="false" aria-controls="toc-panel">☰ Cuprins</button>
+      <button class="btn" id="mark-read-btn" type="button">Marchează citit</button>
+      <a class="btn" href="cont.html">Cont VIP</a>
+    </div>
+  </section>
+
+  <section class="toc-panel" id="toc-panel" aria-label="Cuprins capitole">
+    <div class="toc-head">
+      <h2 style="margin:0;font-size:18px;">Cuprins complet</h2>
+      <button class="close-x" id="close-toc-btn" type="button" aria-label="Închide cuprinsul">×</button>
+    </div>
+    <input id="cap-search" type="search" placeholder="Caută capitol sau temă..." style="margin-bottom:12px;"/>
+    <div id="cap-list"></div>
+  </section>
+
+  <section class="panel">
+    <div id="vip-lock-notice" class="theory-sec hidden">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+        <h3 style="margin:0;">Capitol VIP (cu plată)</h3>
+        <button class="close-x" id="close-vip-notice" type="button" aria-label="Închide">×</button>
+      </div>
+      <p class="status">Autentifică-te și activează abonamentul PayPal din <a href="cont.html">Cont VIP</a>.</p>
+    </div>
+
+    <div class="tabs-bar">
+      <div class="tabs" id="cap-tabs">
+        <button class="tab active" data-tab="teorie" type="button">Teorie</button>
+        <button class="tab" data-tab="flash" type="button">Flashcarduri</button>
+        <button class="tab" data-tab="cloze" type="button">Cuvinte lipsă</button>
+        <button class="tab" data-tab="grila" type="button">Grilă</button>
+        <button class="tab" data-tab="ordine" type="button">Ordine metodică</button>
+        <button class="tab" data-tab="fisa" type="button">Greșeli</button>
+        <button class="tab" data-tab="barem" type="button">Barem</button>
+        <button class="tab" data-tab="proiect" type="button">Șablon lecție</button>
+        <button class="tab" data-tab="simulare" type="button">Simulări 4h (30)</button>
       </div>
       <button class="close-x" id="close-active-tab" type="button" title="Închide tab-ul activ" aria-label="Închide tab-ul activ">×</button>
     </div>
@@ -59,7 +103,14 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
       <div class="actions"><button class="btn primary" id="gen-proiect" type="button">Generează schița</button></div>
       <textarea id="p-output" readonly style="margin-top:10px;"></textarea>
     </div>
-    <div class="grid2" style="margin-bottom:10px;">
+    <div id="tab-simulare" class="hidden">
+      <div class="actions" style="margin-top:0;margin-bottom:10px;">
+        <strong id="sim-timer">04:00:00</strong>
+        <button class="btn primary" id="sim-toggle" type="button">Pornește</button>
+        <button class="btn" id="sim-reset" type="button">Resetează 4h</button>
+        <button class="btn" id="sim-submit" type="button">Predă testul</button>
+      </div>
+      <div class="grid2" style="margin-bottom:10px;">
         <select id="sim-area-filter">
           <option value="ALL">Toate ariile (30 teste)</option>
           <option value="TEFS">TEFS (10 teste)</option>
@@ -233,14 +284,17 @@ Dozare: ${document.getElementById("p-dozare").value}`;});
 <script>
 (function(){
   const data = window.ITIT_ETAPA2;
-  if (!data) return;
+  if (!data || !Array.isArray(data.capitol_1_1_5) || !data.capitol_1_1_5.length) return;
 
-  function esc(s){ return String(s||"").replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+  function esc(s){
+    return String(s || "").replace(/[&<>"']/g, m => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[m]));
+  }
 
   function parseQuizItem(raw){
-    // Format: "1. Întrebare? a) ...; b) ...; c) ...; d) ... — Răspuns: b. Explicație: ..."
-    const parts = raw.split("— Răspuns:");
-    const qPart = parts[0] || raw;
+    const parts = String(raw || "").split("— Răspuns:");
+    const qPart = parts[0] || String(raw || "");
     let ansLetter = "";
     let explanation = "";
     if (parts[1]){
@@ -253,221 +307,199 @@ Dozare: ${document.getElementById("p-dozare").value}`;});
     const optMatches = [...qPart.matchAll(/([a-d])\)\s*([^;]+)/gi)];
     optMatches.forEach(m => opts.push({key: m[1].toLowerCase(), label: m[2].trim()}));
     const questionText = optMatches.length ? qPart.slice(0, optMatches[0].index).trim() : qPart.trim();
-    return {questionText, opts, ansLetter, explanation, raw};
+    return {questionText, opts, ansLetter, explanation};
   }
 
   function parseClozeItem(raw){
-    // Format: "1. Text ______ [răspuns] — Explicație: ..."
-    const ansMatch = raw.match(/\[([^\]]+)\]/);
+    const str = String(raw || "");
+    const ansMatch = str.match(/\[([^\]]+)\]/);
     const answer = ansMatch ? ansMatch[1].trim() : "";
-    const expMatch = raw.match(/Explicație:\s*(.+)$/i);
+    const expMatch = str.match(/Explicație:\s*(.+)$/i);
     const explanation = expMatch ? expMatch[1].trim() : "";
-    const prompt = raw.replace(/\[[^\]]+\]/, "______").replace(/—\s*Explicație:.*$/i, "").trim();
+    const prompt = str.replace(/\[[^\]]+\]/, "______").replace(/—\s*Explicație:.*$/i, "").trim();
     return {prompt, answer, explanation};
   }
 
-  function buildCuprinsPanel(){
-    if (document.getElementById("itit-cuprins-panel")) return;
-    const target = document.querySelector("main") || document.body;
-    const panel = document.createElement("section");
-    panel.id = "itit-cuprins-panel";
-    panel.style.cssText = "margin:16px 0;padding:14px;border:1px solid #cbd5e1;border-radius:14px;background:#fff;display:none;";
-    let html = '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">' +
-               '<h2 style="margin:0;font-size:18px;">Cuprins interactiv (1–34)</h2>' +
-               '<button type="button" id="itit-cuprins-close" class="btn" style="padding:6px 12px;">✕ Închide</button></div>';
-    data.cuprins.forEach(ch => {
-      html += '<details id="' + esc(ch.id) + '" style="margin:6px 0;border:1px solid #e2e8f0;border-radius:10px;padding:8px 12px;">' +
-              '<summary style="font-weight:700;cursor:pointer;">' + esc(ch.title) + '</summary>';
-      if (ch.subs && ch.subs.length){
-        html += '<ul style="margin:8px 0 0 18px;">';
-        ch.subs.forEach(sub => {
-          const m = sub.match(/^(1\.[1-5])\b/);
-          if (m){
-            html += '<li><a href="#sub-' + m[1] + '" data-sub="' + m[1] + '" class="itit-jump-sub" style="color:#1d4ed8;text-decoration:underline;font-weight:600;">' + esc(sub) + '</a></li>';
-          } else {
-            html += '<li><a href="#' + esc(ch.id) + '" data-cap="' + esc(ch.id) + '" class="itit-jump-cap" style="color:#0f172a;text-decoration:none;">' + esc(sub) + '</a></li>';
-          }
-        });
-        html += '</ul>';
-      }
-      html += '</details>';
-    });
-    panel.innerHTML = html;
-    target.prepend(panel);
+  let activeCode = data.capitol_1_1_5[0].code;
 
-    document.getElementById("itit-cuprins-close").addEventListener("click", () => {
-      panel.style.display = "none";
-    });
-
-    document.querySelectorAll("button,a").forEach(el => {
-      if (/cuprins/i.test(el.textContent || "") && el.id !== "itit-cuprins-close"){
-        el.addEventListener("click", (e) => {
-          if (el.tagName === "BUTTON" || (el.getAttribute("href")||"").includes("cuprins")){
-            e.preventDefault();
-            const isOpen = panel.style.display === "block";
-            panel.style.display = isOpen ? "none" : "block";
-            if (!isOpen) panel.scrollIntoView({behavior:"smooth", block:"start"});
-          }
-        });
-      }
-    });
-
-    panel.querySelectorAll(".itit-jump-sub").forEach(a => {
-      a.addEventListener("click", (e) => {
-        e.preventDefault();
-        renderSection(a.dataset.sub);
-        panel.style.display = "none";
-        document.getElementById("itit-etapa2-bar")?.scrollIntoView({behavior:"smooth"});
-      });
-    });
-
-    panel.querySelectorAll(".itit-jump-cap").forEach(a => {
-      a.addEventListener("click", (e) => {
-        e.preventDefault();
-        const det = document.getElementById(a.dataset.cap);
-        if (det) det.open = true;
-        renderSection("1.1");
-        panel.style.display = "none";
-      });
-    });
+  function activateTab(tabName){
+    const tabsBar = document.getElementById("cap-tabs");
+    if (!tabsBar) return;
+    const btn = tabsBar.querySelector('[data-tab="' + tabName + '"]');
+    if (btn) btn.click();
   }
 
-  function renderSection(code){
+  function renderSubchapter(code){
     const sec = data.capitol_1_1_5.find(s => s.code === code) || data.capitol_1_1_5[0];
     if (!sec) return;
+    activeCode = sec.code;
 
-    // Selector bar 1.1 - 1.5
-    const tEl = document.getElementById("tab-teorie") || document.querySelector("main") || document.body;
-    let bar = document.getElementById("itit-etapa2-bar");
-    if (!bar){
-      bar = document.createElement("div");
-      bar.id = "itit-etapa2-bar";
-      bar.style.cssText = "display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;";
-      tEl.prepend(bar);
+    const titleEl = document.getElementById("cap-title");
+    const crumbEl = document.getElementById("cap-crumb");
+    const subEl = document.getElementById("cap-sub");
+    if (crumbEl) crumbEl.textContent = "Capitolul 1 • " + sec.code;
+    if (titleEl) titleEl.textContent = sec.title;
+    if (subEl) subEl.textContent = "Etapa 2 • Teorie, flashcarduri, cuvinte lipsă și grile";
+
+    // 1. Teorie (inside existing #tab-teorie)
+    const teoriePanel = document.getElementById("tab-teorie");
+    if (teoriePanel){
+      const switcherHtml =
+        '<div class="actions" style="margin-top:0;margin-bottom:12px;flex-wrap:wrap;" id="itit-1-5-switcher">' +
+        data.capitol_1_1_5.map(s =>
+          '<button type="button" class="btn' + (s.code === sec.code ? ' primary' : '') + '" data-etapa2-code="' + esc(s.code) + '">' + esc(s.code) + '</button>'
+        ).join("") +
+        '</div>';
+      const bodyHtml =
+        '<article class="theory-sec" id="itit-etapa2-theory">' +
+          '<h3 style="margin-top:0;">' + esc(sec.title) + '</h3>' +
+          '<div style="white-space:pre-line;line-height:1.65;">' + esc((sec.theory_lines || []).join("\n")) + '</div>' +
+        '</article>';
+      teoriePanel.innerHTML = switcherHtml + bodyHtml;
+      teoriePanel.querySelectorAll("[data-etapa2-code]").forEach(btn => {
+        btn.addEventListener("click", () => renderSubchapter(btn.getAttribute("data-etapa2-code")));
+      });
     }
-    bar.innerHTML = data.capitol_1_1_5.map(s =>
-      '<button type="button" class="btn' + (s.code===sec.code?' primary':'') + '" data-sec="' + s.code + '">' + esc(s.code) + '</button>'
-    ).join("");
-    bar.querySelectorAll("[data-sec]").forEach(b => b.addEventListener("click", () => renderSection(b.dataset.sec)));
 
-    // 1. Teorie
-    let th = document.getElementById("itit-theory-box");
-    if (!th){
-      th = document.createElement("div");
-      th.id = "itit-theory-box";
-      th.style.cssText = "padding:14px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;margin-bottom:14px;";
-      bar.after(th);
-    }
-    th.innerHTML = '<h3 style="margin-top:0;">' + esc(sec.title) + '</h3>' +
-                   '<div style="white-space:pre-line;line-height:1.6;">' + esc(sec.theory_lines.join("\n")) + '</div>';
-
-    // 2. Flashcards (flip interactive)
-    const fEl = document.getElementById("tab-flash");
-    if (fEl){
-      let fh = document.getElementById("itit-fc-box");
-      if (!fh){ fh = document.createElement("div"); fh.id = "itit-fc-box"; fEl.prepend(fh); }
-      fh.innerHTML = '<h3>Flashcarduri — ' + esc(sec.title) + '</h3>' +
-        sec.flashcards.map((fc, i) =>
-          '<div class="itit-fc-card" data-flipped="0" style="border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;background:#f8fafc;cursor:pointer;">' +
-          '<div style="font-size:12px;color:#64748b;margin-bottom:4px;">Card ' + (i+1) + ' (apasă pentru a întoarce)</div>' +
-          '<div class="fc-front" style="font-weight:700;">' + esc(fc.q) + '</div>' +
-          '<div class="fc-back" style="display:none;margin-top:8px;color:#0f172a;">' + esc(fc.a) + '</div>' +
-          '</div>'
-        ).join("");
-      fh.querySelectorAll(".itit-fc-card").forEach(card => {
-        card.addEventListener("click", () => {
-          const flipped = card.dataset.flipped === "1";
-          card.dataset.flipped = flipped ? "0" : "1";
-          card.querySelector(".fc-back").style.display = flipped ? "none" : "block";
+    // 2. Flashcards (inside existing #tab-flash)
+    const flashPanel = document.getElementById("tab-flash");
+    if (flashPanel){
+      const cards = Array.isArray(sec.flashcards) ? sec.flashcards : [];
+      flashPanel.innerHTML =
+        '<div class="theory-sec">' +
+          '<h3 style="margin-top:0;">Flashcarduri — ' + esc(sec.title) + '</h3>' +
+          cards.map((fc, i) =>
+            '<div class="theory-sec itit-fc-item" data-flipped="0" role="button" tabindex="0" style="cursor:pointer;margin-top:10px;">' +
+              '<div class="status" style="margin-bottom:4px;">Card ' + (i + 1) + ' / ' + cards.length + ' (apasă pentru răspuns)</div>' +
+              '<div class="fc-q"><strong>' + esc(fc.q) + '</strong></div>' +
+              '<div class="fc-a hidden" style="margin-top:8px;">' + esc(fc.a) + '</div>' +
+            '</div>'
+          ).join("") +
+        '</div>';
+      flashPanel.querySelectorAll(".itit-fc-item").forEach(el => {
+        const toggle = () => {
+          const isOpen = el.getAttribute("data-flipped") === "1";
+          el.setAttribute("data-flipped", isOpen ? "0" : "1");
+          const ans = el.querySelector(".fc-a");
+          if (ans) ans.classList.toggle("hidden", isOpen);
+        };
+        el.addEventListener("click", toggle);
+        el.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
         });
       });
     }
 
-    // 3. Cuvinte lipsă (interactive check + feedback)
-    const cEl = document.getElementById("tab-cloze");
-    if (cEl){
-      let ch = document.getElementById("itit-cloze-box");
-      if (!ch){ ch = document.createElement("div"); ch.id = "itit-cloze-box"; cEl.prepend(ch); }
-      ch.innerHTML = '<h3>Completează cuvântul lipsă — ' + esc(sec.title) + '</h3>' +
-        sec.cloze.map((raw, i) => {
-          const item = parseClozeItem(raw);
-          return '<div style="border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin:10px 0;background:#fff;">' +
-                 '<div style="margin-bottom:8px;">' + esc(item.prompt) + '</div>' +
-                 '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">' +
-                 '<input type="text" class="cloze-input" placeholder="Scrie răspunsul..." style="padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;min-width:180px;"/>' +
-                 '<button type="button" class="btn cloze-check">Verifică</button>' +
-                 '<span class="cloze-fb" style="font-weight:600;"></span></div>' +
-                 '<div class="cloze-ans" data-ans="' + esc(item.answer.toLowerCase()) + '" data-exp="' + esc(item.explanation) + '" style="display:none;"></div>' +
-                 '</div>';
-        }).join("");
-      ch.querySelectorAll(".cloze-check").forEach(btn => {
+    // 3. Cloze / Cuvinte lipsă (inside existing #tab-cloze)
+    const clozePanel = document.getElementById("tab-cloze");
+    if (clozePanel){
+      const items = Array.isArray(sec.cloze) ? sec.cloze : [];
+      clozePanel.innerHTML =
+        '<div class="theory-sec">' +
+          '<h3 style="margin-top:0;">Cuvinte lipsă — ' + esc(sec.title) + '</h3>' +
+          items.map((raw, i) => {
+            const parsed = parseClozeItem(raw);
+            return '<div class="theory-sec" style="margin-top:10px;">' +
+              '<p style="margin-top:0;">' + esc(parsed.prompt) + '</p>' +
+              '<div class="actions" style="margin-top:8px;">' +
+                '<input type="text" class="itit-cloze-input" placeholder="Completează răspunsul..." style="max-width:320px;" />' +
+                '<button type="button" class="btn itit-cloze-check">Verifică</button>' +
+              '</div>' +
+              '<p class="status itit-cloze-feedback hidden" style="margin-top:8px;"></p>' +
+            '</div>';
+          }).join("") +
+        '</div>';
+      clozePanel.querySelectorAll(".itit-cloze-check").forEach((btn, idx) => {
         btn.addEventListener("click", () => {
-          const wrap = btn.closest("div").parentElement;
-          const inp = wrap.querySelector(".cloze-input");
-          const meta = wrap.querySelector(".cloze-ans");
-          const fb = wrap.querySelector(".cloze-fb");
-          const userVal = (inp.value || "").trim().toLowerCase();
-          const expected = meta.dataset.ans || "";
-          if (userVal && expected && (userVal === expected || expected.includes(userVal))){
-            fb.style.color = "#15803d";
-            fb.textContent = "Corect! (" + meta.dataset.ans + ") " + (meta.dataset.exp ? "— " + meta.dataset.exp : "");
-          } else {
-            fb.style.color = "#b91c1c";
-            fb.textContent = "Răspuns corect: " + meta.dataset.ans + (meta.dataset.exp ? " — " + meta.dataset.exp : "");
-          }
+          const box = btn.closest(".theory-sec");
+          const input = box ? box.querySelector(".itit-cloze-input") : null;
+          const fb = box ? box.querySelector(".itit-cloze-feedback") : null;
+          const item = parseClozeItem(items[idx]);
+          if (!input || !fb) return;
+          const guess = (input.value || "").trim().toLowerCase();
+          const expected = (item.answer || "").trim().toLowerCase();
+          const ok = expected && (guess === expected || guess.includes(expected));
+          fb.classList.remove("hidden");
+          fb.textContent = (ok ? "Corect: " : "Răspuns așteptat: ") + item.answer + (item.explanation ? " — " + item.explanation : "");
         });
       });
     }
 
-    // 4. Grilă (interactive selection + check + explanation)
-    const gEl = document.getElementById("tab-grila");
-    if (gEl){
-      let gh = document.getElementById("itit-quiz-box");
-      if (!gh){ gh = document.createElement("div"); gh.id = "itit-quiz-box"; gEl.prepend(gh); }
-      gh.innerHTML = '<h3>Întrebări grilă — ' + esc(sec.title) + '</h3>' +
-        sec.quiz.map((raw, idx) => {
-          const q = parseQuizItem(raw);
-          const optsHtml = q.opts.length
-            ? q.opts.map(o => '<label style="display:block;margin:4px 0;cursor:pointer;"><input type="radio" name="q_' + code + '_' + idx + '" value="' + o.key + '"/> ' + o.key + ') ' + esc(o.label) + '</label>').join("")
-            : '<div style="white-space:pre-line;">' + esc(q.raw) + '</div>';
-          return '<div class="itit-q-card" data-ans="' + esc(q.ansLetter) + '" data-exp="' + esc(q.explanation) + '" style="border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin:10px 0;background:#fff;">' +
-                 '<div style="font-weight:700;margin-bottom:6px;">' + esc(q.questionText) + '</div>' +
-                 optsHtml +
-                 '<button type="button" class="btn q-check" style="margin-top:8px;">Verifică răspunsul</button>' +
-                 '<div class="q-fb" style="margin-top:8px;font-weight:600;"></div>' +
-                 '</div>';
-        }).join("");
-      gh.querySelectorAll(".q-check").forEach(btn => {
-        btn.addEventListener("click", () => {
-          const card = btn.closest(".itit-q-card");
-          const sel = card.querySelector("input[type=radio]:checked");
-          const fb = card.querySelector(".q-fb");
-          const expected = (card.dataset.ans || "").toLowerCase();
-          const exp = card.dataset.exp || "";
-          if (!sel){
-            fb.style.color = "#b45309";
-            fb.textContent = "Selectează o variantă înainte de verificare.";
-            return;
-          }
-          if (expected && sel.value === expected){
-            fb.style.color = "#15803d";
-            fb.textContent = "Corect (" + expected + "). " + (exp ? "Explicație: " + exp : "");
-          } else {
-            fb.style.color = "#b91c1c";
-            fb.textContent = "Greșit. Răspuns corect: " + (expected || "vezi sursa") + ". " + (exp ? "Explicație: " + exp : "");
-          }
+    // 4. Grilă (inside existing #tab-grila)
+    const grilaPanel = document.getElementById("tab-grila");
+    if (grilaPanel){
+      const qs = Array.isArray(sec.quiz) ? sec.quiz : [];
+      grilaPanel.innerHTML =
+        '<div class="theory-sec">' +
+          '<h3 style="margin-top:0;">Grile — ' + esc(sec.title) + '</h3>' +
+          qs.map((raw, i) => {
+            const q = parseQuizItem(raw);
+            return '<div class="theory-sec itit-q-card" data-ans="' + esc(q.ansLetter) + '" data-exp="' + esc(q.explanation) + '" style="margin-top:10px;">' +
+              '<p style="margin-top:0;"><strong>' + esc(q.questionText) + '</strong></p>' +
+              '<div class="actions" style="flex-direction:column;align-items:flex-start;gap:6px;">' +
+                q.opts.map(o =>
+                  '<button type="button" class="btn itit-opt-btn" data-key="' + esc(o.key) + '">' + esc(o.key) + ') ' + esc(o.label) + '</button>'
+                ).join("") +
+              '</div>' +
+              '<p class="status itit-q-feedback hidden" style="margin-top:8px;"></p>' +
+            '</div>';
+          }).join("") +
+        '</div>';
+      grilaPanel.querySelectorAll(".itit-q-card").forEach(card => {
+        const expected = (card.getAttribute("data-ans") || "").toLowerCase();
+        const expText = card.getAttribute("data-exp") || "";
+        const fb = card.querySelector(".itit-q-feedback");
+        card.querySelectorAll(".itit-opt-btn").forEach(optBtn => {
+          optBtn.addEventListener("click", () => {
+            card.querySelectorAll(".itit-opt-btn").forEach(b => b.classList.remove("primary"));
+            optBtn.classList.add("primary");
+            const chosen = (optBtn.getAttribute("data-key") || "").toLowerCase();
+            if (fb){
+              fb.classList.remove("hidden");
+              fb.textContent = (chosen === expected ? "Corect (" + expected + ")" : "Greșit (corect: " + expected + ")") +
+                (expText ? " — Explicație: " + expText : "");
+            }
+          });
         });
       });
     }
+  }
+
+  function enhanceToc(){
+    const tocList = document.getElementById("cap-list");
+    const tocPanel = document.getElementById("toc-panel");
+    if (!tocList || document.getElementById("itit-etapa2-toc")) return;
+    const wrap = document.createElement("div");
+    wrap.id = "itit-etapa2-toc";
+    wrap.className = "theory-sec";
+    wrap.style.marginBottom = "12px";
+    wrap.innerHTML =
+      '<h3 style="margin-top:0;">Subcapitole 1.1–1.5 (Etapa 2)</h3>' +
+      '<div class="actions" style="margin-top:8px;flex-wrap:wrap;">' +
+        data.capitol_1_1_5.map(s =>
+          '<button type="button" class="btn" data-jump-code="' + esc(s.code) + '">' + esc(s.code) + ' — ' + esc(s.title) + '</button>'
+        ).join("") +
+      '</div>';
+    tocList.parentNode.insertBefore(wrap, tocList);
+    wrap.querySelectorAll("[data-jump-code]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        renderSubchapter(btn.getAttribute("data-jump-code"));
+        activateTab("teorie");
+        if (tocPanel) tocPanel.classList.remove("open");
+      });
+    });
   }
 
   function init(){
-    buildCuprinsPanel();
-    renderSection("1.1");
+    enhanceToc();
+    renderSubchapter(activeCode);
   }
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
-  else init();
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
 })();
 </script>
 
