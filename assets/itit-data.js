@@ -2591,92 +2591,92 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-22-sub-001",
           "title": "Conceptul de curriculum",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-002",
           "title": "Componentele Curriculum-ul Național",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-003",
           "title": "concept",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-004",
           "title": "TIPURI DE CURRICULUM",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-005",
           "title": "DOCUMENTE CURRICULARE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-006",
           "title": "PLANURI – CADRU DE ÎNVĂȚĂMÂNT",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-007",
           "title": "ARIA CURRICULARĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-008",
           "title": "TRUNCHI COMUN",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-009",
           "title": "CICLURILE CURRICULARE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-010",
           "title": "PROGRAMA ȘCOLARĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-011",
           "title": "CARACTERISITICI",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-012",
           "title": "Eficiența procesului de predare-învățare în educație fizică este condiționată de",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-013",
           "title": "STRUCTURA PROGRAMEI ȘCOLARE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-014",
@@ -2710,29 +2710,29 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-22-sub-018",
           "title": "CONTINUTUL PROGRAMEI ȘCOLARE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "21"
         },
         {
           "id": "cap-22-sub-019",
           "title": "I. Finalitățile educaționale în ÎNVĂȚĂMÂNTUL PRIMAR",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-020",
           "title": "Cicluri curriculare",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-021",
           "title": "Obiectivele cadru",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-022",
@@ -2745,22 +2745,22 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-22-sub-023",
           "title": "II. CONȚINUTUL PROGRAMEI",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-024",
           "title": "III. FORMELE DE ORGANIZARE A ACTIVITĂȚII DE E.F. ÎN CICLUL PRIMAR",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-025",
           "title": "STANDARDE CURRICULARE DE PERFORMANȚĂ pentru învățământul primar",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-026",
@@ -2773,29 +2773,29 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-22-sub-027",
           "title": "II. FINALITĂȚILE ÎNVĂȚĂMÂNTULUI GIMNAZIAL",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-028",
           "title": "Obiective cadru",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-029",
           "title": "Obiective de referință (specifice)",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-030",
           "title": "III. CONȚINUTURILE INSTRUIRII",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-031",
@@ -2808,22 +2808,22 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-22-sub-032",
           "title": "V. FORME DE ORGANIZARE ALE ACTIVITĂȚII",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-033",
           "title": "I. STRUCTURA CURRICULUMULUI ÎN ÎNVĂȚĂMÂNTUL LICEAL",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-034",
           "title": "TIPURI DE C.D.S.",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-035",
@@ -2857,36 +2857,36 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-22-sub-039",
           "title": "PROGRAMA PENTRU OPȚIONAL",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-040",
           "title": "PENTRU CLASA a-IX-a",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-041",
           "title": "PENTRU CLASELE a- X-a -a-XII-a",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-042",
           "title": "II. FINALITĂȚILE LICEULUI",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         },
         {
           "id": "cap-22-sub-043",
           "title": "III. cicluri curriculare (liceu)",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "22"
         }
       ]
     },
@@ -2898,113 +2898,113 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-23-sub-001",
           "title": "CURRICULUM-UL LA DECIZIA ȘCOLII CUPRINDE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-002",
           "title": "Curriculum elaborat în școală care cuprinde oferta de opționale",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-003",
           "title": "I. CURRICULUM LA DECIZIA ȘCOLII ÎN Învățământul primar și gimnazial",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-004",
           "title": "1. Curriculum aprofundat",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-005",
           "title": "2. Curriculum extins",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-006",
           "title": "3. Opțional la nivelul disciplinei",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-007",
           "title": "4. Opțional la nivelul ariei curriculare",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-008",
           "title": "5. Opțional la nivelul mai multor arii curriculare",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-009",
           "title": "II. CURRICULUM LA DECIZIA ȘCOLII ÎN Învățământul liceal",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-010",
           "title": "1. Curriculum aprofundat",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-011",
           "title": "2. Curriculum extins",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-012",
           "title": "3. Opțional ca disciplină nouă",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-013",
           "title": "4. Opțional integrat",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-014",
           "title": "III. Programa de opțional",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-015",
           "title": "IV. Măsuri pentru creșterea șanselor de acordare a orelor din C.D.S. la educație fizică",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         },
         {
           "id": "cap-23-sub-016",
           "title": "Calendarul disciplinelor opționale",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": "24.II"
         }
       ]
     },
@@ -14601,6 +14601,1131 @@ window.ITIT_CUPRINS_DATA = {
           ]
         }
       ]
+    },
+    {
+      "code": "21",
+      "title": "21. Componentele curriculum-ului național (p. 120–124)",
+      "theory": [
+        "CONCEPTUL DE CURRICULUM",
+        "Curriculum-ul reprezintă un concept-cheie nu numai în științele educației, dar și în cadrul practicilor educaționale contemporane.",
+        "În sens larg, procesual, curriculum-ul este ansamblul proceselor educative și al experiențelor de învățare prin care trece elevul pe durata parcursului său școlar.",
+        "În sens restrâns, curriculum-ul cuprinde ansamblul acelor documente școlare de tip reglator în cadrul cărora se consemnează datele esențiale privind procesele educative și experiențele de învățare pe care școala le oferă elevului.",
+        "COMPONENTELE CURRICULUM-UL NAȚIONAL",
+        "CONCEPT: Curriculumul este ansamblul experiențelor de predare-învățare-evaluare, prin care școala oferă elevilor un sistem de informații, abilități, comportamente și competențe pentru formarea unei personalități integrale, creative și autonome. Acesta poate fi abordat din două puncte de vedere:",
+        "1. În sens larg, curriculumul poate fi definit ca: un ansamblu de documente de organizare a conținuturilor; un proiect educativ complex pentru formarea tânărului; un complex de elemente ale procesului instructiv-educativ cuprinzând: obiective, conținutul, strategii;",
+        "2. În sens restrâns, curriculumul păstrează sensul de conținut al învățământului;",
+        "TIPURI DE CURRICULUM:",
+        "• Curriculum De Bază, cuprinde cunoștințe, capacități aptitudini, abilități și comportamente obligatorii pentru toți elevii cuprinși într-un ciclu de învățământ.",
+        "• Curriculum Obligatoriu, este planul cadru care cuprinde: curriculum cu discipline obligatorii (75%-80%) și curriculum cu discipline opționale, la decizia școlii (20%-25%).",
+        "• Curriculum Formal, elaborat de M.E.C.T. S. și se concretizează în: curriculum național și planul-cadru.",
+        "• Curriculum Național, cuprinde un curriculum – nucleu și un curriculum la decizia școlii;",
+        "DOCUMENTE CURRICULARE:",
+        "• PLANURI – CADRU DE ÎNVĂȚĂMÂNT: este un plan care permite școlilor să realizeze scheme orare proprii. La ora actuală, la nivelul ciclului gimnazial, clasele V-VII, au prevăzute în planul-cadru 2 ore de educație fizică, iar clasa a –VIII-a o oră, cu posibilitatea acordării opționalului pentru a asigura elevilor parcursuri diferențiate. Pentru liceu M.E.C. a conceput planuri –cadru diferențiate pe filiere (teoretică, tehnologică, vocațională), profiluri și specializări;",
+        "• ARIA CURRICULARĂ: este o componentă a planului-cadru și reprezintă un grupaj de discipline care au comun anumite obiective. Ariile curriculare sunt în număr de 7: limbă și comunicare; matematică și științe; om și societate; arte; sport; tehnologii; consiliere și orientare. La acestea se adaugă trei tipuri de opționale: la nivelul disciplinei; la nivelul ariei curriculare; la nivelul mai multor arii curriculare;",
+        "• TRUNCHI COMUN: reprezintă numărul minim de ore obligatorii în care se parcurge programa școlară a unei discipline pe parcursul unui an școlar;",
+        "CICLURILE CURRICULARE",
+        "reprezintă periodizări ale școlarității, grupând mai mulți ani de studiu, uneori chiar cicluri școlare diferite:",
+        "• ciclul achizițiilor fundamentale cuprinde: grupa pregătitoare pentru școală, clasa I și a –II- a;",
+        "• ciclul de dezvoltare cuprinde clasele III- VI;",
+        "• ciclul de observare și orientare cuprinde clasele VII- IX;",
+        "• ciclul de aprofundare cuprinde clasele X-XI;",
+        "• ciclul de specializare cuprinde clasele XII-XIII;",
+        "PROGRAMA ȘCOLARĂ",
+        "DEFINITIE: Programa școlară este parte a Curriculumului Național. Este documentul oficial care prevede - în principal și nu în exclusivitate - conținutul procesului de instruire la nivelul diferitelor subsisteme ale educației fizice sau ale sportului. Ea este aprobata prin Ordin al Ministerul Educației Cercetarii Tineretului si Sportului si este obligatorie in toate scolile din tara noastra. Programele scolare de ed. Fizica sunt concepute in mod diferentiat pe cicluri scolare si clase, vizand realizarea de valori si atitudini. Conceperea si realizarea demersului didactic pentru invatamantul general obligatoriu, trebuie sa aiba in vedere modul de orientare a procesului didactic pentru a-si aduce contributia, prin mijloace specifice la realizarea celor 8 domenii de competente cheie elaborate de Consiliul Europei, pt invatamantul de acest tip din toate tarile care au aderat la acest organism international.",
+        "CARACTERISITICI:",
+        "• are caracter obligatoriu, în sensul că prevederile sale trebuiesc respectate la nivelul subsistemului pentru care este elaborată;",
+        "• asigura o baza unitara, multilaterala și continuu ascendenta de pregătire pentru subiecți, îmbinand caracterul liniar cu cel concentric al instruirii. Caracterul liniar se concretizează în faptul că în instruire apar permanent de la un an la altul sau de la o etapă la alta, elemente noi care trebuie învățate. Caracterul concentric, care la educația fizică are pondere foarte mare comparativ cu alte activități, constă în faptul că întotdeauna elementele de instruire însușite anterior, sunt reluate, sunt exersate în scopul consolidării și perfecționării lor.",
+        "• asigura o relativa tratare diferențiata a subiecților, în funcție de sex, privind conținutul instruirii. La educația fizică școlară, programa prevede unele elemente numai pentru eleve (din gimnastică ritmică, gimnastică acrobatică, sărituri peste aparate, etc.) și altele numai pentru elevi (din fotbal, rugby, gimnastică acrobatică, sărituri peste aparate, etc.).",
+        "• ofera prioritate funcției formative a instruirii în comparatie cu funcția informativă. Funcția formativă se referă la capacitatea subiecților cu tehnici individuale sau de microgrup și cu obisnuințe de aplicare, în viață sau în situații competitive speciale, a ceea ce înșușește de către acestia. Funcția informativa este și ea prezenta, deoarece fără ea nu ar putea exista cea formativă. Subiecții trebuie să învețe elemente noi, să cunoască cât mai mult din diferitele componente ale modelului de educație fizică, pentru ca să poată aplica cele „învățate” în funcție de necesități.",
+        "• Are un caracter dinamic, în sensul că este un model deschis. Programa de educație fizică că de altfel toate programele, rămân un model închis doar pentru o perioadă de câțiva ani.",
+        "Eficiența procesului de predare-învățare în educație fizică este condiționată de: existența unor spații specifice de lucru pentru toate anotimpurile și a materialului didactic adecvat; realizarea unei scheme orare care să asigure, să permită valorificarea integrală a bazei sportive și a posibilităților de demixtare a claselor; asigurarea predării de către cadre de specialitate; asigurarea continuității predării de către același cadru didactic; eșalonarea conținuturilor programei în funcție de condițiile concrete, tradiții, opțiunile elevilor; constituirea unor sisteme de lecții, unități de învățare; acționarea constantă în fiecare lecție asupra dezvoltării fizice și a aptitudinilor motrice; reluarea conținuturilor de la o clasă la alta, realizându-se caracterul concentric al programei; organizarea lecțiilor preponderent în aer liber; extinderea conținuturilor predate, în practicarea independentă a exercițiului fizic;",
+        "STRUCTURA PROGRAMEI ȘCOLARE",
+        "1. Introducere;",
+        "2. Concepția despre predare;",
+        "3. Obiectivele cadru - Sunt obiective cu un grad ridicat de generalitate și complexitate. Ele se referă la formarea unor capacități și atitudini generate de specificul disciplinei și sunt urmărite de-a lungul mai multor ani de studiu;",
+        "4. Curriculum pe clase, care cuprinde: a. Obiective de referință (specifice); b. Activitățile de învățare; c. Conținuturile instruirii; d. Standardele curriculare de performanță.",
+        "Alte documente curriculare: metodologii și ghidurile de implementare; manuale alternative; materiale de suport;",
+        "CONTINUTUL PROGRAMEI ȘCOLARE",
+        "Programa de educație fizică conține capitolele: I. Nota de prezentare (introducere); II. Obiectivele generale (competențe generale, obiective cadru); III. Indicații / Recomandări de aplicare a programei; IV. Continutul procesului de instruire pentru fiecare componentă a modelului de educație fizică (IV.1 Dezvoltarea fizică armonioasă; IV.2 Capacitatea de organizare; IV.3 Calitățile motrice de baza; IV.4 Deprinderile și priceperile motrice de bază și utilitar-aplicative; IV.5 Deprinderile și priceperile motrice specifice unor probe și ramuri sportive: IV.5.1 atletism, IV.5.2 gimnastică, IV.5.3 jocuri sportive, IV.5.4 sporturi de sezon, IV.5.5 Cunoștințe teoretice de specialitate: a) obiective instructiv-educative specifice, b) sisteme de acționare la modul general, c) indicatii metodice); V. Anexe.",
+        "Din continutul programei scolare sunt obligatorii obiectivele cadru (competențe generale), obiectivele de referinta (competențe specifice) si standardele curriculare de performanta."
+      ],
+      "flashcards": [
+        {
+          "q": "Curriculum (sens larg vs. restrâns)",
+          "a": "Larg: ansamblul proceselor educative și experiențelor de învățare; Restrâns: documente școlare de tip reglator."
+        },
+        {
+          "q": "Curriculum Obligatoriu",
+          "a": "Discipline obligatorii (75%–80%) + discipline opționale la decizia școlii (20%–25%)."
+        },
+        {
+          "q": "Ariile curriculare (7)",
+          "a": "Limbă și comunicare; matematică și științe; om și societate; arte; sport; tehnologii; consiliere și orientare."
+        },
+        {
+          "q": "Trunchi comun",
+          "a": "Numărul minim de ore obligatorii în care se parcurge programa școlară pe parcursul unui an școlar."
+        },
+        {
+          "q": "Ciclurile curriculare",
+          "a": "Achiziții fundamentale (pregătitoare–II); dezvoltare (III–VI); observare și orientare (VII–IX); aprofundare (X–XI); specializare (XII–XIII)."
+        },
+        {
+          "q": "Caracterul liniar vs. concentric",
+          "a": "Liniar: elemente noi de la un an la altul; Concentric: reluarea și consolidarea celor însușite anterior."
+        },
+        {
+          "q": "Funcția formativă vs. informativă",
+          "a": "Prioritate are funcția formativă (aplicare în viață/competiții), susținută de cea informativă."
+        },
+        {
+          "q": "Elemente obligatorii în programă",
+          "a": "Obiectivele cadru (competențe generale), obiectivele de referință (competențe specifice) și standardele curriculare de performanță."
+        }
+      ],
+      "cloze": [
+        "1. Curriculumul de bază cuprinde cunoștințe, capacități, aptitudini, abilități și comportamente ______. [obligatorii] — Explicație: Pentru toți elevii dintr-un ciclu.",
+        "2. Aria curriculară ______ este una dintre cele 7 arii curriculare. [sport] — Explicație: Capitolul 21.",
+        "3. Ciclul de ______ cuprinde clasele X–XI. [aprofundare] — Explicație: Periodizare curriculară.",
+        "4. Programa școlară este aprobata prin Ordin al ______. [Ministerului] — Explicație: M.E.C.T.S.",
+        "5. Caracterul ______ al programei presupune reluarea și consolidarea elementelor însușite anterior. [concentric] — Explicație: Capitolul 21.",
+        "6. La nivelul planului-cadru, clasa a VIII-a are prevăzută ______ oră de educație fizică. [o] — Explicație: Cu posibilitatea acordării opționalului.",
+        "7. Din conținutul programei sunt obligatorii obiectivele cadru, obiectivele de referință și ______ curriculare de performanță. [standardele] — Explicație: Capitolul 21.",
+        "8. Curriculumul formal este elaborat de ______. [M.E.C.T.S.] — Explicație: Capitolul 21."
+      ],
+      "quiz": [
+        "1. Curriculumul obligatoriu cuprinde discipline obligatorii în proporție de: a) 75–80%; b) 20–25%; c) 90–100%; d) 50–60% — Răspuns: a. Explicație: Iar opționalele la decizia școlii reprezintă 20–25%.",
+        "2. Câte arii curriculare sunt menționate în capitolul 21? a) 5; b) 6; c) 7; d) 8 — Răspuns: c. Explicație: Incluzând sport, arte, tehnologii, consiliere și orientare.",
+        "3. Ciclul achizițiilor fundamentale cuprinde: a) VII–IX; b) clasele III–VI; c) X–XI; d) grupa pregătitoare, clasa I și a II-a — Răspuns: d. Explicație: Periodizare curriculară.",
+        "4. Caracterul concentric al programei constă în: a) reluarea și consolidarea elementelor însușite anterior; b) apariția doar a elementelor noi; c) eliminarea evaluării; d) predarea doar în sală — Răspuns: a. Explicație: Are pondere foarte mare la educație fizică.",
+        "5. În programa școlară de educație fizică, prioritate are funcția: a) informativă; b) administrativă; c) formativă; d) statistică — Răspuns: c. Explicație: Funcția informativă o susține pe cea formativă.",
+        "6. Trunchiul comun reprezintă: a) catalogul; b) opționalul; c) orarul școlii; d) numărul minim de ore obligatorii pe an — Răspuns: d. Explicație: Baza parcurgerii programei școlare.",
+        "7. Ciclul de dezvoltare cuprinde clasele: a) I–II; b) III–VI; c) VII–IX; d) XII–XIII — Răspuns: b. Explicație: Conform capitolului 21.",
+        "8. Curriculumul formal se concretizează în: a) caietul elevului; b) regulamentul intern; c) curriculum național și planul-cadru; d) buget — Răspuns: c. Explicație: Elaborat de M.E.C.T.S.",
+        "9. Componenta IV.5.5 a programei vizează: a) nota de prezentare; b) anexe; c) bibliografie; d) cunoștințe teoretice de specialitate — Răspuns: d. Explicație: Cuprinde obiective, sisteme de acționare și indicații metodice.",
+        "10. Ciclul de observare și orientare cuprinde clasele: a) VII–IX; b) III–VI; c) X–XI; d) pregătitoare–II — Răspuns: a. Explicație: Capitolul 21.",
+        "11. În sens restrâns, curriculumul înseamnă: a) întreaga viață a elevului; b) bugetul; c) documente școlare de tip reglator; d) baza sportivă — Răspuns: c. Explicație: Capitolul 21.",
+        "12. Care dintre următoarele NU este obligatorie din conținutul programei? a) obiectivele cadru; b) exemplele de activități de învățare; c) obiectivele de referință; d) standardele de performanță — Răspuns: b. Explicație: Sunt obligatorii obiectivele cadru, de referință și standardele.",
+        "13. La gimnaziu, clasele V–VII au prevăzute în planul-cadru: a) 1 oră; b) 2 ore de educație fizică; c) 3 ore; d) 4 ore — Răspuns: b. Explicație: Iar clasa a VIII-a are o oră, cu posibilitatea opționalului."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Curriculumul obligatoriu cuprinde discipline obligatorii în proporție de: a) 75–80%; b) 20–25%; c) 90–100%; d) 50–60%",
+          "wrong_option": "d) 50–60%",
+          "correct_option": "a) 75–80%",
+          "explanation": "Iar opționalele la decizia școlii reprezintă 20–25%."
+        },
+        {
+          "question": "2. Câte arii curriculare sunt menționate în capitolul 21? a) 5; b) 6; c) 7; d) 8",
+          "wrong_option": "a) 5",
+          "correct_option": "c) 7",
+          "explanation": "Incluzând sport, arte, tehnologii, consiliere și orientare."
+        },
+        {
+          "question": "3. Ciclul achizițiilor fundamentale cuprinde: a) VII–IX; b) clasele III–VI; c) X–XI; d) grupa pregătitoare, clasa I și a II-a",
+          "wrong_option": "b) clasele III–VI",
+          "correct_option": "d) grupa pregătitoare, clasa I și a II-a",
+          "explanation": "Periodizare curriculară."
+        },
+        {
+          "question": "4. Caracterul concentric al programei constă în: a) reluarea și consolidarea elementelor însușite anterior; b) apariția doar a elementelor noi; c) eliminarea evaluării; d) predarea doar în sală",
+          "wrong_option": "b) apariția doar a elementelor noi",
+          "correct_option": "a) reluarea și consolidarea elementelor însușite anterior",
+          "explanation": "Are pondere foarte mare la educație fizică."
+        },
+        {
+          "question": "5. În programa școlară de educație fizică, prioritate are funcția: a) informativă; b) administrativă; c) formativă; d) statistică",
+          "wrong_option": "a) informativă",
+          "correct_option": "c) formativă",
+          "explanation": "Funcția informativă o susține pe cea formativă."
+        },
+        {
+          "question": "6. Trunchiul comun reprezintă: a) catalogul; b) opționalul; c) orarul școlii; d) numărul minim de ore obligatorii pe an",
+          "wrong_option": "b) opționalul",
+          "correct_option": "d) numărul minim de ore obligatorii pe an",
+          "explanation": "Baza parcurgerii programei școlare."
+        },
+        {
+          "question": "7. Ciclul de dezvoltare cuprinde clasele: a) I–II; b) III–VI; c) VII–IX; d) XII–XIII",
+          "wrong_option": "a) I–II",
+          "correct_option": "b) III–VI",
+          "explanation": "Conform capitolului 21."
+        },
+        {
+          "question": "8. Curriculumul formal se concretizează în: a) caietul elevului; b) regulamentul intern; c) curriculum național și planul-cadru; d) buget",
+          "wrong_option": "a) caietul elevului",
+          "correct_option": "c) curriculum național și planul-cadru",
+          "explanation": "Elaborat de M.E.C.T.S."
+        },
+        {
+          "question": "9. Componenta IV.5.5 a programei vizează: a) nota de prezentare; b) anexe; c) bibliografie; d) cunoștințe teoretice de specialitate",
+          "wrong_option": "b) anexe",
+          "correct_option": "d) cunoștințe teoretice de specialitate",
+          "explanation": "Cuprinde obiective, sisteme de acționare și indicații metodice."
+        },
+        {
+          "question": "10. Ciclul de observare și orientare cuprinde clasele: a) VII–IX; b) III–VI; c) X–XI; d) pregătitoare–II",
+          "wrong_option": "b) III–VI",
+          "correct_option": "a) VII–IX",
+          "explanation": "Capitolul 21."
+        },
+        {
+          "question": "11. În sens restrâns, curriculumul înseamnă: a) întreaga viață a elevului; b) bugetul; c) documente școlare de tip reglator; d) baza sportivă",
+          "wrong_option": "a) întreaga viață a elevului",
+          "correct_option": "c) documente școlare de tip reglator",
+          "explanation": "Capitolul 21."
+        },
+        {
+          "question": "12. Care dintre următoarele NU este obligatorie din conținutul programei? a) obiectivele cadru; b) exemplele de activități de învățare; c) obiectivele de referință; d) standardele de performanță",
+          "wrong_option": "a) obiectivele cadru",
+          "correct_option": "b) exemplele de activități de învățare",
+          "explanation": "Sunt obligatorii obiectivele cadru, de referință și standardele."
+        },
+        {
+          "question": "13. La gimnaziu, clasele V–VII au prevăzute în planul-cadru: a) 1 oră; b) 2 ore de educație fizică; c) 3 ore; d) 4 ore",
+          "wrong_option": "a) 1 oră",
+          "correct_option": "b) 2 ore de educație fizică",
+          "explanation": "Iar clasa a VIII-a are o oră, cu posibilitatea opționalului."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "CONCEPTUL DE CURRICULUM"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Curriculum-ul reprezintă un concept-cheie nu numai în științele educației, dar și în cadrul practicilor educaționale contemporane."
+            }
+          ]
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "În sens larg, procesual, curriculum-ul este ansamblul proceselor educative și al experiențelor de învățare prin care trece elevul pe durata parcursului său școlar."
+            }
+          ]
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "În sens restrâns, curriculum-ul cuprinde ansamblul acelor documente școlare de tip reglator în cadrul cărora se consemnează datele esențiale privind procesele educative și experiențele de învățare pe care școala le oferă elevului."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "COMPONENTELE CURRICULUM-UL NAȚIONAL"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "CONCEPT:"
+            },
+            {
+              "text": " Curriculumul este ansamblul experiențelor de predare-învățare-evaluare, prin care școala oferă elevilor un sistem de informații, abilități, comportamente și competențe pentru formarea unei personalități integrale, creative și autonome. Acesta poate fi abordat din două puncte de vedere:"
+            }
+          ]
+        },
+        {
+          "type": "ol",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "În sens larg, curriculumul poate fi definit ca: un ansamblu de documente de organizare a conținuturilor; un proiect educativ complex pentru formarea tânărului; un complex de elemente ale procesului instructiv-educativ cuprinzând: obiective, conținutul, strategii;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "În sens restrâns, curriculumul păstrează sensul de conținut al învățământului;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "TIPURI DE CURRICULUM:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Curriculum De Bază, cuprinde cunoștințe, capacități aptitudini, abilități și comportamente obligatorii pentru toți elevii cuprinși într-un ciclu de învățământ."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Curriculum Obligatoriu, este planul cadru care cuprinde: curriculum cu discipline obligatorii (75%-80%) și curriculum cu discipline opționale, la decizia școlii (20%-25%)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Curriculum Formal, elaborat de M.E.C.T. S. și se concretizează în: curriculum național și planul-cadru."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Curriculum Național, cuprinde un curriculum – nucleu și un curriculum la decizia școlii;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "DOCUMENTE CURRICULARE:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "PLANURI – CADRU DE ÎNVĂȚĂMÂNT:"
+                },
+                {
+                  "text": " este un plan care permite școlilor să realizeze scheme orare proprii. La ora actuală, la nivelul ciclului gimnazial, clasele V-VII, au prevăzute în planul-cadru 2 ore de educație fizică, iar clasa a –VIII-a o oră, cu posibilitatea acordării opționalului pentru a asigura elevilor parcursuri diferențiate. Pentru liceu M.E.C. a conceput planuri –cadru diferențiate pe filiere (teoretică, tehnologică, vocațională), profiluri și specializări;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "ARIA CURRICULARĂ:"
+                },
+                {
+                  "text": " este o componentă a planului-cadru și reprezintă un grupaj de discipline care au comun anumite obiective. Ariile curriculare sunt în număr de 7: limbă și comunicare; matematică și științe; om și societate; arte; sport; tehnologii; consiliere și orientare. La acestea se adaugă trei tipuri de opționale: la nivelul disciplinei; la nivelul ariei curriculare; la nivelul mai multor arii curriculare;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "TRUNCHI COMUN:"
+                },
+                {
+                  "text": " reprezintă numărul minim de ore obligatorii în care se parcurge programa școlară a unei discipline pe parcursul unui an școlar;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "CICLURILE CURRICULARE"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "reprezintă periodizări ale școlarității, grupând mai mulți ani de studiu, uneori chiar cicluri școlare diferite:"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "ciclul achizițiilor fundamentale cuprinde: grupa pregătitoare pentru școală, clasa I și a –II- a;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "ciclul de dezvoltare cuprinde clasele III- VI;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "ciclul de observare și orientare cuprinde clasele VII- IX;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "ciclul de aprofundare cuprinde clasele X-XI;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "ciclul de specializare cuprinde clasele XII-XIII;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "PROGRAMA ȘCOLARĂ"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "DEFINITIE:"
+            },
+            {
+              "text": " Programa școlară este parte a Curriculumului Național. Este documentul oficial care prevede - în principal și nu în exclusivitate - conținutul procesului de instruire la nivelul diferitelor subsisteme ale educației fizice sau ale sportului. Ea este aprobata prin Ordin al Ministerul Educației Cercetarii Tineretului si Sportului si este obligatorie in toate scolile din tara noastra. Programele scolare de ed. Fizica sunt concepute in mod diferentiat pe cicluri scolare si clase, vizand realizarea de valori si atitudini. Conceperea si realizarea demersului didactic pentru invatamantul general obligatoriu, trebuie sa aiba in vedere modul de orientare a procesului didactic pentru a-si aduce contributia, prin mijloace specifice la realizarea celor 8 domenii de competente cheie elaborate de Consiliul Europei, pt invatamantul de acest tip din toate tarile care au aderat la acest organism international."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "CARACTERISITICI:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "are caracter obligatoriu, în sensul că prevederile sale trebuiesc respectate la nivelul subsistemului pentru care este elaborată;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "asigura o baza unitara, multilaterala și continuu ascendenta de pregătire pentru subiecți, îmbinand caracterul liniar cu cel concentric al instruirii. Caracterul liniar se concretizează în faptul că în instruire apar permanent de la un an la altul sau de la o etapă la alta, elemente noi care trebuie învățate. Caracterul concentric, care la educația fizică are pondere foarte mare comparativ cu alte activități, constă în faptul că întotdeauna elementele de instruire însușite anterior, sunt reluate, sunt exersate în scopul consolidării și perfecționării lor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "asigura o relativa tratare diferențiata a subiecților, în funcție de sex, privind conținutul instruirii. La educația fizică școlară, programa prevede unele elemente numai pentru eleve (din gimnastică ritmică, gimnastică acrobatică, sărituri peste aparate, etc.) și altele numai pentru elevi (din fotbal, rugby, gimnastică acrobatică, sărituri peste aparate, etc.)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "ofera prioritate funcției formative a instruirii în comparatie cu funcția informativă. Funcția formativă se referă la capacitatea subiecților cu tehnici individuale sau de microgrup și cu obisnuințe de aplicare, în viață sau în situații competitive speciale, a ceea ce înșușește de către acestia. Funcția informativa este și ea prezenta, deoarece fără ea nu ar putea exista cea formativă. Subiecții trebuie să învețe elemente noi, să cunoască cât mai mult din diferitele componente ale modelului de educație fizică, pentru ca să poată aplica cele „învățate” în funcție de necesități."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Are un caracter dinamic, în sensul că este un model deschis. Programa de educație fizică că de altfel toate programele, rămân un model închis doar pentru o perioadă de câțiva ani."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Eficiența procesului de predare-învățare în educație fizică este condiționată de: existența unor spații specifice de lucru pentru toate anotimpurile și a materialului didactic adecvat; realizarea unei scheme orare care să asigure, să permită valorificarea integrală a bazei sportive și a posibilităților de demixtare a claselor; asigurarea predării de către cadre de specialitate; asigurarea continuității predării de către același cadru didactic; eșalonarea conținuturilor programei în funcție de condițiile concrete, tradiții, opțiunile elevilor; constituirea unor sisteme de lecții, unități de învățare; acționarea constantă în fiecare lecție asupra dezvoltării fizice și a aptitudinilor motrice; reluarea conținuturilor de la o clasă la alta, realizându-se caracterul concentric al programei; organizarea lecțiilor preponderent în aer liber; extinderea conținuturilor predate, în practicarea independentă a exercițiului fizic;"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "STRUCTURA PROGRAMEI ȘCOLARE"
+        },
+        {
+          "type": "ol",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Introducere;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Concepția despre predare;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Obiectivele cadru - Sunt obiective cu un grad ridicat de generalitate și complexitate. Ele se referă la formarea unor capacități și atitudini generate de specificul disciplinei și sunt urmărite de-a lungul mai multor ani de studiu;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Curriculum pe clase, care cuprinde: a. Obiective de referință (specifice); b. Activitățile de învățare; c. Conținuturile instruirii; d. Standardele curriculare de performanță."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Alte documente curriculare:"
+            },
+            {
+              "text": " metodologii și ghidurile de implementare; manuale alternative; materiale de suport;"
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "CONTINUTUL PROGRAMEI ȘCOLARE"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Programa de educație fizică conține capitolele: I. Nota de prezentare (introducere); II. Obiectivele generale (competențe generale, obiective cadru); III. Indicații / Recomandări de aplicare a programei; IV. Continutul procesului de instruire pentru fiecare componentă a modelului de educație fizică (IV.1 Dezvoltarea fizică armonioasă; IV.2 Capacitatea de organizare; IV.3 Calitățile motrice de baza; IV.4 Deprinderile și priceperile motrice de bază și utilitar-aplicative; IV.5 Deprinderile și priceperile motrice specifice unor probe și ramuri sportive: IV.5.1 atletism, IV.5.2 gimnastică, IV.5.3 jocuri sportive, IV.5.4 sporturi de sezon, IV.5.5 Cunoștințe teoretice de specialitate: a) obiective instructiv-educative specifice, b) sisteme de acționare la modul general, c) indicatii metodice); V. Anexe."
+            }
+          ]
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Din continutul programei scolare sunt obligatorii obiectivele cadru (competențe generale), obiectivele de referinta (competențe specifice) si standardele curriculare de performanta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "22",
+      "title": "22. Curriculum-ul în învățământul primar, gimnazial și liceal (p. 124–133)",
+      "theory": [
+        "I. ÎNVĂȚĂMÂNTUL PRIMAR",
+        "FINALITĂȚILE EDUCAȚIONALE: asigurarea educației elementare pentru toți copiii; formarea personalității copilului, respectând nivelul și ritmul său de dezvoltare; înzestrarea copilului cu acele cunoștințe, capacități și atitudini care să stimuleze raportarea efectivă și creativă la mediul social natural și să permită continuarea educației;",
+        "CICLURI CURRICULARE: 1. ciclul achizițiilor fundamentale (3 ani: pregătitoare, I, II); 2. ciclul de dezvoltare (4 ani: III–VI).",
+        "OBIECTIVELE CADRU: Întreținerea și îmbunătățirea stării de sănătate a copiilor și formarea deprinderilor igienico-sanitare (1. Semnele obiective și subiective ale stării de sănătate; 2. Reguli care pot influența starea de sănătate; 3. Reguli de igienă personală și colectivă; 4. Cauzele care pot genera producerea de accidente); Influențarea evoluției corecte și armonioase a organismului și dezvoltarea calităților motrice de bază; Dezvoltarea deprinderilor motrice de bază și aplicativ-utilitare și sportive elementare; Formarea obișnuinței de efectuare independentă a exercițiilor fizice; Dezvoltarea spiritului de echipă și a colaborării.",
+        "CONȚINUTUL PROGRAMEI: Capacitate de organizare; Dezvoltare armonioasă (cu accent pe musculatura spatelui, obiecte portative, acompaniament muzical, principiile ușor->greu, simplu->complex, cunoscut->necunoscut); Calități motrice de bază (viteză 15–30 m, îndemânare, rezistență 1 min 30\"–3–4 min / 4–6 min, forță); Deprinderi motrice de bază, aplicativ-utilitare și elementar sportive (6/7–10/11 ani).",
+        "FORME DE ORGANIZARE ÎN CICLUL PRIMAR: lecția de educație fizică; extensia; opționalul; momentul de educație fizică; recreația organizată; plimbări, excursii; serbări și demonstrații sportive. În planul-cadru: 2–3 ore/săpt. și 1 oră opțional. Programa pentru opțional cuprinde: Argument, Obiectiv cadru, Obiective de referință și exemple de activități de învățare, Conținuturi, Evaluarea, Bibliografie.",
+        "STANDARDE CURRICULARE DE PERFORMANȚĂ (ÎNVĂȚĂMÂNT PRIMAR):",
+        "1. Menținerea stării optime de sănătate a elevilor și creșterea capacității de adaptare a acestora la factorii de mediu | S1. Exemplificarea a două activități desfășurate în scopul menținerii stării proprii de sănătate",
+        "2. Armonizarea propriei dezvoltări fizice și prevenirea instalării abaterilor posibile de la aceasta | S2. Executarea unui complex de dezvoltare fizică alcătuit din patru exerciții posibilitățile individuale ; S3. Prezentarea câte unui exercițiu pentru prevenirea instalării abaterilor de la postura corectă, pentru spate, membrele inferioare, abdomen",
+        "3. Extinderea fondului propriu de deprinderi motrice de bază, aplicativ-utilitare și sportive elementare și dezvoltarea calităților motrice aferente | S4. Aplicarea, în cadrul unei ștafete, a două deprinderi motrice de bază, dintre alergare, săritură, aruncare-prindere ; S5. Aplicarea, în cadrul unei ștafete, a două deprinderi aplicativ-utilitare dintre târâre, escaladare, transport, tracțiune ; S6. Demonstrarea nivelului de dezvoltare a calităților motrice, raportat la valorile determinate prin evaluarea predictivă la începutul ciclului de școlaritate ; S7. Aplicarea deprinderilor sportive elementare însușite în cadrul unei discipline sportive, cu respectarea regulamentului specific și adecvarea la sistemul de relații cu partenerii și cu adversarii",
+        "II. ÎNVĂȚĂMÂNTUL GIMNAZIAL",
+        "PROFILUL DE FORMARE: gândire creativă; comunicare în situații reale; apartenența la comunități; adaptare la situații diferite; viață de calitate; folosirea tehnologiilor; capacități de investigare; valori individuale și sociale.",
+        "FINALITĂȚILE ÎNVĂȚĂMÂNTULUI GIMNAZIAL: 1. standard comparabil cu cel european (2 probe atletice, 1 ramură a gimnasticii, 1 joc sportiv, practicare independentă); 2. comunicare eficientă și limbaj de specialitate; 3. adaptare și integrare în comunitate; 4. atitudini pozitive (toleranță, responsabilitate, solidaritate); 5. orientare școlară și profesională; 6. capacități și motivații pentru învățare.",
+        "OBIECTIVE CADRU & DE REFERINȚĂ: sănătate/regim igienic; capacitate motrică generală/postură; asimilarea procedeelor tehnice și acțiunilor tactice; trăsături de personalitate favorabile integrării sociale.",
+        "CONȚINUTURILE INSTRUIRII (trunchi comun): calități motrice de bază; deprinderi motrice de bază (mers, alergare, săritură: elan, bătaie, zbor, aterizare; aruncare și prindere: azvârlire, împingere, lansare), aplicativ-utilitare (târâre, cățărare-escaladare, tracțiune-împingere, ridicare-transport, echilibru) și sportive (atletism, gimnastică de bază și artistică).",
+        "FORME DE ORGANIZARE: lecția de educație fizică (trunchi comun), aprofundarea, extensia, opționalul, ansamblul sportiv (1 oră/grupă), plimbări/excursii, serbări și demonstrații, competiții sportive. Gimnaziu: V–VII 2 ore, VIII 1 oră.",
+        "PROGRAMA PENTRU DISCIPLINA OPȚIONALĂ: Clasa IX: Argument (½–1 pag.), Obiective de referință (5–6 pentru 1 oră/săpt.), Activități de învățare, Lista de conținuturi, Modalități de evaluare (fără probele ca atare). Clasele X–XII: Argument (½–1 pag.), Competențe specifice (6–8), Conținut, Valori și atitudini, Sugestii metodologice.",
+        "III. ÎNVĂȚĂMÂNTUL LICEAL",
+        "STRUCTURA CURRICULUMULUI: clasa a IX-a (învățământ obligatoriu) vs. X–XII/XIII (liceu). Planuri-cadru diferențiate pe filiere (teoretică, tehnologică, vocațională), profiluri și specializări. Tipuri de CDS: opțional de aprofundare, opțional de extindere, opțional ca disciplină nouă, opțional integrat.",
+        "PROGRAMA ȘCOLARĂ: competențe generale (pe durata întregului ciclu liceal) și competențe specifice (pe durata unui an școlar).",
+        "FINALITĂȚILE LICEULUI: 1. reflectare și rezolvare de probleme; 2. valorificarea propriilor experiențe și orientare profesională; 3. integrare activă în grupuri; 4. competențe funcționale esențiale; 5. expresivitate și sensibilitate; 6. autonomie morală.",
+        "CICLURI CURRICULARE (LICEU): observare și orientare (VII–IX); aprofundare (X–XI); specializare (XII–XIII)."
+      ],
+      "flashcards": [
+        {
+          "q": "Ciclurile învățământului primar",
+          "a": "Achizițiilor fundamentale (3 ani: pregătitoare, I, II) și de dezvoltare (4 ani: III–VI)."
+        },
+        {
+          "q": "Standarde primar (S1–S7)",
+          "a": "S1 sănătate; S2 complex 4 ex.; S3 postură; S4 ștafetă bază; S5 ștafetă utilitar; S6 calități motrice; S7 sport elementar."
+        },
+        {
+          "q": "Finalități gimnaziu (sport)",
+          "a": "2 probe atletice, 1 ramură a gimnasticii, 1 joc sportiv, practicare independentă."
+        },
+        {
+          "q": "Fazele săriturii",
+          "a": "Elan, bătaie, zbor și aterizare."
+        },
+        {
+          "q": "Tipuri de aruncare (gimnaziu)",
+          "a": "Azvârlire, împingere și lansare."
+        },
+        {
+          "q": "Ansamblul sportiv",
+          "a": "Activitate extracurriculară; 1 oră pentru fiecare grupă constituită pe ramură de sport."
+        },
+        {
+          "q": "Competențe generale vs. specifice",
+          "a": "Generale: pe durata întregului ciclu liceal; Specifice: deduse din cele generale, pe durata unui an școlar."
+        },
+        {
+          "q": "Finalități liceu (6)",
+          "a": "Probleme, orientare profesională, integrare, competențe funcționale, expresivitate/sensibilitate, autonomie morală."
+        }
+      ],
+      "cloze": [
+        "1. Ciclul achizițiilor fundamentale are durata de ______ ani. [3] — Explicație: Grupa pregătitoare, clasa I și a II-a.",
+        "2. La gimnaziu, aruncarea utilizează azvârlirea, împingerea și ______. [lansarea] — Explicație: Capitolul 22.",
+        "3. Ansamblul sportiv este o activitate de tip ______. [extracurricular] — Explicație: Capitolul 22.",
+        "4. Competențele ______ se deduc din cele generale și se formează pe durata unui an școlar. [specifice] — Explicație: Capitolul 22.",
+        "5. Clasa a IX-a face parte din învățământul ______. [obligatoriu] — Explicație: Capitolul 22.",
+        "6. Standardul S3 vizează prevenirea instalării abaterilor de la postura corectă pentru spate, membrele inferioare și ______. [abdomen] — Explicație: Capitolul 22.",
+        "7. Ciclul de ______ cuprinde clasele X–XI. [aprofundare] — Explicație: Liceu.",
+        "8. Argumentul programei de opțional are, de regulă, ______ pagină. [½–1] — Explicație: Capitolul 22."
+      ],
+      "quiz": [
+        "1. Ciclul de dezvoltare din învățământul primar are durata de: a) 2 ani; b) 3 ani; c) 4 ani; d) 5 ani — Răspuns: c. Explicație: Cuprinde clasele III–VI.",
+        "2. Standardul S2 în învățământul primar presupune executarea unui complex de: a) 2 exerciții; b) 4 exerciții; c) 6 exerciții; d) 8 exerciții — Răspuns: b. Explicație: Adaptat posibilităților individuale.",
+        "3. Finalitățile gimnaziale prevăd practicarea în condiții regulamentare a: a) doar fotbal; b) 0 jocuri; c) 5 probe atletice; d) 2 probe atletice, 1 ramură a gimnasticii, 1 joc sportiv — Răspuns: d. Explicație: Alături de practicarea independentă.",
+        "4. Cele trei tipuri de aruncare menționate la gimnaziu sunt: a) azvârlire, împingere, lansare; b) smuls, aruncat, tras; c) pasă, dribling, blocaj; d) servă, preluare, atac — Răspuns: a. Explicație: Capitolul 22.",
+        "5. Competențele generale în liceu se formează pe durata: a) unui semestru; b) unei luni; c) întregului ciclu liceal; d) unei lecții — Răspuns: c. Explicație: Competențele specifice se formează pe durata unui an școlar.",
+        "6. Ansamblul sportiv are alocată: a) 30 min; b) 1 oră pentru fiecare grupă; c) 0 ore; d) 5 ore — Răspuns: b. Explicație: Activitate extracurriculară pe ramură de sport.",
+        "7. În gimnaziu, pentru clasa a IX-a, la opțional se formulează: a) doar argument; b) 20 obiective; c) niciun obiectiv; d) 5–6 obiective de referință (1 oră/săpt.) — Răspuns: d. Explicație: Argumentul are ½–1 pagină.",
+        "8. Fazele săriturii sunt: a) elan, bătaie, zbor, aterizare; b) apel, încălzire, refacere; c) priză, balans, coborâre; d) start, lansare, sosire — Răspuns: a. Explicație: Capitolul 22.",
+        "9. Clasa a IX-a face parte din: a) grădiniță; b) învățământul obligatoriu; c) învățământul universitar; d) postliceal — Răspuns: b. Explicație: Spre deosebire de X–XII/XIII care constituie liceul.",
+        "10. La clasele X–XII, pentru opțional se formulează: a) 15; b) 0; c) 1–2; d) 6–8 competențe specifice — Răspuns: d. Explicație: Capitolul 22.",
+        "11. Ciclul de specializare cuprinde clasele: a) I–IV; b) VII–IX; c) XII–XIII; d) X–XI — Răspuns: c. Explicație: Capitolul 22.",
+        "12. Deprinderile aplicativ-utilitare includ: a) târâre, cățărare-escaladare, tracțiune-împingere, ridicare-transport, echilibru; b) doar arbitraj; c) doar înot; d) doar alergare — Răspuns: a. Explicație: Capitolul 22.",
+        "13. În ciclu primar, opționalul poate fi disciplină nouă sau: a) examen național; b) opțional integrat; c) teză; d) practică comasată — Răspuns: b. Explicație: Euritmíe, dans clasic, dans modern, pantomimă."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Ciclul de dezvoltare din învățământul primar are durata de: a) 2 ani; b) 3 ani; c) 4 ani; d) 5 ani",
+          "wrong_option": "a) 2 ani",
+          "correct_option": "c) 4 ani",
+          "explanation": "Cuprinde clasele III–VI."
+        },
+        {
+          "question": "2. Standardul S2 în învățământul primar presupune executarea unui complex de: a) 2 exerciții; b) 4 exerciții; c) 6 exerciții; d) 8 exerciții",
+          "wrong_option": "a) 2 exerciții",
+          "correct_option": "b) 4 exerciții",
+          "explanation": "Adaptat posibilităților individuale."
+        },
+        {
+          "question": "3. Finalitățile gimnaziale prevăd practicarea în condiții regulamentare a: a) doar fotbal; b) 0 jocuri; c) 5 probe atletice; d) 2 probe atletice, 1 ramură a gimnasticii, 1 joc sportiv",
+          "wrong_option": "a) doar fotbal",
+          "correct_option": "d) 2 probe atletice, 1 ramură a gimnasticii, 1 joc sportiv",
+          "explanation": "Alături de practicarea independentă."
+        },
+        {
+          "question": "4. Cele trei tipuri de aruncare menționate la gimnaziu sunt: a) azvârlire, împingere, lansare; b) smuls, aruncat, tras; c) pasă, dribling, blocaj; d) servă, preluare, atac",
+          "wrong_option": "c) pasă, dribling, blocaj",
+          "correct_option": "a) azvârlire, împingere, lansare",
+          "explanation": "Capitolul 22."
+        },
+        {
+          "question": "5. Competențele generale în liceu se formează pe durata: a) unui semestru; b) unei luni; c) întregului ciclu liceal; d) unei lecții",
+          "wrong_option": "a) unui semestru",
+          "correct_option": "c) întregului ciclu liceal",
+          "explanation": "Competențele specifice se formează pe durata unui an școlar."
+        },
+        {
+          "question": "6. Ansamblul sportiv are alocată: a) 30 min; b) 1 oră pentru fiecare grupă; c) 0 ore; d) 5 ore",
+          "wrong_option": "d) 5 ore",
+          "correct_option": "b) 1 oră pentru fiecare grupă",
+          "explanation": "Activitate extracurriculară pe ramură de sport."
+        },
+        {
+          "question": "7. În gimnaziu, pentru clasa a IX-a, la opțional se formulează: a) doar argument; b) 20 obiective; c) niciun obiectiv; d) 5–6 obiective de referință (1 oră/săpt.)",
+          "wrong_option": "b) 20 obiective",
+          "correct_option": "d) 5–6 obiective de referință (1 oră/săpt.)",
+          "explanation": "Argumentul are ½–1 pagină."
+        },
+        {
+          "question": "8. Fazele săriturii sunt: a) elan, bătaie, zbor, aterizare; b) apel, încălzire, refacere; c) priză, balans, coborâre; d) start, lansare, sosire",
+          "wrong_option": "d) start, lansare, sosire",
+          "correct_option": "a) elan, bătaie, zbor, aterizare",
+          "explanation": "Capitolul 22."
+        },
+        {
+          "question": "9. Clasa a IX-a face parte din: a) grădiniță; b) învățământul obligatoriu; c) învățământul universitar; d) postliceal",
+          "wrong_option": "c) învățământul universitar",
+          "correct_option": "b) învățământul obligatoriu",
+          "explanation": "Spre deosebire de X–XII/XIII care constituie liceul."
+        },
+        {
+          "question": "10. La clasele X–XII, pentru opțional se formulează: a) 15; b) 0; c) 1–2; d) 6–8 competențe specifice",
+          "wrong_option": "c) 1–2",
+          "correct_option": "d) 6–8 competențe specifice",
+          "explanation": "Capitolul 22."
+        },
+        {
+          "question": "11. Ciclul de specializare cuprinde clasele: a) I–IV; b) VII–IX; c) XII–XIII; d) X–XI",
+          "wrong_option": "b) VII–IX",
+          "correct_option": "c) XII–XIII",
+          "explanation": "Capitolul 22."
+        },
+        {
+          "question": "12. Deprinderile aplicativ-utilitare includ: a) târâre, cățărare-escaladare, tracțiune-împingere, ridicare-transport, echilibru; b) doar arbitraj; c) doar înot; d) doar alergare",
+          "wrong_option": "d) doar alergare",
+          "correct_option": "a) târâre, cățărare-escaladare, tracțiune-împingere, ridicare-transport, echilibru",
+          "explanation": "Capitolul 22."
+        },
+        {
+          "question": "13. În ciclu primar, opționalul poate fi disciplină nouă sau: a) examen național; b) opțional integrat; c) teză; d) practică comasată",
+          "wrong_option": "a) examen național",
+          "correct_option": "b) opțional integrat",
+          "explanation": "Euritmíe, dans clasic, dans modern, pantomimă."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "I. ÎNVĂȚĂMÂNTUL PRIMAR"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "FINALITĂȚILE EDUCAȚIONALE:"
+                },
+                {
+                  "text": " asigurarea educației elementare pentru toți copiii; formarea personalității copilului, respectând nivelul și ritmul său de dezvoltare; înzestrarea copilului cu acele cunoștințe, capacități și atitudini care să stimuleze raportarea efectivă și creativă la mediul social natural și să permită continuarea educației;"
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "CICLURI CURRICULARE:"
+                },
+                {
+                  "text": " 1. ciclul achizițiilor fundamentale (3 ani: pregătitoare, I, II); 2. ciclul de dezvoltare (4 ani: III–VI)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "OBIECTIVELE CADRU:"
+                },
+                {
+                  "text": " Întreținerea și îmbunătățirea stării de sănătate a copiilor și formarea deprinderilor igienico-sanitare (1. Semnele obiective și subiective ale stării de sănătate; 2. Reguli care pot influența starea de sănătate; 3. Reguli de igienă personală și colectivă; 4. Cauzele care pot genera producerea de accidente); Influențarea evoluției corecte și armonioase a organismului și dezvoltarea calităților motrice de bază; Dezvoltarea deprinderilor motrice de bază și aplicativ-utilitare și sportive elementare; Formarea obișnuinței de efectuare independentă a exercițiilor fizice; Dezvoltarea spiritului de echipă și a colaborării."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "CONȚINUTUL PROGRAMEI:"
+                },
+                {
+                  "text": " Capacitate de organizare; Dezvoltare armonioasă (cu accent pe musculatura spatelui, obiecte portative, acompaniament muzical, principiile ușor->greu, simplu->complex, cunoscut->necunoscut); Calități motrice de bază (viteză 15–30 m, îndemânare, rezistență 1 min 30\"–3–4 min / 4–6 min, forță); Deprinderi motrice de bază, aplicativ-utilitare și elementar sportive (6/7–10/11 ani)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "FORME DE ORGANIZARE ÎN CICLUL PRIMAR:"
+                },
+                {
+                  "text": " lecția de educație fizică; extensia; opționalul; momentul de educație fizică; recreația organizată; plimbări, excursii; serbări și demonstrații sportive. În planul-cadru: 2–3 ore/săpt. și 1 oră opțional. Programa pentru opțional cuprinde: Argument, Obiectiv cadru, Obiective de referință și exemple de activități de învățare, Conținuturi, Evaluarea, Bibliografie."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "STANDARDE CURRICULARE DE PERFORMANȚĂ (ÎNVĂȚĂMÂNT PRIMAR):"
+        },
+        {
+          "type": "table",
+          "caption": "Standarde curriculare de performanță (învățământ primar) — S1–S7",
+          "headers": [
+            "Obiective cadru",
+            "Standarde"
+          ],
+          "rows": [
+            [
+              "1. Menținerea stării optime de sănătate a elevilor și creșterea capacității de adaptare a acestora la factorii de mediu",
+              "S1. Exemplificarea a două activități desfășurate în scopul menținerii stării proprii de sănătate"
+            ],
+            [
+              "2. Armonizarea propriei dezvoltări fizice și prevenirea instalării abaterilor posibile de la aceasta",
+              "S2. Executarea unui complex de dezvoltare fizică alcătuit din patru exerciții posibilitățile individuale"
+            ],
+            [
+              "",
+              "S3. Prezentarea câte unui exercițiu pentru prevenirea instalării abaterilor de la postura corectă, pentru spate, membrele inferioare, abdomen"
+            ],
+            [
+              "3. Extinderea fondului propriu de deprinderi motrice de bază, aplicativ-utilitare și sportive elementare și dezvoltarea calităților motrice aferente",
+              "S4. Aplicarea, în cadrul unei ștafete, a două deprinderi motrice de bază, dintre alergare, săritură, aruncare-prindere"
+            ],
+            [
+              "",
+              "S5. Aplicarea, în cadrul unei ștafete, a două deprinderi aplicativ-utilitare dintre târâre, escaladare, transport, tracțiune"
+            ],
+            [
+              "",
+              "S6. Demonstrarea nivelului de dezvoltare a calităților motrice, raportat la valorile determinate prin evaluarea predictivă la începutul ciclului de școlaritate"
+            ],
+            [
+              "",
+              "S7. Aplicarea deprinderilor sportive elementare însușite în cadrul unei discipline sportive, cu respectarea regulamentului specific și adecvarea la sistemul de relații cu partenerii și cu adversarii"
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "II. ÎNVĂȚĂMÂNTUL GIMNAZIAL"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "PROFILUL DE FORMARE:"
+                },
+                {
+                  "text": " gândire creativă; comunicare în situații reale; apartenența la comunități; adaptare la situații diferite; viață de calitate; folosirea tehnologiilor; capacități de investigare; valori individuale și sociale."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "FINALITĂȚILE ÎNVĂȚĂMÂNTULUI GIMNAZIAL:"
+                },
+                {
+                  "text": " 1. standard comparabil cu cel european (2 probe atletice, 1 ramură a gimnasticii, 1 joc sportiv, practicare independentă); 2. comunicare eficientă și limbaj de specialitate; 3. adaptare și integrare în comunitate; 4. atitudini pozitive (toleranță, responsabilitate, solidaritate); 5. orientare școlară și profesională; 6. capacități și motivații pentru învățare."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "OBIECTIVE CADRU & DE REFERINȚĂ:"
+                },
+                {
+                  "text": " sănătate/regim igienic; capacitate motrică generală/postură; asimilarea procedeelor tehnice și acțiunilor tactice; trăsături de personalitate favorabile integrării sociale."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "CONȚINUTURILE INSTRUIRII (trunchi comun):"
+                },
+                {
+                  "text": " calități motrice de bază; deprinderi motrice de bază (mers, alergare, săritură: elan, bătaie, zbor, aterizare; aruncare și prindere: azvârlire, împingere, lansare), aplicativ-utilitare (târâre, cățărare-escaladare, tracțiune-împingere, ridicare-transport, echilibru) și sportive (atletism, gimnastică de bază și artistică)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "FORME DE ORGANIZARE:"
+                },
+                {
+                  "text": " lecția de educație fizică (trunchi comun), aprofundarea, extensia, opționalul, ansamblul sportiv (1 oră/grupă), plimbări/excursii, serbări și demonstrații, competiții sportive. Gimnaziu: V–VII 2 ore, VIII 1 oră."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "PROGRAMA PENTRU DISCIPLINA OPȚIONALĂ:"
+                },
+                {
+                  "text": " Clasa IX: Argument (½–1 pag.), Obiective de referință (5–6 pentru 1 oră/săpt.), Activități de învățare, Lista de conținuturi, Modalități de evaluare (fără probele ca atare). Clasele X–XII: Argument (½–1 pag.), Competențe specifice (6–8), Conținut, Valori și atitudini, Sugestii metodologice."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "III. ÎNVĂȚĂMÂNTUL LICEAL"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "STRUCTURA CURRICULUMULUI:"
+                },
+                {
+                  "text": " clasa a IX-a (învățământ obligatoriu) vs. X–XII/XIII (liceu). Planuri-cadru diferențiate pe filiere (teoretică, tehnologică, vocațională), profiluri și specializări. Tipuri de CDS: opțional de aprofundare, opțional de extindere, opțional ca disciplină nouă, opțional integrat."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "PROGRAMA ȘCOLARĂ:"
+                },
+                {
+                  "text": " competențe generale (pe durata întregului ciclu liceal) și competențe specifice (pe durata unui an școlar)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "FINALITĂȚILE LICEULUI:"
+                },
+                {
+                  "text": " 1. reflectare și rezolvare de probleme; 2. valorificarea propriilor experiențe și orientare profesională; 3. integrare activă în grupuri; 4. competențe funcționale esențiale; 5. expresivitate și sensibilitate; 6. autonomie morală."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "CICLURI CURRICULARE (LICEU):"
+                },
+                {
+                  "text": " observare și orientare (VII–IX); aprofundare (X–XI); specializare (XII–XIII)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "24.II",
+      "title": "24.II. Curriculum-ul la decizia școlii, la EFS – elaborarea și utilizarea (p. 134–136)",
+      "theory": [
+        "CURRICULUM-UL LA DECIZIA ȘCOLII CUPRINDE: Curriculum nucleu aprofundat; Curriculum extins; Curriculum elaborat în școală (opționale la nivelul disciplinei, ariei curriculare, mai multor arii curriculare).",
+        "I. PRIMAR ȘI GIMNAZIAL: 1. Curriculum aprofundat (în limita maximului din plaja orară, recuperare, aceeași rubrică în catalog); 2. Curriculum extins (obiective/conținuturi cu asterisc *, aceeași rubrică în catalog); 3. Opțional la nivelul disciplinei (rubrică nouă); 4. Opțional la nivelul ariei curriculare (cel puțin 2 discipline din aceeași arie, rubrică nouă); 5. Opțional la nivelul mai multor arii curriculare (cel puțin 2 discipline din arii diferite, rubrică nouă).",
+        "II. LICEAL: 1. Curriculum aprofundat (aceeași rubrică în catalog); 2. Curriculum extins (rubrică nouă); 3. Opțional ca disciplină nouă (rubrică nouă); 4. Opțional integrat (rubrică nouă).",
+        "III. PROGRAMA DE OPȚIONAL: Argument (max. 1 pag.), Obiective de referință/competențe specifice (5–6), Activități de învățare, Conținuturi, Modalități de evaluare, Bibliografie. Avizată obligatoriu de inspectorul de specialitate după aprobarea în Consiliul de administrație.",
+        "IV. MĂSURI PENTRU CREȘTEREA ȘANSELOR: calitatea orelor de trunchi comun, relația profesor-elev, dotarea bazei sportive, sistem competițional intern, lărgirea ariei de specializare, popularizare, programare stabilă, participarea la competiții.",
+        "CALENDARUL DISCIPLINELOR OPȚIONALE: Ianuarie (alegere și proiect); Februarie (afișare/comunicare); Martie (informare/consultare, ofertă publică); Aprilie (fișă de opțiuni; IX în prima săptămână după rezultatele finale ale admiterii); Iunie (avizare CA și aprobare I.S.J.)."
+      ],
+      "flashcards": [
+        {
+          "q": "Curriculum aprofundat vs. extins",
+          "a": "Aprofundat: recuperare/diversificare (aceeași rubrică); Extins: conținuturi cu asterisc (*) (primar/gimnaziu: aceeași rubrică; liceu: rubrică nouă)."
+        },
+        {
+          "q": "Opțional integrat",
+          "a": "Disciplină nouă structurată în jurul unei teme integratoare pentru una sau mai multe arii curriculare."
+        },
+        {
+          "q": "Avizarea programei de opțional",
+          "a": "Aprobare în Consiliul de administrație + aviz obligatoriu al inspectorului de specialitate (I.S.J.)."
+        },
+        {
+          "q": "Aprilie (calendar opționale)",
+          "a": "Depunerea fișei de opțiuni (opționalul devine obligatoriu); clasa IX în prima săptămână după rezultatele finale ale admiterii."
+        },
+        {
+          "q": "Iunie (calendar opționale)",
+          "a": "Avizarea de consiliile de administrație și aprobarea de către I.S.J. a programelor."
+        },
+        {
+          "q": "Măsură cheie pentru ore CDS",
+          "a": "Calitatea procesului didactic din orele de trunchi comun și dotarea/programarea bazei sportive."
+        }
+      ],
+      "cloze": [
+        "1. Curriculumul ______ se aplică la disciplinele cu elemente marcate cu asterisc (*). [extins] — Explicație: Capitolul 24.II.",
+        "2. Programa de opțional este aprobată în ______ de administrație. [Consiliul] — Explicație: Al unității școlare.",
+        "3. În luna ______ se realizează informarea și consultarea elevilor și părinților. [martie] — Explicație: Calendarul opționalelor.",
+        "4. Din momentul prezentării fișei de opțiuni, disciplina opțională devine ______. [obligatorie] — Explicație: Aprilie.",
+        "5. Opționalul la nivelul mai multor arii curriculare implică cel puțin două discipline din arii ______. [diferite] — Explicație: Capitolul 24.II.",
+        "6. În luna ______ se face avizarea CA și aprobarea programelor de către I.S.J. [iunie] — Explicație: Calendarul opționalelor.",
+        "7. Argumentul programei de opțional conține maximum o ______. [pagină] — Explicație: Capitolul 24.II."
+      ],
+      "quiz": [
+        "1. În învățământul primar și gimnazial, curriculumul aprofundat se notează în catalog: a) nu se notează; b) la purtare; c) la aceeași rubrică cu disciplina sursă; d) la rubrică nouă — Răspuns: c. Explicație: Capitolul 24.II.",
+        "2. Curriculumul extins vizează în special obiectivele și conținuturile marcate cu: a) bold; b) italic; c) paranteze; d) asterisc (*) — Răspuns: d. Explicație: Capitolul 24.II.",
+        "3. Opționalul la nivelul ariei curriculare implică cel puțin: a) o disciplină; b) două discipline din aceeași arie; c) cinci arii; d) niciuna — Răspuns: b. Explicație: Capitolul 24.II.",
+        "4. Argumentul programei de opțional are maximum: a) o pagină; b) 5 rânduri; c) 10 pagini; d) 3 volume — Răspuns: a. Explicație: Capitolul 24.II.",
+        "5. Avizarea programei de opțional se face obligatoriu de: a) portar; b) primar; c) elevi; d) inspectorul de specialitate — Răspuns: d. Explicație: După aprobarea în Consiliul de administrație.",
+        "6. În calendarul opționalelor, afișarea și comunicarea listei ofertelor are loc în: a) septembrie; b) noiembrie; c) februarie; d) august — Răspuns: c. Explicație: Capitolul 24.II.",
+        "7. Elevii din clasa a IX-a prezintă opțiunile în aprilie: a) în prima săptămână după rezultatele finale ale admiterii; b) în mai; c) în decembrie; d) în septembrie — Răspuns: a. Explicație: Capitolul 24.II.",
+        "8. Aprobarea programelor de opțional de către I.S.J. are loc în: a) martie; b) iunie; c) octombrie; d) ianuarie — Răspuns: b. Explicație: Capitolul 24.II.",
+        "9. Opționalul integrat este structurat în jurul: a) unui catalog; b) unui singur exercițiu; c) unei note; d) unei teme integratoare — Răspuns: d. Explicație: Poate viza una sau mai multe arii curriculare.",
+        "10. O programă de opțional conține de regulă: a) 2; b) 50; c) 5–6 obiective de referință; d) 0 — Răspuns: c. Explicație: Capitolul 24.II.",
+        "11. La liceu, curriculumul extins se notează în catalog: a) la absențe; b) la rubrică nouă; c) la aceeași rubrică; d) nu se notează — Răspuns: b. Explicație: Conform tabelului de la p. 135.",
+        "12. În ianuarie are loc: a) alegerea disciplinei opționale și întocmirea proiectului; b) vacanța de vară; c) examenul; d) festivitatea — Răspuns: a. Explicație: Capitolul 24.II."
+      ],
+      "mistakes": [
+        {
+          "question": "1. În învățământul primar și gimnazial, curriculumul aprofundat se notează în catalog: a) nu se notează; b) la purtare; c) la aceeași rubrică cu disciplina sursă; d) la rubrică nouă",
+          "wrong_option": "d) la rubrică nouă",
+          "correct_option": "c) la aceeași rubrică cu disciplina sursă",
+          "explanation": "Capitolul 24.II."
+        },
+        {
+          "question": "2. Curriculumul extins vizează în special obiectivele și conținuturile marcate cu: a) bold; b) italic; c) paranteze; d) asterisc (*)",
+          "wrong_option": "c) paranteze",
+          "correct_option": "d) asterisc (*)",
+          "explanation": "Capitolul 24.II."
+        },
+        {
+          "question": "3. Opționalul la nivelul ariei curriculare implică cel puțin: a) o disciplină; b) două discipline din aceeași arie; c) cinci arii; d) niciuna",
+          "wrong_option": "a) o disciplină",
+          "correct_option": "b) două discipline din aceeași arie",
+          "explanation": "Capitolul 24.II."
+        },
+        {
+          "question": "4. Argumentul programei de opțional are maximum: a) o pagină; b) 5 rânduri; c) 10 pagini; d) 3 volume",
+          "wrong_option": "c) 10 pagini",
+          "correct_option": "a) o pagină",
+          "explanation": "Capitolul 24.II."
+        },
+        {
+          "question": "5. Avizarea programei de opțional se face obligatoriu de: a) portar; b) primar; c) elevi; d) inspectorul de specialitate",
+          "wrong_option": "b) primar",
+          "correct_option": "d) inspectorul de specialitate",
+          "explanation": "După aprobarea în Consiliul de administrație."
+        },
+        {
+          "question": "6. În calendarul opționalelor, afișarea și comunicarea listei ofertelor are loc în: a) septembrie; b) noiembrie; c) februarie; d) august",
+          "wrong_option": "d) august",
+          "correct_option": "c) februarie",
+          "explanation": "Capitolul 24.II."
+        },
+        {
+          "question": "7. Elevii din clasa a IX-a prezintă opțiunile în aprilie: a) în prima săptămână după rezultatele finale ale admiterii; b) în mai; c) în decembrie; d) în septembrie",
+          "wrong_option": "d) în septembrie",
+          "correct_option": "a) în prima săptămână după rezultatele finale ale admiterii",
+          "explanation": "Capitolul 24.II."
+        },
+        {
+          "question": "8. Aprobarea programelor de opțional de către I.S.J. are loc în: a) martie; b) iunie; c) octombrie; d) ianuarie",
+          "wrong_option": "d) ianuarie",
+          "correct_option": "b) iunie",
+          "explanation": "Capitolul 24.II."
+        },
+        {
+          "question": "9. Opționalul integrat este structurat în jurul: a) unui catalog; b) unui singur exercițiu; c) unei note; d) unei teme integratoare",
+          "wrong_option": "b) unui singur exercițiu",
+          "correct_option": "d) unei teme integratoare",
+          "explanation": "Poate viza una sau mai multe arii curriculare."
+        },
+        {
+          "question": "10. O programă de opțional conține de regulă: a) 2; b) 50; c) 5–6 obiective de referință; d) 0",
+          "wrong_option": "b) 50",
+          "correct_option": "c) 5–6 obiective de referință",
+          "explanation": "Capitolul 24.II."
+        },
+        {
+          "question": "11. La liceu, curriculumul extins se notează în catalog: a) la absențe; b) la rubrică nouă; c) la aceeași rubrică; d) nu se notează",
+          "wrong_option": "c) la aceeași rubrică",
+          "correct_option": "b) la rubrică nouă",
+          "explanation": "Conform tabelului de la p. 135."
+        },
+        {
+          "question": "12. În ianuarie are loc: a) alegerea disciplinei opționale și întocmirea proiectului; b) vacanța de vară; c) examenul; d) festivitatea",
+          "wrong_option": "c) examenul",
+          "correct_option": "a) alegerea disciplinei opționale și întocmirea proiectului",
+          "explanation": "Capitolul 24.II."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "CURRICULUM-UL LA DECIZIA ȘCOLII CUPRINDE:"
+            },
+            {
+              "text": " Curriculum nucleu aprofundat; Curriculum extins; Curriculum elaborat în școală (opționale la nivelul disciplinei, ariei curriculare, mai multor arii curriculare)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "I. Învățământul primar și gimnazial"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "I. PRIMAR ȘI GIMNAZIAL:"
+            },
+            {
+              "text": " 1. Curriculum aprofundat (în limita maximului din plaja orară, recuperare, aceeași rubrică în catalog); 2. Curriculum extins (obiective/conținuturi cu asterisc *, aceeași rubrică în catalog); 3. Opțional la nivelul disciplinei (rubrică nouă); 4. Opțional la nivelul ariei curriculare (cel puțin 2 discipline din aceeași arie, rubrică nouă); 5. Opțional la nivelul mai multor arii curriculare (cel puțin 2 discipline din arii diferite, rubrică nouă)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "II. Învățământul liceal"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "II. LICEAL:"
+            },
+            {
+              "text": " 1. Curriculum aprofundat (aceeași rubrică în catalog); 2. Curriculum extins (rubrică nouă); 3. Opțional ca disciplină nouă (rubrică nouă); 4. Opțional integrat (rubrică nouă)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "III. Programa de opțional"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "III. PROGRAMA DE OPȚIONAL:"
+            },
+            {
+              "text": " Argument (max. 1 pag.), Obiective de referință/competențe specifice (5–6), Activități de învățare, Conținuturi, Modalități de evaluare, Bibliografie. Avizată obligatoriu de inspectorul de specialitate după aprobarea în Consiliul de administrație."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "IV. Măsuri pentru creșterea șanselor"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "IV. MĂSURI PENTRU CREȘTEREA ȘANSELOR:"
+            },
+            {
+              "text": " calitatea orelor de trunchi comun, relația profesor-elev, dotarea bazei sportive, sistem competițional intern, lărgirea ariei de specializare, popularizare, programare stabilă, participarea la competiții."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Calendarul disciplinelor opționale"
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "CALENDARUL DISCIPLINELOR OPȚIONALE:"
+            },
+            {
+              "text": " Ianuarie (alegere și proiect); Februarie (afișare/comunicare); Martie (informare/consultare, ofertă publică); Aprilie (fișă de opțiuni; IX în prima săptămână după rezultatele finale ale admiterii); Iunie (avizare CA și aprobare I.S.J.)."
+            }
+          ]
+        }
+      ]
     }
   ],
   "lesson_item_map": {
@@ -14852,7 +15977,55 @@ window.ITIT_CUPRINS_DATA = {
     "cap-21-sub-015": "20",
     "cap-21-sub-016": "20",
     "cap-21-sub-018": "20",
-    "cap-21-sub-019": "20"
+    "cap-21-sub-019": "20",
+    "cap-22-sub-001": "21",
+    "cap-22-sub-002": "21",
+    "cap-22-sub-003": "21",
+    "cap-22-sub-004": "21",
+    "cap-22-sub-005": "21",
+    "cap-22-sub-006": "21",
+    "cap-22-sub-007": "21",
+    "cap-22-sub-008": "21",
+    "cap-22-sub-009": "21",
+    "cap-22-sub-010": "21",
+    "cap-22-sub-011": "21",
+    "cap-22-sub-012": "21",
+    "cap-22-sub-013": "21",
+    "cap-22-sub-018": "21",
+    "cap-22-sub-019": "22",
+    "cap-22-sub-020": "22",
+    "cap-22-sub-021": "22",
+    "cap-22-sub-023": "22",
+    "cap-22-sub-024": "22",
+    "cap-22-sub-025": "22",
+    "cap-22-sub-027": "22",
+    "cap-22-sub-028": "22",
+    "cap-22-sub-029": "22",
+    "cap-22-sub-030": "22",
+    "cap-22-sub-032": "22",
+    "cap-22-sub-033": "22",
+    "cap-22-sub-034": "22",
+    "cap-22-sub-039": "22",
+    "cap-22-sub-040": "22",
+    "cap-22-sub-041": "22",
+    "cap-22-sub-042": "22",
+    "cap-22-sub-043": "22",
+    "cap-23-sub-001": "24.II",
+    "cap-23-sub-002": "24.II",
+    "cap-23-sub-003": "24.II",
+    "cap-23-sub-004": "24.II",
+    "cap-23-sub-005": "24.II",
+    "cap-23-sub-006": "24.II",
+    "cap-23-sub-007": "24.II",
+    "cap-23-sub-008": "24.II",
+    "cap-23-sub-009": "24.II",
+    "cap-23-sub-010": "24.II",
+    "cap-23-sub-011": "24.II",
+    "cap-23-sub-012": "24.II",
+    "cap-23-sub-013": "24.II",
+    "cap-23-sub-014": "24.II",
+    "cap-23-sub-015": "24.II",
+    "cap-23-sub-016": "24.II"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -15623,5 +16796,6 @@ window.ITIT_CUPRINS_DATA = {
   "source_content_extra_cap10": "capitol10.docx",
   "source_content_extra_cap11": "capitol11_V2.docx",
   "source_content_extra_cap12_13": "capitolele_12_13.docx",
-  "source_content_extra_cap14_20": "capitole_14-20-v3.docx"
+  "source_content_extra_cap14_20": "capitole_14-20-v3.docx",
+  "source_content_extra_cap21_22_24": "capitol21-22.docx"
 };
