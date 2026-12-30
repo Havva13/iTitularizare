@@ -1563,58 +1563,58 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-13-sub-001",
           "title": "I. Mijloace specifice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-002",
           "title": "A) exercițiul fizic-mijloc specific",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-003",
           "title": "DEFINITIE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-004",
           "title": "CONTINUTUL EXERCIȚIULUI FIZIC",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-005",
           "title": "Esența conținutului fizic",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-006",
           "title": "Forma exercițiului fizic",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-007",
           "title": "Factori Pentru aprecierea formei exercițiului fizic",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-008",
           "title": "Relația între conținutul și forma exercițiului fizic",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-009",
@@ -1626,58 +1626,58 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-13-sub-010",
           "title": "B) Aparatura de specialitate",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-011",
           "title": "c) Mijloacele si măsurile de refacere a capacității de efort a subiecților",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-012",
           "title": "II. Mijloace nespecifice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-013",
           "title": "Conditii igienice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-014",
           "title": "Factori naturali de calire",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-015",
           "title": "Mijloace nespecifice din domeniul audio-vizual si informatiei",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-016",
           "title": "Mijloace nespecifice din domeniul medical",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         },
         {
           "id": "cap-13-sub-017",
           "title": "Mijloace nespecifice imprumutate din alte laturi ale educatiei generale",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "12",
+          "status": "disponibil",
+          "lesson_code": "12"
         }
       ]
     },
@@ -1688,79 +1688,79 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-14-sub-001",
           "title": "1. Parametrii efortului",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.1",
+          "status": "disponibil",
+          "lesson_code": "13.1"
         },
         {
           "id": "cap-14-sub-002",
           "title": "2. Dinamica efortului în lecția de educație fizică",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.1",
+          "status": "disponibil",
+          "lesson_code": "13.1"
         },
         {
           "id": "cap-14-sub-003",
           "title": "3. Dirijarea efortului în lecția de educație fizică",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.1",
+          "status": "disponibil",
+          "lesson_code": "13.1"
         },
         {
           "id": "cap-14-sub-004",
           "title": "Modalitățile principale de dirijare a efortului în lecție",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.1",
+          "status": "disponibil",
+          "lesson_code": "13.1"
         },
         {
           "id": "cap-14-sub-005",
           "title": "4. Reglarea efortului în lecția de educație fizică",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.1",
+          "status": "disponibil",
+          "lesson_code": "13.1"
         },
         {
           "id": "cap-14-sub-006",
           "title": "5. Densitatea in lectia de educatie fizica",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.2",
+          "status": "disponibil",
+          "lesson_code": "13.2"
         },
         {
           "id": "cap-14-sub-007",
           "title": "Tipuri (forme)de densitate și criteriile corespunzătoare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.2",
+          "status": "disponibil",
+          "lesson_code": "13.2"
         },
         {
           "id": "cap-14-sub-008",
           "title": "Cauzele care duc la o slaba densitate sunt",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.2",
+          "status": "disponibil",
+          "lesson_code": "13.2"
         },
         {
           "id": "cap-14-sub-009",
           "title": "Masuri pentru imbunatatirea densitatii",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.2",
+          "status": "disponibil",
+          "lesson_code": "13.2"
         },
         {
           "id": "cap-14-sub-010",
           "title": "6. Oboseala",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.2",
+          "status": "disponibil",
+          "lesson_code": "13.2"
         },
         {
           "id": "cap-14-sub-011",
           "title": "7. Odihna",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "13.2",
+          "status": "disponibil",
+          "lesson_code": "13.2"
         }
       ]
     },
@@ -11601,6 +11601,1160 @@ window.ITIT_CUPRINS_DATA = {
           ]
         }
       ]
+    },
+    {
+      "code": "12",
+      "title": "12. Exercițiul fizic și celelalte mijloace ale educației fizice școlare",
+      "theory": [
+        "Exercițiul fizic este acțiunea motrică cu valoare instrumentală, mijlocul specific de bază (Dragnea). Conținutul cuprinde mișcările și influențele asupra organismului (esența: efort fizic, mișcări, efort psihic). Forma este succesiunea vizibilă a mișcărilor (caracteristici spațiale, temporale, spațio-temporale, dinamice), subordonată conținutului (evitarea formalismului). Include aparatura de specialitate (instalații; aparate/materiale), refacerea (în timpul/după activitate) și mijloace nespecifice (igienă, factori naturali de călire, audio-vizual, medical, interdisciplinar).",
+        "Relația conținut–formă este de tip dialectic: conținutul are rol determinant, iar forma este succesiunea vizibilă a mișcărilor (caracteristici spațiale, temporale, spațio-temporale, dinamice). Menținerea unei forme depășite (învechite), în contradicție cu noul conținut, se numește formalism și trebuie evitată în instruire. Esența conținutului fizic include efort fizic, mișcări și efort psihic (nu se poate contracta niciun mușchi fără participarea psihică / scoarța cerebrală).",
+        "Clasificarea exercițiilor ajută la selecția după obiective (criterii anatomice, calitative, de efort etc.).",
+        "Aparatura de specialitate cuprinde instalații (porți, panouri, bară fixă) și aparate/materiale (mingi, saltele, bănci). Refacerea capacității de efort se realizează pe parcursul activității (pauze active/pasive între execuții/reprize) și după încheiere (duș cald, relaxare și masaj — sportul de performanță).",
+        "Mijloacele nespecifice includ condițiile igienice, factorii naturali de călire (apa, aerul și soarele — expunere rațională), mijloacele audio-vizuale, mijloacele medicale nespecifice (de investigație: spirometrul și taliometrul) și mijloacele interdisciplinare din alte laturi ale educației generale (educație intelectuală, morală și estetică; educația morală vizează respectarea regulilor și comportamentul cotidian și competițional)."
+      ],
+      "flashcards": [
+        {
+          "q": "Exercițiul fizic",
+          "a": "Acțiune motrică instrumentală; mijlocul specific de bază în E.F.S."
+        },
+        {
+          "q": "Conținut vs. formă",
+          "a": "Conținutul are rol determinant; forma exprimă succesiunea vizibilă."
+        },
+        {
+          "q": "Formalismul",
+          "a": "Menținerea unei forme depășite, în contradicție cu noul conținut."
+        },
+        {
+          "q": "Refacerea capacității de efort",
+          "a": "Pe parcursul activității (pauze) și după încheiere (duș, masaj, relaxare)."
+        },
+        {
+          "q": "Mijloace nespecifice",
+          "a": "Igienă, apă/aer/soare, audio-vizual, medical, educație intelectuală/morală/estetică."
+        },
+        {
+          "q": "Aparatura de specialitate",
+          "a": "Instalații (porți, panouri, bară fixă) și aparate/materiale (mingi, saltele, bănci)."
+        }
+      ],
+      "cloze": [
+        "1. Mijlocul specific de bază în E.F.S. este ______ fizic. [exercițiul] — Explicație: Acțiune motrică instrumentală.",
+        "2. Relația dintre conținut și formă este de tip ______. [dialectic] — Explicație: Conținutul are rol determinant.",
+        "3. Menținerea unei forme învechite se numește ______. [formalism] — Explicație: De evitat în instruire.",
+        "4. Factorii naturali de călire sunt apa, aerul și ______. [soarele] — Explicație: Călirea organismului.",
+        "5. Refacerea după activitate include duș cald, relaxare și ______. [masaj] — Explicație: Sportul de performanță.",
+        "6. Nu se poate contracta niciun mușchi fără participarea ______. [psihică] — Explicație: Scoarța cerebrală."
+      ],
+      "quiz": [
+        "1. Rolul determinant în unitatea conținut–formă revine: a) formei; b) conținutului; c) aparaturii; d) pauzei — Răspuns: b. Explicație: Conținutul determină forma.",
+        "2. Menținerea unei forme depășite se numește: a) transfer; b) formalism; c) densitate; d) supracompensare — Răspuns: b. Explicație: Contradicție cu noul conținut.",
+        "3. Care sunt principalii factori naturali de călire? a) apa, aerul, soarele; b) mingile; c) cronometrul; d) bazele — Răspuns: a. Explicație: Expunere rațională.",
+        "4. Refacerea pe parcursul activității se realizează prin: a) pauze active/pasive; b) duș cald; c) spirometrie; d) barem — Răspuns: a. Explicație: Între execuții/reprize.",
+        "5. Esența conținutului fizic include: a) doar volumul; b) efort fizic, mișcări, efort psihic; c) doar aparate; d) arbitraj — Răspuns: b. Explicație: Fără participare psihică nu există contracție.",
+        "6. Instalațiile includ: a) porți și panouri; b) saltele; c) bănci; d) mingi — Răspuns: a. Explicație: Categorie distinctă de aparate/materiale.",
+        "7. Care este o categorie de caracteristici ale formei? a) spațio-temporale; b) metabolice; c) biochimice; d) termice — Răspuns: a. Explicație: Alături de spațiale, temporale, dinamice.",
+        "8. Clasificarea exercițiilor ajută la: a) selecția după obiective; b) eliminarea încălzirii; c) arbitraj; d) cronometrare — Răspuns: a. Explicație: Criterii anatomice, calitative, de efort etc.",
+        "9. Spirometrul și taliometrul aparțin mijloacelor: a) specifice; b) medicale nespecifice; c) audio-vizuale; d) morale — Răspuns: b. Explicație: Investigație.",
+        "10. Educația morală prin mijloace nespecifice vizează: a) respectarea regulilor; b) suplețea; c) viteza; d) forța — Răspuns: a. Explicație: Comportament cotidian și competițional."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Rolul determinant în unitatea conținut–formă revine: a) formei; b) conținutului; c) aparaturii; d) pauzei",
+          "wrong_option": "a) formei",
+          "correct_option": "b) conținutului",
+          "explanation": "Conținutul determină forma."
+        },
+        {
+          "question": "2. Menținerea unei forme depășite se numește: a) transfer; b) formalism; c) densitate; d) supracompensare",
+          "wrong_option": "a) transfer",
+          "correct_option": "b) formalism",
+          "explanation": "Contradicție cu noul conținut."
+        },
+        {
+          "question": "3. Care sunt principalii factori naturali de călire? a) apa, aerul, soarele; b) mingile; c) cronometrul; d) bazele",
+          "wrong_option": "d) bazele",
+          "correct_option": "a) apa, aerul, soarele",
+          "explanation": "Expunere rațională."
+        },
+        {
+          "question": "4. Refacerea pe parcursul activității se realizează prin: a) pauze active/pasive; b) duș cald; c) spirometrie; d) barem",
+          "wrong_option": "b) duș cald",
+          "correct_option": "a) pauze active/pasive",
+          "explanation": "Între execuții/reprize."
+        },
+        {
+          "question": "5. Esența conținutului fizic include: a) doar volumul; b) efort fizic, mișcări, efort psihic; c) doar aparate; d) arbitraj",
+          "wrong_option": "a) doar volumul",
+          "correct_option": "b) efort fizic, mișcări, efort psihic",
+          "explanation": "Fără participare psihică nu există contracție."
+        },
+        {
+          "question": "6. Instalațiile includ: a) porți și panouri; b) saltele; c) bănci; d) mingi",
+          "wrong_option": "b) saltele",
+          "correct_option": "a) porți și panouri",
+          "explanation": "Categorie distinctă de aparate/materiale."
+        },
+        {
+          "question": "7. Care este o categorie de caracteristici ale formei? a) spațio-temporale; b) metabolice; c) biochimice; d) termice",
+          "wrong_option": "b) metabolice",
+          "correct_option": "a) spațio-temporale",
+          "explanation": "Alături de spațiale, temporale, dinamice."
+        },
+        {
+          "question": "8. Clasificarea exercițiilor ajută la: a) selecția după obiective; b) eliminarea încălzirii; c) arbitraj; d) cronometrare",
+          "wrong_option": "b) eliminarea încălzirii",
+          "correct_option": "a) selecția după obiective",
+          "explanation": "Criterii anatomice, calitative, de efort etc."
+        },
+        {
+          "question": "9. Spirometrul și taliometrul aparțin mijloacelor: a) specifice; b) medicale nespecifice; c) audio-vizuale; d) morale",
+          "wrong_option": "a) specifice",
+          "correct_option": "b) medicale nespecifice",
+          "explanation": "Investigație."
+        },
+        {
+          "question": "10. Educația morală prin mijloace nespecifice vizează: a) respectarea regulilor; b) suplețea; c) viteza; d) forța",
+          "wrong_option": "b) suplețea",
+          "correct_option": "a) respectarea regulilor",
+          "explanation": "Comportament cotidian și competițional."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Exercițiul fizic"
+            },
+            {
+              "text": " este "
+            },
+            {
+              "b": "acțiunea motrică cu valoare instrumentală"
+            },
+            {
+              "text": ", mijlocul specific de bază în educația fizică școlară "
+            },
+            {
+              "b": "(Dragnea)"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Conținutul, forma și evitarea formalismului"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Relația dintre conținut și formă este de tip "
+            },
+            {
+              "b": "dialectic"
+            },
+            {
+              "text": ": "
+            },
+            {
+              "b": "conținutul are rol determinant"
+            },
+            {
+              "text": ", iar "
+            },
+            {
+              "b": "forma este subordonată conținutului"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Conținutul exercițiului fizic:"
+                },
+                {
+                  "text": " cuprinde mișcările și influențele asupra organismului. Esența conținutului fizic include "
+                },
+                {
+                  "b": "efort fizic, mișcări și efort psihic"
+                },
+                {
+                  "text": " — nu se poate contracta niciun mușchi fără participarea "
+                },
+                {
+                  "b": "psihică"
+                },
+                {
+                  "text": " (scoarța cerebrală)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Forma exercițiului fizic:"
+                },
+                {
+                  "text": " exprimă "
+                },
+                {
+                  "b": "succesiunea vizibilă a mișcărilor"
+                },
+                {
+                  "text": ", definită prin caracteristici "
+                },
+                {
+                  "b": "spațiale, temporale, spațio-temporale și dinamice"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Formalismul:"
+                },
+                {
+                  "text": " menținerea unei forme depășite (învechite), în contradicție cu noul conținut; trebuie evitat în instruire."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Notă privind clasificarea exercițiilor:"
+            },
+            {
+              "text": " clasificarea exercițiilor ajută la selecția după obiective (criterii anatomice, calitative, de efort etc.)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Aparatura de specialitate și refacerea capacității de efort"
+        },
+        {
+          "type": "table",
+          "caption": null,
+          "headers": [
+            "Categorie",
+            "Repere și exemple"
+          ],
+          "rows": [
+            [
+              "Instalații",
+              "Porți, panouri, bară fixă (categorie distinctă de aparate/materiale)"
+            ],
+            [
+              "Aparate și materiale",
+              "Mingi, saltele, bănci"
+            ],
+            [
+              "Refacerea în timpul activității",
+              "Pauze active/pasive între execuții și reprize"
+            ],
+            [
+              "Refacerea după încheierea activității",
+              "Duș cald, relaxare și masaj (sportul de performanță)"
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Mijloacele nespecifice"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Alături de mijloacele specifice, educația fizică școlară utilizează "
+            },
+            {
+              "b": "mijloace nespecifice"
+            },
+            {
+              "text": ":"
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Igiena"
+                },
+                {
+                  "text": " (condiții igienice)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Factorii naturali de călire:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "apa, aerul și soarele"
+                },
+                {
+                  "text": " (expunere rațională pentru călirea organismului)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Mijloace audio-vizuale."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Mijloace medicale nespecifice (investigație):"
+                },
+                {
+                  "text": " spirometrul și taliometrul."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Mijloace interdisciplinare:"
+                },
+                {
+                  "text": " educație intelectuală, morală și estetică (educația morală vizează respectarea regulilor și comportamentul cotidian și competițional)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "13.1",
+      "title": "13.1. Efortul: parametri, dinamică, dirijare și reglare",
+      "theory": [
+        "Efortul este învingerea conștientă a solicitărilor (Dragnea). Parametri: volum, intensitate, complexitate; pauze invers proporționale cu intensitatea (90–100% -> 3–5 min; 75–85% -> 1,5–3 min; 60–70% -> 45 s–2 min; 40–55% -> fără pauză). Dinamica FC în lecție: ascendentă (120–130), platou (140–180), descendentă. Dirijarea este anticipată (planificare) și concretă (în lecție). Reglarea vizează volumul și intensitatea (repetări, tempou, încărcătură, pauze, întrecere).",
+        "Parametrii efortului: volum (cantitatea de lucru mecanic: număr de repetări/reprize, distanțe, durată), intensitate (tempou, frecvență, încărcătură, pauze, întrecere/joc — stimulează emulația) și complexitate. Materialul menționează și amplitudinea stimulului (durata și numărul stimulilor, ex. 2 x 6 x 10), densitatea stimulului (durata stimulului raportată la pauze) și orientarea efortului (sistemul energetic aerob–anaerob / filiera dominantă).",
+        "Raportul dintre volum și intensitate este invers proporțional, cu pauze invers proporționale cu intensitatea: 90–100% (maximal) -> 3–5 min; 75–85% (submaximal) -> 1 min 30 s – 3 min (1,5–3 min); 60–70% -> 45 s – 2 min; 40–55% (mic) -> fără pauză.",
+        "Dinamica frecvenței cardiace (FC) în lecție: faza ascendentă (120–130 pulsații/min), platou cu oscilații în verigile fundamentale (140–180 pulsații/min) și faza descendentă. În itemii lecției mai sunt menționate reperele: FC ~110–130 (efort aerob metabolic — pregătire și învățare), FC ~190–200 (efort predominant anaerob — concursuri/întreceri) și un model de curbă a FC în lecția cu 3 teme (două creșteri și o descreștere). Oboseala este o stare reversibilă și fiziologic normală (răspuns acut la efort).",
+        "Dirijarea este anticipată (înainte de lecție, prin documente de planificare) și concretă (în lecție, ajustări în timp real prin observarea FC/FR și a reacțiilor). Reglarea vizează volumul (număr de repetări/reprize, distanțe de parcurs — alergare, complexe, parcursuri — și durată) și intensitatea (tempou, frecvență, încărcătură, pauze, întrecere/joc)."
+      ],
+      "flashcards": [
+        {
+          "q": "Efort maximal (90–100%)",
+          "a": "Pauză recomandată: 3–5 minute."
+        },
+        {
+          "q": "Efort submaximal (75–85%)",
+          "a": "Pauză recomandată: 1 min 30 s – 3 minute."
+        },
+        {
+          "q": "Dirijare anticipată vs. concretă",
+          "a": "Anticipată = documente; concretă = ajustări în timp real."
+        },
+        {
+          "q": "FC în verigile fundamentale",
+          "a": "Aproximativ 140–180 pulsații/min (platou cu oscilații)."
+        },
+        {
+          "q": "Reglarea intensității",
+          "a": "Tempou, frecvență, încărcătură, pauze, întrecere/joc."
+        },
+        {
+          "q": "Reglarea volumului",
+          "a": "Număr de repetări/reprize, distanțe, durată."
+        }
+      ],
+      "cloze": [
+        "1. Raportul dintre volum și intensitate este ______ proporțional. [invers] — Explicație: Rolul pauzelor.",
+        "2. Dirijarea ______ se face prin documente de planificare. [anticipată] — Explicație: Înainte de lecție.",
+        "3. Oboseala este o stare reversibilă și ______ normală. [fiziologic] — Explicație: Răspuns acut la efort.",
+        "4. Durata stimulului raportată la pauze dă ______ stimulului. [densitatea] — Explicație: Parametru al efortului.",
+        "5. FC ~190–200 indică un efort predominant ______. [anaerob] — Explicație: Concursuri/întreceri.",
+        "6. Reglarea volumului include variația ______ de parcurs. [distanțelor] — Explicație: Alergare, complexe, parcursuri."
+      ],
+      "quiz": [
+        "1. După efort maximal (90–100%), pauza recomandată este: a) fără pauză; b) 3–5 min; c) 15 s; d) 10 s — Răspuns: b. Explicație: Raport invers proporțional.",
+        "2. După efort mic (40–55%), pauza este: a) 3–5 min; b) fără pauză; c) 2 min; d) 5 min — Răspuns: b. Explicație: Solicitare redusă.",
+        "3. Dirijarea concretă se realizează prin: a) planificare anuală; b) observarea FC/FR și reacțiilor în lecție; c) catalog; d) regulament — Răspuns: b. Explicație: Ajustare curentă.",
+        "4. Volumul efortului se apreciază prin: a) FC; b) număr de repetări și distanțe; c) culoarea pielii; d) apnee — Răspuns: b. Explicație: Cantitatea de lucru mecanic.",
+        "5. În verigile fundamentale, FC se situează în jurul a: a) 70; b) 140–180 pulsații/min; c) 90; d) 220 — Răspuns: b. Explicație: Platou de efort.",
+        "6. Un model de curbă a FC în lecția cu 3 teme este: a) două creșteri și o descreștere; b) linie dreaptă; c) zero; d) constant 200 — Răspuns: a. Explicație: Dinamica efortului.",
+        "7. Elementul de întrecere influențează în principal: a) intensitatea; b) lungimea oaselor; c) temperatura sălii; d) talia — Răspuns: a. Explicație: Stimulează emulația.",
+        "8. Orientarea efortului se apreciază după: a) sistemul energetic aerob-anaerob; b) orar; c) arbitru; d) bancă — Răspuns: a. Explicație: Filiera dominantă.",
+        "9. Amplitudinea stimulului este dată de: a) durata și numărul stimulilor; b) culoare; c) zgomot; d) pantă — Răspuns: a. Explicație: Ex. 2 x 6 x 10.",
+        "10. FC ~110–130 corespunde efortului: a) aerob metabolic; b) maximal anaerob; c) exploziv; d) critic — Răspuns: a. Explicație: Pregătire și învățare."
+      ],
+      "mistakes": [
+        {
+          "question": "1. După efort maximal (90–100%), pauza recomandată este: a) fără pauză; b) 3–5 min; c) 15 s; d) 10 s",
+          "wrong_option": "c) 15 s",
+          "correct_option": "b) 3–5 min",
+          "explanation": "Raport invers proporțional."
+        },
+        {
+          "question": "2. După efort mic (40–55%), pauza este: a) 3–5 min; b) fără pauză; c) 2 min; d) 5 min",
+          "wrong_option": "c) 2 min",
+          "correct_option": "b) fără pauză",
+          "explanation": "Solicitare redusă."
+        },
+        {
+          "question": "3. Dirijarea concretă se realizează prin: a) planificare anuală; b) observarea FC/FR și reacțiilor în lecție; c) catalog; d) regulament",
+          "wrong_option": "a) planificare anuală",
+          "correct_option": "b) observarea FC/FR și reacțiilor în lecție",
+          "explanation": "Ajustare curentă."
+        },
+        {
+          "question": "4. Volumul efortului se apreciază prin: a) FC; b) număr de repetări și distanțe; c) culoarea pielii; d) apnee",
+          "wrong_option": "a) FC",
+          "correct_option": "b) număr de repetări și distanțe",
+          "explanation": "Cantitatea de lucru mecanic."
+        },
+        {
+          "question": "5. În verigile fundamentale, FC se situează în jurul a: a) 70; b) 140–180 pulsații/min; c) 90; d) 220",
+          "wrong_option": "c) 90",
+          "correct_option": "b) 140–180 pulsații/min",
+          "explanation": "Platou de efort."
+        },
+        {
+          "question": "6. Un model de curbă a FC în lecția cu 3 teme este: a) două creșteri și o descreștere; b) linie dreaptă; c) zero; d) constant 200",
+          "wrong_option": "b) linie dreaptă",
+          "correct_option": "a) două creșteri și o descreștere",
+          "explanation": "Dinamica efortului."
+        },
+        {
+          "question": "7. Elementul de întrecere influențează în principal: a) intensitatea; b) lungimea oaselor; c) temperatura sălii; d) talia",
+          "wrong_option": "c) temperatura sălii",
+          "correct_option": "a) intensitatea",
+          "explanation": "Stimulează emulația."
+        },
+        {
+          "question": "8. Orientarea efortului se apreciază după: a) sistemul energetic aerob-anaerob; b) orar; c) arbitru; d) bancă",
+          "wrong_option": "b) orar",
+          "correct_option": "a) sistemul energetic aerob-anaerob",
+          "explanation": "Filiera dominantă."
+        },
+        {
+          "question": "9. Amplitudinea stimulului este dată de: a) durata și numărul stimulilor; b) culoare; c) zgomot; d) pantă",
+          "wrong_option": "d) pantă",
+          "correct_option": "a) durata și numărul stimulilor",
+          "explanation": "Ex. 2 x 6 x 10."
+        },
+        {
+          "question": "10. FC ~110–130 corespunde efortului: a) aerob metabolic; b) maximal anaerob; c) exploziv; d) critic",
+          "wrong_option": "b) maximal anaerob",
+          "correct_option": "a) aerob metabolic",
+          "explanation": "Pregătire și învățare."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Efortul"
+            },
+            {
+              "text": " este "
+            },
+            {
+              "b": "învingerea conștientă a solicitărilor (Dragnea)"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Parametrii efortului și raportul volum–intensitate"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Parametri principali:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "volum"
+                },
+                {
+                  "text": ", "
+                },
+                {
+                  "b": "intensitate"
+                },
+                {
+                  "text": " și "
+                },
+                {
+                  "b": "complexitate"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Volumul:"
+                },
+                {
+                  "text": " cantitatea de lucru mecanic, apreciată prin număr de repetări/reprize, distanțe și durată."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Intensitatea:"
+                },
+                {
+                  "text": " influențată de tempou, frecvență, încărcătură, pauze și elementul de întrecere/joc (stimulează emulația)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Alți indicatori din sursă:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "amplitudinea stimulului"
+                },
+                {
+                  "text": " (durata și numărul stimulilor; ex. 2 x 6 x 10), "
+                },
+                {
+                  "b": "densitatea stimulului"
+                },
+                {
+                  "text": " (durata stimulului raportată la pauze) și "
+                },
+                {
+                  "b": "orientarea efortului"
+                },
+                {
+                  "text": " (sistemul energetic aerob–anaerob / filiera dominantă)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Raportul dintre "
+            },
+            {
+              "b": "volum și intensitate"
+            },
+            {
+              "text": " este "
+            },
+            {
+              "b": "invers proporțional"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "b": "pauzele sunt invers proporționale cu intensitatea"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Relația dintre intensitatea efortului și durata pauzelor",
+          "headers": [
+            "Intensitatea / Tipul efortului",
+            "Pauza recomandată"
+          ],
+          "rows": [
+            [
+              "90–100% (maximal)",
+              "3–5 minute"
+            ],
+            [
+              "75–85% (submaximal)",
+              "1,5–3 minute (1 min 30 s – 3 min)"
+            ],
+            [
+              "60–70%",
+              "45 s – 2 minute"
+            ],
+            [
+              "40–55% (mic)",
+              "Fără pauză (solicitare redusă)"
+            ]
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Dinamica frecvenței cardiace (FC) în lecție"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Dinamica FC în lecție cuprinde trei etape: "
+            },
+            {
+              "b": "ascendentă (120–130)"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "b": "platou (140–180)"
+            },
+            {
+              "text": " și "
+            },
+            {
+              "b": "descendentă"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Repere ale frecvenței cardiace (FC) menționate în material",
+          "headers": [
+            "Nivel / Etapă",
+            "FC (pulsații/min)",
+            "Context din sursă"
+          ],
+          "rows": [
+            [
+              "Faza ascendentă",
+              "120–130",
+              "Dinamica FC în lecție"
+            ],
+            [
+              "Efort aerob metabolic",
+              "~110–130",
+              "Pregătire și învățare"
+            ],
+            [
+              "Platou (verigile fundamentale)",
+              "140–180",
+              "Platou cu oscilații"
+            ],
+            [
+              "Efort predominant anaerob",
+              "~190–200",
+              "Concursuri / întreceri"
+            ],
+            [
+              "Faza descendentă",
+              "—",
+              "Dinamica FC în lecție"
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Model de curbă a FC în lecția cu 3 teme:"
+                },
+                {
+                  "text": " două creșteri și o descreștere."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Oboseala:"
+                },
+                {
+                  "text": " stare reversibilă și fiziologic normală (răspuns acut la efort)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Dirijarea și reglarea efortului"
+        },
+        {
+          "type": "h4",
+          "text": "Modalități de dirijare"
+        },
+        {
+          "type": "ol",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Dirijarea anticipată:"
+                },
+                {
+                  "text": " realizată înainte de lecție, prin documente de planificare."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Dirijarea concretă:"
+                },
+                {
+                  "text": " realizată în lecție (ajustări în timp real), prin observarea FC/FR și a reacțiilor."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Reglarea parametrilor efortului"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Reglarea volumului:"
+                },
+                {
+                  "text": " numărul de repetări/reprize, variația "
+                },
+                {
+                  "b": "distanțelor de parcurs"
+                },
+                {
+                  "text": " (alergare, complexe, parcursuri) și durata."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Reglarea intensității:"
+                },
+                {
+                  "text": " tempou, frecvență, încărcătură, pauze și întrecere/joc."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "13.2",
+      "title": "13.2. Densitatea, oboseala și odihna în lecție",
+      "theory": [
+        "Densitatea măsoară valorificarea timpului lecției. Densitatea motrică (DM) = (timpul de lucru / 50 min) x 100 (bună: 60–65%, ~30–35 min); densitatea pedagogică (DP) include măsuri didactice/metodice și pauze; densitatea funcțională urmărește FC/FR. Se măsoară prin cronometrare (protocol). Oboseala este măsură de apărare reversibilă; odihna poate fi activă/pasivă, cu intervale complete, incomplete sau supracompensate.",
+        "Densitatea pedagogică (DP) crește mai ales în lecțiile de învățare/inițiere (explicații și demonstrații). Densitatea motrică și pedagogică se înregistrează prin cronometrare (protocol — metoda cronografică), iar datele sunt semnificative dacă se înregistrează pe subiecți diferiți după număr, nivel și sex (eșantion reprezentativ).",
+        "Cauze ale slabei densități: organizatorice, metodice (explicații lungi și neclare, improvizații) și lipsa proiectului. Măsură organizatorică pentru densitate: valorificarea spațiului și timpului (formații adecvate).",
+        "Oboseala este o măsură de apărare reversibilă a organismului (semnale SNC); se monitorizează prin FC, FR, aspect exterior (transpirație, colorit, coordonare) și probe. Apariția oboselii în lecție trebuie să ducă la reglarea efortului prin dozare (măsură de adaptare). Prin odihnă (activă sau pasivă; intervale complete, incomplete sau supracompensate, stabilite după obiective), organismul își reface potențialul și rezervele energetice."
+      ],
+      "flashcards": [
+        {
+          "q": "Densitatea motrică (DM)",
+          "a": "Timpul efectiv lucrat raportat la durata lecției; reper bun 60–65%."
+        },
+        {
+          "q": "Densitatea pedagogică (DP)",
+          "a": "Măsuri didactice/metodice (explicații, demonstrații, organizare) + pauze."
+        },
+        {
+          "q": "Densitatea funcțională",
+          "a": "Apreciată prin FC și FR pe parcursul verigilor."
+        },
+        {
+          "q": "Cauze ale slabei densități",
+          "a": "Organizatorice, metodice (explicații lungi, improvizații), lipsa proiectului."
+        },
+        {
+          "q": "Oboseala",
+          "a": "Fenomen reversibil; se monitorizează prin FC, FR, aspect exterior, probe."
+        },
+        {
+          "q": "Odihna",
+          "a": "Activă sau pasivă; intervale complete, incomplete sau supracompensate."
+        }
+      ],
+      "cloze": [
+        "1. Densitatea ______ vizează timpul efectiv lucrat de elev. [motrică] — Explicație: Formula DM.",
+        "2. Densitatea funcțională se apreciază prin FC și ______. [FR] — Explicație: Frecvența respiratorie.",
+        "3. Oboseala este o măsură de ______ a organismului. [apărare] — Explicație: Semnale SNC.",
+        "4. Odihna poate fi activă sau ______. [pasivă] — Explicație: Tipuri de odihnă.",
+        "5. Protocolul de densitate se completează prin ______. [cronometrare] — Explicație: Metoda cronografică.",
+        "6. Intervalele de odihnă pot fi complete, incomplete sau ______. [supracompensate] — Explicație: Stabilite după obiective."
+      ],
+      "quiz": [
+        "1. O densitate motrică bună este de: a) 15–20%; b) 60–65%; c) 95–100%; d) 5% — Răspuns: b. Explicație: Aproximativ 30–35 min din 50 min.",
+        "2. Densitatea pedagogică crește mai ales în lecțiile de: a) învățare/inițiere; b) alergare liberă; c) concurs; d) refacere — Răspuns: a. Explicație: Explicații și demonstrații.",
+        "3. Densitatea motrică și pedagogică se înregistrează prin: a) cronometrare (protocol); b) cântar; c) busolă; d) termometru — Răspuns: a. Explicație: Metoda cronografică.",
+        "4. O cauză metodică a slabei densități este: a) explicațiile lungi și neclare; b) saltelele; c) lumina; d) igiena — Răspuns: a. Explicație: Reduce timpul util.",
+        "5. Apariția oboselii în lecție trebuie să ducă la: a) oprirea definitivă; b) reglarea efortului prin dozare; c) ignorare; d) pedeapsă — Răspuns: b. Explicație: Măsură de adaptare.",
+        "6. Un tip de interval de odihnă menționat este: a) supracompensat; b) infinit; c) nul; d) static — Răspuns: a. Explicație: Alături de complet și incomplet.",
+        "7. Densitatea este semnificativă dacă se înregistrează pe subiecți diferiți după: a) număr, nivel, sex; b) nume; c) culoare; d) bancă — Răspuns: a. Explicație: Eșantion reprezentativ.",
+        "8. Reacția la efort se determină și prin: a) observarea manifestărilor exterioare; b) catalog; c) orar; d) fluier — Răspuns: a. Explicație: Transpirație, colorit, coordonare.",
+        "9. Măsură organizatorică pentru densitate: a) valorificarea spațiului și timpului; b) improvizația; c) pauze lungi; d) absența planului — Răspuns: a. Explicație: Formații adecvate.",
+        "10. Prin odihnă, organismul își reface: a) potențialul și rezervele energetice; b) talia; c) vârsta; d) grupa sanguină — Răspuns: a. Explicație: Condiție indispensabilă."
+      ],
+      "mistakes": [
+        {
+          "question": "1. O densitate motrică bună este de: a) 15–20%; b) 60–65%; c) 95–100%; d) 5%",
+          "wrong_option": "a) 15–20%",
+          "correct_option": "b) 60–65%",
+          "explanation": "Aproximativ 30–35 min din 50 min."
+        },
+        {
+          "question": "2. Densitatea pedagogică crește mai ales în lecțiile de: a) învățare/inițiere; b) alergare liberă; c) concurs; d) refacere",
+          "wrong_option": "c) concurs",
+          "correct_option": "a) învățare/inițiere",
+          "explanation": "Explicații și demonstrații."
+        },
+        {
+          "question": "3. Densitatea motrică și pedagogică se înregistrează prin: a) cronometrare (protocol); b) cântar; c) busolă; d) termometru",
+          "wrong_option": "b) cântar",
+          "correct_option": "a) cronometrare (protocol)",
+          "explanation": "Metoda cronografică."
+        },
+        {
+          "question": "4. O cauză metodică a slabei densități este: a) explicațiile lungi și neclare; b) saltelele; c) lumina; d) igiena",
+          "wrong_option": "b) saltelele",
+          "correct_option": "a) explicațiile lungi și neclare",
+          "explanation": "Reduce timpul util."
+        },
+        {
+          "question": "5. Apariția oboselii în lecție trebuie să ducă la: a) oprirea definitivă; b) reglarea efortului prin dozare; c) ignorare; d) pedeapsă",
+          "wrong_option": "a) oprirea definitivă",
+          "correct_option": "b) reglarea efortului prin dozare",
+          "explanation": "Măsură de adaptare."
+        },
+        {
+          "question": "6. Un tip de interval de odihnă menționat este: a) supracompensat; b) infinit; c) nul; d) static",
+          "wrong_option": "d) static",
+          "correct_option": "a) supracompensat",
+          "explanation": "Alături de complet și incomplet."
+        },
+        {
+          "question": "7. Densitatea este semnificativă dacă se înregistrează pe subiecți diferiți după: a) număr, nivel, sex; b) nume; c) culoare; d) bancă",
+          "wrong_option": "b) nume",
+          "correct_option": "a) număr, nivel, sex",
+          "explanation": "Eșantion reprezentativ."
+        },
+        {
+          "question": "8. Reacția la efort se determină și prin: a) observarea manifestărilor exterioare; b) catalog; c) orar; d) fluier",
+          "wrong_option": "d) fluier",
+          "correct_option": "a) observarea manifestărilor exterioare",
+          "explanation": "Transpirație, colorit, coordonare."
+        },
+        {
+          "question": "9. Măsură organizatorică pentru densitate: a) valorificarea spațiului și timpului; b) improvizația; c) pauze lungi; d) absența planului",
+          "wrong_option": "c) pauze lungi",
+          "correct_option": "a) valorificarea spațiului și timpului",
+          "explanation": "Formații adecvate."
+        },
+        {
+          "question": "10. Prin odihnă, organismul își reface: a) potențialul și rezervele energetice; b) talia; c) vârsta; d) grupa sanguină",
+          "wrong_option": "b) talia",
+          "correct_option": "a) potențialul și rezervele energetice",
+          "explanation": "Condiție indispensabilă."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Densitatea"
+            },
+            {
+              "text": " măsoară "
+            },
+            {
+              "b": "valorificarea timpului lecției"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Tipuri de densitate și formula de calcul"
+        },
+        {
+          "type": "table",
+          "caption": "Formele densității în lecția de educație fizică",
+          "headers": [
+            "Tip de densitate",
+            "Conținut / Indicatori"
+          ],
+          "rows": [
+            [
+              "Densitatea motrică (DM)",
+              "Timpul efectiv lucrat raportat la durata lecției; reper bun: 60–65% (~30–35 min din 50 min)"
+            ],
+            [
+              "Densitatea pedagogică (DP)",
+              "Măsuri didactice/metodice (explicații, demonstrații, organizare) și pauze; crește mai ales în lecțiile de învățare/inițiere"
+            ],
+            [
+              "Densitatea funcțională",
+              "Apreciată prin FC și FR (frecvența respiratorie) pe parcursul verigilor"
+            ]
+          ]
+        },
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Formula densității motrice:"
+            },
+            {
+              "text": " "
+            },
+            {
+              "b": "DM = (timpul de lucru / 50 min) x 100"
+            },
+            {
+              "text": " — reper bun indicat în material: 60–65%, ~30–35 min."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Protocolul de măsurare, cauzele densității scăzute și măsuri"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Protocolul de măsurare:"
+                },
+                {
+                  "text": " densitatea motrică și pedagogică se înregistrează prin "
+                },
+                {
+                  "b": "cronometrare (protocol — metoda cronografică)"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Eșantion reprezentativ:"
+                },
+                {
+                  "text": " densitatea este semnificativă dacă se înregistrează pe subiecți diferiți după "
+                },
+                {
+                  "b": "număr, nivel și sex"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Cauze ale slabei densități:"
+                },
+                {
+                  "text": " cauze organizatorice, metodice ("
+                },
+                {
+                  "b": "explicații lungi și neclare, improvizații"
+                },
+                {
+                  "text": ") și "
+                },
+                {
+                  "b": "lipsa proiectului"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Măsură organizatorică:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "valorificarea spațiului și timpului"
+                },
+                {
+                  "text": " (formații adecvate)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Oboseala și formele de odihnă"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Oboseala:"
+                },
+                {
+                  "text": " fenomen reversibil și "
+                },
+                {
+                  "b": "măsură de apărare a organismului"
+                },
+                {
+                  "text": " (semnale SNC)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Monitorizare și reacția la efort:"
+                },
+                {
+                  "text": " prin FC, FR, aspect exterior / manifestări exterioare ("
+                },
+                {
+                  "b": "transpirație, colorit, coordonare"
+                },
+                {
+                  "text": ") și probe."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Intervenție didactică:"
+                },
+                {
+                  "text": " apariția oboselii în lecție trebuie să ducă la "
+                },
+                {
+                  "b": "reglarea efortului prin dozare"
+                },
+                {
+                  "text": " (măsură de adaptare)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Odihna:"
+                },
+                {
+                  "text": " condiție indispensabilă prin care organismul își reface "
+                },
+                {
+                  "b": "potențialul și rezervele energetice"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Tipuri de odihnă:"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "b": "activă"
+                },
+                {
+                  "text": " sau "
+                },
+                {
+                  "b": "pasivă"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Intervale de odihnă"
+                },
+                {
+                  "text": " (stabilite după obiective): "
+                },
+                {
+                  "b": "complete, incomplete sau supracompensate"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "lesson_item_map": {
@@ -11754,7 +12908,34 @@ window.ITIT_CUPRINS_DATA = {
     "cap-12-sub-053": "11.5",
     "cap-12-sub-055": "11.5",
     "cap-12-sub-056": "11.5",
-    "cap-12-sub-057": "11.5"
+    "cap-12-sub-057": "11.5",
+    "cap-13-sub-001": "12",
+    "cap-13-sub-002": "12",
+    "cap-13-sub-003": "12",
+    "cap-13-sub-004": "12",
+    "cap-13-sub-005": "12",
+    "cap-13-sub-006": "12",
+    "cap-13-sub-007": "12",
+    "cap-13-sub-008": "12",
+    "cap-13-sub-010": "12",
+    "cap-13-sub-011": "12",
+    "cap-13-sub-012": "12",
+    "cap-13-sub-013": "12",
+    "cap-13-sub-014": "12",
+    "cap-13-sub-015": "12",
+    "cap-13-sub-016": "12",
+    "cap-13-sub-017": "12",
+    "cap-14-sub-001": "13.1",
+    "cap-14-sub-002": "13.1",
+    "cap-14-sub-003": "13.1",
+    "cap-14-sub-004": "13.1",
+    "cap-14-sub-005": "13.1",
+    "cap-14-sub-006": "13.2",
+    "cap-14-sub-007": "13.2",
+    "cap-14-sub-008": "13.2",
+    "cap-14-sub-009": "13.2",
+    "cap-14-sub-010": "13.2",
+    "cap-14-sub-011": "13.2"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -12523,5 +13704,6 @@ window.ITIT_CUPRINS_DATA = {
   "source_content_extra_cap3_6": "Capitole 3-6.docx",
   "source_content_extra_cap7_9": "capitole7-9.docx",
   "source_content_extra_cap10": "capitol10.docx",
-  "source_content_extra_cap11": "capitol11_V2.docx"
+  "source_content_extra_cap11": "capitol11_V2.docx",
+  "source_content_extra_cap12_13": "capitolele_12_13.docx"
 };
