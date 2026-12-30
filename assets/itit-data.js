@@ -220,59 +220,11 @@ window.ITIT_CUPRINS_DATA = {
           "lesson_code": "1.1"
         },
         {
-          "id": "cap-02-sub-002",
-          "title": "caracteristici fundamentale",
-          "code": null,
-          "status": "disponibil",
-          "lesson_code": null,
-          "theory_only_ref": "1.1"
-        },
-        {
-          "id": "cap-02-sub-003",
-          "title": "Particularități",
-          "code": null,
-          "status": "disponibil",
-          "lesson_code": null,
-          "theory_only_ref": "1.1"
-        },
-        {
-          "id": "cap-02-sub-004",
-          "title": "subsisteme",
-          "code": null,
-          "status": "disponibil",
-          "lesson_code": null,
-          "theory_only_ref": "1.1"
-        },
-        {
-          "id": "cap-02-sub-005",
-          "title": "Alte caracteristici",
-          "code": null,
-          "status": "disponibil",
-          "lesson_code": null,
-          "theory_only_ref": "1.1"
-        },
-        {
           "id": "cap-02-sub-006",
           "title": "1.2. Sportul",
           "code": "1.2",
           "status": "disponibil",
           "lesson_code": "1.2"
-        },
-        {
-          "id": "cap-02-sub-007",
-          "title": "Ca structura",
-          "code": null,
-          "status": "disponibil",
-          "lesson_code": null,
-          "theory_only_ref": "1.2"
-        },
-        {
-          "id": "cap-02-sub-008",
-          "title": "Ca funcții ale sportului",
-          "code": null,
-          "status": "disponibil",
-          "lesson_code": null,
-          "theory_only_ref": "1.2"
         },
         {
           "id": "cap-02-sub-009",
@@ -288,21 +240,6 @@ window.ITIT_CUPRINS_DATA = {
           "status": "disponibil",
           "lesson_code": "1.4",
           "theory_only_ref": "1.4"
-        },
-        {
-          "id": "cap-02-sub-011",
-          "title": "Categorii de indici",
-          "code": null,
-          "status": "disponibil",
-          "lesson_code": null,
-          "theory_only_ref": "1.4"
-        },
-        {
-          "id": "cap-02-sub-012",
-          "title": "obiective principale",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
         },
         {
           "id": "cap-02-sub-013",
