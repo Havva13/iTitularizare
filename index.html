@@ -324,8 +324,6 @@
   const listEl = document.getElementById("menu-cuprins-list");
   if (!dr || !toggleBtn || !listEl) return;
 
-  const PARTIAL_TITLE = "Sinteză parțială – conținutul integral este în curs de completare";
-
   const IS_NUMBERED_CHAPTER = function(title){
     return /^\s*\d+\./.test(String(title || ""));
   };
@@ -413,39 +411,20 @@
 
   if (!payload || !Array.isArray(payload.cuprins)) return;
 
-  const hasLessonByCode = function(code){
-    return Boolean(code && Array.isArray(payload.lessons_1_1_22) && payload.lessons_1_1_22.some(function(l){ return l.code === code; }));
-  };
-
   const chapters = payload.cuprins
     .filter(function(ch){ return IS_NUMBERED_CHAPTER(ch.title); })
     .map(function(ch){
       const lessons = (Array.isArray(ch.items) ? ch.items : []).filter(function(it){
-        return IS_NUMBERED_LESSON(it.title) || ((it.status === "disponibil" || it.status === "sinteza_partiala") && Boolean(it.lesson_code));
+        return IS_NUMBERED_LESSON(it.title) || (it.status === "disponibil" && Boolean(it.lesson_code));
       });
-      return { id: ch.id, title: ch.title, status: ch.status || null, lesson_code: ch.lesson_code || null, items: lessons };
+      return { id: ch.id, title: ch.title, items: lessons };
     });
 
-  let availCount = 0;
-  let partialCount = 0;
-  chapters.forEach(function(ch){
-    if (ch.items.length){
-      ch.items.forEach(function(it){
-        if (it.status === "disponibil" && hasLessonByCode(it.lesson_code)) availCount++;
-        else if (it.status === "sinteza_partiala" && hasLessonByCode(it.lesson_code)) partialCount++;
-      });
-    } else {
-      const mappedCode = (payload.lesson_item_map && payload.lesson_item_map[ch.id]) || ((ch.status === "disponibil" || ch.status === "sinteza_partiala") && ch.lesson_code ? ch.lesson_code : null);
-      if (hasLessonByCode(mappedCode)){
-        if (ch.status === "sinteza_partiala") partialCount++;
-        else availCount++;
-      }
-    }
-  });
+  const totalLessons = chapters.reduce(function(sum, ch){ return sum + ch.items.length; }, 0);
 
   const meta = document.createElement("p");
   meta.className = "menu-cuprins-meta";
-  meta.textContent = chapters.length + " capitole • " + availCount + " disponibile" + (partialCount ? (" • " + partialCount + " sinteze parțiale") : "");
+  meta.textContent = chapters.length + " capitole • " + totalLessons + " lecții";
   listEl.appendChild(meta);
 
   function setActiveItem(id){
@@ -487,13 +466,8 @@
       const det = document.createElement("details");
       det.open = true;
       const sum = document.createElement("summary");
-      const allPartial = ch.items.every(function(it){ return it.status === "sinteza_partiala" && Boolean(it.lesson_code); });
-      const countLbl = allPartial
-        ? (ch.items.length === 1 ? "1 sinteză" : (ch.items.length + " sinteze"))
-        : (ch.items.length === 1 ? "1 lecție" : (ch.items.length + " lecții"));
-      const sumBadgeCls = allPartial ? "menu-cuprins-badge is-partial" : "menu-cuprins-badge";
-      const sumTitleAttr = allPartial ? (' title="' + esc(PARTIAL_TITLE) + '"') : "";
-      sum.innerHTML = '<span>' + esc(ch.title) + '</span><span class="menu-cuprins-summary-meta"><span class="' + sumBadgeCls + '"' + sumTitleAttr + '>' + countLbl + '</span></span>';
+      const countLbl = ch.items.length === 1 ? "1 lecție" : (ch.items.length + " lecții");
+      sum.innerHTML = '<span>' + esc(ch.title) + '</span><span class="menu-cuprins-summary-meta"><span class="menu-cuprins-badge">' + countLbl + '</span></span>';
       det.appendChild(sum);
 
       const ul = document.createElement("ul");
@@ -504,13 +478,10 @@
         btn.type = "button";
         btn.className = "menu-cuprins-item";
         btn.setAttribute("data-item-id", it.id);
-        const isAvail = it.status === "disponibil" && hasLessonByCode(it.lesson_code);
-        const isPartial = it.status === "sinteza_partiala" && hasLessonByCode(it.lesson_code);
-        const badgeCls = isAvail ? "menu-cuprins-badge is-avail" : (isPartial ? "menu-cuprins-badge is-partial" : "menu-cuprins-badge");
-        const badgeTxt = isAvail ? "Disponibil" : (isPartial ? "Sinteză parțială" : "În pregătire");
-        const titleAttr = isPartial ? (' title="' + esc(PARTIAL_TITLE) + '"') : "";
-        if (isPartial) btn.setAttribute("title", PARTIAL_TITLE);
-        btn.innerHTML = '<span>' + esc(it.title) + '</span><span class="' + badgeCls + '"' + titleAttr + '>' + badgeTxt + '</span>';
+        const isAvail = it.status === "disponibil" && Boolean(it.lesson_code);
+        const badgeCls = isAvail ? "menu-cuprins-badge is-avail" : "menu-cuprins-badge";
+        const badgeTxt = isAvail ? "Disponibil" : "În pregătire";
+        btn.innerHTML = '<span>' + esc(it.title) + '</span><span class="' + badgeCls + '">' + badgeTxt + '</span>';
         btn.addEventListener("click", function(){ handleSelect(it); });
         li.appendChild(btn);
         ul.appendChild(li);
@@ -518,22 +489,18 @@
       det.appendChild(ul);
       listEl.appendChild(det);
     } else {
-      const mappedCode = (payload.lesson_item_map && payload.lesson_item_map[ch.id]) || ((ch.status === "disponibil" || ch.status === "sinteza_partiala") && ch.lesson_code ? ch.lesson_code : null);
-      const hasLesson = hasLessonByCode(mappedCode);
-      const isPartial = hasLesson && ch.status === "sinteza_partiala";
-      const isAvail = hasLesson && !isPartial;
-      const badgeCls = isAvail ? "menu-cuprins-badge is-avail" : (isPartial ? "menu-cuprins-badge is-partial" : "menu-cuprins-badge");
-      const badgeTxt = isAvail ? "Disponibil" : (isPartial ? "Sinteză parțială" : "În pregătire");
-      const btnStatus = isPartial ? "sinteza_partiala" : (isAvail ? "disponibil" : "in_pregatire");
-      const titleAttr = isPartial ? (' title="' + esc(PARTIAL_TITLE) + '"') : "";
+      const mappedCode = (payload && payload.lesson_item_map && payload.lesson_item_map[ch.id]) || (ch.status === "disponibil" && ch.lesson_code ? ch.lesson_code : null);
+      const hasLesson = Boolean(mappedCode && payload && Array.isArray(payload.lessons_1_1_22) && payload.lessons_1_1_22.some(function(l){ return l.code === mappedCode; }));
+      const isAvail = hasLesson;
+      const badgeCls = isAvail ? "menu-cuprins-badge is-avail" : "menu-cuprins-badge";
+      const badgeTxt = isAvail ? "Disponibil" : "În pregătire";
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "menu-cuprins-item menu-cuprins-item-standalone";
       btn.setAttribute("data-item-id", ch.id);
-      if (isPartial) btn.setAttribute("title", PARTIAL_TITLE);
-      btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="' + badgeCls + '"' + titleAttr + '>' + badgeTxt + '</span>';
+      btn.innerHTML = '<span>' + esc(ch.title) + '</span><span class="' + badgeCls + '">' + badgeTxt + '</span>';
       btn.addEventListener("click", function(){
-        handleSelect({ id: ch.id, title: ch.title, status: btnStatus, lesson_code: hasLesson ? mappedCode : null });
+        handleSelect({ id: ch.id, title: ch.title, status: isAvail ? "disponibil" : "in_pregatire", lesson_code: isAvail ? mappedCode : null });
       });
       listEl.appendChild(btn);
     }
