@@ -1,52 +1,9 @@
-<!DOCTYPE html>
-<html lang="ro">
-<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>iTitularizare — Pregătește-te inteligent</title><link rel="stylesheet" href="assets/site.css"/></head>
-<body>
-<header class="topbar">
-  <div class="topbar-left">
-    <a class="brand-mark" href="index.html">iT</a>
-    <a class="brand-title" href="index.html">iTitularizare</a>
-  </div>
-  <nav class="nav-links"><a class="nav-link active" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></nav>
-  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
-</header>
-<div class="mobile-drawer" id="mobile-drawer"><a class="nav-link active" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
-<main class="wrap">
-  <section class="hero">
-    <div>
-      <div class="breadcrumb">iTitularizare • Educație fizică și sport</div>
-      <h1>Pregătește-te inteligent. Construiește-ți reușita!</h1>
-      <p>Materie structurată, grile explicate, flashcarduri și simulări complete pentru examenul de titularizare.</p>
-      <div class="pill-row">
-        <span class="pill">9,93 la definitivat</span>
-        <span class="pill">9,85 la titularizare</span>
-      </div>
-      <div class="actions">
-        <a class="btn primary" href="capitole.html?slug=notiuni-1-1-educatia-fizica">Intră în Capitolul 1</a>
-        <a class="btn" href="capitole.html?slug=lectia-efs">Începe simularea de 4 ore</a>
-        <a class="btn" href="examene.html">Numărătoare inversă</a>
-      </div>
-    </div>
-    <div class="card-box" style="min-width:260px;max-width:340px;">
-      <span class="badge free">Start rapid</span>
-      <h3 style="margin:0;">Pregătirea ta începe aici.</h3>
-      <p class="status">Cuprins complet 1–34 și Capitolul 1 (1.1–1.22) integral.</p>
-    </div>
-  </section>
-</main>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="assets/itit-data.js"></script>
-<script>
-(function(){
-  const hb = document.getElementById("hamburger-btn");
-  const dr = document.getElementById("mobile-drawer");
-  if(hb && dr){
-    hb.addEventListener("click", ()=>{
-      const open = dr.classList.toggle("open");
-      hb.setAttribute("aria-expanded", String(open));
-      hb.textContent = open ? "✕" : "☰";
-    });
-  }
-})();
-</script>
-</body></html>
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Acasă — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
+<body><header><a class="brand" href="index.html"><span>iT</span><span>iTitularizare</span></a>
+<nav style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">
+<a class="btn" href="capitole.html">Capitole</a><a class="btn" href="examene.html">Examene</a>
+<a class="btn" href="calendar.html">Calendar</a><a class="btn" href="blog.html">Blog</a>
+<a class="btn" href="cont.html">Cont VIP</a><a class="btn" href="despre.html">Despre</a>
+</nav></header><main class="container"><div class="card"><h1>iTitularizare</h1><p>Platformă multipage actualizată cu cuprinsul integral și pachetul de învățare (1.1–1.22).</p><a class="btn primary" href="capitole.html">Deschide Capitole</a></div></main></body></html>

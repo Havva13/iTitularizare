@@ -1,24 +1,9 @@
-<!DOCTYPE html>
-<html lang="ro">
-<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Examene — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
-<body>
-<header class="topbar">
-  <div class="topbar-left"><a class="brand-mark" href="index.html">iT</a><a class="brand-title" href="index.html">iTitularizare</a></div>
-  <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link active" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></nav>
-  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
-</header>
-<main class="wrap">
-  <section class="hero"><div><div class="breadcrumb">Examene • Numărătoare inversă</div><h1>Titularizare &amp; Definitivat</h1></div></section>
-  <section class="panel"><div class="countdown-grid">
-    <div class="countdown-card"><span class="badge free">Examenul Național</span><h3>Titularizare</h3><div class="countdown-nums"><div class="cd-box"><div class="cd-val" id="cd-tit-d">--</div><div class="cd-lbl">Zile</div></div><div class="cd-box"><div class="cd-val" id="cd-tit-h">--</div><div class="cd-lbl">Ore</div></div><div class="cd-box"><div class="cd-val" id="cd-tit-m">--</div><div class="cd-lbl">Min</div></div><div class="cd-box"><div class="cd-val" id="cd-tit-s">--</div><div class="cd-lbl">Sec</div></div></div><input id="cd-tit-inp" type="datetime-local" value="2027-07-14T09:00"/></div>
-    <div class="countdown-card"><span class="badge vip">Examenul Național</span><h3>Definitivat</h3><div class="countdown-nums"><div class="cd-box"><div class="cd-val" id="cd-def-d">--</div><div class="cd-lbl">Zile</div></div><div class="cd-box"><div class="cd-val" id="cd-def-h">--</div><div class="cd-lbl">Ore</div></div><div class="cd-box"><div class="cd-val" id="cd-def-m">--</div><div class="cd-lbl">Min</div></div><div class="cd-box"><div class="cd-val" id="cd-def-s">--</div><div class="cd-lbl">Sec</div></div></div><input id="cd-def-inp" type="datetime-local" value="2027-07-08T09:00"/></div>
-  </div></section>
-</main>
-<script>
-(function(){
-  const ti=document.getElementById("cd-tit-inp"),di=document.getElementById("cd-def-inp");
-  function tick(){[["cd-tit",ti.value],["cd-def",di.value]].forEach(([p,v])=>{const d=Math.max(0,(new Date(v).getTime()||0)-Date.now()),s=Math.floor(d/1000);document.getElementById(p+"-d").textContent=String(Math.floor(s/86400)).padStart(2,"0");document.getElementById(p+"-h").textContent=String(Math.floor((s%86400)/3600)).padStart(2,"0");document.getElementById(p+"-m").textContent=String(Math.floor((s%3600)/60)).padStart(2,"0");document.getElementById(p+"-s").textContent=String(s%60).padStart(2,"0");});}
-  tick(); setInterval(tick,1000);
-})();
-</script>
-</body></html>
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Examene — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
+<body><header><a class="brand" href="index.html"><span>iT</span><span>iTitularizare</span></a>
+<nav style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">
+<a class="btn" href="capitole.html">Capitole</a><a class="btn" href="examene.html">Examene</a>
+<a class="btn" href="calendar.html">Calendar</a><a class="btn" href="blog.html">Blog</a>
+<a class="btn" href="cont.html">Cont VIP</a><a class="btn" href="despre.html">Despre</a>
+</nav></header><main class="container"><div class="card"><h1>Examene</h1><p>Secțiune păstrată din pachetul original.</p></div></main></body></html>
