@@ -197,7 +197,8 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     const ans = mAns ? mAns[1].trim() : "";
     const mExp = s.match(/Explicație:\s*(.+)$/i);
     const exp = mExp ? mExp[1].trim() : "";
-    const prompt = s.replace(/\[[^\]]+\]/, "______").replace(/—\s*Explicație:.*$/i, "").trim();
+    const hasBlank = /_{2,}/.test(s);
+    const prompt = s.replace(/\s*\[[^\]]+\]/, hasBlank ? "" : " ______").replace(/—\s*Explicație:.*$/i, "").trim();
     return {prompt, ans, exp};
   }
 
@@ -759,7 +760,7 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     .filter(function(ch){ return IS_NUMBERED_CHAPTER(ch.title); })
     .map(function(ch){
       const lessons = (Array.isArray(ch.items) ? ch.items : []).filter(function(it){
-        return IS_NUMBERED_LESSON(it.title);
+        return IS_NUMBERED_LESSON(it.title) || (it.status === "disponibil" && Boolean(it.lesson_code));
       });
       return { id: ch.id, title: ch.title, items: lessons };
     });
@@ -768,7 +769,7 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
 
   const meta = document.createElement("p");
   meta.className = "menu-cuprins-meta";
-  meta.textContent = chapters.length + " capitole • " + totalLessons + " lecții numerotate";
+  meta.textContent = chapters.length + " capitole • " + totalLessons + " lecții";
   listEl.appendChild(meta);
 
   function setActiveItem(id){

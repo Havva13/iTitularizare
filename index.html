@@ -187,7 +187,7 @@
         <div class="sub-item">
           <span class="badge vip">VIP • 200 euro/an</span>
           <h3>Materie, grile și recapitulare</h3>
-          <p class="status">Lecțiile 1.1–1.22, flashcarduri, cuvinte lipsă și fișe de greșeli.</p>
+          <p class="status">Lecțiile 1.1–1.23 și capitolul 2 (Idealul, funcțiile EFS, școli de gândire), flashcarduri, cuvinte lipsă și fișe de greșeli.</p>
           <div class="actions"><a class="btn" href="cont.html">Activează VIP din Cont</a></div>
         </div>
       </div>
@@ -415,7 +415,7 @@
     .filter(function(ch){ return IS_NUMBERED_CHAPTER(ch.title); })
     .map(function(ch){
       const lessons = (Array.isArray(ch.items) ? ch.items : []).filter(function(it){
-        return IS_NUMBERED_LESSON(it.title);
+        return IS_NUMBERED_LESSON(it.title) || (it.status === "disponibil" && Boolean(it.lesson_code));
       });
       return { id: ch.id, title: ch.title, items: lessons };
     });
@@ -424,7 +424,7 @@
 
   const meta = document.createElement("p");
   meta.className = "menu-cuprins-meta";
-  meta.textContent = chapters.length + " capitole • " + totalLessons + " lecții numerotate";
+  meta.textContent = chapters.length + " capitole • " + totalLessons + " lecții";
   listEl.appendChild(meta);
 
   function setActiveItem(id){

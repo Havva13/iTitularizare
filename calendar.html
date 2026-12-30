@@ -191,7 +191,7 @@
     .filter(function(ch){ return IS_NUMBERED_CHAPTER(ch.title); })
     .map(function(ch){
       const lessons = (Array.isArray(ch.items) ? ch.items : []).filter(function(it){
-        return IS_NUMBERED_LESSON(it.title);
+        return IS_NUMBERED_LESSON(it.title) || (it.status === "disponibil" && Boolean(it.lesson_code));
       });
       return { id: ch.id, title: ch.title, items: lessons };
     });
@@ -200,7 +200,7 @@
 
   const meta = document.createElement("p");
   meta.className = "menu-cuprins-meta";
-  meta.textContent = chapters.length + " capitole • " + totalLessons + " lecții numerotate";
+  meta.textContent = chapters.length + " capitole • " + totalLessons + " lecții";
   listEl.appendChild(meta);
 
   function setActiveItem(id){
