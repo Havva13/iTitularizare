@@ -18,7 +18,7 @@
 }
 
 * { box-sizing: border-box; }
-html, html, body { max-width: 100%; overflow-x: clip; }
+html, body { max-width: 100%; overflow-x: clip; }
 body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; }
 a { color: var(--accent-dark); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -228,20 +228,35 @@ textarea { min-height: 110px; resize: vertical; }
     padding: 12px;
   }
 }
-/* Quiz colors & reference-matched mobile layout (v9) */
+/* Quiz answer highlights */
 #tab-grila .itit-q .itit-opt.is-correct,
 #tab-grila .itit-q .itit-opt.primary.is-correct {
-  background: #166534 !important;
-  border-color: #166534 !important;
-  color: #ffffff !important;
+  background: #166534;
+  border-color: #166534;
+  color: #ffffff;
 }
 #tab-grila .itit-q .itit-opt.is-wrong {
-  background: #991b1b !important;
-  border-color: #991b1b !important;
-  color: #ffffff !important;
+  background: #991b1b;
+  border-color: #991b1b;
+  color: #ffffff;
 }
 
-.hero .pill {
+/* Home page airy editorial rhythm (no heavy nested boxes) */
+.home-page .hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.95fr);
+  gap: 24px;
+  align-items: start;
+}
+.home-page .hero-note {
+  padding-left: 20px;
+  border-left: 2px solid var(--border);
+}
+.home-page .hero .pill {
   display: inline-flex;
   align-items: center;
   padding: 6px 12px;
@@ -251,77 +266,69 @@ textarea { min-height: 110px; resize: vertical; }
   font-weight: 600;
   font-size: 13px;
 }
+.home-page .section-flat {
+  padding: 22px 0;
+  border-top: 1px solid var(--border);
+  margin-top: 22px;
+}
+.home-page .section-flat h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+.home-page .pillar-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.home-page .pillar-item {
+  padding: 4px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.home-page .sub-compact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.home-page .sub-item {
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  min-width: 0;
+}
+.home-page .preview-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.home-page .preview-flat {
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  min-width: 0;
+}
 
 @media (max-width: 900px) {
-  html, body {
-    width: 100%;
-    max-width: 100vw;
-    overflow-x: hidden;
-    -webkit-text-size-adjust: 100%;
-  }
-  .topbar, .wrap, main, main.wrap, section, .panel, .hero, .card-box {
-    max-width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
-  }
-  .wrap, main.wrap {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-  .hero {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 16px;
-    padding: 20px 18px;
-    margin-bottom: 20px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-  }
-  .hero > *,
-  .hero .card-box {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-  .hero .card-box {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 16px;
-  }
-  .grid2, .grid3 {
-    display: grid;
+  .home-page .hero {
     grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
-    width: 100%;
+    padding: 20px 18px;
+    gap: 18px;
   }
-  .grid2 > *, .grid3 > *, .card-box {
-    min-width: 0;
-    max-width: 100%;
-    width: 100%;
+  .home-page .hero-note {
+    padding-left: 0;
+    padding-top: 14px;
+    border-left: none;
+    border-top: 1px solid var(--border);
   }
-  .actions {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 10px;
-  }
-  .actions .btn {
-    width: 100%;
-    justify-content: center;
-    text-align: center;
-    white-space: normal;
-  }
-  header .nav-links {
-    display: none;
-  }
-  #mobile-drawer {
-    display: none;
-  }
-  #mobile-drawer.open {
-    display: flex;
-    flex-direction: column;
+  .home-page .pillar-list,
+  .home-page .sub-compact,
+  .home-page .preview-strip {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
   }
 }
