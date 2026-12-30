@@ -161,3 +161,69 @@ textarea { min-height: 110px; resize: vertical; }
   .hamburger-btn { display: inline-flex; }
   .grid2, .grid3, .countdown-grid, .score-strip { grid-template-columns: 1fr; }
 }
+
+/* ITIT Cuprins & Study UI Alignment Fixes */
+#tab-grila .itit-q .actions,
+#tab-grila .itit-q-card .actions {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 8px !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+#tab-grila .itit-q .itit-opt,
+#tab-grila .itit-q-card .itit-opt-btn {
+  width: 100% !important;
+  text-align: left !important;
+  justify-content: flex-start !important;
+  margin-left: 0 !important;
+  transform: none !important;
+}
+.itit-fc-stage {
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 18px;
+  background: #ffffff;
+}
+.itit-fc-card-box {
+  border: 1px solid #94a3b8;
+  border-radius: 12px;
+  padding: 20px;
+  background: #f8fafc;
+  cursor: pointer;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+.itit-fc-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+#itit-cuprins-menu {
+  display: none;
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  max-height: 80vh;
+  overflow: auto;
+  z-index: 9999;
+  background: #ffffff;
+  border-bottom: 2px solid #cbd5e1;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18);
+  padding: 16px;
+}
+@media (max-width: 768px) {
+  #itit-cuprins-menu {
+    top: 56px;
+    max-height: 84vh;
+    padding: 12px;
+  }
+}

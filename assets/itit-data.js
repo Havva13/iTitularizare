@@ -238,7 +238,8 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-00-sub-001",
           "title": "Titularizare 2012CUPRINS",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -250,181 +251,211 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-02-sub-001",
           "title": "1.1 Educația fizică",
           "code": "1.1",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.1"
         },
         {
           "id": "cap-02-sub-002",
           "title": "caracteristici fundamentale",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-02-sub-003",
           "title": "Particularități",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-02-sub-004",
           "title": "subsisteme",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-02-sub-005",
           "title": "Alte caracteristici",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-02-sub-006",
           "title": "1.2. Sportul",
           "code": "1.2",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.2"
         },
         {
           "id": "cap-02-sub-007",
           "title": "Ca structura",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-02-sub-008",
           "title": "Ca funcții ale sportului",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-02-sub-009",
           "title": "1.3. Antrenamentul Sportiv",
           "code": "1.3",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.3"
         },
         {
           "id": "cap-02-sub-010",
           "title": "1.4. Dezvoltarea fizică",
           "code": "1.4",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.4"
         },
         {
           "id": "cap-02-sub-011",
           "title": "Categorii de indici",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-02-sub-012",
           "title": "obiective principale",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-02-sub-013",
           "title": "1.5. Capacitatea motrică",
           "code": "1.5",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.5"
         },
         {
           "id": "cap-02-sub-014",
           "title": "1.6. Deprinderile motrice",
           "code": "1.6",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.6"
         },
         {
           "id": "cap-02-sub-015",
           "title": "1.7. Priceperile motrice",
           "code": "1.7",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.7"
         },
         {
           "id": "cap-02-sub-016",
           "title": "1.8. Calitățile motrice",
           "code": "1.8",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.8"
         },
         {
           "id": "cap-02-sub-017",
           "title": "1.9. Exercițiul fizic",
           "code": "1.9",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.9"
         },
         {
           "id": "cap-02-sub-018",
           "title": "1.10. Mișcarea omului (motricitatea)",
           "code": "1.10",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.10"
         },
         {
           "id": "cap-02-sub-019",
           "title": "1.11. Cultura fizică",
           "code": "1.11",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.11"
         },
         {
           "id": "cap-02-sub-020",
           "title": "1.12. Efort fizic",
           "code": "1.12",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.12"
         },
         {
           "id": "cap-02-sub-021",
           "title": "1.13. Act motric",
           "code": "1.13",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.13"
         },
         {
           "id": "cap-02-sub-022",
           "title": "1.14. Acțiunea motrica",
           "code": "1.14",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.14"
         },
         {
           "id": "cap-02-sub-023",
           "title": "1.15. Activitatea motrica",
           "code": "1.15",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.15"
         },
         {
           "id": "cap-02-sub-024",
           "title": "1.16. Psihomotricitatea",
           "code": "1.16",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.16"
         },
         {
           "id": "cap-02-sub-025",
           "title": "1.17. Performanta",
           "code": "1.17",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.17"
         },
         {
           "id": "cap-02-sub-026",
           "title": "1.18. Capacitatea de performanta",
           "code": "1.18",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.18"
         },
         {
           "id": "cap-02-sub-027",
           "title": "1.19. Competiția sportiva",
           "code": "1.19",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.19"
         },
         {
           "id": "cap-02-sub-028",
           "title": "1.20 Aptitudinile",
           "code": "1.20",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.20"
         },
         {
           "id": "cap-02-sub-029",
           "title": "1.21 Antrenamentul sportiv",
           "code": "1.21",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.21"
         },
         {
           "id": "cap-02-sub-030",
           "title": "1.22 DEPRINDERILE MOTRICE",
           "code": "1.22",
-          "status": "disponibil"
+          "status": "disponibil",
+          "lesson_code": "1.22"
         }
       ]
     },
@@ -436,25 +467,29 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-03-sub-001",
           "title": "Idealul educației fizice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-03-sub-002",
           "title": "idei fundamentale care definesc conceptia pe plan național",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-03-sub-003",
           "title": "Funcțiile educației fizice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-03-sub-004",
           "title": "ȘCOLI DE GÂNDIRE care au influentat evolutia educatiei fizice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -466,7 +501,8 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-04-sub-001",
           "title": "Concepția de bază a educației fizice școlare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -478,67 +514,78 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-05-sub-001",
           "title": "clasificare a obiectivelor",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-002",
           "title": "A. DUPĂ GRADUL DE GENERALITATE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-003",
           "title": "A1. OBIECTIVE GENERALE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-004",
           "title": "A2. OBIECTIVE SPECIFICE(DE REFERINTA)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-005",
           "title": "A3. OBIECTIVE OPERAȚIONALE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-006",
           "title": "B. DUPĂ SFERA DE INFLUENȚĂ ȘI TIPUL DE COMPORTAMENT VIZAT",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-007",
           "title": "B1. OBIECTIVE DE DEZVOLTARE STRUCTURAL-FUNCȚIONALĂ A ORGANISMULUI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-008",
           "title": "B2. OBIECTIVE ÎN PLAN MOTRIC",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-009",
           "title": "B3. OBIECTIVE PSIHOMOTORII",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-010",
           "title": "B4. OBIECTIVE COGNITIVE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-05-sub-011",
           "title": "B5. OBIECTIVE ÎN PLAN MOTIVAȚIONAL ȘI AFECTIV-VOLITIV",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -550,61 +597,71 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-06-sub-001",
           "title": "A) Subsistemul educației fizice a generației tinere",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-06-sub-002",
           "title": "obiective",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-06-sub-003",
           "title": "b) Subsistemul educației fizice profesionale",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-06-sub-004",
           "title": "obiective",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-06-sub-005",
           "title": "c) Subsistemul educației fizice militare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-06-sub-006",
           "title": "obiective",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-06-sub-007",
           "title": "d) Subsistemului educației fizice a vârstnicilor",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-06-sub-008",
           "title": "obiective",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-06-sub-009",
           "title": "e) Subsistemul activităților fizice independente (autoeducației fizice)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-06-sub-010",
           "title": "obiective",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -616,19 +673,22 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-07-sub-001",
           "title": "Formele de organizare a activității de educatie fizica in ciclul primar",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-07-sub-002",
           "title": "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL GIMNAZIAL",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-07-sub-003",
           "title": "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL LICEAL",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -640,109 +700,127 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-08-sub-001",
           "title": "1. Vârsta antepubertară (școlară mică-clasele I-V; 6-11 ani)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-002",
           "title": "1.1. Particularități morfologice (somatice)",
-          "code": "1.1",
-          "status": "disponibil"
+          "code": null,
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-003",
           "title": "1.2. Particularități funcționale",
-          "code": "1.2",
-          "status": "disponibil"
+          "code": null,
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-004",
           "title": "1.3. Particularități psihice",
-          "code": "1.3",
-          "status": "disponibil"
+          "code": null,
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-005",
           "title": "1.4. Particularități motrice",
-          "code": "1.4",
-          "status": "disponibil"
+          "code": null,
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-006",
           "title": "Aplicatii practice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-007",
           "title": "2. Vârsta pubertară (școlară mijlocie-clasele V-IX; 11-14 ani)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-008",
           "title": "2.1. Particularități morfologice (somatice)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-009",
           "title": "2.2. Particularități funcționale",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-010",
           "title": "2.3. Particularități psihice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-011",
           "title": "2.4. Particularități motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-012",
           "title": "Aplicatii practice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-013",
           "title": "3. Vârsta postpubertară (școlară mare-clasele IX-XII; 14-18)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-014",
           "title": "3.1. Particularități morfologice (somatice)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-015",
           "title": "3.2. Particularități funcționale",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-016",
           "title": "2.3. Particularități psihice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-017",
           "title": "2.4. Particularități motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-08-sub-018",
           "title": "Aplicatii practice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -754,67 +832,78 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-09-sub-001",
           "title": "Definitie",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-002",
           "title": "sarcini formative concrete ale învățării motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-003",
           "title": "tipuri de învățare motrică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-004",
           "title": "a) După modul în care se administrează \"experiența umană\" care urmează să fie însușită",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-005",
           "title": "b) După modul de abordare a deprinderilor motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-006",
           "title": "c) După tipul de învățare a deprinderilor motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-007",
           "title": "etape in formarea deprinderilor motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-008",
           "title": "1. ETAPA INITIERII",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-009",
           "title": "2. ETAPA CONSOLIDĂRII DEPRINDERILOR MOTRICE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-010",
           "title": "3. ETAPA PERFECȚIONĂRII DEPRINDERILOR MOTRICE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-09-sub-011",
           "title": "Transferul și interferenta în învățarea motrică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -826,31 +915,36 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-10-sub-001",
           "title": "Definiție",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-10-sub-002",
           "title": "Tipuri (categorii) de cunoștințe teoretice care pot fi transmise in procesul practicării exercițiilor fizice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-10-sub-003",
           "title": "Metodologia formarii cunoștințelor de specialitate",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-10-sub-004",
           "title": "Metode",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-10-sub-005",
           "title": "Cerințe",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -862,241 +956,281 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-11-sub-001",
           "title": "10.1. Deprinderile motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-002",
           "title": "DEFINITIE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-003",
           "title": "Caracteristici",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-004",
           "title": "Etapele formării deprinderilor motrice, principalele lor obiective SI Caracteristici ale exersării (metodele de instruire) (Gh.Cârstea,2000)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-005",
           "title": "1. Etapa inițierii în bazele tehnice de execuție a deprinderii motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-006",
           "title": "2. Etapa consolidării deprinderii motric",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-007",
           "title": "3. Etapa perfecționării deprinderii motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-008",
           "title": "Tipurile sau categoriile de deprinderi motrice - se pot stabili după mai multe criterii",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-009",
           "title": "După nivelul automatizării",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-010",
           "title": "După finalitatea folosirii",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-011",
           "title": "După nivelul participării sistemului nervos la formarea și valorificarea deprinderilor",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-012",
           "title": "Transferul și interferența în procesul de formare a deprinderilor",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-013",
           "title": "Transfer, influența pozitivă a deprinderii vechi asupra celei noi",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-014",
           "title": "Interferență, influența negativă, când procesul nou este împiedicat de cel vechi",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-015",
           "title": "Slăbirea și stingerea deprinderilor motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-016",
           "title": "DEPRINDERI MOTRICE DE BAZĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-017",
           "title": "MERSUL",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-018",
           "title": "ALERGAREA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-019",
           "title": "SĂRITURA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-020",
           "title": "ARUNCAREA ȘI PRINDEREA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-021",
           "title": "DEPRINDERI MOTRICE APLICATIV-UTILITARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-022",
           "title": "TÂRÂREA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-023",
           "title": "CĂȚĂRARE/ESCALADARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-024",
           "title": "TRACȚIUNE-ÎMPINGERE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-025",
           "title": "RIDICARE ȘI TRANSPORT DE GREUTĂȚI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-026",
           "title": "ECHILIBRUL",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-027",
           "title": "PARCURSURILE APLICATIV- UTILITARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-028",
           "title": "DEFINIȚIE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-029",
           "title": "CARACTERISTICI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-030",
           "title": "CERINȚE ORGANIZATORICE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-031",
           "title": "CERINȚE METODICE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-032",
           "title": "POSIBILITĂȚI DE DOZARE PRIN REGLAREA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-033",
           "title": "PROCEDEELE DE ORGANIZARE A PARCURSURILOR",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-034",
           "title": "LOCUL PARCURSURILOR APLICATIVE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-035",
           "title": "Relatia intre priceperi motrice elementare, deprinderi motrice si priceperi motrice complexe",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-036",
           "title": "10.2. PRICEPERILE motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-037",
           "title": "DEFINITIE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-038",
           "title": "Caracteristici",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-039",
           "title": "Clasificare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-11-sub-040",
           "title": "factori",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -1108,343 +1242,400 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-12-sub-001",
           "title": "DEFINITIE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-002",
           "title": "Dezvoltarea calităților motrice – rol și importanță",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-003",
           "title": "11.1. VITEZA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-004",
           "title": "Definiție",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-005",
           "title": "Forme de manifestare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-006",
           "title": "a) Viteza de reacție",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-007",
           "title": "b) Viteza de execuție",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-008",
           "title": "c) Viteza de repetiție(frecvența mișcărilor)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-009",
           "title": "d) Viteza de deplasare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-010",
           "title": "e) Viteza de accelerare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-011",
           "title": "f) Viteza in regimul altor calități motrice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-012",
           "title": "Factori ce condiționează viteza",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-013",
           "title": "Factorul nervos",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-014",
           "title": "Factorul muscular",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-015",
           "title": "Factor osos",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-016",
           "title": "Factorul psihic",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-017",
           "title": "Factorul motric",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-018",
           "title": "Procedee metodice de dezvoltare – educare a vitezei",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-019",
           "title": "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV V.",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-020",
           "title": "Cerințe în instruire",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-021",
           "title": "11.2. CAPACITĂȚILE COORDINATIVE (ÎNDEMÂNAREA)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-022",
           "title": "Definiție",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-023",
           "title": "elemente componente",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-024",
           "title": "Forme de manifestare a capacităților coordinative",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-025",
           "title": "Factorii de condiționare a capacităților coordinaative",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-026",
           "title": "Procedee metodice de dezvoltare-educare a indemanarii",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-027",
           "title": "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV. INDEMANARII",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-028",
           "title": "Cerințe în instruire",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-029",
           "title": "11.3 FORȚA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-030",
           "title": "Definiție",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-031",
           "title": "FORMELE DE MANIFESTARE ALE FORȚEI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-032",
           "title": "FACTORI CE CONDIȚIONEAZĂ FORȚA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-033",
           "title": "PROCEDEE METODICE DE DEZVOLTARE- EDUCARE A FORTEI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-034",
           "title": "1. Procedeul „ cu greutăți” ( inclusiv propriul corp)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-035",
           "title": "2. Procedeul în circuit",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-036",
           "title": "3. Procedeul izometriei",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-037",
           "title": "4. Procedeul Power – Trening",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-038",
           "title": "5. Procedeul contracțiilor musculare izotonice intense și rapide",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-039",
           "title": "6. Procedeul eforturilor repetate până la refuz",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-040",
           "title": "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV. F.",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-041",
           "title": "Cerințe în instruire",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-042",
           "title": "11.4 REZISTENȚA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-043",
           "title": "Definiție",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-044",
           "title": "Forme de manifestare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-045",
           "title": "Factorii de condiționare ai rezistenței (A.Dragnea)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-046",
           "title": "Procedee metodice de dezvoltare- educare a rezistentei",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-047",
           "title": "Cerințe în instruire",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-048",
           "title": "Cerinte ce trebuie avute in vedere când prin jocul sportiv se urmărește educarea rezistenței",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-049",
           "title": "Principii",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-050",
           "title": "Rolul respirației în educarea rezistenței",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-051",
           "title": "11.5. SUPLEȚEA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-052",
           "title": "DEFINIȚIE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-053",
           "title": "Formele de manifestare ale supleței",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-054",
           "title": "Factori de condiționare ai supleței",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-055",
           "title": "Metodica dezvoltării supleței in educatie fizica",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-056",
           "title": "Metode, procedee metodice și mijloace pentru dezvoltarea supleței",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-12-sub-057",
           "title": "Cerințe in instruire",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -1456,103 +1647,120 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-13-sub-001",
           "title": "I. Mijloace specifice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-002",
           "title": "A) exercițiul fizic-mijloc specific",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-003",
           "title": "DEFINITIE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-004",
           "title": "CONTINUTUL EXERCIȚIULUI FIZIC",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-005",
           "title": "Esența conținutului fizic",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-006",
           "title": "Forma exercițiului fizic",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-007",
           "title": "Factori Pentru aprecierea formei exercițiului fizic",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-008",
           "title": "Relația între conținutul și forma exercițiului fizic",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-009",
           "title": "CLASIFICAREA EXERCITIILOR FIZICE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-010",
           "title": "B) Aparatura de specialitate",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-011",
           "title": "c) Mijloacele si măsurile de refacere a capacității de efort a subiecților",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-012",
           "title": "II. Mijloace nespecifice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-013",
           "title": "Conditii igienice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-014",
           "title": "Factori naturali de calire",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-015",
           "title": "Mijloace nespecifice din domeniul audio-vizual si informatiei",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-016",
           "title": "Mijloace nespecifice din domeniul medical",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-13-sub-017",
           "title": "Mijloace nespecifice imprumutate din alte laturi ale educatiei generale",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -1564,67 +1772,78 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-14-sub-001",
           "title": "1. Parametrii efortului",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-002",
           "title": "2. Dinamica efortului în lecția de educație fizică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-003",
           "title": "3. Dirijarea efortului în lecția de educație fizică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-004",
           "title": "Modalitățile principale de dirijare a efortului în lecție",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-005",
           "title": "4. Reglarea efortului în lecția de educație fizică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-006",
           "title": "5. Densitatea in lectia de educatie fizica",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-007",
           "title": "Tipuri (forme)de densitate și criteriile corespunzătoare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-008",
           "title": "Cauzele care duc la o slaba densitate sunt",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-009",
           "title": "Masuri pentru imbunatatirea densitatii",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-010",
           "title": "6. Oboseala",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-14-sub-011",
           "title": "7. Odihna",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -1636,49 +1855,57 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-15-sub-001",
           "title": "Statutul",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-15-sub-002",
           "title": "Rolul",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-15-sub-003",
           "title": "14.1 Competența profesională a profesorului de educație fizică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-15-sub-004",
           "title": "14.2. Aptitudinea pedagogică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-15-sub-005",
           "title": "Aptitudini ale profesiei de cadru didactic- aptitudini transpuse pe specialitatea activităților corporale",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-15-sub-006",
           "title": "14.3. Autonomia și creativitatea profesională",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-15-sub-007",
           "title": "14.3.1. Autonomia profesională",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-15-sub-008",
           "title": "14.3.2. Creativitatea profesională",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -1690,211 +1917,246 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-16-sub-001",
           "title": "Caracteristicile lectiei de educatie fizica",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-002",
           "title": "Cerintele didactice generale a lectiei de educatie fizica",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-003",
           "title": "CONȚINUTUL LECȚIEI DE EDUCAȚIE FIZICĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-004",
           "title": "I. TIPOLOGIE(clasificarea LECTIIIILOR DE EFS)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-005",
           "title": "II. STRUCTURA LECTIEI DE EDUCATIE FIZICA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-006",
           "title": "VERIGILE, OBIECTIVELE CONȚINUTUL ELEMENTELOR DE STRUCTURĂ ALE LECȚIEI DE EDUCAȚIE FIZICĂ si formatiile de lucru",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-007",
           "title": "1. Organizarea colectivului de elevi 1-5 min",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-008",
           "title": "2. Pregătirea organismului pentru efort 4-7 min",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-009",
           "title": "3. Influențarea selectivă a aparatului locomotor 8-10 min",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-010",
           "title": "4. Dezvoltarea calităților motrice viteza sau îndemânarea 7-10 min",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-011",
           "title": "5. Însușirea, consolidarea, perfecționarea sau verificarea deprinderilor și-sau priceperilor motrice 10-20 min",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-012",
           "title": "6. Dezvoltarea calităților motrice forța sau rezistența 5-10 min",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-013",
           "title": "7. Revenirea organismului după efort 3-4 min",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-014",
           "title": "8. Aprecieri și recomandări 1-2 min",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-015",
           "title": "Reusita lectiei de efs",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-016",
           "title": "ORGANIZAREA ACTIVITĂȚII ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-017",
           "title": "1. METODELE ȘI PROCEDEELE DE ORGANIZARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-018",
           "title": "1. organizare materială",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-019",
           "title": "2. organizarea colectivului de elevi",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-020",
           "title": "3. organizarea exersării",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-021",
           "title": "Metoda frontală",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-022",
           "title": "Metoda lucrului pe grupe",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-023",
           "title": "Metoda lucrului la stații pe bandă rulantă",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-024",
           "title": "Metoda lucrului în circuit",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-025",
           "title": "Procedeul individual",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-026",
           "title": "2. CONDUCEREA CLASEI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-027",
           "title": "PLASAMENTUL PROFESORULUI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-028",
           "title": "REZOLVAREA SITUAȚIILOR DE INDISCIPLINĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-029",
           "title": "3. MOTIVAREA ELEVILOR PENTRU PARTICIPAREA LA LECȚII",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-030",
           "title": "4. PARTICULARITĂȚI ALE LECȚIEI DE EDUCAȚIE FIZICA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-031",
           "title": "1. Particularități ale lecției de educație fizică în învățământul primar",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-032",
           "title": "2. Particularitățile lecției de educație fizică în învățământul gimnazial",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-033",
           "title": "3. Particularitățile lecției de educație fizică în învățământul liceal",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-034",
           "title": "4. Particularitățile ale lecției desfășurate în AER LIBER pe timp friguros( sezon rece)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-16-sub-035",
           "title": "5. Particularitățile ale lecției desfășurată în spații improvizate din INTERIOR, pe timp friguros( sezon rece)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -1906,37 +2168,43 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-17-sub-001",
           "title": "1. PRINCIPIUL INTUIȚIEI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-17-sub-002",
           "title": "2. PRINCIPIUL PARTICIPĂRII ACTIVE ȘI CONȘTIENTE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-17-sub-003",
           "title": "3. PRINCIPIUL ACCESIBILITĂȚII",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-17-sub-004",
           "title": "4. PRINCIPIUL SISTEMATIZĂRII ȘI CONTINUITĂȚII",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-17-sub-005",
           "title": "5. PRINCIPIUL ÎNSUȘIRII TEMEINICE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-17-sub-006",
           "title": "6. Principiul legării instruirii de cerințele activității practice (MODELARII)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -1948,139 +2216,162 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-18-sub-001",
           "title": "Conceptul de metodă de învățământ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-002",
           "title": "1. Metode de instruire propriu-zisă",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-003",
           "title": "1.1. Metode verbale",
-          "code": "1.1",
-          "status": "disponibil"
+          "code": null,
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-004",
           "title": "a) Expunerea verbală",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-005",
           "title": "b) Conversația",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-006",
           "title": "c) Studiul individual",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-007",
           "title": "d) Brain storming-ul",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-008",
           "title": "1.2. Metodele intuitive",
-          "code": "1.2",
-          "status": "disponibil"
+          "code": null,
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-009",
           "title": "a) Demonstrația",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-010",
           "title": "b) Folosirea unor materiale iconografice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-011",
           "title": "c) Observarea execuției altor subiecți",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-012",
           "title": "1.3. Metodele practice",
-          "code": "1.3",
-          "status": "disponibil"
+          "code": null,
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-013",
           "title": "1.3.1. Exersarea",
-          "code": "1.3",
-          "status": "disponibil"
+          "code": null,
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-014",
           "title": "Procedee metodice de dezvoltare – educare A VITEZEI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-015",
           "title": "Procedee metodice de dezvoltare-educare a indemanarii",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-016",
           "title": "PROCEDEE METODICE DE DEZVOLTARE- EDUCARE A FORTEI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-017",
           "title": "1. Procedeul „ cu greutăți” ( inclusiv propriul corp)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-018",
           "title": "2. Procedeul în circuit",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-019",
           "title": "3. Procedeul izometriei",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-020",
           "title": "4. Procedeul Power – Trening",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-021",
           "title": "5. Procedeul contracțiilor musculare izotonice intense și rapide",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-022",
           "title": "6. Procedeul eforturilor repetate până la refuz",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-18-sub-023",
           "title": "Procedee metodice de dezvoltare- educare a rezistentei",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -2092,109 +2383,127 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-19-sub-001",
           "title": "18.1. PROIECTAREA DIDACTICĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-002",
           "title": "ETAPELE PROIECTĂRII DIDACTICE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-003",
           "title": "cerinte pt planificarea activitatii didactice",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-004",
           "title": "18.1.2 Planul tematic anual (EȘALONAREA ANUALĂ a unitatii de invatare)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-005",
           "title": "Etape și cerințe pentru realizarea eșalonării anuale a unităților de învățare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-006",
           "title": "Teme abordate intr-o lectie",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-007",
           "title": "18.1.3 Planul calendaristic semestrial",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-008",
           "title": "18.1.4 UNITATEA DE ÎNVĂȚARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-009",
           "title": "18.1.5 PROIECTUL DIDACTIC",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-010",
           "title": "Algoritmul procedural pentru proiectarea lecției pe baza unor întrebări(dupa Jinga I.)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-011",
           "title": "ETAPA I - CE VOI FACE ?",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-012",
           "title": "ETAPA A II-A - CU CE VOI FACE ?",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-013",
           "title": "ETAPA A III-A - CUM VOI FACE ?",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-014",
           "title": "ETAPA A IV-A- CUM VOI ȘTI DACĂ CEEA CE TREBUIA FĂCUT A FOST REALIZAT ?",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-015",
           "title": "Acțiunea \"operația\" I.",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-016",
           "title": "REGULI PENTRU FORMULAREA OBIECTIVELOR OPERAȚIONALE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-017",
           "title": "Acțiunea \"operația\" a II-a",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-19-sub-018",
           "title": "Acțiunea\"operați\" a III-a",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -2206,13 +2515,15 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-20-sub-001",
           "title": "Tipuri (forme)de evidență",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-20-sub-002",
           "title": "Documente de evidență",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -2224,115 +2535,134 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-21-sub-001",
           "title": "funcțiile evaluării",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-002",
           "title": "Tipologia evaluării se poate analiza după mai multe criterii",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-003",
           "title": "Conținutul evaluării",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-004",
           "title": "Functiile notarii",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-005",
           "title": "1. Criteriile de evaluare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-006",
           "title": "Metode de evaluare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-007",
           "title": "A. Metode de verificare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-008",
           "title": "b. Metode de apreciere și notare sau acordare de calificative",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-009",
           "title": "SISTEMUL NATIONAL DE EVALUARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-010",
           "title": "Metodologia de aplicare a SISTEMULui NATIONAL DE EVALUARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-011",
           "title": "Modalități de aplicare a sistemului de evaluare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-012",
           "title": "Calitatea motrică – forța",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-013",
           "title": "Calitatea motrică – viteza",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-014",
           "title": "La gimnastică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-015",
           "title": "La gimnastică acrobatică notarea se face astfel",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-016",
           "title": "La jocurile sportive",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-017",
           "title": "Notarea elevilor se realizează astfel",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-018",
           "title": "DESCRIEREA PROBELOR ce se vor evalua",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-21-sub-019",
           "title": "Factorii perturbatori ai aprecierilor (NOTARILOR)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -2344,259 +2674,302 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-22-sub-001",
           "title": "Conceptul de curriculum",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-002",
           "title": "Componentele Curriculum-ul Național",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-003",
           "title": "concept",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-004",
           "title": "TIPURI DE CURRICULUM",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-005",
           "title": "DOCUMENTE CURRICULARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-006",
           "title": "PLANURI – CADRU DE ÎNVĂȚĂMÂNT",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-007",
           "title": "ARIA CURRICULARĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-008",
           "title": "TRUNCHI COMUN",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-009",
           "title": "CICLURILE CURRICULARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-010",
           "title": "PROGRAMA ȘCOLARĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-011",
           "title": "CARACTERISITICI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-012",
           "title": "Eficiența procesului de predare-învățare în educație fizică este condiționată de",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-013",
           "title": "STRUCTURA PROGRAMEI ȘCOLARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-014",
           "title": "a. Obiective de referință (specifice)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-015",
           "title": "b. Activitățile de învățare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-016",
           "title": "c. Conținuturile instruirii",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-017",
           "title": "d. Standardele curriculare de performanță",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-018",
           "title": "CONTINUTUL PROGRAMEI ȘCOLARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-019",
           "title": "I. Finalitățile educaționale în ÎNVĂȚĂMÂNTUL PRIMAR",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-020",
           "title": "Cicluri curriculare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-021",
           "title": "Obiectivele cadru",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-022",
           "title": "Obiective de referință sunt specifice fiecărei clase",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-023",
           "title": "II. CONȚINUTUL PROGRAMEI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-024",
           "title": "III. FORMELE DE ORGANIZARE A ACTIVITĂȚII DE E.F. ÎN CICLUL PRIMAR",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-025",
           "title": "STANDARDE CURRICULARE DE PERFORMANȚĂ pentru învățământul primar",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-026",
           "title": "I. STRUCTURA CURRICULUMULUI ÎN ÎNVĂȚĂMÂNTUL GIMNAZIAL",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-027",
           "title": "II. FINALITĂȚILE ÎNVĂȚĂMÂNTULUI GIMNAZIAL",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-028",
           "title": "Obiective cadru",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-029",
           "title": "Obiective de referință (specifice)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-030",
           "title": "III. CONȚINUTURILE INSTRUIRII",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-031",
           "title": "IV. Standardele curriculare de performanță",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-032",
           "title": "V. FORME DE ORGANIZARE ALE ACTIVITĂȚII",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-033",
           "title": "I. STRUCTURA CURRICULUMULUI ÎN ÎNVĂȚĂMÂNTUL LICEAL",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-034",
           "title": "TIPURI DE C.D.S.",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-035",
           "title": "OPȚIONALUL DE APROFUNDARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-036",
           "title": "OPȚIONALUL DE EXTINDERE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-037",
           "title": "OPȚIONALUL CA DISCIPLINĂ NOUĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-038",
           "title": "OPȚIONALUL INTEGRAT",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-039",
           "title": "PROGRAMA PENTRU OPȚIONAL",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-040",
           "title": "PENTRU CLASA a-IX-a",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-041",
           "title": "PENTRU CLASELE a- X-a -a-XII-a",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-042",
           "title": "II. FINALITĂȚILE LICEULUI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-22-sub-043",
           "title": "III. cicluri curriculare (liceu)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -2608,97 +2981,113 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-23-sub-001",
           "title": "CURRICULUM-UL LA DECIZIA ȘCOLII CUPRINDE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-002",
           "title": "Curriculum elaborat în școală care cuprinde oferta de opționale",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-003",
           "title": "I. CURRICULUM LA DECIZIA ȘCOLII ÎN Învățământul primar și gimnazial",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-004",
           "title": "1. Curriculum aprofundat",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-005",
           "title": "2. Curriculum extins",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-006",
           "title": "3. Opțional la nivelul disciplinei",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-007",
           "title": "4. Opțional la nivelul ariei curriculare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-008",
           "title": "5. Opțional la nivelul mai multor arii curriculare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-009",
           "title": "II. CURRICULUM LA DECIZIA ȘCOLII ÎN Învățământul liceal",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-010",
           "title": "1. Curriculum aprofundat",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-011",
           "title": "2. Curriculum extins",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-012",
           "title": "3. Opțional ca disciplină nouă",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-013",
           "title": "4. Opțional integrat",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-014",
           "title": "III. Programa de opțional",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-015",
           "title": "IV. Măsuri pentru creșterea șanselor de acordare a orelor din C.D.S. la educație fizică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-23-sub-016",
           "title": "Calendarul disciplinelor opționale",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -2755,253 +3144,295 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-33-sub-001",
           "title": "2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-002",
           "title": "Podul de jos ( din culcat dorsal )",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-003",
           "title": "Podul de sus, din stând depărtat",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-004",
           "title": "Podul din stând pe mâini",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-005",
           "title": "d) Sfoara înainte",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-006",
           "title": "e) Sfoara laterală",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-007",
           "title": "a) Cumpăna înainte",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-008",
           "title": "Cumpăna înapoi",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-009",
           "title": "Stând pe omoplați",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-010",
           "title": "Stând pe cap din ghemuit",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-011",
           "title": "Stând pe cap din sprijin ghemuit pe un picior, cu elan",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-012",
           "title": "Stând pe cap din sprijin depărtat, din forță",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-013",
           "title": "Stând pe mâini cu elan, din poziția stând",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-014",
           "title": "Stând pe mâini din forță cu plecare din sprijin depărtat",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-015",
           "title": "RULĂRILE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-016",
           "title": "a) Rostogolire înainte DIN GHEMUIT IN GHEMUIT(cu corpul grupat )",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-017",
           "title": "Rostogolire înainte din săritură",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-018",
           "title": "Rostogolire înapoi DIN GHEMUIT IN GHEMUIT",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-019",
           "title": "Rostogolire înapoi cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-020",
           "title": "Rostogolire înapoi cu picioarele apropiate",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-021",
           "title": "Rostogolire înainte cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-022",
           "title": "Rostogoliri înapoi peste umăr ( cilindrul)",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-023",
           "title": "RĂSTURNĂRI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-024",
           "title": "Roata laterală",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-025",
           "title": "METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE ATLETISM",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-026",
           "title": "ALergare REZISTENTA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-027",
           "title": "a) Pasul alergător, lansat în tempo moderat ( pasul alergător de semifond și fond )",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-028",
           "title": "ALERGARE DE VITEZA",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-029",
           "title": "Pasul alergător de accelerare",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-030",
           "title": "Pasul alergător lansat de viteză",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-031",
           "title": "Startul de jos și lansarea de la start",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-032",
           "title": "4. SĂRITURA ÎN LUNGIME",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-033",
           "title": "5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOURE VENTRALĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-034",
           "title": "6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-035",
           "title": "GIMNASTICA ZILNICĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-036",
           "title": "GIMNASTICA COMPENSATORIE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-037",
           "title": "GIMNASTICA DE ÎNVIORARE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-038",
           "title": "RECREAȚIA ORGANIZATĂ",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-039",
           "title": "MOMENTUL DE EDUCAȚIE FIZICĂ, minutul de educație fizică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-040",
           "title": "ACTIVITĂȚI TURISTICE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-041",
           "title": "ACTIVITĂȚI COMPETIȚIONALE \"PENTRU TOȚI\"",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-33-sub-042",
           "title": "SERBĂRI",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     },
@@ -3013,19 +3444,22 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-34-sub-001",
           "title": "SARCINILE JOCURILOR",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-34-sub-002",
           "title": "CERINȚE METODICE GENERALE",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         },
         {
           "id": "cap-34-sub-003",
           "title": "LOCUL JOCULUI în lecția de educație fizică",
           "code": null,
-          "status": "in_pregatire"
+          "status": "in_pregatire",
+          "lesson_code": null
         }
       ]
     }
@@ -3097,6 +3531,68 @@ window.ITIT_CUPRINS_DATA = {
         "1. Educația fizică este ______ prin efecte. [biologică] — Explicație: Efectele asupra organismului sunt biologice.",
         "2. Activitatea ______ se desfășoară în absența fizică a conducătorului. [independentă] — Explicație: Este realizată în timpul liber.",
         "3. Subsistemele sunt determinate în principal de ______ umană. [ontogeneza] — Explicație: Etapele dezvoltării individuale."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Educația fizică este pedagogică prin: a) efecte; b) metodă; c) organizare; d) natură",
+          "wrong_option": "a) efecte",
+          "correct_option": "b) metodă",
+          "explanation": "Este definită explicit ca pedagogică prin metodă."
+        },
+        {
+          "question": "2. Ce modalitate presupune prezența educatorului și a educaților? a) autoeducația; b) activitatea independentă; c) proces instructiv-educativ bilateral; d) loisir",
+          "wrong_option": "a) autoeducația",
+          "correct_option": "c) proces instructiv-educativ bilateral",
+          "explanation": "Procesul bilateral implică ambii factori."
+        },
+        {
+          "question": "3. Subsistemele educației fizice sunt determinate în principal de: a) buget; b) ontogeneza umană; c) arbitraj; d) climat",
+          "wrong_option": "a) buget",
+          "correct_option": "b) ontogeneza umană",
+          "explanation": "Vârsta și etapele ontogenezei determină subsistemele."
+        },
+        {
+          "question": "4. Care NU este caracteristică fundamentală din text? a) fiziologică; b) biologică; c) comercială; d) socială",
+          "wrong_option": "a) fiziologică",
+          "correct_option": "c) comercială",
+          "explanation": "Caracterul comercial nu apare."
+        },
+        {
+          "question": "5. Activitatea independentă se desfășoară: a) în prezența profesorului; b) în timpul liber, fără conducător fizic; c) doar în cluburi; d) doar la școală",
+          "wrong_option": "a) în prezența profesorului",
+          "correct_option": "b) în timpul liber, fără conducător fizic",
+          "explanation": "Are loc în timpul liber, în absența fizică a conducătorului."
+        },
+        {
+          "question": "6. Educația fizică are un caracter predominant: a) recreativ; b) formativ; c) exclusiv competitiv; d) medical",
+          "wrong_option": "a) recreativ",
+          "correct_option": "b) formativ",
+          "explanation": "Pregătește subiecții pentru viață."
+        },
+        {
+          "question": "7. Prelucrarea subiecților în procesul bilateral este realizată de: a) părinți; b) conducătorul procesului (profesor); c) arbitri; d) mass-media",
+          "wrong_option": "a) părinți",
+          "correct_option": "b) conducătorul procesului (profesor)",
+          "explanation": "Profesorul de specialitate conduce prelucrarea."
+        },
+        {
+          "question": "8. Participarea elevilor trebuie să fie: a) pasivă; b) conștientă și activă; c) ocazională; d) formală",
+          "wrong_option": "a) pasivă",
+          "correct_option": "b) conștientă și activă",
+          "explanation": "Însușirea cere participare conștientă și activă."
+        },
+        {
+          "question": "9. Care subsistem este menționat în text? a) educația fizică militară; b) sportul profesionist; c) arbitrajul; d) turismul",
+          "wrong_option": "b) sportul profesionist",
+          "correct_option": "a) educația fizică militară",
+          "explanation": "Este enumerat printre subsisteme."
+        },
+        {
+          "question": "10. Accesibilitatea educației fizice înseamnă că: a) este doar pentru tineri; b) se adresează tuturor oamenilor; c) cere selecție; d) este opțională",
+          "wrong_option": "a) este doar pentru tineri",
+          "correct_option": "b) se adresează tuturor oamenilor",
+          "explanation": "Nu depinde de vârstă, sex, rasă etc."
+        }
       ]
     },
     {
@@ -3163,6 +3659,68 @@ window.ITIT_CUPRINS_DATA = {
         "1. Sportul are ca trăsătură fundamentală ______. [competiția] — Explicație: Întrecerea este esențială.",
         "2. Sporturile naționale menționate la noi sunt oina și ______. [trânta] — Explicație: Menționate în clasificare.",
         "3. Sportul de înalt nivel este denumit și ______. [profesionist] — Explicație: Al patrulea subsistem."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care este trăsătura fundamentală a sportului? a) recreerea; b) competiția; c) terapia; d) izolarea",
+          "wrong_option": "a) recreerea",
+          "correct_option": "b) competiția",
+          "explanation": "Competiția definește esența sportului."
+        },
+        {
+          "question": "2. Câte subsisteme structurale are sportul în text? a) 2; b) 3; c) 4; d) 5",
+          "wrong_option": "a) 2",
+          "correct_option": "c) 4",
+          "explanation": "Sunt enumerate 4 subsisteme."
+        },
+        {
+          "question": "3. Care este un exemplu de sport cu caracter amotric? a) atletism; b) șah; c) înot; d) volei",
+          "wrong_option": "a) atletism",
+          "correct_option": "b) șah",
+          "explanation": "Șahul nu are dominanță motrică."
+        },
+        {
+          "question": "4. Care sport național este menționat? a) rugby; b) oina; c) polo; d) canotaj",
+          "wrong_option": "a) rugby",
+          "correct_option": "b) oina",
+          "explanation": "Sunt menționate oina și trânta."
+        },
+        {
+          "question": "5. Caracterul sportului este preponderent: a) formativ; b) competitiv; c) medical; d) pasiv",
+          "wrong_option": "a) formativ",
+          "correct_option": "b) competitiv",
+          "explanation": "Competiția este dominantă."
+        },
+        {
+          "question": "6. Funcțiile sportului includ: a) integrarea socială; b) eliminarea regulilor; c) lipsa efortului; d) izolare",
+          "wrong_option": "b) eliminarea regulilor",
+          "correct_option": "a) integrarea socială",
+          "explanation": "Contribuie la integrarea socială."
+        },
+        {
+          "question": "7. Competiția este prezentă: a) doar la profesioniști; b) în toate subsistemele; c) doar la copii; d) nicăieri",
+          "wrong_option": "a) doar la profesioniști",
+          "correct_option": "b) în toate subsistemele",
+          "explanation": "Apare la toate eșaloanele."
+        },
+        {
+          "question": "8. Sportul se desfășoară: a) doar instituționalizat; b) instituționalizat sau independent; c) doar acasă; d) fără reguli",
+          "wrong_option": "a) doar instituționalizat",
+          "correct_option": "b) instituționalizat sau independent",
+          "explanation": "Poate fi instituționalizat sau independent."
+        },
+        {
+          "question": "9. Clasificările sportului sunt: a) rigid ierarhizate; b) multiple și neabsolutizate; c) unice; d) interzise",
+          "wrong_option": "a) rigid ierarhizate",
+          "correct_option": "b) multiple și neabsolutizate",
+          "explanation": "Nu există o ierarhizare absolută."
+        },
+        {
+          "question": "10. Gimnastica ritmică este exemplificată la: a) sporturi amotrice; b) sporturi pentru femei; c) oină; d) șah",
+          "wrong_option": "a) sporturi amotrice",
+          "correct_option": "b) sporturi pentru femei",
+          "explanation": "Menționată în clasificarea după sex."
+        }
       ]
     },
     {
@@ -3213,6 +3771,68 @@ window.ITIT_CUPRINS_DATA = {
         "1. Antrenamentul sportiv are două laturi: instruirea și ______. [educația] — Explicație: Componenta formativă.",
         "2. Adaptarea organismului se realizează sistematic și continuu ______. [gradat] — Explicație: Progresiv.",
         "3. În sportul contemporan se utilizează tot mai mult ______ și simulatoare. [trenajoare] — Explicație: Dispozitive specifice."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Antrenamentul sportiv se adresează: a) întregii populații; b) unui număr mic de indivizi; c) doar copiilor; d) doar spectatorilor",
+          "wrong_option": "a) întregii populații",
+          "correct_option": "b) unui număr mic de indivizi",
+          "explanation": "Este un proces selectiv și intensiv."
+        },
+        {
+          "question": "2. Cele două laturi ale antrenamentului sunt: a) forța și viteza; b) instruirea și educația; c) teoria și practica; d) jocul și arbitrajul",
+          "wrong_option": "a) forța și viteza",
+          "correct_option": "b) instruirea și educația",
+          "explanation": "Menționat explicit în text."
+        },
+        {
+          "question": "3. Mijloacele antrenamentului sunt: a) numeroase și generale; b) reduse numeric, dar specifice; c) absente; d) doar teoretice",
+          "wrong_option": "a) numeroase și generale",
+          "correct_option": "b) reduse numeric, dar specifice",
+          "explanation": "Pot fi perfecționate până la virtuozitate."
+        },
+        {
+          "question": "4. O tendință contemporană este: a) scăderea intensității; b) utilizarea simulatoarelor; c) eliminarea selecției; d) renunțarea la specialiști",
+          "wrong_option": "a) scăderea intensității",
+          "correct_option": "b) utilizarea simulatoarelor",
+          "explanation": "Trenajoarele și simulatoarele sunt tot mai folosite."
+        },
+        {
+          "question": "5. Conducerea antrenamentului revine: a) unui singur arbitru; b) unei echipe de specialiști; c) publicului; d) sponsorilor",
+          "wrong_option": "a) unui singur arbitru",
+          "correct_option": "b) unei echipe de specialiști",
+          "explanation": "Echipă multidisciplinară."
+        },
+        {
+          "question": "6. Eforturile în antrenament sunt: a) minime; b) fizice și psihice intense; c) doar statice; d) ocazionale",
+          "wrong_option": "a) minime",
+          "correct_option": "b) fizice și psihice intense",
+          "explanation": "Scopul este obținerea de rezultate înalte."
+        },
+        {
+          "question": "7. Volumele de efort trebuie să fie: a) aleatorii; b) raționale (optime); c) zero; d) constante fără gradare",
+          "wrong_option": "a) aleatorii",
+          "correct_option": "b) raționale (optime)",
+          "explanation": "Susțin stabilitatea formei sportive."
+        },
+        {
+          "question": "8. Adaptarea organismului este: a) bruscă; b) gradată; c) inversă; d) accidentală",
+          "wrong_option": "a) bruscă",
+          "correct_option": "b) gradată",
+          "explanation": "Gradarea este esențială."
+        },
+        {
+          "question": "9. Față de educația fizică, parametrii efortului sunt: a) mai mici; b) la un înalt nivel; c) identici; d) incomparabili",
+          "wrong_option": "a) mai mici",
+          "correct_option": "b) la un înalt nivel",
+          "explanation": "Solicitările sunt superioare."
+        },
+        {
+          "question": "10. Scopul final vizează: a) rezultate înalte competitive; b) doar igiena; c) odihna; d) lectura",
+          "wrong_option": "b) doar igiena",
+          "correct_option": "a) rezultate înalte competitive",
+          "explanation": "Performanța competitivă."
+        }
       ]
     },
     {
@@ -3265,6 +3885,68 @@ window.ITIT_CUPRINS_DATA = {
         "1. Indicii ______ se observă sau se măsoară morfologic. [somatici] — Explicație: Ex. înălțime, greutate.",
         "2. Capacitatea vitală este un indice ______. [funcțional] — Explicație: Fiziologic.",
         "3. Un obiectiv este ______ atitudinilor și deficiențelor fizice. [prevenirea] — Explicație: Alături de corectare."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care este un indice somatic? a) tensiunea arterială; b) înălțimea corporală; c) frecvența cardiacă; d) capacitatea vitală",
+          "wrong_option": "a) tensiunea arterială",
+          "correct_option": "b) înălțimea corporală",
+          "explanation": "Înălțimea este măsurabilă morfologic."
+        },
+        {
+          "question": "2. Care este un indice funcțional? a) greutatea; b) diametrul; c) frecvența respiratorie; d) lungimea segmentelor",
+          "wrong_option": "a) greutatea",
+          "correct_option": "c) frecvența respiratorie",
+          "explanation": "Se obține prin măsurare fiziologică."
+        },
+        {
+          "question": "3. Metafora „motorului” din text desemnează: a) indicii somatici; b) indicii funcționali; c) echipamentul; d) regulile",
+          "wrong_option": "a) indicii somatici",
+          "correct_option": "b) indicii funcționali",
+          "explanation": "Indicii funcționali sunt comparați cu motorul."
+        },
+        {
+          "question": "4. Raportul dintre înălțime și greutate vizează: a) armonia somatică; b) arbitrajul; c) viteza; d) tactica",
+          "wrong_option": "b) arbitrajul",
+          "correct_option": "a) armonia somatică",
+          "explanation": "Proporționalitatea morfologică."
+        },
+        {
+          "question": "5. Un obiectiv principal este: a) prevenirea deficiențelor; b) creșterea oboselii; c) scăderea tonusului; d) sedentarismul",
+          "wrong_option": "b) creșterea oboselii",
+          "correct_option": "a) prevenirea deficiențelor",
+          "explanation": "Prevenirea și corectarea deficiențelor."
+        },
+        {
+          "question": "6. Atitudinea corporală corectă este vizată: a) doar static; b) doar dinamic; c) static și dinamic; d) deloc",
+          "wrong_option": "a) doar static",
+          "correct_option": "c) static și dinamic",
+          "explanation": "În ambele tipuri de acte motrice."
+        },
+        {
+          "question": "7. Funcția educată în mod special este: a) digestivă; b) respiratorie; c) auditivă; d) vizuală",
+          "wrong_option": "a) digestivă",
+          "correct_option": "b) respiratorie",
+          "explanation": "Menționată explicit în listă."
+        },
+        {
+          "question": "8. Câte categorii de indici are dezvoltarea fizică? a) 1; b) 2; c) 3; d) 4",
+          "wrong_option": "a) 1",
+          "correct_option": "b) 2",
+          "explanation": "Somatici și funcționali."
+        },
+        {
+          "question": "9. Tonusul muscular urmărit trebuie să fie: a) minim; b) optim; c) rigid; d) absent",
+          "wrong_option": "a) minim",
+          "correct_option": "b) optim",
+          "explanation": "Menținerea unui tonus muscular optim."
+        },
+        {
+          "question": "10. Valorile de referință se raportează la: a) sportivi de elită; b) organismul sănătos la diferite vârste; c) arbitri; d) medie globală fixă",
+          "wrong_option": "a) sportivi de elită",
+          "correct_option": "b) organismul sănătos la diferite vârste",
+          "explanation": "Cât mai apropiate de valorile vârstei."
+        }
       ]
     },
     {
@@ -3296,6 +3978,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Capacitatea motrică este un potențial uman ______. [dinamic] — Explicație: Progresiv sau regresiv."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Capacitatea motrică este un potențial: a) static; b) dinamic; c) fix; d) ereditar exclusiv",
+          "wrong_option": "a) static",
+          "correct_option": "b) dinamic",
+          "explanation": "Poate fi progresiv sau regresiv în ontogeneză."
+        },
+        {
+          "question": "2. Este dată de unitatea dintre calități și: a) reguli; b) deprinderi/priceperi motrice; c) arbitri; d) echipament",
+          "wrong_option": "a) reguli",
+          "correct_option": "b) deprinderi/priceperi motrice",
+          "explanation": "Unitate dialectică."
+        },
+        {
+          "question": "3. Altă denumire menționată este: a) capacitate psiho-motrică; b) forță absolută; c) rezistență; d) viteză",
+          "wrong_option": "b) forță absolută",
+          "correct_option": "a) capacitate psiho-motrică",
+          "explanation": "Menționată în text."
+        }
       ]
     },
     {
@@ -3323,6 +4025,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Deprinderile motrice se însușesc prin exersare ______ și sistematică. [conștientă] — Explicație: Alături de caracterul sistematic."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Deprinderile motrice se însușesc prin: a) hazard; b) exersare conștientă și sistematică; c) imitație pasivă; d) repaus",
+          "wrong_option": "a) hazard",
+          "correct_option": "b) exersare conștientă și sistematică",
+          "explanation": "Definiția explicită."
+        },
+        {
+          "question": "2. Exemplu de deprindere specifică sporturilor: a) respirație; b) dribling; c) digestie; d) somn",
+          "wrong_option": "a) respirație",
+          "correct_option": "b) dribling",
+          "explanation": "Menționat în text."
+        },
+        {
+          "question": "3. Se formează în ontogeneză, adică: a) în filogeneză; b) pe parcursul vieții individuale; c) la naștere; d) doar la bătrânețe",
+          "wrong_option": "a) în filogeneză",
+          "correct_option": "b) pe parcursul vieții individuale",
+          "explanation": "Dezvoltare individuală."
+        }
       ]
     },
     {
@@ -3350,6 +4072,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Priceperile motrice sunt componente ______ ale activității motrice. [neautomatizate] — Explicație: Se adaptează la neprevăzut."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Priceperile motrice sunt componente: a) automatizate; b) neautomatizate; c) reflexe; d) involuntare",
+          "wrong_option": "a) automatizate",
+          "correct_option": "b) neautomatizate",
+          "explanation": "Depind de condiții variabile."
+        },
+        {
+          "question": "2. Modalitatea frecventă de formare este: a) dictarea; b) problematizarea; c) memorarea; d) cronometrarea",
+          "wrong_option": "a) dictarea",
+          "correct_option": "b) problematizarea",
+          "explanation": "Abordare euristică."
+        },
+        {
+          "question": "3. Exprimă în special: a) măiestria motrică; b) forța maximă; c) suplețea; d) statura",
+          "wrong_option": "b) forța maximă",
+          "correct_option": "a) măiestria motrică",
+          "explanation": "Mai ales în situații competitive."
+        }
       ]
     },
     {
@@ -3379,6 +4121,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Calitățile motrice de bază sunt: viteza, îndemânarea, rezistența și ______. [forța] — Explicație: Codificat V1RF."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Codificarea V1RF desemnează: a) 4 calități de bază; b) 4 sporturi; c) 4 sisteme; d) 4 etape",
+          "wrong_option": "b) 4 sporturi",
+          "correct_option": "a) 4 calități de bază",
+          "explanation": "Viteza, îndemânarea, rezistența, forța."
+        },
+        {
+          "question": "2. Calitățile motrice se pot: a) dezvolta/educa în ontogeneză; b) doar moșteni; c) elimina; d) ignora",
+          "wrong_option": "b) doar moșteni",
+          "correct_option": "a) dezvolta/educa în ontogeneză",
+          "explanation": "Sunt educabile."
+        },
+        {
+          "question": "3. Categoriile principale sunt: a) de bază și specifice; b) interne și externe; c) active și pasive; d) teoretice și practice",
+          "wrong_option": "b) interne și externe",
+          "correct_option": "a) de bază și specifice",
+          "explanation": "Două categorii."
+        }
       ]
     },
     {
@@ -3406,6 +4168,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Exercițiul fizic se mai numește și ______ motric. [gest] — Explicație: Conform lui Cârștea."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Exercițiul fizic se efectuează: a) întâmplător; b) conștient și sistematic; c) inconștient; d) fără reguli",
+          "wrong_option": "a) întâmplător",
+          "correct_option": "b) conștient și sistematic",
+          "explanation": "Respectă reguli metodologice."
+        },
+        {
+          "question": "2. La Cârștea se mai numește: a) gest motric; b) reflex; c) loisir; d) record",
+          "wrong_option": "b) reflex",
+          "correct_option": "a) gest motric",
+          "explanation": "Menționat în definiție."
+        },
+        {
+          "question": "3. Scopul său este: a) realizarea obiectivelor EFS; b) oboseala; c) izolarea; d) improvizația",
+          "wrong_option": "b) oboseala",
+          "correct_option": "a) realizarea obiectivelor EFS",
+          "explanation": "Subordonat obiectivelor."
+        }
       ]
     },
     {
@@ -3443,6 +4225,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Elementele motricității sunt grupate în acte, acțiuni și ______ motrice. [activități] — Explicație: Trei niveluri de structurare."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Un act motric special este: a) recordul; b) exercițiul fizic; c) arbitrajul; d) clasamentul",
+          "wrong_option": "a) recordul",
+          "correct_option": "b) exercițiul fizic",
+          "explanation": "Menționat la punctul 1."
+        },
+        {
+          "question": "2. Acțiunile motrice reprezentative sunt: a) deprinderile și priceperile motrice; b) pulsul; c) tensiunea; d) regulile",
+          "wrong_option": "b) pulsul",
+          "correct_option": "a) deprinderile și priceperile motrice",
+          "explanation": "Menționat la punctul 2."
+        },
+        {
+          "question": "3. Activitățile motrice includ: a) educația fizică; b) somnul; c) digestia; d) lectura",
+          "wrong_option": "b) somnul",
+          "correct_option": "a) educația fizică",
+          "explanation": "Printre activitățile fundamentale."
+        }
       ]
     },
     {
@@ -3481,6 +4283,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Cultura fizică sintetizează valori materiale și ______. [spirituale] — Explicație: În slujba dezvoltării personalității."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Cultura fizică este o componentă a: a) culturii universale; b) economiei; c) dreptului; d) meteorologiei",
+          "wrong_option": "b) economiei",
+          "correct_option": "a) culturii universale",
+          "explanation": "Definiția din text."
+        },
+        {
+          "question": "2. Regulamentele competiționale intră la: a) valori de organizare superioară; b) valori amotrice; c) oboseală; d) odihnă",
+          "wrong_option": "b) valori amotrice",
+          "correct_option": "a) valori de organizare superioară",
+          "explanation": "Categoria a."
+        },
+        {
+          "question": "3. Valori de ordin spiritual includ: a) gânduri și reflecții scrise; b) cronometre; c) mingi; d) stadioane",
+          "wrong_option": "b) cronometre",
+          "correct_option": "a) gânduri și reflecții scrise",
+          "explanation": "Categoria d."
+        }
       ]
     },
     {
@@ -3503,6 +4325,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Efortul este un proces de ______ conștientă a solicitărilor. [învingere] — Explicație: Conform lui A. Dragnea."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Efortul presupune: a) învingere conștientă a solicitărilor; b) pasivitate; c) somn; d) absența scopului",
+          "wrong_option": "b) pasivitate",
+          "correct_option": "a) învingere conștientă a solicitărilor",
+          "explanation": "Definiția lui A. Dragnea."
+        },
+        {
+          "question": "2. Poate fi componentă a activității: a) doar fizice; b) fizice sau intelectuale; c) doar estetice; d) doar sociale",
+          "wrong_option": "a) doar fizice",
+          "correct_option": "b) fizice sau intelectuale",
+          "explanation": "Menționat explicit."
+        },
+        {
+          "question": "3. Reprezintă capacitatea: a) psiho-fizică; b) financiară; c) juridică; d) tehnică",
+          "wrong_option": "b) financiară",
+          "correct_option": "a) psiho-fizică",
+          "explanation": "De a presta activități cu indici superiori."
+        }
       ]
     },
     {
@@ -3530,6 +4372,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Actul motric voluntar se bazează pe sistemele informațional, reglator și ______. [efector] — Explicație: Al treilea sistem."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care NU este sistem al actului motric voluntar? a) informațional; b) reglator; c) efector; d) digestiv",
+          "wrong_option": "a) informațional",
+          "correct_option": "d) digestiv",
+          "explanation": "Sunt trei sisteme: informațional, reglator, efector."
+        },
+        {
+          "question": "2. Exemplu de act motric: a) flexia antebrațului pe braț; b) un meci întreg; c) un turneu; d) un cantonament",
+          "wrong_option": "b) un meci întreg",
+          "correct_option": "a) flexia antebrațului pe braț",
+          "explanation": "Mișcare simplă."
+        },
+        {
+          "question": "3. Se realizează prin: a) mușchii scheletici; b) oase; c) nervi izolați; d) ligamente",
+          "wrong_option": "b) oase",
+          "correct_option": "a) mușchii scheletici",
+          "explanation": "Definiția din text."
+        }
       ]
     },
     {
@@ -3556,6 +4418,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Acțiunile motrice rezolvă sarcini ______. [imediate] — Explicație: Izolate sau integrate."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Acțiunile motrice se „clădesc” pe: a) acte motrice precise și automatizate; b) reguli; c) arbitri; d) statistici",
+          "wrong_option": "b) reguli",
+          "correct_option": "a) acte motrice precise și automatizate",
+          "explanation": "Definiția din text."
+        },
+        {
+          "question": "2. Condițiile de coordonare evoluează de la standard la: a) schimbătoare; b) statice; c) absente; d) fixe",
+          "wrong_option": "b) statice",
+          "correct_option": "a) schimbătoare",
+          "explanation": "Adaptare progresivă."
+        },
+        {
+          "question": "3. Sunt grupate sub forma: a) deprinderilor motrice; b) recordurilor; c) bugetelor; d) clasamentelor",
+          "wrong_option": "b) recordurilor",
+          "correct_option": "a) deprinderilor motrice",
+          "explanation": "Structuri bine definite."
+        }
       ]
     },
     {
@@ -3583,6 +4465,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Activitatea motrică relevă forma de organizare, conținutul și ______ EFS. [finalitățile] — Explicație: Obiectivele de îndeplinit."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Activitatea motrică relevă: a) forma de organizare și finalitățile EFS; b) doar pulsul; c) doar greutatea; d) nimic",
+          "wrong_option": "b) doar pulsul",
+          "correct_option": "a) forma de organizare și finalitățile EFS",
+          "explanation": "Menționat în definiție."
+        },
+        {
+          "question": "2. Exemplele includ: a) antrenamentul sportiv; b) somnul; c) respirația bazală; d) digestia",
+          "wrong_option": "b) somnul",
+          "correct_option": "a) antrenamentul sportiv",
+          "explanation": "Activități structurate."
+        },
+        {
+          "question": "3. Efectul urmărit este: a) complex de adaptare; b) nul; c) izolat; d) pasiv",
+          "wrong_option": "b) nul",
+          "correct_option": "a) complex de adaptare",
+          "explanation": "Perfecționarea dinamismului organismului."
+        }
       ]
     },
     {
@@ -3610,6 +4512,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Dezvoltarea psihomotricității depinde de plasticitatea SNC și de ______. [educație] — Explicație: Factor determinant."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Factorii determinanți ai psihomotricității sunt: a) SNC și educația; b) clima; c) echipamentul; d) arbitrajul",
+          "wrong_option": "b) clima",
+          "correct_option": "a) SNC și educația",
+          "explanation": "Predispoziții, plasticitate SNC și educație."
+        },
+        {
+          "question": "2. Perspectiva interioară presupune că subiectul: a) simte, alege, decide; b) doarme; c) este absent; d) este cronometrat",
+          "wrong_option": "b) doarme",
+          "correct_option": "a) simte, alege, decide",
+          "explanation": "Conform lui Dragnea."
+        },
+        {
+          "question": "3. Explică importanța motricității în dezvoltarea: a) somatică și psihică; b) economică; c) juridică; d) tehnică",
+          "wrong_option": "b) economică",
+          "correct_option": "a) somatică și psihică",
+          "explanation": "Definiția din text."
+        }
       ]
     },
     {
@@ -3632,6 +4554,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Performanța sportivă este o valoare bio-psiho-______. [socială] — Explicație: Realizată în competiții oficiale."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Performanța sportivă se obține în: a) competiții; b) pauze; c) somn; d) lecții teoretice",
+          "wrong_option": "b) pauze",
+          "correct_option": "a) competiții",
+          "explanation": "Cadru competițional."
+        },
+        {
+          "question": "2. Poate fi exprimată prin: a) locul ocupat în clasament; b) culoarea echipamentului; c) vârstă; d) naționalitate",
+          "wrong_option": "b) culoarea echipamentului",
+          "correct_option": "a) locul ocupat în clasament",
+          "explanation": "Sau cifre absolute / locuri oficiale."
+        },
+        {
+          "question": "3. Este apreciată pe baza: a) unor criterii sau baremuri riguroase; b) hazardului; c) impresiilor; d) zvonurilor",
+          "wrong_option": "b) hazardului",
+          "correct_option": "a) unor criterii sau baremuri riguroase",
+          "explanation": "Evaluare obiectivă."
+        }
       ]
     },
     {
@@ -3658,6 +4600,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Capacitatea de performanță este determinată de aptitudini, atitudini, ambianță și ______. [antrenament] — Explicație: Al patrulea factor."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care NU este unul dintre cei 4 factori direcți? a) aptitudinile; b) atitudinile; c) ambianța; d) arbitrajul",
+          "wrong_option": "a) aptitudinile",
+          "correct_option": "d) arbitrajul",
+          "explanation": "Sunt aptitudinile, atitudinile, ambianța, antrenamentul."
+        },
+        {
+          "question": "2. Este rezultatul interacțiunii unor sisteme: a) bio-psiho-educogene; b) financiare; c) geografice; d) tehnice",
+          "wrong_option": "b) financiare",
+          "correct_option": "a) bio-psiho-educogene",
+          "explanation": "Definiția din text."
+        },
+        {
+          "question": "3. Factor îndepărtat menționat: a) tradițiile; b) viteza; c) forța; d) tehnica",
+          "wrong_option": "b) viteza",
+          "correct_option": "a) tradițiile",
+          "explanation": "Fără acțiune directă."
+        }
       ]
     },
     {
@@ -3691,6 +4653,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Competiția compară performanțele conform unor reguli precise și ______. [normative] — Explicație: Stabilite anterior."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Obiectivul principal al competiției sportive este: a) compararea performanțelor; b) odihna; c) selecția arbitrilor; d) publicitatea",
+          "wrong_option": "b) odihna",
+          "correct_option": "a) compararea performanțelor",
+          "explanation": "Conform regulilor și normativelor."
+        },
+        {
+          "question": "2. Schimbul de informații are loc între: a) antrenor, sportiv, adversar, public, media; b) doar arbitri; c) doar spectatori; d) nimeni",
+          "wrong_option": "b) doar arbitri",
+          "correct_option": "a) antrenor, sportiv, adversar, public, media",
+          "explanation": "Factor de reglare socială."
+        },
+        {
+          "question": "3. La cel mai înalt nivel, competiția are și rol: a) economic; b) medical; c) secret; d) ocazional",
+          "wrong_option": "b) medical",
+          "correct_option": "a) economic",
+          "explanation": "Factor de profit pentru cei implicați."
+        }
       ]
     },
     {
@@ -3713,6 +4695,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Aptitudinile sunt organizate în mod ______ pentru rezultate înalte. [original] — Explicație: Conform lui Dragnea."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Aptitudinile sunt sisteme de procese: a) fizice și psihice; b) doar financiare; c) doar anatomice; d) externe",
+          "wrong_option": "b) doar financiare",
+          "correct_option": "a) fizice și psihice",
+          "explanation": "Organizate în mod original."
+        },
+        {
+          "question": "2. Scopul lor este: a) rezultate înalte; b) oboseala; c) pasivitatea; d) excluderea",
+          "wrong_option": "b) oboseala",
+          "correct_option": "a) rezultate înalte",
+          "explanation": "În efectuarea activității."
+        },
+        {
+          "question": "3. Autorul citat este: a) Dragnea (1996); b) Lafon; c) Wallon; d) Proteau",
+          "wrong_option": "b) Lafon",
+          "correct_option": "a) Dragnea (1996)",
+          "explanation": "Menționat în definiție."
+        }
       ]
     },
     {
@@ -3735,6 +4737,26 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Antrenamentul vizează adaptarea la eforturi ______ intense. [psihofizice] — Explicație: Conform lui Dragnea."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Eforturile vizate sunt: a) psihofizice intense; b) minime; c) doar statice; d) ocazionale",
+          "wrong_option": "b) minime",
+          "correct_option": "a) psihofizice intense",
+          "explanation": "Implicate la concursuri."
+        },
+        {
+          "question": "2. Este un proces: a) pedagogic sistematic; b) aleatoriu; c) spontan; d) neplanificat",
+          "wrong_option": "b) aleatoriu",
+          "correct_option": "a) pedagogic sistematic",
+          "explanation": "Definiția din text."
+        },
+        {
+          "question": "3. Scopul este: a) adaptarea organismului; b) abandonul; c) izolarea; d) sedentarismul",
+          "wrong_option": "b) abandonul",
+          "correct_option": "a) adaptarea organismului",
+          "explanation": "Pentru participarea la concursuri."
+        }
       ]
     },
     {
@@ -3758,7 +4780,51 @@ window.ITIT_CUPRINS_DATA = {
       ],
       "cloze": [
         "1. Lovitura de atac la ______ este exemplificată ca deprindere specifică. [volei] — Explicație: Menționată în text."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Deprinderile specifice sporturilor se formează mai ales în: a) educație fizică / antrenament sportiv; b) somn; c) plimbări ocazionale; d) lectură",
+          "wrong_option": "b) somn",
+          "correct_option": "a) educație fizică / antrenament sportiv",
+          "explanation": "Procese instructiv-educative organizate."
+        },
+        {
+          "question": "2. Exemplu de deprindere la volei: a) lovitura de atac; b) aruncarea la coș; c) driblingul; d) șutul la poartă",
+          "wrong_option": "b) aruncarea la coș",
+          "correct_option": "a) lovitura de atac",
+          "explanation": "Menționat în text."
+        },
+        {
+          "question": "3. Însușirea lor presupune: a) exersare conștientă și sistematică; b) noroc; c) lipsa repetării; d) imobilitate",
+          "wrong_option": "b) noroc",
+          "correct_option": "a) exersare conștientă și sistematică",
+          "explanation": "În ontogeneză."
+        }
       ]
     }
-  ]
+  ],
+  "lesson_item_map": {
+    "cap-02-sub-001": "1.1",
+    "cap-02-sub-006": "1.2",
+    "cap-02-sub-009": "1.3",
+    "cap-02-sub-010": "1.4",
+    "cap-02-sub-013": "1.5",
+    "cap-02-sub-014": "1.6",
+    "cap-02-sub-015": "1.7",
+    "cap-02-sub-016": "1.8",
+    "cap-02-sub-017": "1.9",
+    "cap-02-sub-018": "1.10",
+    "cap-02-sub-019": "1.11",
+    "cap-02-sub-020": "1.12",
+    "cap-02-sub-021": "1.13",
+    "cap-02-sub-022": "1.14",
+    "cap-02-sub-023": "1.15",
+    "cap-02-sub-024": "1.16",
+    "cap-02-sub-025": "1.17",
+    "cap-02-sub-026": "1.18",
+    "cap-02-sub-027": "1.19",
+    "cap-02-sub-028": "1.20",
+    "cap-02-sub-029": "1.21",
+    "cap-02-sub-030": "1.22"
+  }
 };
