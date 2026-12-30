@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="ro">
-<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Capitole — iTitularizare</title><link rel="stylesheet" href="assets/site.css?v=20261230v14"/>
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Capitole — iTitularizare</title><link rel="stylesheet" href="assets/site.css?v=20261230v15"/>
 
 <style>
-.tabs-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 12px 0 16px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+.tabs-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
 .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
-button.tab { background: transparent; color: var(--muted); border: 1px solid transparent; border-radius: 9px; padding: 7px 12px; font-size: 13px; cursor: pointer; font-weight: 600; }
-button.tab.active { background: var(--accent); color: #fff; }
+button.tab { background: var(--card); color: var(--muted); border: 1px solid var(--border); border-radius: 10px; padding: 8px 14px; font-size: 13.5px; font-family: inherit; cursor: pointer; font-weight: 700; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease; }
+button.tab:hover { background: var(--accent-soft); color: var(--accent-dark); border-color: #b5d4ef; }
+button.tab.active { background: linear-gradient(135deg, #0b63b6 0%, #0d9488 100%); color: #fff; border-color: transparent; box-shadow: 0 5px 14px rgba(11, 99, 182, 0.22); }
 .hidden { display: none !important; }
 .flash,.cloze-box,.quiz-item,.sim-box,.history-item,.err-item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
 .flash { cursor: pointer; padding: 20px; }
@@ -220,36 +221,207 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
       if (!cards.length){
         fEl.innerHTML = '<div class="itit-fc-stage"><p class="status">Nu există flashcarduri în documentul Word pentru această lecție.</p></div>';
       } else {
-        let idx = 0, flipped = false;
-        const draw = () => {
-          const c = cards[idx];
-          fEl.innerHTML =
-            '<div class="itit-fc-stage">' +
-              '<div class="status" style="margin-bottom:8px;">Card ' + (idx + 1) + ' din ' + cards.length + ' — ' + (flipped ? 'Verso (Răspuns)' : 'Față (Concept / Întrebare)') + '</div>' +
-              '<div class="itit-fc-card-box" id="itit-fc-box" role="button" tabindex="0">' +
-                '<div style="font-size:17px;font-weight:700;">' + esc(flipped ? c.a : c.q) + '</div>' +
-                '<div class="status">Apasă pe card pentru a întoarce</div>' +
-              '</div>' +
-              '<div class="itit-fc-nav">' +
-                '<button type="button" class="btn" id="itit-fc-prev">← Anterior</button>' +
-                '<button type="button" class="btn primary" id="itit-fc-flip">Întoarce cardul</button>' +
-                '<button type="button" class="btn" id="itit-fc-next">Următorul →</button>' +
-              '</div>' +
-            '</div>';
-          const box = document.getElementById("itit-fc-box");
-          const flipBtn = document.getElementById("itit-fc-flip");
-          const prevBtn = document.getElementById("itit-fc-prev");
-          const nextBtn = document.getElementById("itit-fc-next");
-          const doFlip = () => { flipped = !flipped; draw(); };
-          if (box){
-            box.addEventListener("click", doFlip);
-            box.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); doFlip(); } });
+        const FC_STORE_KEY = "itit_fc_progress_v1";
+        const lessonKey = String(lesson.code || lesson.title || "default");
+        const loadAllProgress = () => {
+          try {
+            const raw = localStorage.getItem(FC_STORE_KEY);
+            const parsed = raw ? JSON.parse(raw) : {};
+            return (parsed && typeof parsed === "object") ? parsed : {};
+          } catch (_) {
+            return {};
           }
-          if (flipBtn) flipBtn.addEventListener("click", doFlip);
-          if (prevBtn) prevBtn.addEventListener("click", () => { idx = (idx - 1 + cards.length) % cards.length; flipped = false; draw(); });
-          if (nextBtn) nextBtn.addEventListener("click", () => { idx = (idx + 1) % cards.length; flipped = false; draw(); });
         };
-        draw();
+        const saveLessonProgress = (mapObj) => {
+          try {
+            const all = loadAllProgress();
+            all[lessonKey] = mapObj;
+            localStorage.setItem(FC_STORE_KEY, JSON.stringify(all));
+          } catch (_) {}
+        };
+        const loadedAll = loadAllProgress();
+        const marks = (loadedAll[lessonKey] && typeof loadedAll[lessonKey] === "object")
+          ? Object.assign({}, loadedAll[lessonKey])
+          : {};
+
+        let idx = 0, flipped = false;
+
+        fEl.innerHTML =
+          '<div class="itit-fc-stage">' +
+            '<div class="itit-fc-hud">' +
+              '<div class="itit-fc-count">' +
+                '<span id="itit-fc-counter">Card 1 din ' + cards.length + '</span>' +
+                '<span class="itit-fc-side-tag" id="itit-fc-side-tag">Față • Întrebare</span>' +
+              '</div>' +
+              '<div class="itit-fc-stats">' +
+                '<span class="itit-fc-stat is-know" id="itit-fc-stat-know">Știu: 0</span>' +
+                '<span class="itit-fc-stat is-dontknow" id="itit-fc-stat-dontknow">Nu știu: 0</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="itit-fc-progress" role="progressbar" id="itit-fc-progressbar" aria-label="Progres flashcarduri" aria-valuemin="0" aria-valuemax="' + cards.length + '" aria-valuenow="0">' +
+              '<div class="itit-fc-progress-fill" id="itit-fc-progress-fill"></div>' +
+            '</div>' +
+            '<div class="itit-fc-card" id="itit-fc-box" role="button" tabindex="0" aria-pressed="false" aria-label="Flashcard — apasă pentru a întoarce">' +
+              '<div class="itit-fc-inner" id="itit-fc-inner">' +
+                '<div class="itit-fc-face itit-fc-front">' +
+                  '<div class="itit-fc-face-head">' +
+                    '<span class="itit-fc-label">Întrebare</span>' +
+                    '<span class="itit-fc-mark-pill" id="itit-fc-pill-front"></span>' +
+                  '</div>' +
+                  '<div class="itit-fc-text" id="itit-fc-front-text"></div>' +
+                  '<div class="itit-fc-hint">Apasă pe card pentru a vedea răspunsul</div>' +
+                '</div>' +
+                '<div class="itit-fc-face itit-fc-back">' +
+                  '<div class="itit-fc-face-head">' +
+                    '<span class="itit-fc-label">Răspuns</span>' +
+                    '<span class="itit-fc-mark-pill" id="itit-fc-pill-back"></span>' +
+                  '</div>' +
+                  '<div class="itit-fc-text" id="itit-fc-back-text"></div>' +
+                  '<div class="itit-fc-hint">Apasă din nou pentru a reveni la întrebare</div>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="itit-fc-nav">' +
+              '<button type="button" class="btn" id="itit-fc-prev">← Anterior</button>' +
+              '<button type="button" class="btn primary" id="itit-fc-flip">Întoarce cardul</button>' +
+              '<button type="button" class="btn" id="itit-fc-next">Următorul →</button>' +
+            '</div>' +
+            '<div class="itit-fc-eval">' +
+              '<button type="button" class="btn fc-know" id="itit-fc-know" aria-pressed="false">✓ Știu</button>' +
+              '<button type="button" class="btn fc-dontknow" id="itit-fc-dontknow" aria-pressed="false">↻ Nu știu</button>' +
+            '</div>' +
+            '<p class="itit-fc-feedback" id="itit-fc-feedback" aria-live="polite"></p>' +
+          '</div>';
+
+        const box = document.getElementById("itit-fc-box");
+        const innerEl = document.getElementById("itit-fc-inner");
+        const counterEl = document.getElementById("itit-fc-counter");
+        const sideTagEl = document.getElementById("itit-fc-side-tag");
+        const statKnowEl = document.getElementById("itit-fc-stat-know");
+        const statDontKnowEl = document.getElementById("itit-fc-stat-dontknow");
+        const progressBarEl = document.getElementById("itit-fc-progressbar");
+        const progressFillEl = document.getElementById("itit-fc-progress-fill");
+        const frontTextEl = document.getElementById("itit-fc-front-text");
+        const backTextEl = document.getElementById("itit-fc-back-text");
+        const pillFrontEl = document.getElementById("itit-fc-pill-front");
+        const pillBackEl = document.getElementById("itit-fc-pill-back");
+        const prevBtn = document.getElementById("itit-fc-prev");
+        const flipBtn = document.getElementById("itit-fc-flip");
+        const nextBtn = document.getElementById("itit-fc-next");
+        const knowBtn = document.getElementById("itit-fc-know");
+        const dontKnowBtn = document.getElementById("itit-fc-dontknow");
+        const feedbackEl = document.getElementById("itit-fc-feedback");
+
+        const syncFlipUI = (instant) => {
+          const faces = box ? box.querySelectorAll(".itit-fc-face") : [];
+          if (instant && innerEl){
+            innerEl.style.transition = "none";
+            faces.forEach(fcFace => { fcFace.style.transition = "none"; });
+          }
+          if (box){
+            box.classList.toggle("is-flipped", flipped);
+            box.setAttribute("aria-pressed", String(flipped));
+          }
+          if (sideTagEl){
+            sideTagEl.textContent = flipped ? "Verso • Răspuns" : "Față • Întrebare";
+            sideTagEl.classList.toggle("is-back", flipped);
+          }
+          if (instant && innerEl){
+            void innerEl.offsetWidth;
+            innerEl.style.transition = "";
+            faces.forEach(fcFace => { fcFace.style.transition = ""; });
+          }
+        };
+
+        const countStats = () => {
+          let knowCount = 0, dontKnowCount = 0;
+          for (let i = 0; i < cards.length; i++){
+            const st = marks[String(i)];
+            if (st === "know") knowCount++;
+            else if (st === "dontknow") dontKnowCount++;
+          }
+          const evaluated = knowCount + dontKnowCount;
+          const pct = cards.length ? Math.round((evaluated / cards.length) * 100) : 0;
+          return { knowCount, dontKnowCount, evaluated, pct };
+        };
+
+        const syncProgressUI = (customMsg) => {
+          const stats = countStats();
+          if (statKnowEl) statKnowEl.textContent = "Știu: " + stats.knowCount;
+          if (statDontKnowEl) statDontKnowEl.textContent = "Nu știu: " + stats.dontKnowCount;
+          if (progressFillEl) progressFillEl.style.width = stats.pct + "%";
+          if (progressBarEl) progressBarEl.setAttribute("aria-valuenow", String(stats.evaluated));
+
+          const curMark = marks[String(idx)] || "";
+          if (box){
+            if (curMark) box.setAttribute("data-mark", curMark);
+            else box.removeAttribute("data-mark");
+          }
+          const pillTxt = curMark === "know" ? "✓ Știu" : (curMark === "dontknow" ? "↻ Nu știu" : "");
+          const pillCls = curMark === "know" ? "itit-fc-mark-pill is-know" : (curMark === "dontknow" ? "itit-fc-mark-pill is-dontknow" : "itit-fc-mark-pill");
+          if (pillFrontEl){ pillFrontEl.className = pillCls; pillFrontEl.textContent = pillTxt; }
+          if (pillBackEl){ pillBackEl.className = pillCls; pillBackEl.textContent = pillTxt; }
+          if (knowBtn){
+            knowBtn.classList.toggle("is-active", curMark === "know");
+            knowBtn.setAttribute("aria-pressed", String(curMark === "know"));
+          }
+          if (dontKnowBtn){
+            dontKnowBtn.classList.toggle("is-active", curMark === "dontknow");
+            dontKnowBtn.setAttribute("aria-pressed", String(curMark === "dontknow"));
+          }
+          if (feedbackEl){
+            feedbackEl.textContent = customMsg !== undefined
+              ? customMsg
+              : ("Progres lecție: " + stats.evaluated + " din " + cards.length + " evaluate (" + stats.pct + "%).");
+          }
+        };
+
+        const renderCurrentCard = (customMsg, instantFlipReset) => {
+          const c = cards[idx] || { q: "", a: "" };
+          if (counterEl) counterEl.textContent = "Card " + (idx + 1) + " din " + cards.length;
+          if (frontTextEl) frontTextEl.textContent = String(c.q || "");
+          if (backTextEl) backTextEl.textContent = String(c.a || "");
+          syncFlipUI(Boolean(instantFlipReset));
+          syncProgressUI(customMsg);
+        };
+
+        const doFlip = () => {
+          flipped = !flipped;
+          syncFlipUI(false);
+        };
+
+        const setCardMark = (status) => {
+          marks[String(idx)] = status;
+          saveLessonProgress(marks);
+          const stats = countStats();
+          const label = status === "know" ? "«Știu»" : "«Nu știu»";
+          syncProgressUI("Card " + (idx + 1) + " marcat ca " + label + " • Progres: " + stats.evaluated + "/" + cards.length + " (" + stats.pct + "%).");
+        };
+
+        if (box){
+          box.addEventListener("click", doFlip);
+          box.addEventListener("keydown", e => {
+            if (e.key === "Enter" || e.key === " "){
+              e.preventDefault();
+              doFlip();
+            }
+          });
+        }
+        if (flipBtn) flipBtn.addEventListener("click", doFlip);
+        if (prevBtn) prevBtn.addEventListener("click", () => {
+          idx = (idx - 1 + cards.length) % cards.length;
+          flipped = false;
+          renderCurrentCard(undefined, true);
+        });
+        if (nextBtn) nextBtn.addEventListener("click", () => {
+          idx = (idx + 1) % cards.length;
+          flipped = false;
+          renderCurrentCard(undefined, true);
+        });
+        if (knowBtn) knowBtn.addEventListener("click", () => setCardMark("know"));
+        if (dontKnowBtn) dontKnowBtn.addEventListener("click", () => setCardMark("dontknow"));
+
+        renderCurrentCard(undefined, true);
       }
     }
 
