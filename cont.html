@@ -3,80 +3,8 @@
 <head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Cont VIP — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
 <body>
 <header class="topbar">
-  <div class="topbar-left">
-    <a class="brand-mark" href="index.html">iT</a>
-    <a class="brand-title" href="index.html">iTitularizare</a>
-  </div>
+  <div class="topbar-left"><a class="brand-mark" href="index.html">iT</a><a class="brand-title" href="index.html">iTitularizare</a></div>
   <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link active" href="cont.html">Cont VIP</a></nav>
-  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
 </header>
-<div class="mobile-drawer" id="mobile-drawer"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link active" href="cont.html">Cont VIP</a></div>
-<main class="wrap">
-  <section class="hero"><div><div class="breadcrumb">Cont &amp; Abonament VIP</div><h1>Autentificare, Înregistrare &amp; PayPal</h1><p>Contul proprietarului are acces VIP activ automat. Abonamentul PayPal este configurat pe EUR.</p></div></section>
-  <section class="panel">
-    <div id="vip-status" class="status" style="font-weight:700;margin-bottom:12px;">Verificare sesiune...</div>
-    <div class="grid2"><input id="c-name" type="text" placeholder="Nume și prenume"/><input id="c-bday" type="date"/><input id="c-email" type="email" placeholder="Email"/><input id="c-pass" type="password" placeholder="Parolă (min. 6 caractere)"/></div>
-    <div class="actions"><button class="btn primary" id="c-signup" type="button">Creează cont</button><button class="btn" id="c-login" type="button">Autentificare</button><button class="btn" id="c-logout" type="button">Ieșire</button></div>
-    <div id="c-msg" class="status" style="margin-top:10px;"></div>
-    <div id="paypal-button-container" style="margin-top:18px;"></div>
-  </section>
-</main>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="assets/itit-data.js"></script>
-<script>
-(function(){
-  const hb = document.getElementById("hamburger-btn");
-  const dr = document.getElementById("mobile-drawer");
-  if(hb && dr){
-    hb.addEventListener("click", ()=>{
-      const open = dr.classList.toggle("open");
-      hb.setAttribute("aria-expanded", String(open));
-      hb.textContent = open ? "✕" : "☰";
-    });
-  }
-  const sb = (LIVE_CONFIG.supabaseUrl && LIVE_CONFIG.supabaseAnonKey && window.supabase?.createClient)
-    ? window.supabase.createClient(LIVE_CONFIG.supabaseUrl, LIVE_CONFIG.supabaseAnonKey) : null;
-  window.__ititSb = sb;
-  async function refreshSession(){
-    if(!sb) return {user:null,isVip:false};
-    try{
-      const {data:{session}} = await sb.auth.getSession();
-      const user = session?.user || null;
-      window.__ititCurrentUser = user;
-      if(!user){ window.__ititDbVipActive=false; return {user:null,isVip:false}; }
-      const {data:profile} = await sb.from("profiles").select("is_vip,plan_status,paypal_subscription_id").eq("id",user.id).maybeSingle();
-      const active = Boolean(profile?.is_vip) || profile?.plan_status==="ACTIVE" || isOwnerEmail(user.email||"");
-      window.__ititDbVipActive = active;
-      return {user,isVip:active,profile};
-    }catch(_){ window.__ititDbVipActive=false; return {user:null,isVip:false}; }
-  }
-  window.refreshItitSession = refreshSession;
-  window.isVipUnlocked = () => Boolean(window.__ititDbVipActive) || isOwnerEmail(window.__ititCurrentUser?.email||"");
-  document.addEventListener("DOMContentLoaded", ()=>refreshSession().then(info=>window.dispatchEvent(new CustomEvent("itit:auth-ready",{detail:info}))));
-})();
-</script>
-<script>
-(function(){
-  const sb=window.__ititSb, msg=(t,err)=>{const el=document.getElementById("c-msg");el.textContent=t;el.style.color=err?"var(--bad)":"var(--ok)";};
-  async function syncUI(){
-    const info=await window.refreshItitSession(), u=info.user;
-    document.getElementById("vip-status").textContent=u?`Autentificat: ${u.email} • Status: ${info.isVip?"VIP ACTIV":"Gratuit"}`:"Neautentificat • Capitolele Free sunt deschise.";
-    renderPayPal(u);
-  }
-  function renderPayPal(user){
-    const box=document.getElementById("paypal-button-container"); if(!box||box.dataset.ready==="1")return;
-    const renderBtns=()=>{
-      if(!window.paypal||box.dataset.ready==="1")return;
-      window.paypal.Buttons({style:{shape:"rect",color:"gold",layout:"vertical",label:"subscribe"},createSubscription:(_d,actions)=>actions.subscription.create({plan_id:LIVE_CONFIG.paypalPlanId,custom_id:buildPayPalCustomId(user?.id,user?.email||document.getElementById("c-email").value)}),onApprove:async(data)=>{const u=window.__ititCurrentUser;if(sb&&u?.id&&data.subscriptionID)await sb.from("profiles").upsert({id:u.id,email:u.email,paypal_subscription_id:data.subscriptionID,plan_status:"PENDING_WEBHOOK"},{onConflict:"id"});msg("Abonament PayPal aprobat ("+(data.subscriptionID||"")+").");syncUI();}}).render("#paypal-button-container");
-      box.dataset.ready="1";
-    };
-    if(window.paypal){renderBtns();return;}
-    const s=document.createElement("script"); s.src=`https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(LIVE_CONFIG.paypalClientId)}&vault=true&intent=subscription&currency=${encodeURIComponent(LIVE_CONFIG.currency)}`; s.onload=renderBtns; document.head.appendChild(s);
-  }
-  document.getElementById("c-signup").addEventListener("click",async()=>{const full_name=document.getElementById("c-name").value.trim(),birth_date=document.getElementById("c-bday").value||null,email=document.getElementById("c-email").value.trim(),password=document.getElementById("c-pass").value;if(!sb||!email||password.length<6)return msg("Completează emailul și parola (min. 6 caractere).",true);const{data,error}=await sb.auth.signUp({email,password,options:{data:{full_name,birth_date}}});if(error)return msg(error.message,true);if(data?.user?.id)await sb.from("profiles").upsert({id:data.user.id,email,full_name,birth_date,is_vip:isOwnerEmail(email),plan_status:isOwnerEmail(email)?"ACTIVE":"FREE"},{onConflict:"id"});msg("Cont creat!");syncUI();});
-  document.getElementById("c-login").addEventListener("click",async()=>{const email=document.getElementById("c-email").value.trim(),password=document.getElementById("c-pass").value;const{error}=await sb.auth.signInWithPassword({email,password});if(error)return msg(error.message,true);msg("Autentificat!");syncUI();});
-  document.getElementById("c-logout").addEventListener("click",async()=>{await sb.auth.signOut();msg("Deconectat.");syncUI();});
-  window.addEventListener("itit:auth-ready",syncUI);
-})();
-</script>
+<main class="wrap"><section class="hero"><div><div class="breadcrumb">Cont VIP</div><h1>Autentificare &amp; PayPal</h1></div></section></main>
 </body></html>
