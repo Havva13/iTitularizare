@@ -225,1032 +225,2816 @@ const CHAPTERS_MAP = {
 };
 
 
-// --- ETAPA 2: Cuprins complet + Capitolele 1.1-1.5 ---
-window.ITIT_ETAPA2 = {
-  "stage": "etapa-2",
+window.ITIT_CUPRINS_DATA = {
+  "stage": "cuprins_complet_1_1_1_22",
   "source_cuprins": "cuprins-fara-pagini.docx",
   "source_content": "notiuni-fundamentale i titu.docx",
   "cuprins": [
     {
-      "id": "cap-1-1",
-      "num": "1",
+      "id": "cap-00",
+      "title": "Cuprins",
+      "items": [
+        {
+          "id": "cap-00-sub-001",
+          "title": "Titularizare 2012CUPRINS",
+          "code": null,
+          "status": "in_pregatire"
+        }
+      ]
+    },
+    {
+      "id": "cap-02",
       "title": "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)",
-      "subs": [
-        "1.1 Educația fizică",
-        "caracteristici fundamentale",
-        "Particularități",
-        "subsisteme",
-        "Alte caracteristici",
-        "1.2. Sportul",
-        "Ca structura",
-        "Ca funcții ale sportului",
-        "1.3. Antrenamentul Sportiv",
-        "1.4. Dezvoltarea fizică",
-        "Categorii de indici",
-        "obiective principale",
-        "1.5. Capacitatea motrică",
-        "1.6. Deprinderile motrice",
-        "1.7. Priceperile motrice",
-        "1.8. Calitățile motrice",
-        "1.9. Exercițiul fizic",
-        "1.10. Mișcarea omului (motricitatea)",
-        "1.11. Cultura fizică",
-        "1.12. Efort fizic",
-        "1.13. Act motric",
-        "1.14. Acțiunea motrica",
-        "1.15. Activitatea motrica",
-        "1.16. Psihomotricitatea",
-        "1.17. Performanta",
-        "1.18. Capacitatea de performanta",
-        "1.19. Competiția sportiva",
-        "1.20 Aptitudinile",
-        "1.21 Antrenamentul sportiv",
-        "1.22 DEPRINDERILE MOTRICE"
+      "items": [
+        {
+          "id": "cap-02-sub-001",
+          "title": "1.1 Educația fizică",
+          "code": "1.1",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-002",
+          "title": "caracteristici fundamentale",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-02-sub-003",
+          "title": "Particularități",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-02-sub-004",
+          "title": "subsisteme",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-02-sub-005",
+          "title": "Alte caracteristici",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-02-sub-006",
+          "title": "1.2. Sportul",
+          "code": "1.2",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-007",
+          "title": "Ca structura",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-02-sub-008",
+          "title": "Ca funcții ale sportului",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-02-sub-009",
+          "title": "1.3. Antrenamentul Sportiv",
+          "code": "1.3",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-010",
+          "title": "1.4. Dezvoltarea fizică",
+          "code": "1.4",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-011",
+          "title": "Categorii de indici",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-02-sub-012",
+          "title": "obiective principale",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-02-sub-013",
+          "title": "1.5. Capacitatea motrică",
+          "code": "1.5",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-014",
+          "title": "1.6. Deprinderile motrice",
+          "code": "1.6",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-015",
+          "title": "1.7. Priceperile motrice",
+          "code": "1.7",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-016",
+          "title": "1.8. Calitățile motrice",
+          "code": "1.8",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-017",
+          "title": "1.9. Exercițiul fizic",
+          "code": "1.9",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-018",
+          "title": "1.10. Mișcarea omului (motricitatea)",
+          "code": "1.10",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-019",
+          "title": "1.11. Cultura fizică",
+          "code": "1.11",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-020",
+          "title": "1.12. Efort fizic",
+          "code": "1.12",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-021",
+          "title": "1.13. Act motric",
+          "code": "1.13",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-022",
+          "title": "1.14. Acțiunea motrica",
+          "code": "1.14",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-023",
+          "title": "1.15. Activitatea motrica",
+          "code": "1.15",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-024",
+          "title": "1.16. Psihomotricitatea",
+          "code": "1.16",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-025",
+          "title": "1.17. Performanta",
+          "code": "1.17",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-026",
+          "title": "1.18. Capacitatea de performanta",
+          "code": "1.18",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-027",
+          "title": "1.19. Competiția sportiva",
+          "code": "1.19",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-028",
+          "title": "1.20 Aptitudinile",
+          "code": "1.20",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-029",
+          "title": "1.21 Antrenamentul sportiv",
+          "code": "1.21",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-02-sub-030",
+          "title": "1.22 DEPRINDERILE MOTRICE",
+          "code": "1.22",
+          "status": "disponibil"
+        }
       ]
     },
     {
-      "id": "cap-2-2",
-      "num": "2",
+      "id": "cap-03",
       "title": "2. IDEALUL ȘI FUNCȚIILE EDUCAȚIEI FIZICE ȘI SPORTULUI",
-      "subs": [
-        "Idealul educației fizice",
-        "idei fundamentale care definesc conceptia pe plan național",
-        "Funcțiile educației fizice",
-        "ȘCOLI DE GÂNDIRE care au influentat evolutia educatiei fizice"
+      "items": [
+        {
+          "id": "cap-03-sub-001",
+          "title": "Idealul educației fizice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-03-sub-002",
+          "title": "idei fundamentale care definesc conceptia pe plan național",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-03-sub-003",
+          "title": "Funcțiile educației fizice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-03-sub-004",
+          "title": "ȘCOLI DE GÂNDIRE care au influentat evolutia educatiei fizice",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-3-3",
-      "num": "3",
+      "id": "cap-04",
       "title": "3. CONCEPȚII ACTUALE DESPRE EDUCAȚIE FIZICĂ ȘI SPORT ȘCOLAR",
-      "subs": [
-        "Concepția de bază a educației fizice școlare"
+      "items": [
+        {
+          "id": "cap-04-sub-001",
+          "title": "Concepția de bază a educației fizice școlare",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-4-4",
-      "num": "4",
+      "id": "cap-05",
       "title": "4. OBIECTIVELE EDUCAȚIEI FIZICĂ ȘI SPORTULUI",
-      "subs": [
-        "clasificare a obiectivelor",
-        "A. DUPĂ GRADUL DE GENERALITATE",
-        "A1. OBIECTIVE GENERALE",
-        "A2. OBIECTIVE SPECIFICE(DE REFERINTA)",
-        "A3. OBIECTIVE OPERAȚIONALE",
-        "B. DUPĂ SFERA DE INFLUENȚĂ ȘI TIPUL DE COMPORTAMENT VIZAT",
-        "B1. OBIECTIVE DE DEZVOLTARE STRUCTURAL-FUNCȚIONALĂ A ORGANISMULUI",
-        "B2. OBIECTIVE ÎN PLAN MOTRIC",
-        "B3. OBIECTIVE PSIHOMOTORII",
-        "B4. OBIECTIVE COGNITIVE",
-        "B5. OBIECTIVE ÎN PLAN MOTIVAȚIONAL ȘI AFECTIV-VOLITIV"
+      "items": [
+        {
+          "id": "cap-05-sub-001",
+          "title": "clasificare a obiectivelor",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-002",
+          "title": "A. DUPĂ GRADUL DE GENERALITATE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-003",
+          "title": "A1. OBIECTIVE GENERALE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-004",
+          "title": "A2. OBIECTIVE SPECIFICE(DE REFERINTA)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-005",
+          "title": "A3. OBIECTIVE OPERAȚIONALE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-006",
+          "title": "B. DUPĂ SFERA DE INFLUENȚĂ ȘI TIPUL DE COMPORTAMENT VIZAT",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-007",
+          "title": "B1. OBIECTIVE DE DEZVOLTARE STRUCTURAL-FUNCȚIONALĂ A ORGANISMULUI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-008",
+          "title": "B2. OBIECTIVE ÎN PLAN MOTRIC",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-009",
+          "title": "B3. OBIECTIVE PSIHOMOTORII",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-010",
+          "title": "B4. OBIECTIVE COGNITIVE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-05-sub-011",
+          "title": "B5. OBIECTIVE ÎN PLAN MOTIVAȚIONAL ȘI AFECTIV-VOLITIV",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-5-5",
-      "num": "5",
+      "id": "cap-06",
       "title": "5. SUBSISTEMELE EDUCAȚIEI FIZICE",
-      "subs": [
-        "A) Subsistemul educației fizice a generației tinere",
-        "obiective",
-        "b) Subsistemul educației fizice profesionale",
-        "obiective",
-        "c) Subsistemul educației fizice militare",
-        "obiective",
-        "d) Subsistemului educației fizice a vârstnicilor",
-        "obiective",
-        "e) Subsistemul activităților fizice independente (autoeducației fizice)",
-        "obiective"
+      "items": [
+        {
+          "id": "cap-06-sub-001",
+          "title": "A) Subsistemul educației fizice a generației tinere",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-06-sub-002",
+          "title": "obiective",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-06-sub-003",
+          "title": "b) Subsistemul educației fizice profesionale",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-06-sub-004",
+          "title": "obiective",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-06-sub-005",
+          "title": "c) Subsistemul educației fizice militare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-06-sub-006",
+          "title": "obiective",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-06-sub-007",
+          "title": "d) Subsistemului educației fizice a vârstnicilor",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-06-sub-008",
+          "title": "obiective",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-06-sub-009",
+          "title": "e) Subsistemul activităților fizice independente (autoeducației fizice)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-06-sub-010",
+          "title": "obiective",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-6-6",
-      "num": "6",
+      "id": "cap-07",
       "title": "6. FORMELE DE ORGANIZARE A EDUCAȚIEI FIZICE ȘI SPORTULUI ȘCOLAR",
-      "subs": [
-        "Formele de organizare a activității de educatie fizica in ciclul primar",
-        "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL GIMNAZIAL",
-        "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL LICEAL"
+      "items": [
+        {
+          "id": "cap-07-sub-001",
+          "title": "Formele de organizare a activității de educatie fizica in ciclul primar",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-07-sub-002",
+          "title": "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL GIMNAZIAL",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-07-sub-003",
+          "title": "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL LICEAL",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-7-7",
-      "num": "7",
+      "id": "cap-08",
       "title": "7. CARACTERISTICILE MOTRICITĂȚII LA VÂRSTELE ȘCOLARITĂȚII",
-      "subs": []
-    },
-    {
-      "id": "cap-1-8",
-      "num": "1",
-      "title": "1. Vârsta antepubertară (școlară mică-clasele I-V; 6-11 ani)",
-      "subs": [
-        "1.1. Particularități morfologice (somatice)",
-        "1.2. Particularități funcționale",
-        "1.3. Particularități psihice",
-        "1.4. Particularități motrice",
-        "Aplicatii practice"
+      "items": [
+        {
+          "id": "cap-08-sub-001",
+          "title": "1. Vârsta antepubertară (școlară mică-clasele I-V; 6-11 ani)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-002",
+          "title": "1.1. Particularități morfologice (somatice)",
+          "code": "1.1",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-08-sub-003",
+          "title": "1.2. Particularități funcționale",
+          "code": "1.2",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-08-sub-004",
+          "title": "1.3. Particularități psihice",
+          "code": "1.3",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-08-sub-005",
+          "title": "1.4. Particularități motrice",
+          "code": "1.4",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-08-sub-006",
+          "title": "Aplicatii practice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-007",
+          "title": "2. Vârsta pubertară (școlară mijlocie-clasele V-IX; 11-14 ani)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-008",
+          "title": "2.1. Particularități morfologice (somatice)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-009",
+          "title": "2.2. Particularități funcționale",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-010",
+          "title": "2.3. Particularități psihice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-011",
+          "title": "2.4. Particularități motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-012",
+          "title": "Aplicatii practice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-013",
+          "title": "3. Vârsta postpubertară (școlară mare-clasele IX-XII; 14-18)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-014",
+          "title": "3.1. Particularități morfologice (somatice)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-015",
+          "title": "3.2. Particularități funcționale",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-016",
+          "title": "2.3. Particularități psihice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-017",
+          "title": "2.4. Particularități motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-08-sub-018",
+          "title": "Aplicatii practice",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-2-9",
-      "num": "2",
-      "title": "2. Vârsta pubertară (școlară mijlocie-clasele V-IX; 11-14 ani)",
-      "subs": [
-        "2.1. Particularități morfologice (somatice)",
-        "2.2. Particularități funcționale",
-        "2.3. Particularități psihice",
-        "2.4. Particularități motrice",
-        "Aplicatii practice"
-      ]
-    },
-    {
-      "id": "cap-3-10",
-      "num": "3",
-      "title": "3. Vârsta postpubertară (școlară mare-clasele IX-XII; 14-18)",
-      "subs": [
-        "3.1. Particularități morfologice (somatice)",
-        "3.2. Particularități funcționale",
-        "2.3. Particularități psihice",
-        "2.4. Particularități motrice",
-        "Aplicatii practice"
-      ]
-    },
-    {
-      "id": "cap-8-11",
-      "num": "8",
+      "id": "cap-09",
       "title": "8. ÎNVĂȚAREA MOTRICĂ (FORMAREA DEPRINDERILOR MOTRICE)",
-      "subs": [
-        "Definitie",
-        "sarcini formative concrete ale învățării motrice",
-        "tipuri de învățare motrică",
-        "a) După modul în care se administrează \"experiența umană\" care urmează să fie însușită",
-        "b) După modul de abordare a deprinderilor motrice",
-        "c) După tipul de învățare a deprinderilor motrice",
-        "etape in formarea deprinderilor motrice"
+      "items": [
+        {
+          "id": "cap-09-sub-001",
+          "title": "Definitie",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-002",
+          "title": "sarcini formative concrete ale învățării motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-003",
+          "title": "tipuri de învățare motrică",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-004",
+          "title": "a) După modul în care se administrează \"experiența umană\" care urmează să fie însușită",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-005",
+          "title": "b) După modul de abordare a deprinderilor motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-006",
+          "title": "c) După tipul de învățare a deprinderilor motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-007",
+          "title": "etape in formarea deprinderilor motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-008",
+          "title": "1. ETAPA INITIERII",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-009",
+          "title": "2. ETAPA CONSOLIDĂRII DEPRINDERILOR MOTRICE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-010",
+          "title": "3. ETAPA PERFECȚIONĂRII DEPRINDERILOR MOTRICE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-09-sub-011",
+          "title": "Transferul și interferenta în învățarea motrică",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-1-12",
-      "num": "1",
-      "title": "1. ETAPA INITIERII",
-      "subs": []
-    },
-    {
-      "id": "cap-2-13",
-      "num": "2",
-      "title": "2. ETAPA CONSOLIDĂRII DEPRINDERILOR MOTRICE",
-      "subs": []
-    },
-    {
-      "id": "cap-3-14",
-      "num": "3",
-      "title": "3. ETAPA PERFECȚIONĂRII DEPRINDERILOR MOTRICE",
-      "subs": [
-        "Transferul și interferenta în învățarea motrică"
-      ]
-    },
-    {
-      "id": "cap-9-15",
-      "num": "9",
+      "id": "cap-10",
       "title": "9. CUNOȘTINȚELE DE SPECIALITATE",
-      "subs": [
-        "Definiție",
-        "Tipuri (categorii) de cunoștințe teoretice care pot fi transmise in procesul practicării exercițiilor fizice",
-        "Metodologia formarii cunoștințelor de specialitate",
-        "Metode",
-        "Cerințe"
+      "items": [
+        {
+          "id": "cap-10-sub-001",
+          "title": "Definiție",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-10-sub-002",
+          "title": "Tipuri (categorii) de cunoștințe teoretice care pot fi transmise in procesul practicării exercițiilor fizice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-10-sub-003",
+          "title": "Metodologia formarii cunoștințelor de specialitate",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-10-sub-004",
+          "title": "Metode",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-10-sub-005",
+          "title": "Cerințe",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-10-16",
-      "num": "10",
+      "id": "cap-11",
       "title": "10. DEPRINDERILE ȘI PRICEPERILE MOTRICE",
-      "subs": [
-        "10.1. Deprinderile motrice",
-        "DEFINITIE",
-        "Caracteristici",
-        "Etapele formării deprinderilor motrice, principalele lor obiective SI Caracteristici ale exersării (metodele de instruire) (Gh.Cârstea,2000)"
+      "items": [
+        {
+          "id": "cap-11-sub-001",
+          "title": "10.1. Deprinderile motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-002",
+          "title": "DEFINITIE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-003",
+          "title": "Caracteristici",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-004",
+          "title": "Etapele formării deprinderilor motrice, principalele lor obiective SI Caracteristici ale exersării (metodele de instruire) (Gh.Cârstea,2000)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-005",
+          "title": "1. Etapa inițierii în bazele tehnice de execuție a deprinderii motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-006",
+          "title": "2. Etapa consolidării deprinderii motric",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-007",
+          "title": "3. Etapa perfecționării deprinderii motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-008",
+          "title": "Tipurile sau categoriile de deprinderi motrice - se pot stabili după mai multe criterii",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-009",
+          "title": "După nivelul automatizării",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-010",
+          "title": "După finalitatea folosirii",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-011",
+          "title": "După nivelul participării sistemului nervos la formarea și valorificarea deprinderilor",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-012",
+          "title": "Transferul și interferența în procesul de formare a deprinderilor",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-013",
+          "title": "Transfer, influența pozitivă a deprinderii vechi asupra celei noi",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-014",
+          "title": "Interferență, influența negativă, când procesul nou este împiedicat de cel vechi",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-015",
+          "title": "Slăbirea și stingerea deprinderilor motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-016",
+          "title": "DEPRINDERI MOTRICE DE BAZĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-017",
+          "title": "MERSUL",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-018",
+          "title": "ALERGAREA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-019",
+          "title": "SĂRITURA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-020",
+          "title": "ARUNCAREA ȘI PRINDEREA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-021",
+          "title": "DEPRINDERI MOTRICE APLICATIV-UTILITARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-022",
+          "title": "TÂRÂREA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-023",
+          "title": "CĂȚĂRARE/ESCALADARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-024",
+          "title": "TRACȚIUNE-ÎMPINGERE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-025",
+          "title": "RIDICARE ȘI TRANSPORT DE GREUTĂȚI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-026",
+          "title": "ECHILIBRUL",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-027",
+          "title": "PARCURSURILE APLICATIV- UTILITARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-028",
+          "title": "DEFINIȚIE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-029",
+          "title": "CARACTERISTICI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-030",
+          "title": "CERINȚE ORGANIZATORICE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-031",
+          "title": "CERINȚE METODICE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-032",
+          "title": "POSIBILITĂȚI DE DOZARE PRIN REGLAREA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-033",
+          "title": "PROCEDEELE DE ORGANIZARE A PARCURSURILOR",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-034",
+          "title": "LOCUL PARCURSURILOR APLICATIVE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-035",
+          "title": "Relatia intre priceperi motrice elementare, deprinderi motrice si priceperi motrice complexe",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-036",
+          "title": "10.2. PRICEPERILE motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-037",
+          "title": "DEFINITIE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-038",
+          "title": "Caracteristici",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-039",
+          "title": "Clasificare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-11-sub-040",
+          "title": "factori",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-1-17",
-      "num": "1",
-      "title": "1. Etapa inițierii în bazele tehnice de execuție a deprinderii motrice",
-      "subs": []
-    },
-    {
-      "id": "cap-2-18",
-      "num": "2",
-      "title": "2. Etapa consolidării deprinderii motric",
-      "subs": []
-    },
-    {
-      "id": "cap-3-19",
-      "num": "3",
-      "title": "3. Etapa perfecționării deprinderii motrice",
-      "subs": [
-        "Tipurile sau categoriile de deprinderi motrice - se pot stabili după mai multe criterii",
-        "După nivelul automatizării",
-        "După finalitatea folosirii",
-        "După nivelul participării sistemului nervos la formarea și valorificarea deprinderilor",
-        "Transferul și interferența în procesul de formare a deprinderilor",
-        "Transfer, influența pozitivă a deprinderii vechi asupra celei noi",
-        "Interferență, influența negativă, când procesul nou este împiedicat de cel vechi",
-        "Slăbirea și stingerea deprinderilor motrice",
-        "DEPRINDERI MOTRICE DE BAZĂ",
-        "MERSUL",
-        "ALERGAREA",
-        "SĂRITURA",
-        "ARUNCAREA ȘI PRINDEREA",
-        "DEPRINDERI MOTRICE APLICATIV-UTILITARE",
-        "TÂRÂREA",
-        "CĂȚĂRARE/ESCALADARE",
-        "TRACȚIUNE-ÎMPINGERE",
-        "RIDICARE ȘI TRANSPORT DE GREUTĂȚI",
-        "ECHILIBRUL",
-        "PARCURSURILE APLICATIV- UTILITARE",
-        "DEFINIȚIE",
-        "CARACTERISTICI",
-        "CERINȚE ORGANIZATORICE",
-        "CERINȚE METODICE",
-        "POSIBILITĂȚI DE DOZARE PRIN REGLAREA",
-        "PROCEDEELE DE ORGANIZARE A PARCURSURILOR",
-        "LOCUL PARCURSURILOR APLICATIVE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
-        "Relatia intre priceperi motrice elementare, deprinderi motrice si priceperi motrice complexe",
-        "10.2. PRICEPERILE motrice",
-        "DEFINITIE",
-        "Caracteristici",
-        "Clasificare",
-        "factori"
-      ]
-    },
-    {
-      "id": "cap-11-20",
-      "num": "11",
+      "id": "cap-12",
       "title": "11. APTITUDINILE/ CALITĂȚILE MOTRICE",
-      "subs": [
-        "DEFINITIE",
-        "Dezvoltarea calităților motrice – rol și importanță",
-        "11.1. VITEZA",
-        "Definiție",
-        "Forme de manifestare",
-        "a) Viteza de reacție",
-        "b) Viteza de execuție",
-        "c) Viteza de repetiție(frecvența mișcărilor)",
-        "d) Viteza de deplasare",
-        "e) Viteza de accelerare",
-        "f) Viteza in regimul altor calități motrice",
-        "Factori ce condiționează viteza",
-        "Factorul nervos",
-        "Factorul muscular",
-        "Factor osos",
-        "Factorul psihic",
-        "Factorul motric",
-        "Procedee metodice de dezvoltare – educare a vitezei",
-        "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV V.",
-        "Cerințe în instruire",
-        "11.2. CAPACITĂȚILE COORDINATIVE (ÎNDEMÂNAREA)",
-        "Definiție",
-        "elemente componente",
-        "Forme de manifestare a capacităților coordinative",
-        "Factorii de condiționare a capacităților coordinaative",
-        "Procedee metodice de dezvoltare-educare a indemanarii",
-        "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV. INDEMANARII",
-        "Cerințe în instruire",
-        "11.3 FORȚA",
-        "Definiție",
-        "FORMELE DE MANIFESTARE ALE FORȚEI",
-        "FACTORI CE CONDIȚIONEAZĂ FORȚA",
-        "PROCEDEE METODICE DE DEZVOLTARE- EDUCARE A FORTEI"
+      "items": [
+        {
+          "id": "cap-12-sub-001",
+          "title": "DEFINITIE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-002",
+          "title": "Dezvoltarea calităților motrice – rol și importanță",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-003",
+          "title": "11.1. VITEZA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-004",
+          "title": "Definiție",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-005",
+          "title": "Forme de manifestare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-006",
+          "title": "a) Viteza de reacție",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-007",
+          "title": "b) Viteza de execuție",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-008",
+          "title": "c) Viteza de repetiție(frecvența mișcărilor)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-009",
+          "title": "d) Viteza de deplasare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-010",
+          "title": "e) Viteza de accelerare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-011",
+          "title": "f) Viteza in regimul altor calități motrice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-012",
+          "title": "Factori ce condiționează viteza",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-013",
+          "title": "Factorul nervos",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-014",
+          "title": "Factorul muscular",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-015",
+          "title": "Factor osos",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-016",
+          "title": "Factorul psihic",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-017",
+          "title": "Factorul motric",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-018",
+          "title": "Procedee metodice de dezvoltare – educare a vitezei",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-019",
+          "title": "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV V.",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-020",
+          "title": "Cerințe în instruire",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-021",
+          "title": "11.2. CAPACITĂȚILE COORDINATIVE (ÎNDEMÂNAREA)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-022",
+          "title": "Definiție",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-023",
+          "title": "elemente componente",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-024",
+          "title": "Forme de manifestare a capacităților coordinative",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-025",
+          "title": "Factorii de condiționare a capacităților coordinaative",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-026",
+          "title": "Procedee metodice de dezvoltare-educare a indemanarii",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-027",
+          "title": "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV. INDEMANARII",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-028",
+          "title": "Cerințe în instruire",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-029",
+          "title": "11.3 FORȚA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-030",
+          "title": "Definiție",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-031",
+          "title": "FORMELE DE MANIFESTARE ALE FORȚEI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-032",
+          "title": "FACTORI CE CONDIȚIONEAZĂ FORȚA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-033",
+          "title": "PROCEDEE METODICE DE DEZVOLTARE- EDUCARE A FORTEI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-034",
+          "title": "1. Procedeul „ cu greutăți” ( inclusiv propriul corp)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-035",
+          "title": "2. Procedeul în circuit",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-036",
+          "title": "3. Procedeul izometriei",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-037",
+          "title": "4. Procedeul Power – Trening",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-038",
+          "title": "5. Procedeul contracțiilor musculare izotonice intense și rapide",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-039",
+          "title": "6. Procedeul eforturilor repetate până la refuz",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-040",
+          "title": "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV. F.",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-041",
+          "title": "Cerințe în instruire",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-042",
+          "title": "11.4 REZISTENȚA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-043",
+          "title": "Definiție",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-044",
+          "title": "Forme de manifestare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-045",
+          "title": "Factorii de condiționare ai rezistenței (A.Dragnea)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-046",
+          "title": "Procedee metodice de dezvoltare- educare a rezistentei",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-047",
+          "title": "Cerințe în instruire",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-048",
+          "title": "Cerinte ce trebuie avute in vedere când prin jocul sportiv se urmărește educarea rezistenței",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-049",
+          "title": "Principii",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-050",
+          "title": "Rolul respirației în educarea rezistenței",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-051",
+          "title": "11.5. SUPLEȚEA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-052",
+          "title": "DEFINIȚIE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-053",
+          "title": "Formele de manifestare ale supleței",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-054",
+          "title": "Factori de condiționare ai supleței",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-055",
+          "title": "Metodica dezvoltării supleței in educatie fizica",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-056",
+          "title": "Metode, procedee metodice și mijloace pentru dezvoltarea supleței",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-12-sub-057",
+          "title": "Cerințe in instruire",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-1-21",
-      "num": "1",
-      "title": "1. Procedeul „ cu greutăți” ( inclusiv propriul corp)",
-      "subs": []
-    },
-    {
-      "id": "cap-2-22",
-      "num": "2",
-      "title": "2. Procedeul în circuit",
-      "subs": []
-    },
-    {
-      "id": "cap-3-23",
-      "num": "3",
-      "title": "3. Procedeul izometriei",
-      "subs": []
-    },
-    {
-      "id": "cap-4-24",
-      "num": "4",
-      "title": "4. Procedeul Power – Trening",
-      "subs": []
-    },
-    {
-      "id": "cap-5-25",
-      "num": "5",
-      "title": "5. Procedeul contracțiilor musculare izotonice intense și rapide",
-      "subs": []
-    },
-    {
-      "id": "cap-6-26",
-      "num": "6",
-      "title": "6. Procedeul eforturilor repetate până la refuz",
-      "subs": [
-        "EXEMPLE DE EXERCIȚII SI PROCEDEUL METODIC APLICAT IN DEZV. F.",
-        "Cerințe în instruire",
-        "11.4 REZISTENȚA",
-        "Definiție",
-        "Forme de manifestare",
-        "Factorii de condiționare ai rezistenței (A.Dragnea)",
-        "Procedee metodice de dezvoltare- educare a rezistentei",
-        "Cerințe în instruire",
-        "Cerinte ce trebuie avute in vedere când prin jocul sportiv se urmărește educarea rezistenței",
-        "Principii",
-        "Rolul respirației în educarea rezistenței",
-        "11.5. SUPLEȚEA",
-        "DEFINIȚIE",
-        "Formele de manifestare ale supleței",
-        "Factori de condiționare ai supleței",
-        "Metodica dezvoltării supleței in educatie fizica",
-        "Metode, procedee metodice și mijloace pentru dezvoltarea supleței",
-        "Cerințe in instruire"
-      ]
-    },
-    {
-      "id": "cap-12-27",
-      "num": "12",
+      "id": "cap-13",
       "title": "12. EXERCIȚIUL FIZIC ȘI CELELALTE MIJLOACE ALE EDUCAȚIEI FIZICE ȘCOLARE",
-      "subs": [
-        "I. Mijloace specifice",
-        "A) exercițiul fizic-mijloc specific",
-        "DEFINITIE",
-        "CONTINUTUL EXERCIȚIULUI FIZIC",
-        "Esența conținutului fizic",
-        "Forma exercițiului fizic",
-        "Factori Pentru aprecierea formei exercițiului fizic",
-        "Relația între conținutul și forma exercițiului fizic",
-        "CLASIFICAREA EXERCITIILOR FIZICE",
-        "B) Aparatura de specialitate",
-        "c) Mijloacele si măsurile de refacere a capacității de efort a subiecților",
-        "II. Mijloace nespecifice",
-        "Conditii igienice",
-        "Factori naturali de calire",
-        "Mijloace nespecifice din domeniul audio-vizual si informatiei",
-        "Mijloace nespecifice din domeniul medical",
-        "Mijloace nespecifice imprumutate din alte laturi ale educatiei generale"
+      "items": [
+        {
+          "id": "cap-13-sub-001",
+          "title": "I. Mijloace specifice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-002",
+          "title": "A) exercițiul fizic-mijloc specific",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-003",
+          "title": "DEFINITIE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-004",
+          "title": "CONTINUTUL EXERCIȚIULUI FIZIC",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-005",
+          "title": "Esența conținutului fizic",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-006",
+          "title": "Forma exercițiului fizic",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-007",
+          "title": "Factori Pentru aprecierea formei exercițiului fizic",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-008",
+          "title": "Relația între conținutul și forma exercițiului fizic",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-009",
+          "title": "CLASIFICAREA EXERCITIILOR FIZICE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-010",
+          "title": "B) Aparatura de specialitate",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-011",
+          "title": "c) Mijloacele si măsurile de refacere a capacității de efort a subiecților",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-012",
+          "title": "II. Mijloace nespecifice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-013",
+          "title": "Conditii igienice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-014",
+          "title": "Factori naturali de calire",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-015",
+          "title": "Mijloace nespecifice din domeniul audio-vizual si informatiei",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-016",
+          "title": "Mijloace nespecifice din domeniul medical",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-13-sub-017",
+          "title": "Mijloace nespecifice imprumutate din alte laturi ale educatiei generale",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-13-28",
-      "num": "13",
+      "id": "cap-14",
       "title": "13. EFORTUL ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
-      "subs": []
-    },
-    {
-      "id": "cap-1-29",
-      "num": "1",
-      "title": "1. Parametrii efortului",
-      "subs": []
-    },
-    {
-      "id": "cap-2-30",
-      "num": "2",
-      "title": "2. Dinamica efortului în lecția de educație fizică",
-      "subs": []
-    },
-    {
-      "id": "cap-3-31",
-      "num": "3",
-      "title": "3. Dirijarea efortului în lecția de educație fizică",
-      "subs": [
-        "Modalitățile principale de dirijare a efortului în lecție"
+      "items": [
+        {
+          "id": "cap-14-sub-001",
+          "title": "1. Parametrii efortului",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-002",
+          "title": "2. Dinamica efortului în lecția de educație fizică",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-003",
+          "title": "3. Dirijarea efortului în lecția de educație fizică",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-004",
+          "title": "Modalitățile principale de dirijare a efortului în lecție",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-005",
+          "title": "4. Reglarea efortului în lecția de educație fizică",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-006",
+          "title": "5. Densitatea in lectia de educatie fizica",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-007",
+          "title": "Tipuri (forme)de densitate și criteriile corespunzătoare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-008",
+          "title": "Cauzele care duc la o slaba densitate sunt",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-009",
+          "title": "Masuri pentru imbunatatirea densitatii",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-010",
+          "title": "6. Oboseala",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-14-sub-011",
+          "title": "7. Odihna",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-4-32",
-      "num": "4",
-      "title": "4. Reglarea efortului în lecția de educație fizică",
-      "subs": []
-    },
-    {
-      "id": "cap-5-33",
-      "num": "5",
-      "title": "5. Densitatea in lectia de educatie fizica",
-      "subs": [
-        "Tipuri (forme)de densitate și criteriile corespunzătoare",
-        "Cauzele care duc la o slaba densitate sunt",
-        "Masuri pentru imbunatatirea densitatii"
-      ]
-    },
-    {
-      "id": "cap-6-34",
-      "num": "6",
-      "title": "6. Oboseala",
-      "subs": []
-    },
-    {
-      "id": "cap-7-35",
-      "num": "7",
-      "title": "7. Odihna",
-      "subs": []
-    },
-    {
-      "id": "cap-14-36",
-      "num": "14",
+      "id": "cap-15",
       "title": "14. STATUTUL ȘI ROLUL PROFESORULUI DE EDUCAȚIE FIZICĂ ȘI SPORT",
-      "subs": [
-        "Statutul",
-        "Rolul",
-        "14.1 Competența profesională a profesorului de educație fizică",
-        "14.2. Aptitudinea pedagogică",
-        "Aptitudini ale profesiei de cadru didactic- aptitudini transpuse pe specialitatea activităților corporale",
-        "14.3. Autonomia și creativitatea profesională",
-        "14.3.1. Autonomia profesională",
-        "14.3.2. Creativitatea profesională"
+      "items": [
+        {
+          "id": "cap-15-sub-001",
+          "title": "Statutul",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-15-sub-002",
+          "title": "Rolul",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-15-sub-003",
+          "title": "14.1 Competența profesională a profesorului de educație fizică",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-15-sub-004",
+          "title": "14.2. Aptitudinea pedagogică",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-15-sub-005",
+          "title": "Aptitudini ale profesiei de cadru didactic- aptitudini transpuse pe specialitatea activităților corporale",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-15-sub-006",
+          "title": "14.3. Autonomia și creativitatea profesională",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-15-sub-007",
+          "title": "14.3.1. Autonomia profesională",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-15-sub-008",
+          "title": "14.3.2. Creativitatea profesională",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-15-37",
-      "num": "15",
+      "id": "cap-16",
       "title": "15. LECȚIA DE EDUCAȚIE FIZICĂ – ASPECTE TEORETICE",
-      "subs": [
-        "Caracteristicile lectiei de educatie fizica",
-        "Cerintele didactice generale a lectiei de educatie fizica",
-        "CONȚINUTUL LECȚIEI DE EDUCAȚIE FIZICĂ",
-        "I. TIPOLOGIE(clasificarea LECTIIIILOR DE EFS)",
-        "II. STRUCTURA LECTIEI DE EDUCATIE FIZICA",
-        "VERIGILE, OBIECTIVELE CONȚINUTUL ELEMENTELOR DE STRUCTURĂ ALE LECȚIEI DE EDUCAȚIE FIZICĂ si formatiile de lucru"
+      "items": [
+        {
+          "id": "cap-16-sub-001",
+          "title": "Caracteristicile lectiei de educatie fizica",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-002",
+          "title": "Cerintele didactice generale a lectiei de educatie fizica",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-003",
+          "title": "CONȚINUTUL LECȚIEI DE EDUCAȚIE FIZICĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-004",
+          "title": "I. TIPOLOGIE(clasificarea LECTIIIILOR DE EFS)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-005",
+          "title": "II. STRUCTURA LECTIEI DE EDUCATIE FIZICA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-006",
+          "title": "VERIGILE, OBIECTIVELE CONȚINUTUL ELEMENTELOR DE STRUCTURĂ ALE LECȚIEI DE EDUCAȚIE FIZICĂ si formatiile de lucru",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-007",
+          "title": "1. Organizarea colectivului de elevi 1-5 min",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-008",
+          "title": "2. Pregătirea organismului pentru efort 4-7 min",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-009",
+          "title": "3. Influențarea selectivă a aparatului locomotor 8-10 min",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-010",
+          "title": "4. Dezvoltarea calităților motrice viteza sau îndemânarea 7-10 min",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-011",
+          "title": "5. Însușirea, consolidarea, perfecționarea sau verificarea deprinderilor și-sau priceperilor motrice 10-20 min",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-012",
+          "title": "6. Dezvoltarea calităților motrice forța sau rezistența 5-10 min",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-013",
+          "title": "7. Revenirea organismului după efort 3-4 min",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-014",
+          "title": "8. Aprecieri și recomandări 1-2 min",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-015",
+          "title": "Reusita lectiei de efs",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-016",
+          "title": "ORGANIZAREA ACTIVITĂȚII ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-017",
+          "title": "1. METODELE ȘI PROCEDEELE DE ORGANIZARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-018",
+          "title": "1. organizare materială",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-019",
+          "title": "2. organizarea colectivului de elevi",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-020",
+          "title": "3. organizarea exersării",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-021",
+          "title": "Metoda frontală",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-022",
+          "title": "Metoda lucrului pe grupe",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-023",
+          "title": "Metoda lucrului la stații pe bandă rulantă",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-024",
+          "title": "Metoda lucrului în circuit",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-025",
+          "title": "Procedeul individual",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-026",
+          "title": "2. CONDUCEREA CLASEI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-027",
+          "title": "PLASAMENTUL PROFESORULUI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-028",
+          "title": "REZOLVAREA SITUAȚIILOR DE INDISCIPLINĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-029",
+          "title": "3. MOTIVAREA ELEVILOR PENTRU PARTICIPAREA LA LECȚII",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-030",
+          "title": "4. PARTICULARITĂȚI ALE LECȚIEI DE EDUCAȚIE FIZICA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-031",
+          "title": "1. Particularități ale lecției de educație fizică în învățământul primar",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-032",
+          "title": "2. Particularitățile lecției de educație fizică în învățământul gimnazial",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-033",
+          "title": "3. Particularitățile lecției de educație fizică în învățământul liceal",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-034",
+          "title": "4. Particularitățile ale lecției desfășurate în AER LIBER pe timp friguros( sezon rece)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-16-sub-035",
+          "title": "5. Particularitățile ale lecției desfășurată în spații improvizate din INTERIOR, pe timp friguros( sezon rece)",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-1-38",
-      "num": "1",
-      "title": "1. Organizarea colectivului de elevi 1-5 min",
-      "subs": []
-    },
-    {
-      "id": "cap-2-39",
-      "num": "2",
-      "title": "2. Pregătirea organismului pentru efort 4-7 min",
-      "subs": []
-    },
-    {
-      "id": "cap-3-40",
-      "num": "3",
-      "title": "3. Influențarea selectivă a aparatului locomotor 8-10 min",
-      "subs": []
-    },
-    {
-      "id": "cap-4-41",
-      "num": "4",
-      "title": "4. Dezvoltarea calităților motrice viteza sau îndemânarea 7-10 min",
-      "subs": []
-    },
-    {
-      "id": "cap-5-42",
-      "num": "5",
-      "title": "5. Însușirea, consolidarea, perfecționarea sau verificarea deprinderilor și-sau priceperilor motrice 10-20 min",
-      "subs": []
-    },
-    {
-      "id": "cap-6-43",
-      "num": "6",
-      "title": "6. Dezvoltarea calităților motrice forța sau rezistența 5-10 min",
-      "subs": []
-    },
-    {
-      "id": "cap-7-44",
-      "num": "7",
-      "title": "7. Revenirea organismului după efort 3-4 min",
-      "subs": []
-    },
-    {
-      "id": "cap-8-45",
-      "num": "8",
-      "title": "8. Aprecieri și recomandări 1-2 min",
-      "subs": [
-        "Reusita lectiei de efs",
-        "ORGANIZAREA ACTIVITĂȚII ÎN LECȚIA DE EDUCAȚIE FIZICĂ"
-      ]
-    },
-    {
-      "id": "cap-1-46",
-      "num": "1",
-      "title": "1. METODELE ȘI PROCEDEELE DE ORGANIZARE",
-      "subs": []
-    },
-    {
-      "id": "cap-1-47",
-      "num": "1",
-      "title": "1. organizare materială",
-      "subs": []
-    },
-    {
-      "id": "cap-2-48",
-      "num": "2",
-      "title": "2. organizarea colectivului de elevi",
-      "subs": []
-    },
-    {
-      "id": "cap-3-49",
-      "num": "3",
-      "title": "3. organizarea exersării",
-      "subs": [
-        "Metoda frontală",
-        "Metoda lucrului pe grupe",
-        "Metoda lucrului la stații pe bandă rulantă",
-        "Metoda lucrului în circuit",
-        "Procedeul individual"
-      ]
-    },
-    {
-      "id": "cap-2-50",
-      "num": "2",
-      "title": "2. CONDUCEREA CLASEI",
-      "subs": [
-        "PLASAMENTUL PROFESORULUI",
-        "REZOLVAREA SITUAȚIILOR DE INDISCIPLINĂ"
-      ]
-    },
-    {
-      "id": "cap-3-51",
-      "num": "3",
-      "title": "3. MOTIVAREA ELEVILOR PENTRU PARTICIPAREA LA LECȚII",
-      "subs": []
-    },
-    {
-      "id": "cap-4-52",
-      "num": "4",
-      "title": "4. PARTICULARITĂȚI ALE LECȚIEI DE EDUCAȚIE FIZICA",
-      "subs": []
-    },
-    {
-      "id": "cap-1-53",
-      "num": "1",
-      "title": "1. Particularități ale lecției de educație fizică în învățământul primar",
-      "subs": []
-    },
-    {
-      "id": "cap-2-54",
-      "num": "2",
-      "title": "2. Particularitățile lecției de educație fizică în învățământul gimnazial",
-      "subs": []
-    },
-    {
-      "id": "cap-3-55",
-      "num": "3",
-      "title": "3. Particularitățile lecției de educație fizică în învățământul liceal",
-      "subs": []
-    },
-    {
-      "id": "cap-4-56",
-      "num": "4",
-      "title": "4. Particularitățile ale lecției desfășurate în AER LIBER pe timp friguros( sezon rece)",
-      "subs": []
-    },
-    {
-      "id": "cap-5-57",
-      "num": "5",
-      "title": "5. Particularitățile ale lecției desfășurată în spații improvizate din INTERIOR, pe timp friguros( sezon rece)",
-      "subs": []
-    },
-    {
-      "id": "cap-16-58",
-      "num": "16",
+      "id": "cap-17",
       "title": "16. PRINCIPIILE DIDACTICE (DE INSTRUIRE)",
-      "subs": []
+      "items": [
+        {
+          "id": "cap-17-sub-001",
+          "title": "1. PRINCIPIUL INTUIȚIEI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-17-sub-002",
+          "title": "2. PRINCIPIUL PARTICIPĂRII ACTIVE ȘI CONȘTIENTE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-17-sub-003",
+          "title": "3. PRINCIPIUL ACCESIBILITĂȚII",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-17-sub-004",
+          "title": "4. PRINCIPIUL SISTEMATIZĂRII ȘI CONTINUITĂȚII",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-17-sub-005",
+          "title": "5. PRINCIPIUL ÎNSUȘIRII TEMEINICE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-17-sub-006",
+          "title": "6. Principiul legării instruirii de cerințele activității practice (MODELARII)",
+          "code": null,
+          "status": "in_pregatire"
+        }
+      ]
     },
     {
-      "id": "cap-1-59",
-      "num": "1",
-      "title": "1. PRINCIPIUL INTUIȚIEI",
-      "subs": []
-    },
-    {
-      "id": "cap-2-60",
-      "num": "2",
-      "title": "2. PRINCIPIUL PARTICIPĂRII ACTIVE ȘI CONȘTIENTE",
-      "subs": []
-    },
-    {
-      "id": "cap-3-61",
-      "num": "3",
-      "title": "3. PRINCIPIUL ACCESIBILITĂȚII",
-      "subs": []
-    },
-    {
-      "id": "cap-4-62",
-      "num": "4",
-      "title": "4. PRINCIPIUL SISTEMATIZĂRII ȘI CONTINUITĂȚII",
-      "subs": []
-    },
-    {
-      "id": "cap-5-63",
-      "num": "5",
-      "title": "5. PRINCIPIUL ÎNSUȘIRII TEMEINICE",
-      "subs": []
-    },
-    {
-      "id": "cap-6-64",
-      "num": "6",
-      "title": "6. Principiul legării instruirii de cerințele activității practice (MODELARII)",
-      "subs": []
-    },
-    {
-      "id": "cap-17-65",
-      "num": "17",
+      "id": "cap-18",
       "title": "17. METODELE DE ÎNVĂȚĂMÂNT",
-      "subs": [
-        "Conceptul de metodă de învățământ"
+      "items": [
+        {
+          "id": "cap-18-sub-001",
+          "title": "Conceptul de metodă de învățământ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-002",
+          "title": "1. Metode de instruire propriu-zisă",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-003",
+          "title": "1.1. Metode verbale",
+          "code": "1.1",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-18-sub-004",
+          "title": "a) Expunerea verbală",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-005",
+          "title": "b) Conversația",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-006",
+          "title": "c) Studiul individual",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-007",
+          "title": "d) Brain storming-ul",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-008",
+          "title": "1.2. Metodele intuitive",
+          "code": "1.2",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-18-sub-009",
+          "title": "a) Demonstrația",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-010",
+          "title": "b) Folosirea unor materiale iconografice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-011",
+          "title": "c) Observarea execuției altor subiecți",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-012",
+          "title": "1.3. Metodele practice",
+          "code": "1.3",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-18-sub-013",
+          "title": "1.3.1. Exersarea",
+          "code": "1.3",
+          "status": "disponibil"
+        },
+        {
+          "id": "cap-18-sub-014",
+          "title": "Procedee metodice de dezvoltare – educare A VITEZEI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-015",
+          "title": "Procedee metodice de dezvoltare-educare a indemanarii",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-016",
+          "title": "PROCEDEE METODICE DE DEZVOLTARE- EDUCARE A FORTEI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-017",
+          "title": "1. Procedeul „ cu greutăți” ( inclusiv propriul corp)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-018",
+          "title": "2. Procedeul în circuit",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-019",
+          "title": "3. Procedeul izometriei",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-020",
+          "title": "4. Procedeul Power – Trening",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-021",
+          "title": "5. Procedeul contracțiilor musculare izotonice intense și rapide",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-022",
+          "title": "6. Procedeul eforturilor repetate până la refuz",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-18-sub-023",
+          "title": "Procedee metodice de dezvoltare- educare a rezistentei",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-1-66",
-      "num": "1",
-      "title": "1. Metode de instruire propriu-zisă",
-      "subs": [
-        "1.1. Metode verbale",
-        "a) Expunerea verbală",
-        "b) Conversația",
-        "c) Studiul individual",
-        "d) Brain storming-ul",
-        "1.2. Metodele intuitive",
-        "a) Demonstrația",
-        "b) Folosirea unor materiale iconografice",
-        "c) Observarea execuției altor subiecți",
-        "1.3. Metodele practice",
-        "1.3.1. Exersarea",
-        "Procedee metodice de dezvoltare – educare A VITEZEI",
-        "Procedee metodice de dezvoltare-educare a indemanarii",
-        "PROCEDEE METODICE DE DEZVOLTARE- EDUCARE A FORTEI"
-      ]
-    },
-    {
-      "id": "cap-1-67",
-      "num": "1",
-      "title": "1. Procedeul „ cu greutăți” ( inclusiv propriul corp)",
-      "subs": []
-    },
-    {
-      "id": "cap-2-68",
-      "num": "2",
-      "title": "2. Procedeul în circuit",
-      "subs": []
-    },
-    {
-      "id": "cap-3-69",
-      "num": "3",
-      "title": "3. Procedeul izometriei",
-      "subs": []
-    },
-    {
-      "id": "cap-4-70",
-      "num": "4",
-      "title": "4. Procedeul Power – Trening",
-      "subs": []
-    },
-    {
-      "id": "cap-5-71",
-      "num": "5",
-      "title": "5. Procedeul contracțiilor musculare izotonice intense și rapide",
-      "subs": []
-    },
-    {
-      "id": "cap-6-72",
-      "num": "6",
-      "title": "6. Procedeul eforturilor repetate până la refuz",
-      "subs": [
-        "Procedee metodice de dezvoltare- educare a rezistentei"
-      ]
-    },
-    {
-      "id": "cap-18-73",
-      "num": "18",
+      "id": "cap-19",
       "title": "18. PROIECTAREA ACTIVITĂȚII DIDACTICE LA DISCIPLINA EDUCAȚIE FIZICĂ",
-      "subs": [
-        "18.1. PROIECTAREA DIDACTICĂ",
-        "ETAPELE PROIECTĂRII DIDACTICE",
-        "cerinte pt planificarea activitatii didactice",
-        "18.1.2 Planul tematic anual (EȘALONAREA ANUALĂ a unitatii de invatare)",
-        "Etape și cerințe pentru realizarea eșalonării anuale a unităților de învățare",
-        "Teme abordate intr-o lectie",
-        "18.1.3 Planul calendaristic semestrial",
-        "18.1.4 UNITATEA DE ÎNVĂȚARE",
-        "18.1.5 PROIECTUL DIDACTIC",
-        "Algoritmul procedural pentru proiectarea lecției pe baza unor întrebări(dupa Jinga I.)",
-        "ETAPA I - CE VOI FACE ?",
-        "ETAPA A II-A - CU CE VOI FACE ?",
-        "ETAPA A III-A - CUM VOI FACE ?",
-        "ETAPA A IV-A- CUM VOI ȘTI DACĂ CEEA CE TREBUIA FĂCUT A FOST REALIZAT ?",
-        "Acțiunea \"operația\" I.",
-        "REGULI PENTRU FORMULAREA OBIECTIVELOR OPERAȚIONALE",
-        "Acțiunea \"operația\" a II-a",
-        "Acțiunea\"operați\" a III-a"
+      "items": [
+        {
+          "id": "cap-19-sub-001",
+          "title": "18.1. PROIECTAREA DIDACTICĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-002",
+          "title": "ETAPELE PROIECTĂRII DIDACTICE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-003",
+          "title": "cerinte pt planificarea activitatii didactice",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-004",
+          "title": "18.1.2 Planul tematic anual (EȘALONAREA ANUALĂ a unitatii de invatare)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-005",
+          "title": "Etape și cerințe pentru realizarea eșalonării anuale a unităților de învățare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-006",
+          "title": "Teme abordate intr-o lectie",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-007",
+          "title": "18.1.3 Planul calendaristic semestrial",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-008",
+          "title": "18.1.4 UNITATEA DE ÎNVĂȚARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-009",
+          "title": "18.1.5 PROIECTUL DIDACTIC",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-010",
+          "title": "Algoritmul procedural pentru proiectarea lecției pe baza unor întrebări(dupa Jinga I.)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-011",
+          "title": "ETAPA I - CE VOI FACE ?",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-012",
+          "title": "ETAPA A II-A - CU CE VOI FACE ?",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-013",
+          "title": "ETAPA A III-A - CUM VOI FACE ?",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-014",
+          "title": "ETAPA A IV-A- CUM VOI ȘTI DACĂ CEEA CE TREBUIA FĂCUT A FOST REALIZAT ?",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-015",
+          "title": "Acțiunea \"operația\" I.",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-016",
+          "title": "REGULI PENTRU FORMULAREA OBIECTIVELOR OPERAȚIONALE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-017",
+          "title": "Acțiunea \"operația\" a II-a",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-19-sub-018",
+          "title": "Acțiunea\"operați\" a III-a",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-19-74",
-      "num": "19",
+      "id": "cap-20",
       "title": "19. EVIDENȚA ÎN DOMENIUL EDUCAȚIEI FIZICE ȘCOLARE",
-      "subs": [
-        "Tipuri (forme)de evidență",
-        "Documente de evidență"
+      "items": [
+        {
+          "id": "cap-20-sub-001",
+          "title": "Tipuri (forme)de evidență",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-20-sub-002",
+          "title": "Documente de evidență",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-20-75",
-      "num": "20",
+      "id": "cap-21",
       "title": "20. EVALUAREA LA DISCIPLINA EDUCAȚIE FIZICĂ",
-      "subs": [
-        "funcțiile evaluării",
-        "Tipologia evaluării se poate analiza după mai multe criterii",
-        "Conținutul evaluării",
-        "Functiile notarii"
+      "items": [
+        {
+          "id": "cap-21-sub-001",
+          "title": "funcțiile evaluării",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-002",
+          "title": "Tipologia evaluării se poate analiza după mai multe criterii",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-003",
+          "title": "Conținutul evaluării",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-004",
+          "title": "Functiile notarii",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-005",
+          "title": "1. Criteriile de evaluare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-006",
+          "title": "Metode de evaluare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-007",
+          "title": "A. Metode de verificare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-008",
+          "title": "b. Metode de apreciere și notare sau acordare de calificative",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-009",
+          "title": "SISTEMUL NATIONAL DE EVALUARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-010",
+          "title": "Metodologia de aplicare a SISTEMULui NATIONAL DE EVALUARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-011",
+          "title": "Modalități de aplicare a sistemului de evaluare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-012",
+          "title": "Calitatea motrică – forța",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-013",
+          "title": "Calitatea motrică – viteza",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-014",
+          "title": "La gimnastică",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-015",
+          "title": "La gimnastică acrobatică notarea se face astfel",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-016",
+          "title": "La jocurile sportive",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-017",
+          "title": "Notarea elevilor se realizează astfel",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-018",
+          "title": "DESCRIEREA PROBELOR ce se vor evalua",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-21-sub-019",
+          "title": "Factorii perturbatori ai aprecierilor (NOTARILOR)",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-1-76",
-      "num": "1",
-      "title": "1. Criteriile de evaluare",
-      "subs": [
-        "Metode de evaluare",
-        "A. Metode de verificare",
-        "b. Metode de apreciere și notare sau acordare de calificative",
-        "SISTEMUL NATIONAL DE EVALUARE",
-        "Metodologia de aplicare a SISTEMULui NATIONAL DE EVALUARE",
-        "Modalități de aplicare a sistemului de evaluare",
-        "Calitatea motrică – forța",
-        "Calitatea motrică – viteza",
-        "La gimnastică",
-        "La gimnastică acrobatică notarea se face astfel",
-        "La jocurile sportive",
-        "Notarea elevilor se realizează astfel",
-        "DESCRIEREA PROBELOR ce se vor evalua",
-        "Factorii perturbatori ai aprecierilor (NOTARILOR)"
-      ]
-    },
-    {
-      "id": "cap-21-77",
-      "num": "21",
+      "id": "cap-22",
       "title": "21. COMPONENTELE CURRICULUMU-LUI NAȚIONAL",
-      "subs": [
-        "Conceptul de curriculum",
-        "Componentele Curriculum-ul Național",
-        "concept",
-        "TIPURI DE CURRICULUM",
-        "DOCUMENTE CURRICULARE",
-        "PLANURI – CADRU DE ÎNVĂȚĂMÂNT",
-        "ARIA CURRICULARĂ",
-        "TRUNCHI COMUN",
-        "CICLURILE CURRICULARE",
-        "PROGRAMA ȘCOLARĂ",
-        "CARACTERISITICI",
-        "Eficiența procesului de predare-învățare în educație fizică este condiționată de",
-        "STRUCTURA PROGRAMEI ȘCOLARE",
-        "a. Obiective de referință (specifice)",
-        "b. Activitățile de învățare",
-        "c. Conținuturile instruirii",
-        "d. Standardele curriculare de performanță",
-        "CONTINUTUL PROGRAMEI ȘCOLARE",
-        "I. Finalitățile educaționale în ÎNVĂȚĂMÂNTUL PRIMAR",
-        "Cicluri curriculare",
-        "Obiectivele cadru",
-        "Obiective de referință sunt specifice fiecărei clase",
-        "II. CONȚINUTUL PROGRAMEI",
-        "III. FORMELE DE ORGANIZARE A ACTIVITĂȚII DE E.F. ÎN CICLUL PRIMAR",
-        "STANDARDE CURRICULARE DE PERFORMANȚĂ pentru învățământul primar",
-        "I. STRUCTURA CURRICULUMULUI ÎN ÎNVĂȚĂMÂNTUL GIMNAZIAL",
-        "II. FINALITĂȚILE ÎNVĂȚĂMÂNTULUI GIMNAZIAL",
-        "Obiective cadru",
-        "Obiective de referință (specifice)",
-        "III. CONȚINUTURILE INSTRUIRII",
-        "IV. Standardele curriculare de performanță",
-        "V. FORME DE ORGANIZARE ALE ACTIVITĂȚII",
-        "I. STRUCTURA CURRICULUMULUI ÎN ÎNVĂȚĂMÂNTUL LICEAL",
-        "TIPURI DE C.D.S.",
-        "OPȚIONALUL DE APROFUNDARE",
-        "OPȚIONALUL DE EXTINDERE",
-        "OPȚIONALUL CA DISCIPLINĂ NOUĂ",
-        "OPȚIONALUL INTEGRAT",
-        "PROGRAMA PENTRU OPȚIONAL",
-        "PENTRU CLASA a-IX-a",
-        "PENTRU CLASELE a- X-a -a-XII-a",
-        "II. FINALITĂȚILE LICEULUI",
-        "III. cicluri curriculare (liceu)"
+      "items": [
+        {
+          "id": "cap-22-sub-001",
+          "title": "Conceptul de curriculum",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-002",
+          "title": "Componentele Curriculum-ul Național",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-003",
+          "title": "concept",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-004",
+          "title": "TIPURI DE CURRICULUM",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-005",
+          "title": "DOCUMENTE CURRICULARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-006",
+          "title": "PLANURI – CADRU DE ÎNVĂȚĂMÂNT",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-007",
+          "title": "ARIA CURRICULARĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-008",
+          "title": "TRUNCHI COMUN",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-009",
+          "title": "CICLURILE CURRICULARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-010",
+          "title": "PROGRAMA ȘCOLARĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-011",
+          "title": "CARACTERISITICI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-012",
+          "title": "Eficiența procesului de predare-învățare în educație fizică este condiționată de",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-013",
+          "title": "STRUCTURA PROGRAMEI ȘCOLARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-014",
+          "title": "a. Obiective de referință (specifice)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-015",
+          "title": "b. Activitățile de învățare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-016",
+          "title": "c. Conținuturile instruirii",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-017",
+          "title": "d. Standardele curriculare de performanță",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-018",
+          "title": "CONTINUTUL PROGRAMEI ȘCOLARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-019",
+          "title": "I. Finalitățile educaționale în ÎNVĂȚĂMÂNTUL PRIMAR",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-020",
+          "title": "Cicluri curriculare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-021",
+          "title": "Obiectivele cadru",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-022",
+          "title": "Obiective de referință sunt specifice fiecărei clase",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-023",
+          "title": "II. CONȚINUTUL PROGRAMEI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-024",
+          "title": "III. FORMELE DE ORGANIZARE A ACTIVITĂȚII DE E.F. ÎN CICLUL PRIMAR",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-025",
+          "title": "STANDARDE CURRICULARE DE PERFORMANȚĂ pentru învățământul primar",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-026",
+          "title": "I. STRUCTURA CURRICULUMULUI ÎN ÎNVĂȚĂMÂNTUL GIMNAZIAL",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-027",
+          "title": "II. FINALITĂȚILE ÎNVĂȚĂMÂNTULUI GIMNAZIAL",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-028",
+          "title": "Obiective cadru",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-029",
+          "title": "Obiective de referință (specifice)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-030",
+          "title": "III. CONȚINUTURILE INSTRUIRII",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-031",
+          "title": "IV. Standardele curriculare de performanță",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-032",
+          "title": "V. FORME DE ORGANIZARE ALE ACTIVITĂȚII",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-033",
+          "title": "I. STRUCTURA CURRICULUMULUI ÎN ÎNVĂȚĂMÂNTUL LICEAL",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-034",
+          "title": "TIPURI DE C.D.S.",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-035",
+          "title": "OPȚIONALUL DE APROFUNDARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-036",
+          "title": "OPȚIONALUL DE EXTINDERE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-037",
+          "title": "OPȚIONALUL CA DISCIPLINĂ NOUĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-038",
+          "title": "OPȚIONALUL INTEGRAT",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-039",
+          "title": "PROGRAMA PENTRU OPȚIONAL",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-040",
+          "title": "PENTRU CLASA a-IX-a",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-041",
+          "title": "PENTRU CLASELE a- X-a -a-XII-a",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-042",
+          "title": "II. FINALITĂȚILE LICEULUI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-22-sub-043",
+          "title": "III. cicluri curriculare (liceu)",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-24-78",
-      "num": "24",
+      "id": "cap-23",
       "title": "24. II. CURRICULUMULUI LA DECIZIA ȘCOLII, LA EFS - ELABORAREA ȘI UTILIZAREA",
-      "subs": [
-        "CURRICULUM-UL LA DECIZIA ȘCOLII CUPRINDE",
-        "Curriculum elaborat în școală care cuprinde oferta de opționale",
-        "I. CURRICULUM LA DECIZIA ȘCOLII ÎN Învățământul primar și gimnazial"
+      "items": [
+        {
+          "id": "cap-23-sub-001",
+          "title": "CURRICULUM-UL LA DECIZIA ȘCOLII CUPRINDE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-002",
+          "title": "Curriculum elaborat în școală care cuprinde oferta de opționale",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-003",
+          "title": "I. CURRICULUM LA DECIZIA ȘCOLII ÎN Învățământul primar și gimnazial",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-004",
+          "title": "1. Curriculum aprofundat",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-005",
+          "title": "2. Curriculum extins",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-006",
+          "title": "3. Opțional la nivelul disciplinei",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-007",
+          "title": "4. Opțional la nivelul ariei curriculare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-008",
+          "title": "5. Opțional la nivelul mai multor arii curriculare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-009",
+          "title": "II. CURRICULUM LA DECIZIA ȘCOLII ÎN Învățământul liceal",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-010",
+          "title": "1. Curriculum aprofundat",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-011",
+          "title": "2. Curriculum extins",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-012",
+          "title": "3. Opțional ca disciplină nouă",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-013",
+          "title": "4. Opțional integrat",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-014",
+          "title": "III. Programa de opțional",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-015",
+          "title": "IV. Măsuri pentru creșterea șanselor de acordare a orelor din C.D.S. la educație fizică",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-23-sub-016",
+          "title": "Calendarul disciplinelor opționale",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-1-79",
-      "num": "1",
-      "title": "1. Curriculum aprofundat",
-      "subs": []
-    },
-    {
-      "id": "cap-2-80",
-      "num": "2",
-      "title": "2. Curriculum extins",
-      "subs": []
-    },
-    {
-      "id": "cap-3-81",
-      "num": "3",
-      "title": "3. Opțional la nivelul disciplinei",
-      "subs": []
-    },
-    {
-      "id": "cap-4-82",
-      "num": "4",
-      "title": "4. Opțional la nivelul ariei curriculare",
-      "subs": []
-    },
-    {
-      "id": "cap-5-83",
-      "num": "5",
-      "title": "5. Opțional la nivelul mai multor arii curriculare",
-      "subs": [
-        "II. CURRICULUM LA DECIZIA ȘCOLII ÎN Învățământul liceal"
-      ]
-    },
-    {
-      "id": "cap-1-84",
-      "num": "1",
-      "title": "1. Curriculum aprofundat",
-      "subs": []
-    },
-    {
-      "id": "cap-2-85",
-      "num": "2",
-      "title": "2. Curriculum extins",
-      "subs": []
-    },
-    {
-      "id": "cap-3-86",
-      "num": "3",
-      "title": "3. Opțional ca disciplină nouă",
-      "subs": []
-    },
-    {
-      "id": "cap-4-87",
-      "num": "4",
-      "title": "4. Opțional integrat",
-      "subs": [
-        "III. Programa de opțional",
-        "IV. Măsuri pentru creșterea șanselor de acordare a orelor din C.D.S. la educație fizică",
-        "Calendarul disciplinelor opționale"
-      ]
-    },
-    {
-      "id": "cap-25-88",
-      "num": "25",
+      "id": "cap-24",
       "title": "25. LOVITURA DE ATAC PE DIRECȚIA ELANULUI(VOLEI) - ÎNSUȘIREA UNUI PROCEDEU TEHNIC DE ATAC",
-      "subs": []
+      "items": []
     },
     {
-      "id": "cap-26-89",
-      "num": "26",
+      "id": "cap-25",
       "title": "26. BLOCAJUL(volei) - ÎNSUȘIREA UNUI PROCEDEU TEHNIC DE APARARE",
-      "subs": []
+      "items": []
     },
     {
-      "id": "cap-27-90",
-      "num": "27",
+      "id": "cap-26",
       "title": "27. SĂRITURa ÎN LUNGIME CU ELAN CU 1 ½ PASI - INVATARE",
-      "subs": []
+      "items": []
     },
     {
-      "id": "cap-28-91",
-      "num": "28",
+      "id": "cap-27",
       "title": "28. EXERCIȚII, PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ",
-      "subs": []
+      "items": []
     },
     {
-      "id": "cap-29-92",
-      "num": "29",
+      "id": "cap-28",
       "title": "29. SĂRITURA CU SPRIJIN DEPĂRTAT LA CAPRA DE GIMNASTICĂ - invatare",
-      "subs": []
+      "items": []
     },
     {
-      "id": "cap-30-93",
-      "num": "30",
+      "id": "cap-29",
       "title": "30. EXERCIȚII, PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ",
-      "subs": []
+      "items": []
     },
     {
-      "id": "cap-31-94",
-      "num": "31",
+      "id": "cap-30",
       "title": "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII)",
-      "subs": []
+      "items": []
     },
     {
-      "id": "cap-33-95",
-      "num": "33",
+      "id": "cap-31",
       "title": "33. EXERCITII, PENTRU DEZVOLTAREA FIZICA ARMONIOASA, EXECUTATE LA SCARA FIXA",
-      "subs": []
+      "items": []
     },
     {
-      "id": "cap-34-96",
-      "num": "34",
+      "id": "cap-32",
       "title": "34. EXERCITII, PENTRU INVATAREA STANDULUI PE CAP DIN GHEMUIT",
-      "subs": []
+      "items": []
     },
     {
-      "id": "cap-28-97",
-      "num": "28",
+      "id": "cap-33",
       "title": "28. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ",
-      "subs": []
-    },
-    {
-      "id": "cap-2-98",
-      "num": "2",
-      "title": "2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME",
-      "subs": [
-        "Podul de jos ( din culcat dorsal )",
-        "Podul de sus, din stând depărtat",
-        "Podul din stând pe mâini",
-        "d) Sfoara înainte",
-        "e) Sfoara laterală",
-        "a) Cumpăna înainte",
-        "Cumpăna înapoi",
-        "Stând pe omoplați",
-        "Stând pe cap din ghemuit",
-        "Stând pe cap din sprijin ghemuit pe un picior, cu elan",
-        "Stând pe cap din sprijin depărtat, din forță",
-        "Stând pe mâini cu elan, din poziția stând",
-        "Stând pe mâini din forță cu plecare din sprijin depărtat",
-        "RULĂRILE",
-        "a) Rostogolire înainte DIN GHEMUIT IN GHEMUIT(cu corpul grupat )",
-        "Rostogolire înainte din săritură",
-        "Rostogolire înapoi DIN GHEMUIT IN GHEMUIT",
-        "Rostogolire înapoi cu picioarele depărtate",
-        "Rostogolire înapoi cu picioarele apropiate",
-        "Rostogolire înainte cu picioarele depărtate",
-        "Rostogoliri înapoi peste umăr ( cilindrul)",
-        "RĂSTURNĂRI",
-        "Roata laterală",
-        "METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE ATLETISM",
-        "ALergare REZISTENTA",
-        "a) Pasul alergător, lansat în tempo moderat ( pasul alergător de semifond și fond )",
-        "ALERGARE DE VITEZA",
-        "Pasul alergător de accelerare",
-        "Pasul alergător lansat de viteză",
-        "Startul de jos și lansarea de la start"
+      "items": [
+        {
+          "id": "cap-33-sub-001",
+          "title": "2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-002",
+          "title": "Podul de jos ( din culcat dorsal )",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-003",
+          "title": "Podul de sus, din stând depărtat",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-004",
+          "title": "Podul din stând pe mâini",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-005",
+          "title": "d) Sfoara înainte",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-006",
+          "title": "e) Sfoara laterală",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-007",
+          "title": "a) Cumpăna înainte",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-008",
+          "title": "Cumpăna înapoi",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-009",
+          "title": "Stând pe omoplați",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-010",
+          "title": "Stând pe cap din ghemuit",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-011",
+          "title": "Stând pe cap din sprijin ghemuit pe un picior, cu elan",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-012",
+          "title": "Stând pe cap din sprijin depărtat, din forță",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-013",
+          "title": "Stând pe mâini cu elan, din poziția stând",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-014",
+          "title": "Stând pe mâini din forță cu plecare din sprijin depărtat",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-015",
+          "title": "RULĂRILE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-016",
+          "title": "a) Rostogolire înainte DIN GHEMUIT IN GHEMUIT(cu corpul grupat )",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-017",
+          "title": "Rostogolire înainte din săritură",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-018",
+          "title": "Rostogolire înapoi DIN GHEMUIT IN GHEMUIT",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-019",
+          "title": "Rostogolire înapoi cu picioarele depărtate",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-020",
+          "title": "Rostogolire înapoi cu picioarele apropiate",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-021",
+          "title": "Rostogolire înainte cu picioarele depărtate",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-022",
+          "title": "Rostogoliri înapoi peste umăr ( cilindrul)",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-023",
+          "title": "RĂSTURNĂRI",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-024",
+          "title": "Roata laterală",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-025",
+          "title": "METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE ATLETISM",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-026",
+          "title": "ALergare REZISTENTA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-027",
+          "title": "a) Pasul alergător, lansat în tempo moderat ( pasul alergător de semifond și fond )",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-028",
+          "title": "ALERGARE DE VITEZA",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-029",
+          "title": "Pasul alergător de accelerare",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-030",
+          "title": "Pasul alergător lansat de viteză",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-031",
+          "title": "Startul de jos și lansarea de la start",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-032",
+          "title": "4. SĂRITURA ÎN LUNGIME",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-033",
+          "title": "5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOURE VENTRALĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-034",
+          "title": "6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-035",
+          "title": "GIMNASTICA ZILNICĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-036",
+          "title": "GIMNASTICA COMPENSATORIE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-037",
+          "title": "GIMNASTICA DE ÎNVIORARE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-038",
+          "title": "RECREAȚIA ORGANIZATĂ",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-039",
+          "title": "MOMENTUL DE EDUCAȚIE FIZICĂ, minutul de educație fizică",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-040",
+          "title": "ACTIVITĂȚI TURISTICE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-041",
+          "title": "ACTIVITĂȚI COMPETIȚIONALE \"PENTRU TOȚI\"",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-33-sub-042",
+          "title": "SERBĂRI",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     },
     {
-      "id": "cap-4-99",
-      "num": "4",
-      "title": "4. SĂRITURA ÎN LUNGIME",
-      "subs": []
-    },
-    {
-      "id": "cap-5-100",
-      "num": "5",
-      "title": "5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOURE VENTRALĂ",
-      "subs": []
-    },
-    {
-      "id": "cap-6-101",
-      "num": "6",
-      "title": "6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ",
-      "subs": [
-        "GIMNASTICA ZILNICĂ",
-        "GIMNASTICA COMPENSATORIE",
-        "GIMNASTICA DE ÎNVIORARE",
-        "RECREAȚIA ORGANIZATĂ",
-        "MOMENTUL DE EDUCAȚIE FIZICĂ, minutul de educație fizică",
-        "ACTIVITĂȚI TURISTICE",
-        "ACTIVITĂȚI COMPETIȚIONALE \"PENTRU TOȚI\"",
-        "SERBĂRI"
-      ]
-    },
-    {
-      "id": "cap-23-102",
-      "num": "23",
+      "id": "cap-34",
       "title": "23. JOCURILE DE MIȘCARE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
-      "subs": [
-        "SARCINILE JOCURILOR",
-        "CERINȚE METODICE GENERALE",
-        "LOCUL JOCULUI în lecția de educație fizică"
+      "items": [
+        {
+          "id": "cap-34-sub-001",
+          "title": "SARCINILE JOCURILOR",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-34-sub-002",
+          "title": "CERINȚE METODICE GENERALE",
+          "code": null,
+          "status": "in_pregatire"
+        },
+        {
+          "id": "cap-34-sub-003",
+          "title": "LOCUL JOCULUI în lecția de educație fizică",
+          "code": null,
+          "status": "in_pregatire"
+        }
       ]
     }
   ],
-  "capitol_1_1_5": [
+  "lessons_1_1_22": [
     {
       "code": "1.1",
       "title": "1.1 EDUCAȚIA FIZICĂ",
-      "theory_lines": [
+      "theory": [
         "DEFINITIE",
         "\"activitatea care valorifică sistematic ansamblul formelor de practicare a exercițiilor fizice în scopul măririi, în principal, a potențialului biologic al omului conform cerințelor sociale\".",
         "CARACTERISTICI FUNDAMENTALE:",
@@ -1281,24 +3065,20 @@ window.ITIT_ETAPA2 = {
       ],
       "flashcards": [
         {
-          "q": "<w:tblPr><w:tblStyle w:val=\"TableGrid\"/><w:tblW w:type=\"auto\" w:w=\"0\"/><w:tblLook w:firstColumn=\"1\" w:firstRow=\"1\" w:lastColumn=\"0\" w:lastRow=\"0\" w:noHBand=\"0\" w:noVBand=\"1\" w:val=\"04A0\"/></w:tblPr><w:tblGrid><w:gridCol w:w=\"4968\"/><w:gridCol w:w=\"4968\"/></w:tblGrid><w:tr><w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Față (Concept / Întrebare)",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Verso (Răspuns)"
+          "q": "Definiția educației fizice",
+          "a": "Activitatea care valorifică sistematic ansamblul formelor de practicare a exercițiilor fizice în scopul măririi, în principal, a potențialului biologic al omului conform cerințelor sociale."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Definiția educației fizice",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Activitatea care valorifică sistematic ansamblul formelor de practicare a exercițiilor fizice în scopul măririi, în principal, a potențialului biologic al omului conform cerințelor sociale."
+          "q": "Caracteristici fundamentale",
+          "a": "Fiziologică (natura exercițiilor), pedagogică (metodă), biologică (efecte), socială (organizare)."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Caracteristici fundamentale",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Fiziologică (natura exercițiilor), pedagogică (metodă), biologică (efecte), socială (organizare)."
+          "q": "Modalități de desfășurare",
+          "a": "Proces instructiv-educativ bilateral și activitate independentă."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Modalități de desfășurare",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Proces instructiv-educativ bilateral și activitate independentă."
-        },
-        {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Caracterul predominant",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Formativ (pregătire pentru viață), fără a exclude caracterul competitiv."
+          "q": "Caracterul predominant",
+          "a": "Formativ (pregătire pentru viață), fără a exclude caracterul competitiv."
         }
       ],
       "quiz": [
@@ -1322,7 +3102,7 @@ window.ITIT_ETAPA2 = {
     {
       "code": "1.2",
       "title": "1.2. SPORTUL",
-      "theory_lines": [
+      "theory": [
         "DEFINITIE",
         "Este activitatea de întrecere constituita dintr-un ansamblu de acțiuni motrice diferențiate pe ramuri de sport, desfasurata intr-un cadru instituționalizat sau independent, prin care se caută perfecționarea posibilităților morfo-funcționale si psihice, concretizate in performante obținute in competiții, ca: record, depășire proprie sau a partenerilor.",
         "Sportul este deosebit de complex, atât sub aspectul structurii cat și al funcțiilor:",
@@ -1351,24 +3131,20 @@ window.ITIT_ETAPA2 = {
       ],
       "flashcards": [
         {
-          "q": "<w:tblPr><w:tblStyle w:val=\"TableGrid\"/><w:tblW w:type=\"auto\" w:w=\"0\"/><w:tblLook w:firstColumn=\"1\" w:firstRow=\"1\" w:lastColumn=\"0\" w:lastRow=\"0\" w:noHBand=\"0\" w:noVBand=\"1\" w:val=\"04A0\"/></w:tblPr><w:tblGrid><w:gridCol w:w=\"4968\"/><w:gridCol w:w=\"4968\"/></w:tblGrid><w:tr><w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Față (Concept / Întrebare)",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Verso (Răspuns)"
+          "q": "Trăsătura fundamentală a sportului",
+          "a": "Competiția (caracter preponderent competitiv, fără a exclude caracterul formativ)."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Trăsătura fundamentală a sportului",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Competiția (caracter preponderent competitiv, fără a exclude caracterul formativ)."
+          "q": "Cele 4 subsisteme ale sportului",
+          "a": "Sportul pentru tineret, sportul pentru toți, sportul de competiție, sportul de înalt nivel (profesionist)."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Cele 4 subsisteme ale sportului",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Sportul pentru tineret, sportul pentru toți, sportul de competiție, sportul de înalt nivel (profesionist)."
+          "q": "Sporturi naționale menționate",
+          "a": "Oina și trânta."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Sporturi naționale menționate",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Oina și trânta."
-        },
-        {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Sporturi cu caracter amotric",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Șah, aeromodelism etc."
+          "q": "Sporturi cu caracter amotric",
+          "a": "Șah, aeromodelism etc."
         }
       ],
       "quiz": [
@@ -1392,7 +3168,7 @@ window.ITIT_ETAPA2 = {
     {
       "code": "1.3",
       "title": "1.3. ANTRENAMENTUL SPORTIV",
-      "theory_lines": [
+      "theory": [
         "DEFINITIE",
         "Antrenamentul sportiv este \"procesul instructiv - educativ bilateral, desfășurat sistematic și continuu gradat de adaptare a organismului omenesc la eforturi fizice și psihice intense, în scopul obținerii de rezultate înalte într-una din formele de practicare competitivă a exercițiilor fizice \".",
         "- se adresează unui număr mic de indivizi;",
@@ -1409,20 +3185,16 @@ window.ITIT_ETAPA2 = {
       ],
       "flashcards": [
         {
-          "q": "<w:tblPr><w:tblStyle w:val=\"TableGrid\"/><w:tblW w:type=\"auto\" w:w=\"0\"/><w:tblLook w:firstColumn=\"1\" w:firstRow=\"1\" w:lastColumn=\"0\" w:lastRow=\"0\" w:noHBand=\"0\" w:noVBand=\"1\" w:val=\"04A0\"/></w:tblPr><w:tblGrid><w:gridCol w:w=\"4968\"/><w:gridCol w:w=\"4968\"/></w:tblGrid><w:tr><w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Față (Concept / Întrebare)",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Verso (Răspuns)"
+          "q": "Antrenamentul sportiv",
+          "a": "Proces instructiv-educativ bilateral, sistematic și continuu gradat de adaptare la eforturi intense pentru rezultate înalte."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Antrenamentul sportiv",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Proces instructiv-educativ bilateral, sistematic și continuu gradat de adaptare la eforturi intense pentru rezultate înalte."
+          "q": "Laturile antrenamentului",
+          "a": "Instruirea și educația."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Laturile antrenamentului",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Instruirea și educația."
-        },
-        {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Tendință contemporană",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Creșterea intensității eforturilor, utilizarea simulatoarelor și conducerea de către o echipă de specialiști."
+          "q": "Tendință contemporană",
+          "a": "Creșterea intensității eforturilor, utilizarea simulatoarelor și conducerea de către o echipă de specialiști."
         }
       ],
       "quiz": [
@@ -1446,7 +3218,7 @@ window.ITIT_ETAPA2 = {
     {
       "code": "1.4",
       "title": "1.4. DEZVOLTAREA FIZICĂ",
-      "theory_lines": [
+      "theory": [
         "DEFINITIE",
         "Prin dezvoltarea fizică se înțelege \"rezultatul, precum și acțiunea îndreptată spre influențarea creșterii corecte și armonioase a organismului uman, concretizată în indici morfologici (somatici) și funcționali calitativ și proporționali, cât mai apropiați de valorile atribuite în acest sens organismului sănătos la diferite vârste \".",
         "CATEGORII DE INDICI:",
@@ -1465,20 +3237,16 @@ window.ITIT_ETAPA2 = {
       ],
       "flashcards": [
         {
-          "q": "<w:tblPr><w:tblStyle w:val=\"TableGrid\"/><w:tblW w:type=\"auto\" w:w=\"0\"/><w:tblLook w:firstColumn=\"1\" w:firstRow=\"1\" w:lastColumn=\"0\" w:lastRow=\"0\" w:noHBand=\"0\" w:noVBand=\"1\" w:val=\"04A0\"/></w:tblPr><w:tblGrid><w:gridCol w:w=\"4968\"/><w:gridCol w:w=\"4968\"/></w:tblGrid><w:tr><w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Față (Concept / Întrebare)",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Verso (Răspuns)"
+          "q": "Indicii somatici/morfologici",
+          "a": "Înălțimea, greutatea, perimetrele, diametrele, lungimea segmentelor."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Indicii somatici/morfologici",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Înălțimea, greutatea, perimetrele, diametrele, lungimea segmentelor."
+          "q": "Indicii funcționali/fiziologici",
+          "a": "Frecvența cardiacă, frecvența respiratorie, capacitatea vitală, tensiunea arterială."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Indicii funcționali/fiziologici",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Frecvența cardiacă, frecvența respiratorie, capacitatea vitală, tensiunea arterială."
-        },
-        {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Obiectiv principal",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Armonia între indici, atitudine corporală corectă și prevenirea/corectarea deficiențelor."
+          "q": "Obiectiv principal",
+          "a": "Armonia între indici, atitudine corporală corectă și prevenirea/corectarea deficiențelor."
         }
       ],
       "quiz": [
@@ -1502,27 +3270,23 @@ window.ITIT_ETAPA2 = {
     {
       "code": "1.5",
       "title": "1.5. CAPACITATEA MOTRICĂ",
-      "theory_lines": [
+      "theory": [
         "DEFINITIE:",
         "Prin capacitatea motrică se înțelege ansamblul posibilităților motrice naturale și dobândite prin care se pot realiza eforturi variate că structură și dozare. Capacitatea motrică este un potențial uman dinamic (progresiv sau regresiv în ontogeneză) dat de unitatea dialectică dintre calitățile și deprinderile sau priceperile motrice \".",
         "Capacitatea motrică mai este denumită și “capacitate fizică” sau capacitate psiho-motrică"
       ],
       "flashcards": [
         {
-          "q": "<w:tblPr><w:tblStyle w:val=\"TableGrid\"/><w:tblW w:type=\"auto\" w:w=\"0\"/><w:tblLook w:firstColumn=\"1\" w:firstRow=\"1\" w:lastColumn=\"0\" w:lastRow=\"0\" w:noHBand=\"0\" w:noVBand=\"1\" w:val=\"04A0\"/></w:tblPr><w:tblGrid><w:gridCol w:w=\"4968\"/><w:gridCol w:w=\"4968\"/></w:tblGrid><w:tr><w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Față (Concept / Întrebare)",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/><w:shd w:val=\"clear\" w:color=\"auto\" w:fill=\"DBEAFE\"/></w:tcPr><w:p><w:r><w:rPr><w:b/><w:sz w:val=\"19\"/></w:rPr><w:t>Verso (Răspuns)"
+          "q": "Capacitatea motrică",
+          "a": "Ansamblul posibilităților motrice naturale și dobândite pentru eforturi variate."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Capacitatea motrică",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Ansamblul posibilităților motrice naturale și dobândite pentru eforturi variate."
+          "q": "Dinamica ei",
+          "a": "Potențial dinamic (progresiv sau regresiv în ontogeneză)."
         },
         {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Dinamica ei",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Potențial dinamic (progresiv sau regresiv în ontogeneză)."
-        },
-        {
-          "q": "<w:tc><w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Sinonime",
-          "a": "<w:tcPr><w:tcW w:type=\"dxa\" w:w=\"4968\"/></w:tcPr><w:p><w:r><w:rPr><w:sz w:val=\"19\"/></w:rPr><w:t>Capacitate fizică sau capacitate psiho-motrică."
+          "q": "Sinonime",
+          "a": "Capacitate fizică sau capacitate psiho-motrică."
         }
       ],
       "quiz": [
@@ -1532,6 +3296,468 @@ window.ITIT_ETAPA2 = {
       ],
       "cloze": [
         "1. Capacitatea motrică este un potențial uman ______. [dinamic] — Explicație: Progresiv sau regresiv."
+      ]
+    },
+    {
+      "code": "1.6",
+      "title": "1.6. DEPRINDERILE MOTRICE",
+      "theory": [
+        "DEFINITIE",
+        "Sunt acțiuni motrice umane însușite pe parcursul vieții individuale (ontogeneză), prin exersare conștientă și sistematică.",
+        "Se formează/însușesc atât în practica vieții (mai ales unele din deprinderile de bază și utilitar-aplicative: mers, alergare, transport de obiecte/ \"greutăți\", săritură etc.), dar și în procese instructiv-educative special organizate, de tip educație fizică sau antrenament sportiv (mai ales deprinderile specifice sporturilor: pase, dribling, rostogoliri, aruncări la poartă sau la coș, șuturi la poartă, lovituri de atac la volei etc.)."
+      ],
+      "flashcards": [
+        {
+          "q": "Deprinderile motrice",
+          "a": "Acțiuni motrice însușite în ontogeneză prin exersare conștientă și sistematică."
+        },
+        {
+          "q": "Exemple de bază/utilitar-aplicative",
+          "a": "Mers, alergare, transport de greutăți, săritură."
+        }
+      ],
+      "quiz": [
+        "1. Deprinderile motrice se însușesc prin: a) hazard; b) exersare conștientă și sistematică; c) imitație pasivă; d) repaus — Răspuns: b. Explicație: Definiția explicită.",
+        "2. Exemplu de deprindere specifică sporturilor: a) respirație; b) dribling; c) digestie; d) somn — Răspuns: b. Explicație: Menționat în text.",
+        "3. Se formează în ontogeneză, adică: a) în filogeneză; b) pe parcursul vieții individuale; c) la naștere; d) doar la bătrânețe — Răspuns: b. Explicație: Dezvoltare individuală."
+      ],
+      "cloze": [
+        "1. Deprinderile motrice se însușesc prin exersare ______ și sistematică. [conștientă] — Explicație: Alături de caracterul sistematic."
+      ]
+    },
+    {
+      "code": "1.7",
+      "title": "1.7. PRICEPERILE MOTRICE",
+      "theory": [
+        "DEFINITIE:",
+        "Priceperile motrice denumite și “abilitati” sunt actiuni motrice insusite in ontogeneza umana, prin exersare sistemamtica, constand in capacitatea de folosire eficienta a deprinderilor motrice cunoscute in conditii variabile si neprevazute. Exprima maiestria motrica a indivizilor umani, mai ales in situatii competitive.",
+        "Priceperile motrice sunt componente neautomatizate ale activității motrice voluntare umane, deoarece sunt dependente de condiții variabile, nestandardizate. Principala cale de formare a priceperilor motrice este de tip euristic, modalitatea cea mai frecvent folosită fiind problematizarea."
+      ],
+      "flashcards": [
+        {
+          "q": "Priceperile motrice (abilități)",
+          "a": "Capacitatea de folosire eficientă a deprinderilor în condiții variabile și neprevăzute."
+        },
+        {
+          "q": "Calea principală de formare",
+          "a": "Euristică (frecvent problematizarea)."
+        }
+      ],
+      "quiz": [
+        "1. Priceperile motrice sunt componente: a) automatizate; b) neautomatizate; c) reflexe; d) involuntare — Răspuns: b. Explicație: Depind de condiții variabile.",
+        "2. Modalitatea frecventă de formare este: a) dictarea; b) problematizarea; c) memorarea; d) cronometrarea — Răspuns: b. Explicație: Abordare euristică.",
+        "3. Exprimă în special: a) măiestria motrică; b) forța maximă; c) suplețea; d) statura — Răspuns: a. Explicație: Mai ales în situații competitive."
+      ],
+      "cloze": [
+        "1. Priceperile motrice sunt componente ______ ale activității motrice. [neautomatizate] — Explicație: Se adaptează la neprevăzut."
+      ]
+    },
+    {
+      "code": "1.8",
+      "title": "1.8. CALITĂȚILE MOTRICE",
+      "theory": [
+        "DEFINITIE",
+        "Sunt însușiri ale organismului uman, care se pot dezvolta/educa în ontogeneză. Se mai numesc și \"calități fizice\". Sunt de două categorii: de bază și specifice.",
+        "Calitățile motrice sunt de două feluri:",
+        "de bază: viteza, îndemânarea, rezistența și forța (codificat V1RF!); unii autori adaugă mobilitatea și suplețea; alți autori (puțini ca număr și fragili în stăpânirea terminologiei românești!) nu includ îndemânarea în această categorie",
+        "specifice cele implicate prioritar în practicarea ramurilor și probelor sportive."
+      ],
+      "flashcards": [
+        {
+          "q": "Calitățile motrice de bază",
+          "a": "Viteza, îndemânarea, rezistența și forța (V1RF)."
+        },
+        {
+          "q": "Calitățile motrice specifice",
+          "a": "Cele implicate prioritar în ramuri și probe sportive."
+        }
+      ],
+      "quiz": [
+        "1. Codificarea V1RF desemnează: a) 4 calități de bază; b) 4 sporturi; c) 4 sisteme; d) 4 etape — Răspuns: a. Explicație: Viteza, îndemânarea, rezistența, forța.",
+        "2. Calitățile motrice se pot: a) dezvolta/educa în ontogeneză; b) doar moșteni; c) elimina; d) ignora — Răspuns: a. Explicație: Sunt educabile.",
+        "3. Categoriile principale sunt: a) de bază și specifice; b) interne și externe; c) active și pasive; d) teoretice și practice — Răspuns: a. Explicație: Două categorii."
+      ],
+      "cloze": [
+        "1. Calitățile motrice de bază sunt: viteza, îndemânarea, rezistența și ______. [forța] — Explicație: Codificat V1RF."
+      ]
+    },
+    {
+      "code": "1.9",
+      "title": "1.9. EXERCIȚIUL FIZIC",
+      "theory": [
+        "DEFINITIE:",
+        "Se mai numește și \"gest motric\", el este un act motric repetat sistematic si constient in vererea realizarii obiectivelor educatiei fizice si sportului (Carstea) sau actiunea motrica cu valoare instrumental conceputa si programata in vederea realizarii obiectivelor educatiei fizice si sportului (Dragnea)",
+        "Exercițiul fizic, pentru a fi deosebit de alte acte motrice umane, se efectuează conștient și sistematic, după reguli metodologice riguros științifice, numai pentru a fi îndeplinite obiectivele specifice activităților motrice din domeniu."
+      ],
+      "flashcards": [
+        {
+          "q": "Exercițiul fizic",
+          "a": "Act/acțiune motrică repetată conștient și sistematic pentru realizarea obiectivelor EFS."
+        },
+        {
+          "q": "Sinonime/repere",
+          "a": "Gest motric (Cârștea); acțiune motrică instrumentală (Dragnea)."
+        }
+      ],
+      "quiz": [
+        "1. Exercițiul fizic se efectuează: a) întâmplător; b) conștient și sistematic; c) inconștient; d) fără reguli — Răspuns: b. Explicație: Respectă reguli metodologice.",
+        "2. La Cârștea se mai numește: a) gest motric; b) reflex; c) loisir; d) record — Răspuns: a. Explicație: Menționat în definiție.",
+        "3. Scopul său este: a) realizarea obiectivelor EFS; b) oboseala; c) izolarea; d) improvizația — Răspuns: a. Explicație: Subordonat obiectivelor."
+      ],
+      "cloze": [
+        "1. Exercițiul fizic se mai numește și ______ motric. [gest] — Explicație: Conform lui Cârștea."
+      ]
+    },
+    {
+      "code": "1.10",
+      "title": "1.10. MIȘCAREA OMULUI (MOTRICITATEA)",
+      "theory": [
+        "Definitie:",
+        "Se mai numește și \"motricitatea omului\". Este un termen ce desemneaza o schimbare de pozitie si transformare suferita de un corp sau de una din partile sale, o iesire din starea de imobilitate, stabilitate, o schimbare a pozitiei corpului in spatiu in raport cu unele repere fixe (Dragnea)",
+        "Mișcarea sau motricitatea omului este de diferite tipuri (ciclică, aciclică, activă, pasivă, voluntară, involuntară, uniformă, neuniformă etc.) și are caracteristici spațiale, temporale, energetice etc.",
+        "Elementele componente ale mișcării/motricității omului au fost grupate următoarele trei categorii:",
+        "1. Actele motrice, care sunt fapte simple de comportare realizate în mod voluntar pentru îndeplinirea unor acțiuni sau activități motrice. Un act motric special este exercițiul fizic.",
+        "2. Acțiunile motrice, care sunt ansambluri de acte motrice astfel structurate încât realizează toturi unitare în scopul realizării unor sarcini imediate. (de exemplu - deprinderile și priceperile motrice, , sunt acțiuni motrice reprezentative.)",
+        "3. Activitățile motrice, care sunt ansambluri de acțiuni motrice încadrate într-un sistem coerent de idei, reguli și forme de organizare în vederea obținerii unui efect complex de adaptare a organismului uman și de perfecționare a dinamicii acestuia, în concordanță cu obiective bine precizate.",
+        "Activitățile motrice fundamentale din domeniu sunt:",
+        "-educația fizică,",
+        "-antrenamentul sportiv,",
+        "-activitatea competițional/sportivă,",
+        "-activitatea motrică recuperatorie și alte",
+        "- alte activități motrice de timp liber."
+      ],
+      "flashcards": [
+        {
+          "q": "Cele 3 categorii componente",
+          "a": "Acte motrice, acțiuni motrice, activități motrice."
+        },
+        {
+          "q": "Tipuri de mișcare",
+          "a": "Ciclică, aciclică, activă, pasivă, voluntară, involuntară, uniformă, neuniformă."
+        }
+      ],
+      "quiz": [
+        "1. Un act motric special este: a) recordul; b) exercițiul fizic; c) arbitrajul; d) clasamentul — Răspuns: b. Explicație: Menționat la punctul 1.",
+        "2. Acțiunile motrice reprezentative sunt: a) deprinderile și priceperile motrice; b) pulsul; c) tensiunea; d) regulile — Răspuns: a. Explicație: Menționat la punctul 2.",
+        "3. Activitățile motrice includ: a) educația fizică; b) somnul; c) digestia; d) lectura — Răspuns: a. Explicație: Printre activitățile fundamentale."
+      ],
+      "cloze": [
+        "1. Elementele motricității sunt grupate în acte, acțiuni și ______ motrice. [activități] — Explicație: Trei niveluri de structurare."
+      ]
+    },
+    {
+      "code": "1.11",
+      "title": "1.11. CULTURA FIZICĂ",
+      "theory": [
+        "DEFINITIE",
+        "Este o componentă deosebit de importantă și interesantă a culturii universal e, care sintetizează toate valorile materiale și spirituale puse în slujba dezvoltării personalității umane. Ea sintetizează toate valorile (legități, instituții, bunuri materiale, etc.) menite a fructifica exercițiile fizice în scopul perfecționării potențialului biologic, spiritual și motric al omului.",
+        "Sfera culturii este deosebit de larga.",
+        "In aceasta sfera, după opinia majoritatii specialistilor, intra următoarele categorii de valori:",
+        "a)valori create în scopul organizării superioare a practicării exercițiilor fizice de-a lungul istoriei sociale, concretizate în urmatoarele elemente:",
+        "- discipline științifice în domeniu;",
+        "- regulamente competiționale (îmbunătățite permanent);",
+        "- performanțe motrice (unele în postura de recorduri);",
+        "- măiestria tehnică și tactică; etc.",
+        "b)Valori create în dezvoltarea filogenetica a omului, concretizate în următoarele elemente:",
+        "- armonioasa și corecta dezvoltare fizică a ființei umane, practicante a exercițiilor fizice;",
+        "- idealul despre dezvoltarea armonioasă corporală umană",
+        "c)Valori create în procesul direct de practicare a exercițiilor fizice , care sunt de natură materială sau create prin spectacolul sportiv.",
+        "d)Valori de ordin spiritual, gânduri și reflecții scrise despre practicarea exercițiilor fizice, despre unele proiecte de bate materiale sau instalați sportive etc."
+      ],
+      "flashcards": [
+        {
+          "q": "Cultura fizică",
+          "a": "Componentă a culturii universale ce sintetizează valorile materiale și spirituale puse în slujba omului."
+        },
+        {
+          "q": "Categorii de valori",
+          "a": "Organizatorice/științifice, filogenetice, directe/spectacol, spirituale."
+        }
+      ],
+      "quiz": [
+        "1. Cultura fizică este o componentă a: a) culturii universale; b) economiei; c) dreptului; d) meteorologiei — Răspuns: a. Explicație: Definiția din text.",
+        "2. Regulamentele competiționale intră la: a) valori de organizare superioară; b) valori amotrice; c) oboseală; d) odihnă — Răspuns: a. Explicație: Categoria a.",
+        "3. Valori de ordin spiritual includ: a) gânduri și reflecții scrise; b) cronometre; c) mingi; d) stadioane — Răspuns: a. Explicație: Categoria d."
+      ],
+      "cloze": [
+        "1. Cultura fizică sintetizează valori materiale și ______. [spirituale] — Explicație: În slujba dezvoltării personalității."
+      ]
+    },
+    {
+      "code": "1.12",
+      "title": "1.12. EFORT FIZIC",
+      "theory": [
+        "DEFINITIE:",
+        "Efortul este un proces de învingere conștientă a solicitărilor, în vederea atingerii unui bun nivel de pregătire (A.Dragnea); componentă a activității fizice sau intelectuale, reprezintă capacitatea psiho-fizică a omului de a presta activități caracterizate prin indici superiori de solicitare."
+      ],
+      "flashcards": [
+        {
+          "q": "Efortul (A. Dragnea)",
+          "a": "Proces de învingere conștientă a solicitărilor pentru atingerea unui bun nivel de pregătire."
+        }
+      ],
+      "quiz": [
+        "1. Efortul presupune: a) învingere conștientă a solicitărilor; b) pasivitate; c) somn; d) absența scopului — Răspuns: a. Explicație: Definiția lui A. Dragnea.",
+        "2. Poate fi componentă a activității: a) doar fizice; b) fizice sau intelectuale; c) doar estetice; d) doar sociale — Răspuns: b. Explicație: Menționat explicit.",
+        "3. Reprezintă capacitatea: a) psiho-fizică; b) financiară; c) juridică; d) tehnică — Răspuns: a. Explicație: De a presta activități cu indici superiori."
+      ],
+      "cloze": [
+        "1. Efortul este un proces de ______ conștientă a solicitărilor. [învingere] — Explicație: Conform lui A. Dragnea."
+      ]
+    },
+    {
+      "code": "1.13",
+      "title": "1.13. ACT MOTRIC",
+      "theory": [
+        "DEFINITIE:",
+        "– reprezintă faptul simplu de comportare realizat prin mușchii scheletici in vederea obținerii unui efect elementar de adaptare sau de construire a unei acțiuni motrice. Producerea unui act motric voluntar se bazează pe trei sisteme mari: informațional, reglator, efector.",
+        "exemple de acte motrice: extensia gambei pe coapsa, flexia antebratului pe brat, strangerea degetelor in pumn etc"
+      ],
+      "flashcards": [
+        {
+          "q": "Actul motric",
+          "a": "Fapt simplu de comportare prin mușchii scheletici pentru un efect elementar."
+        },
+        {
+          "q": "3 sisteme la actul voluntar",
+          "a": "Informațional, reglator, efector."
+        }
+      ],
+      "quiz": [
+        "1. Care NU este sistem al actului motric voluntar? a) informațional; b) reglator; c) efector; d) digestiv — Răspuns: d. Explicație: Sunt trei sisteme: informațional, reglator, efector.",
+        "2. Exemplu de act motric: a) flexia antebrațului pe braț; b) un meci întreg; c) un turneu; d) un cantonament — Răspuns: a. Explicație: Mișcare simplă.",
+        "3. Se realizează prin: a) mușchii scheletici; b) oase; c) nervi izolați; d) ligamente — Răspuns: a. Explicație: Definiția din text."
+      ],
+      "cloze": [
+        "1. Actul motric voluntar se bazează pe sistemele informațional, reglator și ______. [efector] — Explicație: Al treilea sistem."
+      ]
+    },
+    {
+      "code": "1.14",
+      "title": "1.14. ACȚIUNEA MOTRICA",
+      "theory": [
+        "DEFINITIE:",
+        "-este un ansamblu de acte motrice astfel structurate încât realizează un tot unitar in scopul rezolvării unor sarcini imediate care pot fi izolate sau înglobate în cadrul unei activitati motrice. Acțiunile motrice se „clădesc” pe acte motrice precise si automatizate. Dezvoltarea acțiunilor motrice se bazează pe: combinarea actelor motrice, exersarea si coordonarea actelor motrice in condiții standard si apoi schimbătoare. Acțiunile motrice au structuri bine definite, fiind grupate sub forma deprinderilor motrice."
+      ],
+      "flashcards": [
+        {
+          "q": "Acțiunea motrică",
+          "a": "Ansamblu unitar de acte motrice pentru rezolvarea unor sarcini imediate."
+        },
+        {
+          "q": "Dezvoltarea ei",
+          "a": "Combinare, exersare și coordonare în condiții standard și apoi schimbătoare."
+        }
+      ],
+      "quiz": [
+        "1. Acțiunile motrice se „clădesc” pe: a) acte motrice precise și automatizate; b) reguli; c) arbitri; d) statistici — Răspuns: a. Explicație: Definiția din text.",
+        "2. Condițiile de coordonare evoluează de la standard la: a) schimbătoare; b) statice; c) absente; d) fixe — Răspuns: a. Explicație: Adaptare progresivă.",
+        "3. Sunt grupate sub forma: a) deprinderilor motrice; b) recordurilor; c) bugetelor; d) clasamentelor — Răspuns: a. Explicație: Structuri bine definite."
+      ],
+      "cloze": [
+        "1. Acțiunile motrice rezolvă sarcini ______. [imediate] — Explicație: Izolate sau integrate."
+      ]
+    },
+    {
+      "code": "1.15",
+      "title": "1.15. ACTIVITATEA MOTRICA",
+      "theory": [
+        "DEFINITIE:",
+        "-desemnează ansamblul de acțiuni motrice încadrate într-un sistem de idei, reguli si forme de organizare, în vederea obținerii unui efect complex de adaptare a organismului si de perfecționare a dinamismului acestuia. Activitatea motrica releva forma de organizare, conținutul si finalitățile pe care le au de îndeplinit E.F.S.",
+        "exemple de activitati motrice: educatia fizica, antrenamentul sportive, activitatea competitionala, etc."
+      ],
+      "flashcards": [
+        {
+          "q": "Activitatea motrică",
+          "a": "Ansamblu de acțiuni motrice într-un sistem de idei, reguli și forme de organizare."
+        },
+        {
+          "q": "Exemple",
+          "a": "Educația fizică, antrenamentul sportiv, activitatea competițională."
+        }
+      ],
+      "quiz": [
+        "1. Activitatea motrică relevă: a) forma de organizare și finalitățile EFS; b) doar pulsul; c) doar greutatea; d) nimic — Răspuns: a. Explicație: Menționat în definiție.",
+        "2. Exemplele includ: a) antrenamentul sportiv; b) somnul; c) respirația bazală; d) digestia — Răspuns: a. Explicație: Activități structurate.",
+        "3. Efectul urmărit este: a) complex de adaptare; b) nul; c) izolat; d) pasiv — Răspuns: a. Explicație: Perfecționarea dinamismului organismului."
+      ],
+      "cloze": [
+        "1. Activitatea motrică relevă forma de organizare, conținutul și ______ EFS. [finalitățile] — Explicație: Obiectivele de îndeplinit."
+      ]
+    },
+    {
+      "code": "1.16",
+      "title": "1.16. PSIHOMOTRICITATEA",
+      "theory": [
+        "DEFINITIE:",
+        "explică importanta motricitatii in dezvoltarea somatica si psihica. Manifestarea psihica si cea motrica reprezintă elementele fundamentale ale adaptării sistemului. Dezvoltarea psihomotricității este un proces extrem de complex ce are ca factori determinanți predispozițiile si plasticitatea S.N.C (moștenite genetic) si educația.",
+        "Dupa Dragnea motricitatea poate fi privita din doua perspective:-ca fenomen observant din exterior ai caror fapte si procese sunt explorate descriptiv si explicativ printr-un demers interdisciplinar, si – ca process privit din interior de catre subiectul implicat, care simte, allege, decide, comunica, ataca, riposteaza."
+      ],
+      "flashcards": [
+        {
+          "q": "Factorii dezvoltării psihomotricității",
+          "a": "Predispozițiile și plasticitatea SNC (moștenite genetic) și educația."
+        },
+        {
+          "q": "Perspectivele la Dragnea",
+          "a": "Din exterior (observant, interdisciplinar) și din interior (subiectul implicat)."
+        }
+      ],
+      "quiz": [
+        "1. Factorii determinanți ai psihomotricității sunt: a) SNC și educația; b) clima; c) echipamentul; d) arbitrajul — Răspuns: a. Explicație: Predispoziții, plasticitate SNC și educație.",
+        "2. Perspectiva interioară presupune că subiectul: a) simte, alege, decide; b) doarme; c) este absent; d) este cronometrat — Răspuns: a. Explicație: Conform lui Dragnea.",
+        "3. Explică importanța motricității în dezvoltarea: a) somatică și psihică; b) economică; c) juridică; d) tehnică — Răspuns: a. Explicație: Definiția din text."
+      ],
+      "cloze": [
+        "1. Dezvoltarea psihomotricității depinde de plasticitatea SNC și de ______. [educație] — Explicație: Factor determinant."
+      ]
+    },
+    {
+      "code": "1.17",
+      "title": "1.17. PERFORMANTA",
+      "theory": [
+        "DEFINITIE:",
+        "este un rezultat valoros individual sau colectiv, obținut intr-o competiție, sportiva si exprimata in cifre absolute, după sistemul locurilor oficiale sau prin locul ocupat in clasament. Performanta sportiva mai poate fi definita ca o valoare bio-psiho-sociala realizata in cadrul unor competiții oficiale, ca rezultat a unei capacitați multiplu determinate si apreciate pe baza unor criterii sau baremuri riguros stabilite."
+      ],
+      "flashcards": [
+        {
+          "q": "Performanța sportivă",
+          "a": "Rezultat valoros individual/colectiv în competiție, exprimat în cifre, locuri oficiale sau clasament."
+        }
+      ],
+      "quiz": [
+        "1. Performanța sportivă se obține în: a) competiții; b) pauze; c) somn; d) lecții teoretice — Răspuns: a. Explicație: Cadru competițional.",
+        "2. Poate fi exprimată prin: a) locul ocupat în clasament; b) culoarea echipamentului; c) vârstă; d) naționalitate — Răspuns: a. Explicație: Sau cifre absolute / locuri oficiale.",
+        "3. Este apreciată pe baza: a) unor criterii sau baremuri riguroase; b) hazardului; c) impresiilor; d) zvonurilor — Răspuns: a. Explicație: Evaluare obiectivă."
+      ],
+      "cloze": [
+        "1. Performanța sportivă este o valoare bio-psiho-______. [socială] — Explicație: Realizată în competiții oficiale."
+      ]
+    },
+    {
+      "code": "1.18",
+      "title": "1.18. CAPACITATEA DE PERFORMANTA",
+      "theory": [
+        "DEFINITIE:",
+        "rezultatul interacțiunii operaționale a unor sisteme bio-psiho-educagene, concretizata in valori recunoscute si clasificate pe baza unor criterii elaborate social istoric. Capacitatea de performanta este manifestarea complexa a disponibilităților individului, materializata in valori obiective sau obiectivitatea in pct. locuri, clasamente, etc. capacitatea de performanta este determinata de interacțiunea a patru factori: aptitudinile, atitudinile, ambianta si antrenament. La aceștia se adaugă si alți factori mai îndepărtați fără acțiune directă, cum ar fi: religia, tradițiile, etc."
+      ],
+      "flashcards": [
+        {
+          "q": "Cei 4 factori direcți",
+          "a": "Aptitudinile, atitudinile, ambianța și antrenamentul."
+        },
+        {
+          "q": "Factori îndepărtați",
+          "a": "Religia, tradițiile etc."
+        }
+      ],
+      "quiz": [
+        "1. Care NU este unul dintre cei 4 factori direcți? a) aptitudinile; b) atitudinile; c) ambianța; d) arbitrajul — Răspuns: d. Explicație: Sunt aptitudinile, atitudinile, ambianța, antrenamentul.",
+        "2. Este rezultatul interacțiunii unor sisteme: a) bio-psiho-educogene; b) financiare; c) geografice; d) tehnice — Răspuns: a. Explicație: Definiția din text.",
+        "3. Factor îndepărtat menționat: a) tradițiile; b) viteza; c) forța; d) tehnica — Răspuns: a. Explicație: Fără acțiune directă."
+      ],
+      "cloze": [
+        "1. Capacitatea de performanță este determinată de aptitudini, atitudini, ambianță și ______. [antrenament] — Explicație: Al patrulea factor."
+      ]
+    },
+    {
+      "code": "1.19",
+      "title": "1.19.COMPETIȚIA SPORTIVA",
+      "theory": [
+        "DEFINITIE:",
+        "este o forma de organizare a întrecerii, intre sportivii de diferite categorii, ce are ca obiect principal compararea performantelor (rezultatelor) conform unor reguli precise si unor normative stabilite anterior.",
+        "Caracteristici ale competiției:",
+        "- sunt forme de organizare stimulative pt. sportivi, încununându-le întreaga activitate de pregătire.",
+        "- sunt puncte nodale ale întregului proces de antrenament programat pe termen lung;",
+        "- competiția constituie mijloace de dezvoltare integrala a capacității de performanta;",
+        "- competițiile fac posibil schimbul de informații în numeroase direcții (antrenor, sportiv, adversar, public, media), motiv pt. care sunt considerate ca adevărați factori de reglare si dezvoltare sociala;",
+        "- competiția se constituie ca părți componente ale vieții social-culturale;",
+        "- competiția la care participa sportivii de cel mai înalt nivel se constituie ca factori economici, de profit pt. cei implicați."
+      ],
+      "flashcards": [
+        {
+          "q": "Competiția sportivă",
+          "a": "Formă de organizare a întrecerii pentru compararea performanțelor după reguli și normative."
+        },
+        {
+          "q": "Roluri",
+          "a": "Stimulativ, punct nodal al antrenamentului, factor social și economic."
+        }
+      ],
+      "quiz": [
+        "1. Obiectivul principal al competiției sportive este: a) compararea performanțelor; b) odihna; c) selecția arbitrilor; d) publicitatea — Răspuns: a. Explicație: Conform regulilor și normativelor.",
+        "2. Schimbul de informații are loc între: a) antrenor, sportiv, adversar, public, media; b) doar arbitri; c) doar spectatori; d) nimeni — Răspuns: a. Explicație: Factor de reglare socială.",
+        "3. La cel mai înalt nivel, competiția are și rol: a) economic; b) medical; c) secret; d) ocazional — Răspuns: a. Explicație: Factor de profit pentru cei implicați."
+      ],
+      "cloze": [
+        "1. Competiția compară performanțele conform unor reguli precise și ______. [normative] — Explicație: Stabilite anterior."
+      ]
+    },
+    {
+      "code": "1.20",
+      "title": "1.20APTITUDINILE",
+      "theory": [
+        "DEFINITIE:",
+        "Aptitudinile sunt sisteme de procese fizice și psihice organizate în mod original pentru efectuarea cu rezultate înalte a activității (Dragnea, 1996)."
+      ],
+      "flashcards": [
+        {
+          "q": "Aptitudinile (Dragnea, 1996)",
+          "a": "Sisteme de procese fizice și psihice organizate original pentru rezultate înalte."
+        }
+      ],
+      "quiz": [
+        "1. Aptitudinile sunt sisteme de procese: a) fizice și psihice; b) doar financiare; c) doar anatomice; d) externe — Răspuns: a. Explicație: Organizate în mod original.",
+        "2. Scopul lor este: a) rezultate înalte; b) oboseala; c) pasivitatea; d) excluderea — Răspuns: a. Explicație: În efectuarea activității.",
+        "3. Autorul citat este: a) Dragnea (1996); b) Lafon; c) Wallon; d) Proteau — Răspuns: a. Explicație: Menționat în definiție."
+      ],
+      "cloze": [
+        "1. Aptitudinile sunt organizate în mod ______ pentru rezultate înalte. [original] — Explicație: Conform lui Dragnea."
+      ]
+    },
+    {
+      "code": "1.21",
+      "title": "1.21 ANTRENAMENTUL SPORTIV",
+      "theory": [
+        "DEFINIȚIE:",
+        "„proces pedagogic desfășurat sistematic cu scopul creșterii adaptării organismului la eforturi psihofizice intense implicate la participarea la concursuri” (Dragnea, 1996)."
+      ],
+      "flashcards": [
+        {
+          "q": "Definiție (Dragnea, 1996)",
+          "a": "Proces pedagogic sistematic pentru adaptarea la eforturi psihofizice intense la concursuri."
+        }
+      ],
+      "quiz": [
+        "1. Eforturile vizate sunt: a) psihofizice intense; b) minime; c) doar statice; d) ocazionale — Răspuns: a. Explicație: Implicate la concursuri.",
+        "2. Este un proces: a) pedagogic sistematic; b) aleatoriu; c) spontan; d) neplanificat — Răspuns: a. Explicație: Definiția din text.",
+        "3. Scopul este: a) adaptarea organismului; b) abandonul; c) izolarea; d) sedentarismul — Răspuns: a. Explicație: Pentru participarea la concursuri."
+      ],
+      "cloze": [
+        "1. Antrenamentul vizează adaptarea la eforturi ______ intense. [psihofizice] — Explicație: Conform lui Dragnea."
+      ]
+    },
+    {
+      "code": "1.22",
+      "title": "1.22 DEPRINDERILE MOTRICE",
+      "theory": [
+        "DEFINIȚIE:",
+        "Sunt acțiuni motrice umane însușite pe parcursul vieții individuale (ontogeneză), prin exersare conștientă și sistematică.",
+        "Se formează/însușesc atât în practica vieții (mai ales unele din deprinderile de bază și utilitar-aplicative: mers, alergare, transport de obiecte/ \"greutăți\", săritură etc.), dar și în procese instructiv-educative special organizate, de tip educație fizică sau antrenament sportiv (mai ales deprinderile specifice sporturilor: pase, dribling, rostogoliri, aruncări la poartă sau la coș, șuturi la poartă, lovituri de atac la volei etc.)."
+      ],
+      "flashcards": [
+        {
+          "q": "Deprinderile specifice sporturilor",
+          "a": "Pase, dribling, rostogoliri, aruncări, șuturi, lovituri de atac la volei."
+        }
+      ],
+      "quiz": [
+        "1. Deprinderile specifice sporturilor se formează mai ales în: a) educație fizică / antrenament sportiv; b) somn; c) plimbări ocazionale; d) lectură — Răspuns: a. Explicație: Procese instructiv-educative organizate.",
+        "2. Exemplu de deprindere la volei: a) lovitura de atac; b) aruncarea la coș; c) driblingul; d) șutul la poartă — Răspuns: a. Explicație: Menționat în text.",
+        "3. Însușirea lor presupune: a) exersare conștientă și sistematică; b) noroc; c) lipsa repetării; d) imobilitate — Răspuns: a. Explicație: În ontogeneză."
+      ],
+      "cloze": [
+        "1. Lovitura de atac la ______ este exemplificată ca deprindere specifică. [volei] — Explicație: Menționată în text."
       ]
     }
   ]
