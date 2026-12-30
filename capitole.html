@@ -558,15 +558,34 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     }).join("");
   }
 
-  function renderTextbookHtml(heading, blocks, fallbackLines){
+  function renderTextbookHtml(heading, blocks, fallbackLines, lessonObj){
     let body = "";
     if (Array.isArray(blocks) && blocks.length){
       body = blocks.map(b => {
         if (!b || !b.type) return "";
-        if (b.type === "h3") return '<h3 class="itit-tb-h3">' + esc(b.text) + '</h3>';
+        if (b.type === "subtoc"){
+          const items = Array.isArray(b.items) ? b.items : [];
+          return '<nav class="itit-subtoc" aria-label="' + esc(b.heading || "Cuprins intern") + '">' +
+            '<h3 class="itit-subtoc-title">' + esc(b.heading || "Cuprins intern") + '</h3>' +
+            (b.note ? '<p class="itit-subtoc-note">' + esc(b.note) + '</p>' : '') +
+            '<div class="itit-subtoc-grid">' +
+            items.map(it => '<button type="button" class="itit-subtoc-btn" data-subtoc-jump="' + esc(it.target) + '">' +
+              '<span class="itit-subtoc-label">' + esc(it.label) + '</span>' +
+              (it.meta ? '<span class="itit-subtoc-meta">' + esc(it.meta) + '</span>' : '') +
+            '</button>').join("") +
+            '</div>' +
+            '<div class="itit-subtoc-bar" role="group" aria-label="Filtrare teme">' +
+              '<button type="button" class="itit-subtoc-filter is-active" data-subtoc-filter="all">Toate temele</button>' +
+              items.map(it => '<button type="button" class="itit-subtoc-filter" data-subtoc-filter="' + esc(it.target) + '">Doar tema ' + esc(it.num || it.target) + '</button>').join("") +
+            '</div></nav>';
+        }
+        if (b.type === "h3"){
+          const idAttr = b.id ? ' id="' + esc(b.id) + '"' : '';
+          return '<h3 class="itit-tb-h3 itit-tb-section-anchor"' + idAttr + '>' + esc(b.text) + '</h3>';
+        }
         if (b.type === "h4") return '<h4 class="itit-tb-h4">' + esc(b.text) + '</h4>';
         if (b.type === "def") return '<div class="itit-tb-def">' + renderRunsHtml(b.runs) + '</div>';
-        if (b.type === "p") return '<p class="itit-tb-p">' + renderRunsHtml(b.runs) + '</p>';
+        if (b.type === "p") return '<p class="itit-tb-p' + (b.cls ? " " + esc(b.cls) : "") + '">' + renderRunsHtml(b.runs) + '</p>';
         if (b.type === "ul" || b.type === "ol"){
           const tag = b.type;
           const cls = tag === "ol" ? "itit-tb-ol" : "itit-tb-ul";
@@ -578,7 +597,12 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
               : "";
             return '<li>' + renderRunsHtml(runs) + children + '</li>';
           }).join("");
-          return '<' + tag + ' class="' + cls + '"' + startAttr + '>' + itemsHtml + '</' + tag + '>';
+          const listHtml = '<' + tag + ' class="' + cls + '"' + startAttr + '>' + itemsHtml + '</' + tag + '>';
+          if (b.orderActivityId && lessonObj && Array.isArray(lessonObj.orderingActivities)){
+            return '<div class="itit-ord-mount" data-ord-id="' + esc(b.orderActivityId) + '" data-ord-list-tag="' + tag + '">' +
+              '<div class="itit-ord-ref-tpl hidden">' + listHtml + '</div></div>';
+          }
+          return listHtml;
         }
         if (b.type === "table"){
           const tblHeaders = Array.isArray(b.headers) ? b.headers : [];
@@ -708,6 +732,307 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     return {prompt, ans, exp};
   }
 
+  
+  const ORDER_STORE_KEY = "itit_order_progress_v1";
+  function loadOrderProgress(){
+    try {
+      const raw = localStorage.getItem(ORDER_STORE_KEY);
+      const p = raw ? JSON.parse(raw) : {};
+      return (p && typeof p === "object") ? p : {};
+    } catch (_) { return {}; }
+  }
+  function saveOrderScore(actId, score, total){
+    try {
+      const all = loadOrderProgress();
+      const prev = all[actId];
+      if (!prev || score > prev.best || (score === prev.best && total !== prev.total)){
+        all[actId] = { best: score, total: total, updated: Date.now() };
+        localStorage.setItem(ORDER_STORE_KEY, JSON.stringify(all));
+      }
+    } catch (_) {}
+  }
+  function shuffleIndices(n){
+    const arr = Array.from({length: n}, (_, i) => i);
+    if (n <= 1) return arr;
+    for (let attempt = 0; attempt < 6; attempt++){
+      for (let i = n - 1; i > 0; i--){
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+      }
+      if (arr.some((v, idx) => v !== idx)) break;
+    }
+    if (arr.every((v, idx) => v === idx)){
+      const tmp = arr[0]; arr[0] = arr[1]; arr[1] = tmp;
+    }
+    return arr;
+  }
+
+  function hydrateSubtocAndOrdering(container, lesson, activeItemId){
+    if (!container || !lesson) return;
+    const activities = Array.isArray(lesson.orderingActivities) ? lesson.orderingActivities : [];
+    const actMap = {};
+    activities.forEach(a => { actMap[a.id] = a; });
+
+    // Wrap section blocks in 31-33 for crisp filtering by Tema 31 / 32 / 33
+    const tbs = Array.isArray(lesson.theoryBlocks) ? lesson.theoryBlocks : [];
+    const hasSections = tbs.some(b => b && b.sectionKey);
+    const secWrappers = {};
+    if (hasSections){
+      const article = container.querySelector(".itit-tb-inner") || container.querySelector("article.itit-textbook") || container.querySelector(".theory-sec") || container;
+      const children = Array.from(article.children);
+      let curKey = null;
+      let curWrap = null;
+      const keyByHeading = {};
+      tbs.forEach(b => {
+        if (b && b.type === "h3" && b.sectionKey){
+          keyByHeading[b.text] = b.sectionKey;
+        }
+      });
+      children.forEach(el => {
+        if (el.classList.contains("itit-subtoc")) return;
+        if (el.tagName === "H3" && keyByHeading[el.textContent.trim()]){
+          curKey = keyByHeading[el.textContent.trim()];
+          curWrap = document.createElement("div");
+          curWrap.className = "itit-tb-sec-wrap";
+          curWrap.setAttribute("data-sec-key", curKey);
+          curWrap.id = "wrap-" + curKey;
+          article.insertBefore(curWrap, el);
+          secWrappers[curKey] = curWrap;
+          curWrap.appendChild(el);
+        } else if (curWrap && !(el.tagName === "H4" && /greșeli frecvente/i.test(el.textContent))){
+          curWrap.appendChild(el);
+        } else if (el.tagName === "H4" && /greșeli frecvente/i.test(el.textContent)){
+          curWrap = null;
+          curKey = null;
+        }
+      });
+    }
+
+    // Add jump bar if lesson has interactive ordering activities (for single-theme lessons too)
+    if (activities.length && !hasSections){
+      const article = container.querySelector(".itit-tb-inner") || container.querySelector("article.itit-textbook") || container;
+      const firstH3 = article.querySelector("h3");
+      const jbar = document.createElement("div");
+      jbar.className = "itit-ord-jumpbar";
+      jbar.innerHTML = '<strong>Exerciții interactive în această lecție:</strong>' +
+        activities.map(a => '<button type="button" class="itit-ord-jumpbtn' + (a.kind === "method" ? " is-method" : "") + '" data-ord-jump="' + esc(a.id) + '">' +
+          esc(a.kind === "exercises" ? ("A. Ordonare exerciții (" + a.items.length + ")") : ("B. Ordonare repere metodice (" + a.items.length + ")")) +
+        '</button>').join("");
+      if (firstH3 && firstH3.parentNode === article){
+        firstH3.insertAdjacentElement("afterend", jbar);
+      } else {
+        article.insertBefore(jbar, article.firstChild);
+      }
+      jbar.querySelectorAll("[data-ord-jump]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const target = container.querySelector('[data-ord-id="' + btn.getAttribute("data-ord-jump") + '"]');
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+    }
+
+    // Wire internal TOC (31, 32, 33)
+    const subtoc = container.querySelector(".itit-subtoc");
+    if (subtoc){
+      const setFilter = (key) => {
+        subtoc.querySelectorAll("[data-subtoc-filter]").forEach(b => {
+          b.classList.toggle("is-active", b.getAttribute("data-subtoc-filter") === key);
+        });
+        subtoc.querySelectorAll("[data-subtoc-jump]").forEach(b => {
+          b.classList.toggle("is-active", key !== "all" && b.getAttribute("data-subtoc-jump") === key);
+        });
+        Object.keys(secWrappers).forEach(sk => {
+          secWrappers[sk].classList.toggle("is-hidden-by-filter", key !== "all" && sk !== key);
+        });
+      };
+      subtoc.querySelectorAll("[data-subtoc-filter]").forEach(btn => {
+        btn.addEventListener("click", () => setFilter(btn.getAttribute("data-subtoc-filter")));
+      });
+      subtoc.querySelectorAll("[data-subtoc-jump]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const targetKey = btn.getAttribute("data-subtoc-jump");
+          setFilter("all");
+          subtoc.querySelectorAll("[data-subtoc-jump]").forEach(b => b.classList.toggle("is-active", b === btn));
+          const el = container.querySelector("#" + targetKey) || secWrappers[targetKey];
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+      // Smart scroll highlight when navigated directly from cap-30 (31) or cap-31 (33)
+      if (activeItemId === "cap-31"){
+        setTimeout(() => {
+          const el = container.querySelector("#tema-33");
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        }, 60);
+      } else if (activeItemId === "cap-30"){
+        const firstBtn = subtoc.querySelector('[data-subtoc-jump="tema-31"]');
+        if (firstBtn) firstBtn.classList.add("is-active");
+      }
+    }
+
+    // Hydrate every interactive ordering widget (A: numbered exercises, B: unmarked methodological order)
+    container.querySelectorAll(".itit-ord-mount").forEach(mount => {
+      const actId = mount.getAttribute("data-ord-id");
+      const act = actMap[actId];
+      if (!act || !Array.isArray(act.items) || !act.items.length) return;
+      const tplEl = mount.querySelector(".itit-ord-ref-tpl");
+      const refHtml = tplEl ? tplEl.innerHTML : "";
+      const isMethod = act.kind === "method";
+
+      let order = shuffleIndices(act.items.length);
+      let checked = false;
+      let mode = "play"; // "play" | "ref"
+      let dragIdx = null;
+
+      const renderWidget = () => {
+        const progAll = loadOrderProgress();
+        const saved = progAll[actId];
+        const bestBadge = saved ? ('Cel mai bun scor: ' + saved.best + '/' + saved.total) : 'Activitate interactivă';
+        const correctCount = checked ? order.reduce((acc, itemIdx, pos) => acc + (itemIdx === pos ? 1 : 0), 0) : 0;
+        const pct = Math.round((correctCount / act.items.length) * 100);
+
+        const cardsHtml = order.map((itemIdx, pos) => {
+          const it = act.items[itemIdx];
+          const isRight = checked && itemIdx === pos;
+          const isWrong = checked && itemIdx !== pos;
+          const cls = "itit-ord-card" + (isRight ? " is-correct" : (isWrong ? " is-wrong" : ""));
+          const bodyContent = Array.isArray(it.runs) && it.runs.length ? renderRunsHtml(it.runs) : esc(it.text);
+          const tagHtml = checked
+            ? (isRight
+              ? ('<span class="itit-ord-tag is-ok">Corect • ' + (isMethod ? ('reperul ' + (pos + 1)) : ('exercițiul nr. ' + it.origNum)) + '</span>')
+              : ('<span class="itit-ord-tag is-bad">Poziția ' + (pos + 1) + ' greșită • acesta este ' + (isMethod ? ('reperul ' + it.origNum) : ('exercițiul nr. ' + it.origNum)) + '</span>'))
+            : '';
+          return '<li class="' + cls + '" draggable="true" data-pos="' + pos + '">' +
+            '<span class="itit-ord-handle" aria-hidden="true">⋮⋮</span>' +
+            '<span class="itit-ord-pos" aria-label="Poziția curentă">' + (pos + 1) + '</span>' +
+            '<div class="itit-ord-body">' + bodyContent + tagHtml + '</div>' +
+            '<div class="itit-ord-ctrls">' +
+              '<button type="button" class="itit-ord-move" data-move="up" data-pos="' + pos + '"' + (pos === 0 ? ' disabled' : '') + ' aria-label="Mută sus">↑</button>' +
+              '<button type="button" class="itit-ord-move" data-move="down" data-pos="' + pos + '"' + (pos === order.length - 1 ? ' disabled' : '') + ' aria-label="Mută jos">↓</button>' +
+            '</div>' +
+          '</li>';
+        }).join("");
+
+        const fbHtml = checked
+          ? ('<div class="itit-ord-fb ' + (correctCount === act.items.length ? 'is-perfect' : 'is-partial') + '">' +
+              '<strong>Punctaj: ' + correctCount + ' / ' + act.items.length + ' poziții corecte (' + pct + '%).</strong> ' +
+              (correctCount === act.items.length
+                ? (isMethod ? 'Excelent! Ai refăcut exact ordinea metodică din document.' : 'Excelent! Ai refăcut exact ordinea numerotată originală a exercițiilor.')
+                : 'Verifică marcajele roșii de mai sus, consultă ordinea corectă de dedesubt sau mută cardurile și verifică din nou.') +
+            '</div>' +
+            '<div class="itit-ord-solution">' +
+              '<p class="itit-ord-solution-title">Ordinea corectă din document:</p>' +
+              (isMethod
+                ? ('<ul>' + act.items.map(x => '<li>' + (Array.isArray(x.runs) ? renderRunsHtml(x.runs) : esc(x.text)) + '</li>').join("") + '</ul>')
+                : ('<ol>' + act.items.map(x => '<li>' + (Array.isArray(x.runs) ? renderRunsHtml(x.runs) : esc(x.text)) + '</li>').join("") + '</ol>')) +
+            '</div>')
+          : '';
+
+        mount.innerHTML =
+          '<div class="itit-ord-box' + (isMethod ? ' is-method' : '') + '">' +
+            '<div class="itit-ord-head">' +
+              '<div>' +
+                '<h5 class="itit-ord-title">' + esc(act.title) + '</h5>' +
+                '<p class="itit-ord-sub">' + esc(act.subtitle) + ' Reordonează prin drag-and-drop sau cu butoanele ↑ / ↓.</p>' +
+              '</div>' +
+              '<span class="itit-ord-best">' + esc(bestBadge) + '</span>' +
+            '</div>' +
+            '<div class="itit-ord-modes" role="tablist" aria-label="Mod de afișare">' +
+              '<button type="button" class="itit-ord-modebtn' + (mode === "play" ? " is-active" : "") + '" data-mode="play">Activitate interactivă</button>' +
+              '<button type="button" class="itit-ord-modebtn' + (mode === "ref" ? " is-active" : "") + '" data-mode="ref">' + (isMethod ? 'Listă metodică (fără numerotare)' : 'Listă de referință (numerotare originală)') + '</button>' +
+            '</div>' +
+            (mode === "play"
+              ? ('<ul class="itit-ord-list">' + cardsHtml + '</ul>' +
+                 '<div class="itit-ord-actions">' +
+                   '<button type="button" class="btn primary" data-act="check">Verifică ordinea</button>' +
+                   '<button type="button" class="btn" data-act="shuffle">Amestecă din nou</button>' +
+                 '</div>' + fbHtml)
+              : ('<div class="itit-ord-ref">' + refHtml + '</div>')) +
+          '</div>';
+
+        // Bind mode switch
+        mount.querySelectorAll("[data-mode]").forEach(b => {
+          b.addEventListener("click", () => {
+            mode = b.getAttribute("data-mode");
+            renderWidget();
+          });
+        });
+
+        if (mode !== "play") return;
+
+        // Bind up/down buttons
+        mount.querySelectorAll("[data-move]").forEach(b => {
+          b.addEventListener("click", () => {
+            const p = Number(b.getAttribute("data-pos"));
+            const dir = b.getAttribute("data-move");
+            const np = dir === "up" ? p - 1 : p + 1;
+            if (np < 0 || np >= order.length) return;
+            const tmp = order[p]; order[p] = order[np]; order[np] = tmp;
+            checked = false;
+            renderWidget();
+          });
+        });
+
+        // Bind drag-and-drop (desktop)
+        const cards = mount.querySelectorAll(".itit-ord-card");
+        cards.forEach(card => {
+          card.addEventListener("dragstart", (e) => {
+            dragIdx = Number(card.getAttribute("data-pos"));
+            card.classList.add("is-dragging");
+            if (e.dataTransfer){
+              e.dataTransfer.effectAllowed = "move";
+              e.dataTransfer.setData("text/plain", String(dragIdx));
+            }
+          });
+          card.addEventListener("dragend", () => {
+            card.classList.remove("is-dragging");
+            mount.querySelectorAll(".is-drop-target").forEach(el => el.classList.remove("is-drop-target"));
+            dragIdx = null;
+          });
+          card.addEventListener("dragover", (e) => {
+            e.preventDefault();
+            if (e.dataTransfer) e.dataTransfer.dropEffect = "move";
+            card.classList.add("is-drop-target");
+          });
+          card.addEventListener("dragleave", () => {
+            card.classList.remove("is-drop-target");
+          });
+          card.addEventListener("drop", (e) => {
+            e.preventDefault();
+            card.classList.remove("is-drop-target");
+            const toPos = Number(card.getAttribute("data-pos"));
+            const fromPos = dragIdx !== null ? dragIdx : Number(e.dataTransfer ? e.dataTransfer.getData("text/plain") : NaN);
+            if (!Number.isFinite(fromPos) || fromPos === toPos || fromPos < 0 || fromPos >= order.length) return;
+            const moved = order.splice(fromPos, 1)[0];
+            order.splice(toPos, 0, moved);
+            checked = false;
+            renderWidget();
+          });
+        });
+
+        // Bind Check & Shuffle
+        const checkBtn = mount.querySelector('[data-act="check"]');
+        if (checkBtn){
+          checkBtn.addEventListener("click", () => {
+            checked = true;
+            const sc = order.reduce((acc, itemIdx, pos) => acc + (itemIdx === pos ? 1 : 0), 0);
+            saveOrderScore(actId, sc, act.items.length);
+            renderWidget();
+          });
+        }
+        const shufBtn = mount.querySelector('[data-act="shuffle"]');
+        if (shufBtn){
+          shufBtn.addEventListener("click", () => {
+            order = shuffleIndices(act.items.length);
+            checked = false;
+            renderWidget();
+          });
+        }
+      };
+
+      renderWidget();
+    });
+  }
+
   function renderLesson(lesson, chapterTitle){
     window.__ITIT_REFRESH_MISTAKES = null;
     window.__ITIT_WRONG_QUIZ_SET = new Set();
@@ -720,7 +1045,8 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
 
     const tEl = document.getElementById("tab-teorie");
     if (tEl){
-      tEl.innerHTML = renderTextbookHtml(lesson.title, lesson.theoryBlocks, lesson.theory || []);
+      tEl.innerHTML = renderTextbookHtml(lesson.title, lesson.theoryBlocks, lesson.theory || [], lesson);
+      hydrateSubtocAndOrdering(tEl, lesson, window.__ITIT_ACTIVE_ITEM_ID || "");
     }
 
     const fEl = document.getElementById("tab-flash");
