@@ -191,7 +191,7 @@ const CHAPTERS_MAP = {
 
 
 window.ITIT_CUPRINS_DATA = {
-  "stage": "cuprins_complet_1_1_1_23_cap2",
+  "stage": "cuprins_complet_1_1_1_23_cap2_cap3_6",
   "source_cuprins": "cuprins-fara-pagini.docx",
   "source_content": "notiuni-fundamentale i titu.docx",
   "cuprins": [
@@ -417,9 +417,9 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-04-sub-001",
           "title": "Concepția de bază a educației fizice școlare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "3",
+          "status": "disponibil",
+          "lesson_code": "3"
         }
       ]
     },
@@ -430,79 +430,79 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-05-sub-001",
           "title": "clasificare a obiectivelor",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-002",
           "title": "A. DUPĂ GRADUL DE GENERALITATE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-003",
           "title": "A1. OBIECTIVE GENERALE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-004",
           "title": "A2. OBIECTIVE SPECIFICE(DE REFERINTA)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-005",
           "title": "A3. OBIECTIVE OPERAȚIONALE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-006",
           "title": "B. DUPĂ SFERA DE INFLUENȚĂ ȘI TIPUL DE COMPORTAMENT VIZAT",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-007",
           "title": "B1. OBIECTIVE DE DEZVOLTARE STRUCTURAL-FUNCȚIONALĂ A ORGANISMULUI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-008",
           "title": "B2. OBIECTIVE ÎN PLAN MOTRIC",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-009",
           "title": "B3. OBIECTIVE PSIHOMOTORII",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-010",
           "title": "B4. OBIECTIVE COGNITIVE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-011",
           "title": "B5. OBIECTIVE ÎN PLAN MOTIVAȚIONAL ȘI AFECTIV-VOLITIV",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         }
       ]
     },
@@ -513,72 +513,72 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-06-sub-001",
           "title": "A) Subsistemul educației fizice a generației tinere",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-002",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-003",
           "title": "b) Subsistemul educației fizice profesionale",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-004",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-005",
           "title": "c) Subsistemul educației fizice militare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-006",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-007",
           "title": "d) Subsistemului educației fizice a vârstnicilor",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-008",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-009",
           "title": "e) Subsistemul activităților fizice independente (autoeducației fizice)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-010",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         }
       ]
     },
@@ -589,23 +589,23 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-07-sub-001",
           "title": "Formele de organizare a activității de educatie fizica in ciclul primar",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "6",
+          "status": "disponibil",
+          "lesson_code": "6"
         },
         {
           "id": "cap-07-sub-002",
           "title": "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL GIMNAZIAL",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "6",
+          "status": "disponibil",
+          "lesson_code": "6"
         },
         {
           "id": "cap-07-sub-003",
           "title": "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL LICEAL",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "6",
+          "status": "disponibil",
+          "lesson_code": "6"
         }
       ]
     },
@@ -5058,6 +5058,445 @@ window.ITIT_CUPRINS_DATA = {
           "explanation": "La metoda lui Amoros."
         }
       ]
+    },
+    {
+      "code": "3",
+      "title": "3. Concepții actuale despre educație fizică și sport școlar",
+      "theory": [
+        "Concepția despre educația fizică reprezintă valorificarea conceptului de educație fizică, prin aplicarea lui la condițiile concrete ale unor societăți.",
+        "În România, expresia acestei concepții se materializează în „Legea educației fizice și sportului”. Conform acestui document, educația fizică și sportul sunt activități de interes național, sprijinite de stat.",
+        "CONCEPȚIA DE BAZĂ A EDUCAȚIEI FIZICE ȘCOLARE",
+        "La etapa actuală este formarea la elevi a unui sistem de cunoștințe și motivații, care vor contribui la formarea deprinderilor practicării sistematice a exercițiului fizic pe parcursul vieții.",
+        "Conceptul de E.F. trebuie să sublinieze influențele multiple ale acestei activități asupra vieții individului:",
+        "1. E.F. este un tip de activitate motrică, constituită din acțiuni motrice sistematizate conform unor criterii specifice subiective.",
+        "2. E.F. este o componentă a educației integrale, realizată în cadrul procesului instructiv-educativ.",
+        "3. E.F. se constituie într-un ansamblu de forme de organizare, ce valorifică sistematic exercițiile fizice în scopul realizării obiectivelor.",
+        "4. E.F. este un sistem de instrumente care acționează asupra individului.",
+        "Educația fizică și sportivă școlară constituie în concepția actuală una din verigile cele mai importante ale educației fizice și sportului în țara noastră.",
+        "Educația fizică este accesibilă tuturor vârstelor, are obiective generale și diferențiate pentru fiecare subsistem, iar ca autoeducație este o activitate deliberată pentru perfecționarea dezvoltării fizice și a capacității motrice, în funcție de vârstă, sex și integrare socială.",
+        "Are un pronunțat caracter formativ și dispune de un număr foarte mare de exerciții fizice adaptate subsistemelor.",
+        "Educația fizică școlară reprezintă subsistemul cel mai bine organizat: cadre de specialitate, programe școlare, obligativitatea participării la lecție (plus gimnastica zilnică, momentul de educație fizică, activitatea sportivă/educativă) și evaluare pe probe și criterii precise.",
+        "Subordonează idealul și funcțiile generale printr-un proces desfășurat în timp, impunând modernizarea permanentă a metodelor, procedeelor și mijloacelor."
+      ],
+      "flashcards": [
+        {
+          "q": "Temeiul legislativ în România",
+          "a": "Legea educației fizice și sportului — activități de interes național, sprijinite de stat."
+        },
+        {
+          "q": "Concepția de bază a E.F. școlare",
+          "a": "Formarea unui sistem de cunoștințe și motivații pentru practicarea sistematică pe tot parcursul vieții."
+        },
+        {
+          "q": "Repere organizatorice ale E.F. școlare",
+          "a": "Cadre de specialitate, programe școlare, obligativitatea lecției, forme complementare, evaluare obiectivă."
+        }
+      ],
+      "cloze": [
+        "1. E.F. și sportul sunt activități de interes ______. [național] — Explicație: Sprijinite de stat.",
+        "2. Forma organizatorică de bază în școală este ______. [lecția] — Explicație: Obligatorie.",
+        "3. E.F. are un pronunțat caracter ______. [formativ] — Explicație: În concepția actuală."
+      ],
+      "quiz": [
+        "1. În România, E.F. și sportul sunt activități: a) private; b) de interes național, sprijinite de stat; c) opționale; d) strict militare — Răspuns: b. Explicație: Prevederea centrală a cadrului normativ.",
+        "2. Concepția de bază a E.F. școlare vizează în primul rând: a) recorduri; b) cunoștințe și motivații pentru practicare sistematică; c) selecția olimpică; d) arbitrajul — Răspuns: b. Explicație: Orientare pe termen lung.",
+        "3. Care este forma organizatorică de bază în școală? a) cantonamentul; b) lecția; c) turneul; d) excursia — Răspuns: b. Explicație: Participarea este obligatorie.",
+        "4. Subsistemul școlar se remarcă prin: a) lipsa programelor; b) cel mai înalt nivel de organizare; c) absența evaluării; d) voluntariat — Răspuns: b. Explicație: Are cadre, programe și criterii.",
+        "5. Caracterul predominant al E.F. este: a) formativ; b) comercial; c) terapeutic exclusiv; d) pasiv — Răspuns: a. Explicație: Pregătește pentru viață.",
+        "6. Modernizarea E.F. școlare presupune: a) renunțarea la tradiție; b) metode noi și perfecționarea celor clasice; c) scăderea orelor; d) lipsa obiectivelor — Răspuns: b. Explicație: Continuitate și inovație.",
+        "7. E.F. este accesibilă: a) doar elevilor; b) tuturor vârstelor; c) doar sportivilor; d) doar adulților — Răspuns: b. Explicație: Principiu de accesibilitate.",
+        "8. Care reper NU este menționat la subsistemul școlar? a) programe școlare; b) cadre de specialitate; c) licențe profesioniste; d) evaluare pe criterii — Răspuns: c. Explicație: Nu este specific școlii.",
+        "9. Punctul 2 al conceptului definește E.F. ca: a) componentă a educației integrale; b) ramură economică; c) probă; d) regulament — Răspuns: a. Explicație: În cadrul procesului instructiv-educativ.",
+        "10. Evaluarea randamentului se face pe baza: a) impresiilor; b) probelor și criteriilor precise; c) vârstei; d) prezenței — Răspuns: b. Explicație: Obiectivitate pedagogică."
+      ],
+      "mistakes": [
+        {
+          "question": "1. În România, E.F. și sportul sunt activități: a) private; b) de interes național, sprijinite de stat; c) opționale; d) strict militare",
+          "wrong_option": "a) private",
+          "correct_option": "b) de interes național, sprijinite de stat",
+          "explanation": "Prevederea centrală a cadrului normativ."
+        },
+        {
+          "question": "2. Concepția de bază a E.F. școlare vizează în primul rând: a) recorduri; b) cunoștințe și motivații pentru practicare sistematică; c) selecția olimpică; d) arbitrajul",
+          "wrong_option": "a) recorduri",
+          "correct_option": "b) cunoștințe și motivații pentru practicare sistematică",
+          "explanation": "Orientare pe termen lung."
+        },
+        {
+          "question": "3. Care este forma organizatorică de bază în școală? a) cantonamentul; b) lecția; c) turneul; d) excursia",
+          "wrong_option": "a) cantonamentul",
+          "correct_option": "b) lecția",
+          "explanation": "Participarea este obligatorie."
+        },
+        {
+          "question": "4. Subsistemul școlar se remarcă prin: a) lipsa programelor; b) cel mai înalt nivel de organizare; c) absența evaluării; d) voluntariat",
+          "wrong_option": "a) lipsa programelor",
+          "correct_option": "b) cel mai înalt nivel de organizare",
+          "explanation": "Are cadre, programe și criterii."
+        },
+        {
+          "question": "5. Caracterul predominant al E.F. este: a) formativ; b) comercial; c) terapeutic exclusiv; d) pasiv",
+          "wrong_option": "b) comercial",
+          "correct_option": "a) formativ",
+          "explanation": "Pregătește pentru viață."
+        },
+        {
+          "question": "6. Modernizarea E.F. școlare presupune: a) renunțarea la tradiție; b) metode noi și perfecționarea celor clasice; c) scăderea orelor; d) lipsa obiectivelor",
+          "wrong_option": "a) renunțarea la tradiție",
+          "correct_option": "b) metode noi și perfecționarea celor clasice",
+          "explanation": "Continuitate și inovație."
+        },
+        {
+          "question": "7. E.F. este accesibilă: a) doar elevilor; b) tuturor vârstelor; c) doar sportivilor; d) doar adulților",
+          "wrong_option": "a) doar elevilor",
+          "correct_option": "b) tuturor vârstelor",
+          "explanation": "Principiu de accesibilitate."
+        },
+        {
+          "question": "8. Care reper NU este menționat la subsistemul școlar? a) programe școlare; b) cadre de specialitate; c) licențe profesioniste; d) evaluare pe criterii",
+          "wrong_option": "a) programe școlare",
+          "correct_option": "c) licențe profesioniste",
+          "explanation": "Nu este specific școlii."
+        },
+        {
+          "question": "9. Punctul 2 al conceptului definește E.F. ca: a) componentă a educației integrale; b) ramură economică; c) probă; d) regulament",
+          "wrong_option": "b) ramură economică",
+          "correct_option": "a) componentă a educației integrale",
+          "explanation": "În cadrul procesului instructiv-educativ."
+        },
+        {
+          "question": "10. Evaluarea randamentului se face pe baza: a) impresiilor; b) probelor și criteriilor precise; c) vârstei; d) prezenței",
+          "wrong_option": "a) impresiilor",
+          "correct_option": "b) probelor și criteriilor precise",
+          "explanation": "Obiectivitate pedagogică."
+        }
+      ]
+    },
+    {
+      "code": "4",
+      "title": "4. Obiectivele educației fizice și sportului",
+      "theory": [
+        "Tipologie, specificul acestora pentru subsistemele educației fizice și sportului. Obiectivele evidențiază modul de realizare a funcțiilor sociale și delimitarea efectelor pe sferele biomotrică, psihomotrică și sociomotrică.",
+        "CLASIFICARE A OBIECTIVELOR (Ierarhie pe ranguri)",
+        "A. Obiective de rangul I (generale).",
+        "B. Obiective de ultim rang (operaționale / „sarcini”, specifice lecției).",
+        "A. Clasificare după gradul de generalitate",
+        "A1. Obiective generale: sănătate, dezvoltare fizică armonioasă, capacitate motrică generală, practicare independentă, dezvoltarea armonioasă a personalității.",
+        "A2. Obiective specifice (de referință) și intermediare: particularizare la subsisteme, cicluri de învățământ și ani de studiu.",
+        "A3. Obiective operaționale: comportamente imediate, observabile și măsurabile în cursul lecției.",
+        "B. Clasificare după sfera de influență și tipul de comportament vizat",
+        "B1. Obiective de dezvoltare structural-funcțională: armonia indicilor somatici/funcționali, tonus muscular optim, lateralitate, atitudine corporală corectă, prevenirea/corectarea deficiențelor, combaterea obezității.",
+        "B2. Obiective în plan motric: fitness fiziologic și motor, sistem de deprinderi/priceperi, capacitatea de efort.",
+        "B3. Obiective psihomotorii: schema corporală, coordonări senzori-motorii, echilibru, ritm/tempou/durată, lateralitate, reprezentări ideomotorii, relaxare, diferențiere kinestezică.",
+        "B4. Obiective cognitive: cunoaștere, analiză/interpretare, evaluare/decizie, atenție, memorie, creativitate motrică („producție divergentă”).",
+        "B5. Obiective motivaționale și afectiv-volitive: convingeri, reglare emoțională, fair-play, emoții estetice, autoreglare (curaj, disciplină, perseverență).",
+        "B6. Obiective prin mijloace strict specifice E.F.: cunoaștere senzorială (propriocepție), atenție (concentrare, distribuție, volum), cunoaștere logică (memorie motrică/topografică, inteligență motrică, gândire, creativitate)."
+      ],
+      "flashcards": [
+        {
+          "q": "Grad de generalitate",
+          "a": "Generale (A1) -> Specifice/intermediare (A2) -> Operaționale (A3)."
+        },
+        {
+          "q": "Domenii comportamentale (B)",
+          "a": "Structural-funcțional (B1), motric (B2), psihomotor (B3), cognitiv (B4), afectiv-volitiv (B5), specific (B6)."
+        },
+        {
+          "q": "Producția divergentă",
+          "a": "Generarea de idei/soluții variate și originale în plan motric (obiectiv cognitiv)."
+        }
+      ],
+      "cloze": [
+        "1. Obiectivele ______ sunt observabile și măsurabile în cursul lecției. [operaționale] — Explicație: Grad maxim de concretizare.",
+        "2. Obiectivele de referință particularizează obiectivele la nivelul ______. [subsistemelor] — Explicație: Alături de obiectivele intermediare.",
+        "3. Controlul posturii și echilibrului ține de domeniul ______. [psihomotor] — Explicație: Coordonare și reglare."
+      ],
+      "quiz": [
+        "1. Obiectivele operaționale vizează: a) idealul național; b) comportamente imediate, măsurabile în lecție; c) politica sportivă; d) bugetul — Răspuns: b. Explicație: Sunt cele mai concrete.",
+        "2. Care obiectiv ține de domeniul B1? a) prevenirea deficiențelor posturale; b) memoria topografică; c) regulamentul; d) cronometrarea — Răspuns: a. Explicație: Dezvoltare structural-funcțională.",
+        "3. Sensibilitatea proprioceptivă apare la: a) B6 (cunoaștere senzorială); b) B1; c) A1; d) A2 — Răspuns: a. Explicație: Mijloace strict specifice.",
+        "4. Obiectivele intermediare acționează la nivelul: a) ciclurilor și anilor de studiu; b) unui exercițiu; c) unei reprize; d) federației — Răspuns: a. Explicație: Între general și operațional.",
+        "5. „Producția divergentă” desemnează: a) rigiditate; b) creativitate/originalitate; c) oboseală; d) abandon — Răspuns: b. Explicație: Componentă cognitivă.",
+        "6. Care este un element al domeniului B3? a) schema corporală; b) arbitrajul; c) clasamentul; d) bugetul — Răspuns: a. Explicație: Repere în reglarea mișcărilor.",
+        "7. Fair-play-ul și autoreglarea țin de: a) B5 (motivațional și afectiv-volitiv); b) B2; c) A3; d) B6 — Răspuns: a. Explicație: Atitudini și valori.",
+        "8. Fitness-ul motor include: a) echilibru, agilitate, putere, viteză; b) doar pulsul; c) igiena; d) regulile — Răspuns: a. Explicație: Plan motric (B2).",
+        "9. Obiectivele de rangul I sunt: a) operaționale; b) generale; c) de probă; d) locale — Răspuns: b. Explicație: Derivă din funcțiile sociale.",
+        "10. Memoria topografică ține de: a) cunoașterea logică (B6); b) forța maximă; c) tonusul bazal; d) arbitraj — Răspuns: a. Explicație: Orientare și reținere spațială."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Obiectivele operaționale vizează: a) idealul național; b) comportamente imediate, măsurabile în lecție; c) politica sportivă; d) bugetul",
+          "wrong_option": "a) idealul național",
+          "correct_option": "b) comportamente imediate, măsurabile în lecție",
+          "explanation": "Sunt cele mai concrete."
+        },
+        {
+          "question": "2. Care obiectiv ține de domeniul B1? a) prevenirea deficiențelor posturale; b) memoria topografică; c) regulamentul; d) cronometrarea",
+          "wrong_option": "b) memoria topografică",
+          "correct_option": "a) prevenirea deficiențelor posturale",
+          "explanation": "Dezvoltare structural-funcțională."
+        },
+        {
+          "question": "3. Sensibilitatea proprioceptivă apare la: a) B6 (cunoaștere senzorială); b) B1; c) A1; d) A2",
+          "wrong_option": "b) B1",
+          "correct_option": "a) B6 (cunoaștere senzorială)",
+          "explanation": "Mijloace strict specifice."
+        },
+        {
+          "question": "4. Obiectivele intermediare acționează la nivelul: a) ciclurilor și anilor de studiu; b) unui exercițiu; c) unei reprize; d) federației",
+          "wrong_option": "b) unui exercițiu",
+          "correct_option": "a) ciclurilor și anilor de studiu",
+          "explanation": "Între general și operațional."
+        },
+        {
+          "question": "5. „Producția divergentă” desemnează: a) rigiditate; b) creativitate/originalitate; c) oboseală; d) abandon",
+          "wrong_option": "a) rigiditate",
+          "correct_option": "b) creativitate/originalitate",
+          "explanation": "Componentă cognitivă."
+        },
+        {
+          "question": "6. Care este un element al domeniului B3? a) schema corporală; b) arbitrajul; c) clasamentul; d) bugetul",
+          "wrong_option": "b) arbitrajul",
+          "correct_option": "a) schema corporală",
+          "explanation": "Repere în reglarea mișcărilor."
+        },
+        {
+          "question": "7. Fair-play-ul și autoreglarea țin de: a) B5 (motivațional și afectiv-volitiv); b) B2; c) A3; d) B6",
+          "wrong_option": "b) B2",
+          "correct_option": "a) B5 (motivațional și afectiv-volitiv)",
+          "explanation": "Atitudini și valori."
+        },
+        {
+          "question": "8. Fitness-ul motor include: a) echilibru, agilitate, putere, viteză; b) doar pulsul; c) igiena; d) regulile",
+          "wrong_option": "b) doar pulsul",
+          "correct_option": "a) echilibru, agilitate, putere, viteză",
+          "explanation": "Plan motric (B2)."
+        },
+        {
+          "question": "9. Obiectivele de rangul I sunt: a) operaționale; b) generale; c) de probă; d) locale",
+          "wrong_option": "a) operaționale",
+          "correct_option": "b) generale",
+          "explanation": "Derivă din funcțiile sociale."
+        },
+        {
+          "question": "10. Memoria topografică ține de: a) cunoașterea logică (B6); b) forța maximă; c) tonusul bazal; d) arbitraj",
+          "wrong_option": "b) forța maximă",
+          "correct_option": "a) cunoașterea logică (B6)",
+          "explanation": "Orientare și reținere spațială."
+        }
+      ]
+    },
+    {
+      "code": "5",
+      "title": "5. Subsistemele educației fizice",
+      "theory": [
+        "Determinate în principal de ontogeneza umană:",
+        "1. Generația tânără: preșcolar, primar, gimnazial, liceal, profesional, superior (temelia celorlalte subsisteme; caracter formativ).",
+        "2. Educația fizică profesională: specialități solicitante (aviatori, scafandri, geologi, cosmonauți; caracter stimulativ, compensator).",
+        "3. Educația fizică militară: arme (aviație, infanterie, marină; caracter formativ-utilitar).",
+        "4. Educația permanentă / vârstnicilor: menținerea condiției, calității vieții și încrederii în forțele proprii.",
+        "5. Activități fizice independente (autoeducația): caracter stimulativ, recreativ, de menținere și refacere."
+      ],
+      "flashcards": [
+        {
+          "q": "Generația tânără",
+          "a": "Temelia celorlalte subsisteme; caracter formativ."
+        },
+        {
+          "q": "Profesională & Militară",
+          "a": "Compensator/stimulativ (profesional); formativ-utilitar (militar)."
+        },
+        {
+          "q": "Vârstnici & Autoeducație",
+          "a": "Calitatea vieții și refacere/menținere."
+        }
+      ],
+      "cloze": [
+        "1. Subsistemul educației fizice militare are caracter formativ-______. [utilitar] — Explicație: Cerințe specifice armelor.",
+        "2. Autoeducația fizică este sinonimă cu activitățile fizice ______. [independente] — Explicație: De menținere și refacere.",
+        "3. Subsistemele sunt determinate în principal de ______ umană. [ontogeneza] — Explicație: Evoluția individului."
+      ],
+      "quiz": [
+        "1. Care subsistem constituie temelia celorlalte? a) militar; b) generația tânără; c) vârstnicii; d) profesionist — Răspuns: b. Explicație: Asigură bazele motrice și formative.",
+        "2. Caracterul subsistemului militar este: a) formativ-utilitar; b) recreativ pur; c) comercial; d) pasiv — Răspuns: a. Explicație: Subordonat cerințelor de apărare.",
+        "3. Subsistemul profesional vizează în special: a) compensarea efortului și randamentul; b) recorduri; c) arbitraj; d) vacanțe — Răspuns: a. Explicație: Adaptat profesiilor solicitante.",
+        "4. La vârstnici, mișcarea susține: a) calitatea vieții și condiția fizică; b) competiția; c) selecția; d) stresul — Răspuns: a. Explicație: Menținerea autonomiei.",
+        "5. Autoeducația fizică are caracter: a) stimulativ, recreativ, de menținere și refacere; b) obligatoriu; c) militar; d) strict competitiv — Răspuns: a. Explicație: Inițiativă proprie.",
+        "6. Care categorie NU este în lista profesională din text? a) aviatori; b) scafandri; c) arbitri FIFA; d) cosmonauți — Răspuns: c. Explicație: Nu este menționată.",
+        "7. Subsistemele sunt determinate în principal de: a) ontogeneza umană; b) buget; c) climă; d) arbitraj — Răspuns: a. Explicație: Etapele vieții.",
+        "8. Armele menționate la militar sunt: a) aviație, infanterie, marină; b) doar infanterie; c) geniu; d) transmisiuni — Răspuns: a. Explicație: Enumerare explicită.",
+        "9. Învățământul profesional este inclus la: a) generația tânără; b) vârstnici; c) autoeducație; d) niciunul — Răspuns: a. Explicație: Parte a sistemului de formare.",
+        "10. Refacerea capacității de muncă apare la: a) autoeducație și profesional; b) doar militar; c) preșcolar; d) arbitraj — Răspuns: a. Explicație: Compensare și refacere."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care subsistem constituie temelia celorlalte? a) militar; b) generația tânără; c) vârstnicii; d) profesionist",
+          "wrong_option": "a) militar",
+          "correct_option": "b) generația tânără",
+          "explanation": "Asigură bazele motrice și formative."
+        },
+        {
+          "question": "2. Caracterul subsistemului militar este: a) formativ-utilitar; b) recreativ pur; c) comercial; d) pasiv",
+          "wrong_option": "b) recreativ pur",
+          "correct_option": "a) formativ-utilitar",
+          "explanation": "Subordonat cerințelor de apărare."
+        },
+        {
+          "question": "3. Subsistemul profesional vizează în special: a) compensarea efortului și randamentul; b) recorduri; c) arbitraj; d) vacanțe",
+          "wrong_option": "b) recorduri",
+          "correct_option": "a) compensarea efortului și randamentul",
+          "explanation": "Adaptat profesiilor solicitante."
+        },
+        {
+          "question": "4. La vârstnici, mișcarea susține: a) calitatea vieții și condiția fizică; b) competiția; c) selecția; d) stresul",
+          "wrong_option": "b) competiția",
+          "correct_option": "a) calitatea vieții și condiția fizică",
+          "explanation": "Menținerea autonomiei."
+        },
+        {
+          "question": "5. Autoeducația fizică are caracter: a) stimulativ, recreativ, de menținere și refacere; b) obligatoriu; c) militar; d) strict competitiv",
+          "wrong_option": "b) obligatoriu",
+          "correct_option": "a) stimulativ, recreativ, de menținere și refacere",
+          "explanation": "Inițiativă proprie."
+        },
+        {
+          "question": "6. Care categorie NU este în lista profesională din text? a) aviatori; b) scafandri; c) arbitri FIFA; d) cosmonauți",
+          "wrong_option": "a) aviatori",
+          "correct_option": "c) arbitri FIFA",
+          "explanation": "Nu este menționată."
+        },
+        {
+          "question": "7. Subsistemele sunt determinate în principal de: a) ontogeneza umană; b) buget; c) climă; d) arbitraj",
+          "wrong_option": "b) buget",
+          "correct_option": "a) ontogeneza umană",
+          "explanation": "Etapele vieții."
+        },
+        {
+          "question": "8. Armele menționate la militar sunt: a) aviație, infanterie, marină; b) doar infanterie; c) geniu; d) transmisiuni",
+          "wrong_option": "b) doar infanterie",
+          "correct_option": "a) aviație, infanterie, marină",
+          "explanation": "Enumerare explicită."
+        },
+        {
+          "question": "9. Învățământul profesional este inclus la: a) generația tânără; b) vârstnici; c) autoeducație; d) niciunul",
+          "wrong_option": "b) vârstnici",
+          "correct_option": "a) generația tânără",
+          "explanation": "Parte a sistemului de formare."
+        },
+        {
+          "question": "10. Refacerea capacității de muncă apare la: a) autoeducație și profesional; b) doar militar; c) preșcolar; d) arbitraj",
+          "wrong_option": "b) doar militar",
+          "correct_option": "a) autoeducație și profesional",
+          "explanation": "Compensare și refacere."
+        }
+      ]
+    },
+    {
+      "code": "6",
+      "title": "6. Formele de organizare a educației fizice și sportului școlar",
+      "theory": [
+        "Organizarea pe clase și lecții oferă diversitate, caracter obligatoriu, gratuitate și acces la baze sportive. Cele două forme distincte sunt: a) proces instituționalizat (lecții, programe) și b) activitate independentă de timp liber.",
+        "Clasificare pe cicluri de învățământ",
+        "Primar: lecția, extensia, opționalul, momentul de E.F., recreația organizată, plimbări/excursii, serbări/demonstrații (2–3 ore/săpt. + opțional).",
+        "Gimnazial: lecția (trunchi comun), aprofundarea, extensia, opționalul, ansamblul sportiv, plimbări/excursii, serbări/demonstrații, competiții.",
+        "Liceal: trunchi comun, C.D.S. (aprofundare, extindere, disciplină nouă, integrat), ansamblu sportiv.",
+        "Structura programei pentru opțional",
+        "Până la clasa a IX-a: argument, obiectiv cadru (dacă e multianual), obiective de referință (5–6 pentru 1 oră/săpt.), activități de învățare, conținuturi, evaluare, bibliografie.",
+        "Clasele X–XII: argument (½–1 pag.), competențe specifice (6–8), conținut, valori și atitudini, sugestii metodologice (și competențe generale dacă e pe tot liceul)."
+      ],
+      "flashcards": [
+        {
+          "q": "Tipuri de C.D.S. (liceu)",
+          "a": "Aprofundare, extindere, disciplină nouă, opțional integrat."
+        },
+        {
+          "q": "Ansamblul sportiv",
+          "a": "Activitate extracurriculară (1 oră/grupă), pe specificul antrenamentului sportiv."
+        },
+        {
+          "q": "Structura programei (X–XII)",
+          "a": "Argument, competențe specifice (6–8), conținut, valori/atitudini, sugestii metodologice."
+        }
+      ],
+      "cloze": [
+        "1. Opționalul de ______ urmărește competențele din curriculumul nucleu prin noi unități. [aprofundare] — Explicație: Tip de C.D.S.",
+        "2. Activitatea extracurriculară pe ramură de sport se numește ______ sportiv. [ansamblu] — Explicație: Poate intra în norma profesorului.",
+        "3. La liceu, C.D.S. cuprinde aprofundare, extindere, disciplină nouă și opțional ______. [integrat] — Explicație: Patru tipuri."
+      ],
+      "quiz": [
+        "1. Care C.D.S. derivă din curriculumul nucleu prin noi unități? a) aprofundare; b) disciplină nouă; c) integrat; d) ansamblu — Răspuns: a. Explicație: Aprofundează competențele de bază.",
+        "2. Câte competențe specifice se formulează, de regulă, la X–XII? a) 2–3; b) 6–8; c) 12–15; d) 1–2 — Răspuns: b. Explicație: Repere din text.",
+        "3. Ansamblul sportiv se desfășoară pe specificul: a) antrenamentului sportiv; b) evaluării scrise; c) teoriei; d) excursiei — Răspuns: a. Explicație: Grupă constituită pe ramură de sport.",
+        "4. În ciclul primar, opționalul integrat poate include: a) euritmie, dans, pantomimă; b) doar atletism; c) arbitraj; d) statistică — Răspuns: a. Explicație: Teme integratoare.",
+        "5. La clasele V–VII, planul-cadru prevede: a) 2 ore E.F.; b) 5 ore; c) 0 ore; d) 1 oră — Răspuns: a. Explicație: Trunchi comun.",
+        "6. Argumentul programei de opțional are, orientativ: a) ½–1 pagină; b) 10 pagini; c) 2 rânduri; d) absente — Răspuns: a. Explicație: Motivează cursul.",
+        "7. La evaluarea opționalului (până la IX) se menționează: a) tipuri de probe (scrise, orale, practice etc.); b) doar note; c) nimic; d) media anuală — Răspuns: a. Explicație: Nu se includ probele ca atare.",
+        "8. Care formă NU este specifică primarului din text? a) recreația organizată; b) momentul de E.F.; c) bacalaureatul; d) serbări — Răspuns: c. Explicație: Nu este formă de organizare.",
+        "9. Extinderea urmărește: a) noi obiective/competențe și conținuturi; b) eliminarea orelor; c) pauza; d) catalogul — Răspuns: a. Explicație: Dincolo de curriculumul nucleu.",
+        "10. Trecerea la plan-cadru generic înseamnă: a) orientare pe opțiunea elevului; b) lipsa orelor; c) doar sport; d) nimic — Răspuns: a. Explicație: Flexibilitate curriculară."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care C.D.S. derivă din curriculumul nucleu prin noi unități? a) aprofundare; b) disciplină nouă; c) integrat; d) ansamblu",
+          "wrong_option": "b) disciplină nouă",
+          "correct_option": "a) aprofundare",
+          "explanation": "Aprofundează competențele de bază."
+        },
+        {
+          "question": "2. Câte competențe specifice se formulează, de regulă, la X–XII? a) 2–3; b) 6–8; c) 12–15; d) 1–2",
+          "wrong_option": "a) 2–3",
+          "correct_option": "b) 6–8",
+          "explanation": "Repere din text."
+        },
+        {
+          "question": "3. Ansamblul sportiv se desfășoară pe specificul: a) antrenamentului sportiv; b) evaluării scrise; c) teoriei; d) excursiei",
+          "wrong_option": "b) evaluării scrise",
+          "correct_option": "a) antrenamentului sportiv",
+          "explanation": "Grupă constituită pe ramură de sport."
+        },
+        {
+          "question": "4. În ciclul primar, opționalul integrat poate include: a) euritmie, dans, pantomimă; b) doar atletism; c) arbitraj; d) statistică",
+          "wrong_option": "b) doar atletism",
+          "correct_option": "a) euritmie, dans, pantomimă",
+          "explanation": "Teme integratoare."
+        },
+        {
+          "question": "5. La clasele V–VII, planul-cadru prevede: a) 2 ore E.F.; b) 5 ore; c) 0 ore; d) 1 oră",
+          "wrong_option": "d) 1 oră",
+          "correct_option": "a) 2 ore E.F.",
+          "explanation": "Trunchi comun."
+        },
+        {
+          "question": "6. Argumentul programei de opțional are, orientativ: a) ½–1 pagină; b) 10 pagini; c) 2 rânduri; d) absente",
+          "wrong_option": "b) 10 pagini",
+          "correct_option": "a) ½–1 pagină",
+          "explanation": "Motivează cursul."
+        },
+        {
+          "question": "7. La evaluarea opționalului (până la IX) se menționează: a) tipuri de probe (scrise, orale, practice etc.); b) doar note; c) nimic; d) media anuală",
+          "wrong_option": "b) doar note",
+          "correct_option": "a) tipuri de probe (scrise, orale, practice etc.)",
+          "explanation": "Nu se includ probele ca atare."
+        },
+        {
+          "question": "8. Care formă NU este specifică primarului din text? a) recreația organizată; b) momentul de E.F.; c) bacalaureatul; d) serbări",
+          "wrong_option": "a) recreația organizată",
+          "correct_option": "c) bacalaureatul",
+          "explanation": "Nu este formă de organizare."
+        },
+        {
+          "question": "9. Extinderea urmărește: a) noi obiective/competențe și conținuturi; b) eliminarea orelor; c) pauza; d) catalogul",
+          "wrong_option": "b) eliminarea orelor",
+          "correct_option": "a) noi obiective/competențe și conținuturi",
+          "explanation": "Dincolo de curriculumul nucleu."
+        },
+        {
+          "question": "10. Trecerea la plan-cadru generic înseamnă: a) orientare pe opțiunea elevului; b) lipsa orelor; c) doar sport; d) nimic",
+          "wrong_option": "b) lipsa orelor",
+          "correct_option": "a) orientare pe opțiunea elevului",
+          "explanation": "Flexibilitate curriculară."
+        }
+      ]
     }
   ],
   "lesson_item_map": {
@@ -5087,7 +5526,32 @@ window.ITIT_CUPRINS_DATA = {
     "cap-03-sub-001": "2",
     "cap-03-sub-002": "2",
     "cap-03-sub-003": "2",
-    "cap-03-sub-004": "2. Școli de gândire"
+    "cap-03-sub-004": "2. Școli de gândire",
+    "cap-04-sub-001": "3",
+    "cap-05-sub-001": "4",
+    "cap-05-sub-002": "4",
+    "cap-05-sub-003": "4",
+    "cap-05-sub-004": "4",
+    "cap-05-sub-005": "4",
+    "cap-05-sub-006": "4",
+    "cap-05-sub-007": "4",
+    "cap-05-sub-008": "4",
+    "cap-05-sub-009": "4",
+    "cap-05-sub-010": "4",
+    "cap-05-sub-011": "4",
+    "cap-06-sub-001": "5",
+    "cap-06-sub-002": "5",
+    "cap-06-sub-003": "5",
+    "cap-06-sub-004": "5",
+    "cap-06-sub-005": "5",
+    "cap-06-sub-006": "5",
+    "cap-06-sub-007": "5",
+    "cap-06-sub-008": "5",
+    "cap-06-sub-009": "5",
+    "cap-06-sub-010": "5",
+    "cap-07-sub-001": "6",
+    "cap-07-sub-002": "6",
+    "cap-07-sub-003": "6"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -5203,5 +5667,6 @@ window.ITIT_CUPRINS_DATA = {
       ]
     }
   },
-  "source_content_extra": "Idealul si functiile educatiei fizice.docx"
+  "source_content_extra": "Idealul si functiile educatiei fizice.docx",
+  "source_content_extra_cap3_6": "Capitole 3-6.docx"
 };

@@ -223,9 +223,9 @@
         {
           "id": "cap-04-sub-001",
           "title": "Concepția de bază a educației fizice școlare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "3",
+          "status": "disponibil",
+          "lesson_code": "3"
         }
       ]
     },
@@ -236,79 +236,79 @@
         {
           "id": "cap-05-sub-001",
           "title": "clasificare a obiectivelor",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-002",
           "title": "A. DUPĂ GRADUL DE GENERALITATE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-003",
           "title": "A1. OBIECTIVE GENERALE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-004",
           "title": "A2. OBIECTIVE SPECIFICE(DE REFERINTA)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-005",
           "title": "A3. OBIECTIVE OPERAȚIONALE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-006",
           "title": "B. DUPĂ SFERA DE INFLUENȚĂ ȘI TIPUL DE COMPORTAMENT VIZAT",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-007",
           "title": "B1. OBIECTIVE DE DEZVOLTARE STRUCTURAL-FUNCȚIONALĂ A ORGANISMULUI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-008",
           "title": "B2. OBIECTIVE ÎN PLAN MOTRIC",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-009",
           "title": "B3. OBIECTIVE PSIHOMOTORII",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-010",
           "title": "B4. OBIECTIVE COGNITIVE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         },
         {
           "id": "cap-05-sub-011",
           "title": "B5. OBIECTIVE ÎN PLAN MOTIVAȚIONAL ȘI AFECTIV-VOLITIV",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "4",
+          "status": "disponibil",
+          "lesson_code": "4"
         }
       ]
     },
@@ -319,72 +319,72 @@
         {
           "id": "cap-06-sub-001",
           "title": "A) Subsistemul educației fizice a generației tinere",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-002",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-003",
           "title": "b) Subsistemul educației fizice profesionale",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-004",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-005",
           "title": "c) Subsistemul educației fizice militare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-006",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-007",
           "title": "d) Subsistemului educației fizice a vârstnicilor",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-008",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-009",
           "title": "e) Subsistemul activităților fizice independente (autoeducației fizice)",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         },
         {
           "id": "cap-06-sub-010",
           "title": "obiective",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "5",
+          "status": "disponibil",
+          "lesson_code": "5"
         }
       ]
     },
@@ -395,23 +395,23 @@
         {
           "id": "cap-07-sub-001",
           "title": "Formele de organizare a activității de educatie fizica in ciclul primar",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "6",
+          "status": "disponibil",
+          "lesson_code": "6"
         },
         {
           "id": "cap-07-sub-002",
           "title": "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL GIMNAZIAL",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "6",
+          "status": "disponibil",
+          "lesson_code": "6"
         },
         {
           "id": "cap-07-sub-003",
           "title": "FORME DE ORGANIZARE a activității de educatie fizica ÎN ÎNVĂȚĂMÂNTUL LICEAL",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "6",
+          "status": "disponibil",
+          "lesson_code": "6"
         }
       ]
     },
