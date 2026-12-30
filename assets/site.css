@@ -227,3 +227,24 @@ textarea { min-height: 110px; resize: vertical; }
     padding: 12px;
   }
 }
+
+
+/* Quiz colors & score summary */
+#tab-grila .itit-q .itit-opt.is-correct,
+#tab-grila .itit-q .itit-opt.primary.is-correct {
+  background: #166534 !important;
+  border-color: #166534 !important;
+  color: #ffffff !important;
+}
+#tab-grila .itit-q .itit-opt.is-wrong {
+  background: #991b1b !important;
+  border-color: #991b1b !important;
+  color: #ffffff !important;
+}
+.itit-quiz-summary {
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+  background: #f8fafc;
+  margin-top: 14px;
+}

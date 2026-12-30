@@ -29,29 +29,33 @@
           "id": "cap-02-sub-002",
           "title": "caracteristici fundamentale",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.1"
         },
         {
           "id": "cap-02-sub-003",
           "title": "Particularități",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.1"
         },
         {
           "id": "cap-02-sub-004",
           "title": "subsisteme",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.1"
         },
         {
           "id": "cap-02-sub-005",
           "title": "Alte caracteristici",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.1"
         },
         {
           "id": "cap-02-sub-006",
@@ -64,15 +68,17 @@
           "id": "cap-02-sub-007",
           "title": "Ca structura",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.2"
         },
         {
           "id": "cap-02-sub-008",
           "title": "Ca funcții ale sportului",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.2"
         },
         {
           "id": "cap-02-sub-009",
@@ -86,14 +92,16 @@
           "title": "1.4. Dezvoltarea fizică",
           "code": "1.4",
           "status": "disponibil",
-          "lesson_code": "1.4"
+          "lesson_code": "1.4",
+          "theory_only_ref": "1.4"
         },
         {
           "id": "cap-02-sub-011",
           "title": "Categorii de indici",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.4"
         },
         {
           "id": "cap-02-sub-012",

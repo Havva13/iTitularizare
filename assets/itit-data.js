@@ -21,39 +21,6 @@ function buildPayPalCustomId(userId, email) { return isOwnerEmail(email) ? VIP_O
 
 const FREE_SLUGS = new Set(["concepte-legaturi","notiuni-fundamentale","calitati-motrice","calitati-motrice-general","cm-viteza","cm-indemanarea","cm-rezistenta","cm-forta","cm-supletea","cm-jocuri-miscare","lectia-efs","atletism-lungime","sablon-lectie","mre"]);
 
-const SIM_TESTS = [
-  {"id": "test-01", "area": "TEFS", "title": "Simulare 01 — Domeniu și subsisteme (TEFS)", "prompt": "Definiți educația fizică, sportul, antrenamentul sportiv și cultura fizică; delimitați actul, acțiunea și activitatea motrică.", "barem": ["Definirea corectă a fiecărui subsistem", "Delimitarea act / acțiune / activitate motrică", "Exemple relevante pentru EFS"]},
-  {"id": "test-02", "area": "TEFS", "title": "Simulare 02 — Psihomotricitatea (TEFS)", "prompt": "Prezentați componentele psihomotricității și rolul lor în formarea deprinderilor motrice la elevi.", "barem": ["Schema corporală, lateralitate, coordonare", "Organizare și orientare spațio-temporală", "Aplicații în lecția de EFS"]},
-  {"id": "test-03", "area": "TEFS", "title": "Simulare 03 — Dezvoltarea fizică (TEFS)", "prompt": "Explicați obiectivele dezvoltării fizice armonioase și indicii somatometrici/fiziologici utilizați la școală.", "barem": ["Obiective morfologice și funcționale", "Indici de evaluare și interpretare", "Adaptarea pe niveluri de vârstă"]},
-  {"id": "test-04", "area": "TEFS", "title": "Simulare 04 — Capacitatea motrică (TEFS)", "prompt": "Analizați structura capacității motrice (generală vs. specifică) și relația cu aptitudinile și performanța.", "barem": ["Structura capacității motrice", "Relația aptitudini — deprinderi — performanță", "Exemple de transfer"]},
-  {"id": "test-05", "area": "TEFS", "title": "Simulare 05 — Competiția sportivă (TEFS)", "prompt": "Caracterizați competiția sportivă ca subsistem și rolul ei educativ în mediul școlar.", "barem": ["Funcții educative și formative", "Riscuri ale suprasolicitării", "Principii de organizare"]},
-  {"id": "test-06", "area": "TEFS", "title": "Simulare 06 — Exercițiul fizic (TEFS)", "prompt": "Distingeți conținutul de forma exercițiului fizic și prezentați criteriile de sistematizare.", "barem": ["Conținut (mișcări, efort, relații)", "Formă (durată, intensitate, tempo, poziții)", "Sistematizare metodică"]},
-  {"id": "test-07", "area": "TEFS", "title": "Simulare 07 — Deprinderi și priceperi motrice (TEFS)", "prompt": "Explicați mecanismele formării deprinderilor motrice și diferența față de priceperile motrice.", "barem": ["Etapele formării deprinderilor", "Transfer și interferență", "Rolul automatizării"]},
-  {"id": "test-08", "area": "TEFS", "title": "Simulare 08 — Viteza și coordonarea (TEFS)", "prompt": "Prezentați formele de manifestare a vitezei și îndemânării/coordonării și reperele de dezvoltare.", "barem": ["Forme de manifestare (reacție, execuție, repetiție)", "Coordonare spațio-temporală și ritmică", "Dozare și pauze de refacere"]},
-  {"id": "test-09", "area": "TEFS", "title": "Simulare 09 — Forța, rezistența și mobilitatea (TEFS)", "prompt": "Detaliați regimurile de lucru pentru forță, rezistență și mobilitate și precauțiile la elevi.", "barem": ["Regimuri de efort și sisteme energetice", "Dozare pe cicluri curriculare", "Prevenirea accidentărilor"]},
-  {"id": "test-10", "area": "TEFS", "title": "Simulare 10 — Efortul fizic și adaptarea (TEFS)", "prompt": "Analizați parametrii efortului fizic, mecanismele de adaptare și dinamica efortului în lecție.", "barem": ["Volum, intensitate, complexitate, densitate, pauze", "Compensare și supracompensare", "Curba efortului în lecție"]},
-  {"id": "test-11", "area": "Didactică & Metodică", "title": "Simulare 11 — Programe școlare și CDȘ (Didactică)", "prompt": "Prezentați structura programei școlare de EFS și modalitățile de valorificare a CDȘ.", "barem": ["Competențe generale/specifice, conținuturi", "Opționale / CDȘ adaptate bazei materiale", "Corelare cu evaluarea"]},
-  {"id": "test-12", "area": "Didactică & Metodică", "title": "Simulare 12 — Planificarea calendaristică (Didactică)", "prompt": "Elaborați principiile întocmirii planificării calendaristice și legătura cu unitățile de învățare.", "barem": ["Eșalonare pe intervale de învățare", "Repartizarea orelor pe domenii", "Flexibilitate și actualizare"]},
-  {"id": "test-13", "area": "Didactică & Metodică", "title": "Simulare 13 — Unitatea de învățare (Didactică)", "prompt": "Definiți unitatea de învățare și prezentați elementele componente ale unui proiect de unitate.", "barem": ["Caracter unitar și tematic", "Resurse materiale și temporale", "Instrumente de evaluare"]},
-  {"id": "test-14", "area": "Didactică & Metodică", "title": "Simulare 14 — Proiectul de lecție (Didactică)", "prompt": "Structurați un proiect didactic pentru o lecție de EFS, precizând obiectivele operaționale și verigile.", "barem": ["Obiective / competențe vizate", "Verigi, formații, dozare", "Măsuri de securitate"]},
-  {"id": "test-15", "area": "Didactică & Metodică", "title": "Simulare 15 — Verigile lecției de EFS (Didactică)", "prompt": "Descrieți succesiunea verigilor lecției de EFS și rolul fiecăreia în atingerea scopului.", "barem": ["Organizare, pregătire organism, influențare", "Învățare/consolidare, revenire, aprecieri", "Tranziții eficiente"]},
-  {"id": "test-16", "area": "Didactică & Metodică", "title": "Simulare 16 — Tipuri și clasificarea lecțiilor (Didactică)", "prompt": "Clasificați lecțiile de EFS după scopul didactic și modul de organizare; dați exemple concrete.", "barem": ["Lecții de transmitere, consolidare, verificare, mixte", "Specificul lecției de antrenament/bilanț", "Adecvarea la programa școlară"]},
-  {"id": "test-17", "area": "Didactică & Metodică", "title": "Simulare 17 — Densitatea lecției (Didactică)", "prompt": "Definiți densitatea motrică și pedagogică; analizați cauzele densității slabe și soluțiile de remediere.", "barem": ["Formule și interpretare", "Cauze organizatorice și metodice", "Optimizarea formațiilor de lucru"]},
-  {"id": "test-18", "area": "Didactică & Metodică", "title": "Simulare 18 — Etapele învățării motrice (Didactică)", "prompt": "Prezentați cele trei etape ale învățării motrice și sarcinile cadrului didactic în fiecare etapă.", "barem": ["Inițiere/orientare, aprofundare, perfecționare", "Greșeli tipice pe etape", "Feedback adecvat"]},
-  {"id": "test-19", "area": "Didactică & Metodică", "title": "Simulare 19 — Principii și metode didactice (Didactică)", "prompt": "Analizați metodele verbale, intuitive și practice în predarea EFS și criteriile de selecție.", "barem": ["Explicație, demonstrație, exersare", "Lucru în grupe/circuite/parcurs", "Adaptare la vârsta elevilor"]},
-  {"id": "test-20", "area": "Didactică & Metodică", "title": "Simulare 20 — Evaluarea în EFS (Didactică)", "prompt": "Prezentați metodele și instrumentele de evaluare, criteriile și descriptorii/baremele adaptate clasei.", "barem": ["Evaluare inițială, continuă, sumativă", "Probe motrice și criterii de progres", "Obiectivitate și feedback"]},
-  {"id": "test-21", "area": "Metodica Ramuri", "title": "Simulare 21 — Atletism: Săritura în lungime (1 ½ pași)", "prompt": "Elaborați succesiunea metodică la săritura în lungime cu elan (1 ½ pași), etalonarea și corecția greșelilor.", "barem": ["Aterizare → bătaie → zbor → elan → cuplare", "Etalonare 20–30 m și zbor 30–40 cm", "Corecții la frânare și aterizare"]},
-  {"id": "test-22", "area": "Metodica Ramuri", "title": "Simulare 22 — Atletism: Alergarea de viteză", "prompt": "Prezentați metodica învățării startului de pe blocstart și a alergării lansate pe distanțe scurte.", "barem": ["Poziții la comandă și reacție", "Frecvență și amplitudine", "Greșeli și exerciții corective"]},
-  {"id": "test-23", "area": "Metodica Ramuri", "title": "Simulare 23 — Atletism: Alergarea de rezistență", "prompt": "Structurați progresia metodică pentru alergarea de durată și reglarea ritmului respirator.", "barem": ["Dozare progresivă și pacing", "Respirație și postură", "Prevenirea suprasolicitării"]},
-  {"id": "test-24", "area": "Metodica Ramuri", "title": "Simulare 24 — Atletism: Aruncarea mingii de oină", "prompt": "Detaliați etapele de învățare la aruncarea mingii de oină cu elan și măsurile de securitate.", "barem": ["Priza, zvârlirea, blocajul", "Coordonare segmentară", "Organizarea spațiului de aruncare"]},
-  {"id": "test-25", "area": "Metodica Ramuri", "title": "Simulare 25 — Gimnastică: Acrobatică de bază", "prompt": "Prezentați structura metodică pentru rostogolirea înainte/înapoi, pod și stând pe mâini cu asigurare.", "barem": ["Poziții de ajutor și priză", "Exerciții pregătitoare", "Corectarea devierilor"]},
-  {"id": "test-26", "area": "Metodica Ramuri", "title": "Simulare 26 — Gimnastică: Sărituri la aparate", "prompt": "Elaborați metodica săriturilor la ladă/capră (apropiat, depărtat), incluzând trambulina și aterizarea.", "barem": ["Elan, bătaie pe trambulină, respingere", "Asigurare și sprijin", "Amortizare și ținută"]},
-  {"id": "test-27", "area": "Metodica Ramuri", "title": "Simulare 27 — Gimnastică: Ritmică și dans", "prompt": "Structurați un complex de exerciții libere / dans tematic pe muzică pentru ciclul gimnazial.", "barem": ["Ritmicitate, tempo, expresivitate", "Structuri de mișcare", "Adaptare la colectiv"]},
-  {"id": "test-28", "area": "Metodica Ramuri", "title": "Simulare 28 — Handbal: Elemente tehnico-tactice", "prompt": "Prezentați metodica pasei, prinderii și aruncării la poartă din alergare, plus tranziția atac-apărare.", "barem": ["Tehnică individuală și în perechi", "Circuite și joc condiționat", "Reguli adaptate școlii"]},
-  {"id": "test-29", "area": "Metodica Ramuri", "title": "Simulare 29 — Baschet: Dribling și aruncare", "prompt": "Detaliați învățarea driblingului cu schimbare de direcție, pivotării și aruncării la coș din oprire/deplasare.", "barem": ["Controlul mingii și protecția ei", "Mecanică de aruncare", "Sisteme de exerciții"]},
-  {"id": "test-30", "area": "Metodica Ramuri", "title": "Simulare 30 — Volei / Fotbal: Structuri de joc", "prompt": "Elaborați un sistem de exerciții pentru preluare/pasă și acțiuni tactice de grup, cu trecere spre jocul școală.", "barem": ["Execuții de bază și precizie", "Cooperare și spațiere", "Arbitraj și disciplină de joc"]}
-];
-
 const CUPRINS = [
   {"slug": "concepte-legaturi", "num": "0", "title": "Concepte & legături", "group": "Start", "status": "ready"},
   {"slug": "notiuni-fundamentale", "num": "1", "title": "Noțiuni fundamentale în EFS", "group": "TEFS", "status": "draft"},
@@ -258,29 +225,33 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-02-sub-002",
           "title": "caracteristici fundamentale",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.1"
         },
         {
           "id": "cap-02-sub-003",
           "title": "Particularități",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.1"
         },
         {
           "id": "cap-02-sub-004",
           "title": "subsisteme",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.1"
         },
         {
           "id": "cap-02-sub-005",
           "title": "Alte caracteristici",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.1"
         },
         {
           "id": "cap-02-sub-006",
@@ -293,15 +264,17 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-02-sub-007",
           "title": "Ca structura",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.2"
         },
         {
           "id": "cap-02-sub-008",
           "title": "Ca funcții ale sportului",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.2"
         },
         {
           "id": "cap-02-sub-009",
@@ -315,14 +288,16 @@ window.ITIT_CUPRINS_DATA = {
           "title": "1.4. Dezvoltarea fizică",
           "code": "1.4",
           "status": "disponibil",
-          "lesson_code": "1.4"
+          "lesson_code": "1.4",
+          "theory_only_ref": "1.4"
         },
         {
           "id": "cap-02-sub-011",
           "title": "Categorii de indici",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "disponibil",
+          "lesson_code": null,
+          "theory_only_ref": "1.4"
         },
         {
           "id": "cap-02-sub-012",
@@ -4826,5 +4801,119 @@ window.ITIT_CUPRINS_DATA = {
     "cap-02-sub-028": "1.20",
     "cap-02-sub-029": "1.21",
     "cap-02-sub-030": "1.22"
+  },
+  "theory_item_map": {
+    "cap-02-sub-002": "1.1",
+    "cap-02-sub-003": "1.1",
+    "cap-02-sub-004": "1.1",
+    "cap-02-sub-005": "1.1",
+    "cap-02-sub-007": "1.2",
+    "cap-02-sub-008": "1.2",
+    "cap-02-sub-010": "1.4",
+    "cap-02-sub-011": "1.4"
+  },
+  "theory_sections": {
+    "cap-02-sub-002": {
+      "parent": "1.1",
+      "heading": "CARACTERISTICI FUNDAMENTALE",
+      "lines": [
+        "CARACTERISTICI FUNDAMENTALE:",
+        "este fiziologică prin natura exercițiilor;",
+        "este pedagogică prin metodă;",
+        "este biologică prin efecte;",
+        "este socială prin organizare."
+      ]
+    },
+    "cap-02-sub-003": {
+      "parent": "1.1",
+      "heading": "PARTICULARITĂȚI",
+      "lines": [
+        "PARTICULARITĂȚI:",
+        "-Se desfășoară în două modalități: ca proces instructiv educativ bilateral și ca activitate independentă unde este necesară prezența celor doi factori: educatorul și educații;",
+        "- Cele mai multe referiri teoretico-metodice vizează educația fizică ca proces instructiv-educativ bilateral.",
+        "Ca proces instructiv-educativ bilateral, educația fizică se desfășoară în timp, permanent și sistematic. Acest proces are o \"intrare\" și o \"ieșire\", între care se desfășoară activitatea propriu-zisă, adică are loc prelucrarea subiecților. Prelucrarea este realizată de către cel care conduce procesul instructiv-educativ, în majoritatea cazurilor acesta fiind profesor de specialitate. Conducătorul are responsabilități precise asupra acestui proces. El trebuie să fie competent, să fie capacitat cu cunoștințe și metodologie pentru a putea să facă o prelucrare cât mai corectă a subiecților intrați în procesul respectiv. Elevii, trebuie să fie atenți și să încerce prin efort fizic și intelectual să-și însușească ceea ce este transmis de conducătorul procesului instructiv-educativ. Aceasta nu se poate realiza decât prin participarea conștientă și activă a subiecților.",
+        "Ca activitate independentă realizată individual sau în grup, educația fizică se desfășoară numai în timpul liber al subiecților și în absența fizică a conducătorului procesului bilateral. Această activitate independentă de educație fizică trebuie, însă, să fie bine pregătită în cadrul procesului instructiv-educativ .",
+        "- urmărește \"cultivarea\", creșterea, educarea, formarea, învățarea, consolidarea, perfecționarea capacităților fizice ale oamenilor;",
+        "- Educatia fizica are un caracter predominant formativ (în sensul ca, face pregatire pentru \"viata\"), nefiind exclus - ba chiar recomandat, din ce în ce mai mult - caracterul competitiv"
+      ]
+    },
+    "cap-02-sub-004": {
+      "parent": "1.1",
+      "heading": "SUBSISTEME",
+      "lines": [
+        "SUBSISTEME",
+        "Educația fizică are mai multe subsisteme, determinate, în principal, de ontogeneza umană. Este vorba de:",
+        "educația fizică a tinerei generații (preșcolară, școlară și universitară);",
+        "educația fizică militară;",
+        "educația fizică profesională;",
+        "educația fizică a adulților;",
+        "educația fizică a vârstei a treia;",
+        "educația fizică independent (autoeducatia)."
+      ]
+    },
+    "cap-02-sub-005": {
+      "parent": "1.1",
+      "heading": "ALTE CARACTERISTICI",
+      "lines": [
+        "ALTE CARACTERISTICI",
+        "Alte câteva caracteristici ale educației fizice trebuie să fie menționate, pentru o analiză comparativă cu celelalte activități motrice fundamentale din domeniu (antrenament sportiv, activități competițional-sportive, activități specifice de timp liber, activități motrice recuperatorii sau, mai bine preventive etc.).",
+        "-Educația fizică este accesibilă tuturor oamenilor, indiferent de starea de sănătate, vârstă, ocupație, sex, rasă, credință religioasă, apartenență politică, etnie, zonă social-economică sau geografică etc.",
+        "-Educația fizică are un predominant caracter formativ, în sensul că pregătește subiecții pentru viață, pentru necesitățile existenței cotidiene din ontogeneză. Ea se adresează, cu precădere, corpului uman (în sens de armonie a dezvoltării, rezistenței cardio-respiratorii la eforturile fizice etc.), calităților motrice ale practicantului exercițiilor fizice, deprinderilor și priceperilor motrice de bază și utilitar-aplicative, sau probelor sportive",
+        "-Educația fizică dispune de un număr foarte mare de exerciții fizice. În diferitele sale forme de organizare, educația fizică \"operează\" cu: exerciții pentru influențarea dezvoltării corecte și armonioase a corpului subiecților, exerciții pentru dezvoltarea calităților motrice, exerciții din deprinderile și priceperile motrice, exerciții din gimnastica aerobică, exerciții de stretching, exerciții din dansuri populare sau sportive etc."
+      ]
+    },
+    "cap-02-sub-007": {
+      "parent": "1.2",
+      "heading": "CA STRUCTURĂ",
+      "lines": [
+        "Sportul este deosebit de complex, atât sub aspectul structurii cat și al funcțiilor:",
+        "CA STRUCTURA:",
+        "remarcăm cele patru subsisteme ale sale:",
+        "1. sportul pentru tineret;",
+        "2. sportul pentru toti;",
+        "3. sportul de competitie;",
+        "4. sportul de inalt nivel (profesionist).",
+        "Intre cele patru subsisteme exista legături evidențe și logice, dar și Diferențe specifice, inclusiv din punct de vedere al caracteristicilor competitiei."
+      ]
+    },
+    "cap-02-sub-008": {
+      "parent": "1.2",
+      "heading": "CA FUNCȚII ALE SPORTULUI",
+      "lines": [
+        "CA FUNCȚII ALE SPORTULUI:",
+        "mentionam următoarele:",
+        "contribuțiile la dezvoltarea fizică armoniaosa a practicantilor (daca fenomenul este dirijat științific);",
+        "contributie la dezvoltarea gustului specific și specializat al omului – practicant sau spectator – pentru mișcare și practicare a unor ramuri sau probe sportive;",
+        "contributie la integrarea socială a practicantilor.",
+        "Sportul are ca trăsătura fundamentala competitia.",
+        "El are prin aceasta un caracter preponderent competitiv, nefiind exclus însă caracterul formativ.",
+        "Competitia este prezentă în toate subsistemele sau eșaloanele sportului, având caracteristici diferențiale."
+      ]
+    },
+    "cap-02-sub-010": {
+      "parent": "1.4",
+      "heading": "CATEGORII DE INDICI",
+      "lines": [
+        "CATEGORII DE INDICI:",
+        "Dezvoltarea fizică/corporală presupune, două categorii de indici:",
+        "1. somatici/morfologici - care se văd, se observă cu \"ochiul liber\" sau se obțin prin măsurare: înălțimea corporală, greutatea corporală, perimetrele și diametrele la anumite niveluri corporale, lungimea segmentelor corpului etc.;",
+        "2. funcționali/fiziologici - care nu se văd cu \"ochiul liber\", dar care constituie \"motorul\" organismului uman (dacă pe ceilalți indici îi acceptăm, metodologic vorbind, în postura de \"caroserie\" a organismului uman!) și care se obțin numai prin măsurare: frecvența cardiacă, frecvența respiratorie, capacitatea vitală/respiratorie, tensiunea arterială etc."
+      ]
+    },
+    "cap-02-sub-011": {
+      "parent": "1.4",
+      "heading": "OBIECTIVE PRINCIPALE",
+      "lines": [
+        "OBIECTIVE PRINCIPALE:",
+        "armonie între cele două categoric de indici;",
+        "armonie/proporționalitate în interiorul indicilor somatici/morfologici (raportul dintre înălțimea și greutatea corporală);",
+        "armonie între indicii funcționali/fiziologici;",
+        "menținerea unui tonus muscular optim",
+        "obținerea și menținerea unei atitudini corporale corecte, atât în actele motrice statice, cât și în cele dinamice;",
+        "prevenirea atitudinilor și deficiențelor fizice;",
+        "corectarea tuturor atitudinilor fizice deficiente și a unor deficiențe fizice",
+        "educarea marilor funcții ale organismului, dar în mod special a funcției respiratorii"
+      ]
+    }
   }
 };
