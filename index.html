@@ -45,7 +45,7 @@
           <span class="pill">9,85 la titularizare</span>
         </div>
         <div class="actions">
-          <a class="btn primary" href="capitole.html?slug=calitati-motrice">Intră în capitole</a>
+          <a class="btn primary" id="hero-open-cuprins" href="capitole.html?open=cuprins">Intră în capitole</a>
           <a class="btn" href="examene.html">Numărătoare inversă</a>
         </div>
       </div>
@@ -398,7 +398,7 @@
     if (!dr.classList.contains("open")) return;
     if (dr.contains(e.target)) return;
     if (hb && hb.contains(e.target)) return;
-    if (e.target.closest && e.target.closest('header .nav-links a.nav-link[aria-controls="mobile-drawer"]')) return;
+    if (e.target.closest && e.target.closest('header .nav-links a.nav-link[aria-controls="mobile-drawer"], #hero-open-cuprins')) return;
     closeMainMenu();
   });
 
@@ -508,6 +508,17 @@
 
   window.__ITIT_SET_ACTIVE_CUPRINS = setActiveItem;
   window.__ITIT_OPEN_CUPRINS = function(){ openMainMenu(); setCuprinsExpanded(true); };
+  const heroOpenBtn = document.getElementById("hero-open-cuprins");
+  if (heroOpenBtn){
+    heroOpenBtn.addEventListener("click", function(e){
+      e.preventDefault();
+      openMainMenu();
+      setCuprinsExpanded(true);
+      if (toggleBtn && typeof toggleBtn.scrollIntoView === "function"){
+        toggleBtn.scrollIntoView({ block: "nearest" });
+      }
+    });
+  }
   window.__ITIT_CLOSE_CUPRINS = closeMainMenu;
 
   if (window.__ITIT_ACTIVE_ITEM_ID){

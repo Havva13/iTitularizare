@@ -404,6 +404,68 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     font-size: 15px;
   }
 }
+
+.itit-chap-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 12px;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.itit-chap-nav-btn {
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 3px;
+  padding: 12px 16px;
+  text-align: left;
+  line-height: 1.3;
+  min-height: 54px;
+}
+.itit-chap-nav-btn.is-next {
+  align-items: flex-end;
+  text-align: right;
+}
+.itit-chap-nav-dir {
+  font-weight: 700;
+  font-size: 13.5px;
+}
+.itit-chap-nav-lbl {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-width: 100%;
+}
+.itit-chap-nav-btn:disabled,
+.itit-chap-nav-btn[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  .itit-chap-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .itit-chap-nav-btn,
+  .itit-chap-nav-btn.is-next {
+    flex: 1 1 auto;
+    width: 100%;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
 </style></head>
 <body>
 <header class="topbar">
@@ -475,6 +537,16 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     <div id="tab-cloze" class="hidden"></div>
     <div id="tab-grila" class="hidden"></div>
     <div id="tab-fisa" class="hidden"></div>
+    <nav class="itit-chap-nav" id="itit-chap-nav" aria-label="Navigare capitole">
+      <button type="button" class="btn itit-chap-nav-btn is-prev" id="chap-prev-btn" disabled>
+        <span class="itit-chap-nav-dir">← Capitolul anterior</span>
+        <span class="itit-chap-nav-lbl" id="chap-prev-lbl"></span>
+      </button>
+      <button type="button" class="btn itit-chap-nav-btn is-next" id="chap-next-btn" disabled>
+        <span class="itit-chap-nav-dir">Capitolul următor →</span>
+        <span class="itit-chap-nav-lbl" id="chap-next-lbl"></span>
+      </button>
+    </nav>
     </section>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -682,8 +754,10 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
   }
 
 
+  window.__ITIT_CURRENT_TAB = "teorie";
   function showTab(name){
     const target = TABS.includes(name) ? name : "teorie";
+    window.__ITIT_CURRENT_TAB = target;
     if (tabsBar){
       tabsBar.querySelectorAll(".tab").forEach(btn => {
         const active = btn.getAttribute("data-tab") === target;
@@ -1449,23 +1523,126 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     }
   }
 
-  window.__ITIT_SELECT_ITEM = function(item){
+  const SECTION_ANCHOR_MAP = {
+    "cap-34-sub-001": "sarcinile-jocurilor",
+    "cap-34-sub-002": "cerinte-metodice-generale",
+    "cap-34-sub-003": "locul-jocului"
+  };
+
+  function getAccessibleNavItems(){
+    const IS_NUM_LES = (t) => /^\s*\d+(?:\.\d+)+\.?\s*/.test(String(t || ""));
+    const list = [];
+    filteredChapters.forEach(ch => {
+      const subItems = Array.isArray(ch.items) ? ch.items : [];
+      const availSubs = subItems.filter(it => {
+        const lCode = (it.id && itemMap[it.id]) || (it.status === "disponibil" && it.lesson_code ? it.lesson_code : null);
+        const hasLes = Boolean(lCode && lessonByCode[lCode]);
+        const hasTh = Boolean(it.id && theoryMap[it.id]);
+        if (!hasLes && !hasTh) return false;
+        return IS_NUM_LES(it.title) || (it.status === "disponibil" && Boolean(lCode));
+      });
+      if (availSubs.length){
+        availSubs.forEach(it => {
+          const lCode = (it.id && itemMap[it.id]) || (it.status === "disponibil" && it.lesson_code ? it.lesson_code : null);
+          const navTitle = (ch.id === "cap-34") ? ch.title : it.title;
+          const prev = list.length ? list[list.length - 1] : null;
+          if (lCode && prev && prev.lesson_code === lCode) return;
+          list.push({ id: it.id, title: navTitle, status: "disponibil", lesson_code: lCode || null });
+        });
+      } else {
+        const chCode = itemMap[ch.id] || (ch.status === "disponibil" && ch.lesson_code ? ch.lesson_code : null);
+        if (chCode && lessonByCode[chCode]){
+          const prev = list.length ? list[list.length - 1] : null;
+          if (prev && prev.lesson_code === chCode) return;
+          list.push({ id: ch.id, title: ch.title, status: "disponibil", lesson_code: chCode });
+        }
+      }
+    });
+    return list;
+  }
+
+  const NAV_ITEMS = getAccessibleNavItems();
+
+  function findNavIndex(itemId){
+    if (!itemId) return -1;
+    let idx = NAV_ITEMS.findIndex(n => n.id === itemId);
+    if (idx !== -1) return idx;
+    const meta = itemMetaById[itemId];
+    const lCode = itemMap[itemId] || (meta && meta.item && meta.item.status === "disponibil" && meta.item.lesson_code ? meta.item.lesson_code : null);
+    if (lCode){
+      idx = NAV_ITEMS.findIndex(n => n.lesson_code === lCode);
+      if (idx !== -1) return idx;
+    }
+    return -1;
+  }
+
+  function updateChapNav(activeId){
+    const prevBtn = document.getElementById("chap-prev-btn");
+    const nextBtn = document.getElementById("chap-next-btn");
+    const prevLbl = document.getElementById("chap-prev-lbl");
+    const nextLbl = document.getElementById("chap-next-lbl");
+    if (!prevBtn || !nextBtn) return;
+    const idx = findNavIndex(activeId);
+    const prevItem = idx > 0 ? NAV_ITEMS[idx - 1] : null;
+    const nextItem = (idx !== -1 && idx < NAV_ITEMS.length - 1) ? NAV_ITEMS[idx + 1] : null;
+    prevBtn.disabled = !prevItem;
+    prevBtn.setAttribute("aria-disabled", prevItem ? "false" : "true");
+    prevBtn.dataset.targetId = prevItem ? prevItem.id : "";
+    if (prevLbl) prevLbl.textContent = prevItem ? prevItem.title : "Începutul cursului";
+
+    nextBtn.disabled = !nextItem;
+    nextBtn.setAttribute("aria-disabled", nextItem ? "false" : "true");
+    nextBtn.dataset.targetId = nextItem ? nextItem.id : "";
+    if (nextLbl) nextLbl.textContent = nextItem ? nextItem.title : "Sfârșitul capitolelor disponibile";
+  }
+  window.__ITIT_UPDATE_CHAP_NAV = updateChapNav;
+
+  function bindChapNavBtn(btnId){
+    const btn = document.getElementById(btnId);
+    if (!btn) return;
+    btn.addEventListener("click", function(){
+      const tid = btn.dataset.targetId;
+      if (!tid) return;
+      const target = NAV_ITEMS.find(n => n.id === tid);
+      if (!target) return;
+      const keepTab = window.__ITIT_CURRENT_TAB || "teorie";
+      window.__ITIT_SELECT_ITEM(target, { preserveTab: keepTab });
+      try {
+        history.replaceState(null, "", "capitole.html?item=" + encodeURIComponent(target.id) + "#" + encodeURIComponent(target.id));
+      } catch (_){}
+      const topEl = document.getElementById("cap-top");
+      if (topEl) topEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+  bindChapNavBtn("chap-prev-btn");
+  bindChapNavBtn("chap-next-btn");
+
+  window.__ITIT_SELECT_ITEM = function(item, opts){
     const id = item && item.id ? item.id : "";
     const meta = id && itemMetaById[id] ? itemMetaById[id] : null;
     const mappedCode = id && itemMap[id] ? itemMap[id] : (meta && meta.item && meta.item.status === "disponibil" && meta.item.lesson_code ? meta.item.lesson_code : null);
+    const targetTab = (opts && opts.preserveTab && TABS.includes(opts.preserveTab)) ? opts.preserveTab : "teorie";
+    const chTitle = meta ? meta.chapter.title : (mappedCode && lessonByCode[mappedCode] && lessonByCode[mappedCode].parentChapter ? lessonByCode[mappedCode].parentChapter : "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
     highlightActiveCuprins(id);
     if (mappedCode && lessonByCode[mappedCode]){
-      renderLesson(lessonByCode[mappedCode], meta ? meta.chapter.title : "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
-      showTab("teorie");
+      renderLesson(lessonByCode[mappedCode], chTitle);
+      showTab(targetTab);
+      updateChapNav(id);
+      if (targetTab === "teorie" && id && SECTION_ANCHOR_MAP[id]){
+        const anc = document.getElementById(SECTION_ANCHOR_MAP[id]);
+        if (anc) setTimeout(() => anc.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+      }
       return;
     }
     if (id && theoryMap[id]){
-      renderTheoryOnly(id, theoryMap[id], meta ? meta.item : item, meta ? meta.chapter.title : "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
-      showTab("teorie");
+      renderTheoryOnly(id, theoryMap[id], meta ? meta.item : item, chTitle);
+      showTab(targetTab);
+      updateChapNav(id);
       return;
     }
     renderInPreparation(meta ? meta.item : (item || {title:"În pregătire"}));
     showTab("teorie");
+    updateChapNav(id);
   };
 
 
@@ -1507,6 +1684,18 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     renderLesson(firstLesson, "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
     highlightActiveCuprins("cap-02-sub-001");
     showTab("teorie");
+  }
+  if (typeof window.__ITIT_UPDATE_CHAP_NAV === "function"){
+    window.__ITIT_UPDATE_CHAP_NAV(window.__ITIT_ACTIVE_ITEM_ID || "cap-02-sub-001");
+  }
+  if (window.__ITIT_ACTIVE_ITEM_ID && SECTION_ANCHOR_MAP[window.__ITIT_ACTIVE_ITEM_ID]){
+    const anc0 = document.getElementById(SECTION_ANCHOR_MAP[window.__ITIT_ACTIVE_ITEM_ID]);
+    if (anc0) setTimeout(() => anc0.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
+  }
+  if (params.get("open") === "cuprins"){
+    setTimeout(() => {
+      if (typeof window.__ITIT_OPEN_CUPRINS === "function") window.__ITIT_OPEN_CUPRINS();
+    }, 60);
   }
 })();
 </script>
@@ -1650,8 +1839,11 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
       try {
         history.replaceState(null, "", url);
       } catch (_){}
-      const topEl = document.getElementById("cap-top");
-      if (topEl) topEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      const hasSubAnchor = Boolean(id === "cap-34-sub-001" || id === "cap-34-sub-002" || id === "cap-34-sub-003");
+      if (!hasSubAnchor){
+        const topEl = document.getElementById("cap-top");
+        if (topEl) topEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     } else {
       location.href = url;
     }
