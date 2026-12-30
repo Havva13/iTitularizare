@@ -3032,32 +3032,44 @@ window.ITIT_CUPRINS_DATA = {
     {
       "id": "cap-27",
       "title": "28. EXERCIȚII, PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "28"
     },
     {
       "id": "cap-28",
       "title": "29. SĂRITURA CU SPRIJIN DEPĂRTAT LA CAPRA DE GIMNASTICĂ - invatare",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "29-30"
     },
     {
       "id": "cap-29",
       "title": "30. EXERCIȚII, PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "29-30"
     },
     {
       "id": "cap-30",
       "title": "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII)",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "31-33"
     },
     {
       "id": "cap-31",
       "title": "33. EXERCITII, PENTRU DEZVOLTAREA FIZICA ARMONIOASA, EXECUTATE LA SCARA FIXA",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "31-33"
     },
     {
       "id": "cap-32",
       "title": "34. EXERCITII, PENTRU INVATAREA STANDULUI PE CAP DIN GHEMUIT",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "34-28M"
     },
     {
       "id": "cap-33",
@@ -3067,295 +3079,295 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-33-sub-001",
           "title": "2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-002",
           "title": "Podul de jos ( din culcat dorsal )",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-003",
           "title": "Podul de sus, din stând depărtat",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-004",
           "title": "Podul din stând pe mâini",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-005",
           "title": "d) Sfoara înainte",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-006",
           "title": "e) Sfoara laterală",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-007",
           "title": "a) Cumpăna înainte",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-008",
           "title": "Cumpăna înapoi",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-009",
           "title": "Stând pe omoplați",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-010",
           "title": "Stând pe cap din ghemuit",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-011",
           "title": "Stând pe cap din sprijin ghemuit pe un picior, cu elan",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-012",
           "title": "Stând pe cap din sprijin depărtat, din forță",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-013",
           "title": "Stând pe mâini cu elan, din poziția stând",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-014",
           "title": "Stând pe mâini din forță cu plecare din sprijin depărtat",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-015",
           "title": "RULĂRILE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-016",
           "title": "a) Rostogolire înainte DIN GHEMUIT IN GHEMUIT(cu corpul grupat )",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-017",
           "title": "Rostogolire înainte din săritură",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-018",
           "title": "Rostogolire înapoi DIN GHEMUIT IN GHEMUIT",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-019",
           "title": "Rostogolire înapoi cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-020",
           "title": "Rostogolire înapoi cu picioarele apropiate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-021",
           "title": "Rostogolire înainte cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-022",
           "title": "Rostogoliri înapoi peste umăr ( cilindrul)",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-023",
           "title": "RĂSTURNĂRI",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-024",
           "title": "Roata laterală",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-025",
           "title": "METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE ATLETISM",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-026",
           "title": "ALergare REZISTENTA",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-027",
           "title": "a) Pasul alergător, lansat în tempo moderat ( pasul alergător de semifond și fond )",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-028",
           "title": "ALERGARE DE VITEZA",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-029",
           "title": "Pasul alergător de accelerare",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-030",
           "title": "Pasul alergător lansat de viteză",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-031",
           "title": "Startul de jos și lansarea de la start",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-032",
           "title": "4. SĂRITURA ÎN LUNGIME",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-033",
           "title": "5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOURE VENTRALĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-034",
           "title": "6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-035",
           "title": "GIMNASTICA ZILNICĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-036",
           "title": "GIMNASTICA COMPENSATORIE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-037",
           "title": "GIMNASTICA DE ÎNVIORARE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-038",
           "title": "RECREAȚIA ORGANIZATĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-039",
           "title": "MOMENTUL DE EDUCAȚIE FIZICĂ, minutul de educație fizică",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-040",
           "title": "ACTIVITĂȚI TURISTICE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-041",
           "title": "ACTIVITĂȚI COMPETIȚIONALE \"PENTRU TOȚI\"",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-042",
           "title": "SERBĂRI",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         }
       ]
     },
@@ -3367,22 +3379,22 @@ window.ITIT_CUPRINS_DATA = {
           "id": "cap-34-sub-001",
           "title": "SARCINILE JOCURILOR",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-34-sub-002",
           "title": "CERINȚE METODICE GENERALE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-34-sub-003",
           "title": "LOCUL JOCULUI în lecția de educație fizică",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         }
       ]
     }
@@ -15745,7 +15757,10 @@ window.ITIT_CUPRINS_DATA = {
         "4. Formații de lucru: în toată sala, cu fața la perete, fiecare cu o minge; lovitura de atac doar din brațe, fără elan, din minge ținută cu brațul neîndemânatic oblic sus. Dozare 2–3x8–10 execuții de fiecare, pauza 1 minut.",
         "5. Formații de lucru: șiruri de 3–4 elevi, la fiecare scara fixă, pe care este fixată o minge, la cca 2 m de sol; execută alternativ de la 2 m de scară, elan, bătaie, săritură și lovirea mingii; Dozare: 2–3x10 execuții, pauza 1 minut. Accent pe coordonarea elanului de brațe cu cel de picioare.",
         "6. Formații de lucru: elevii pe două șiruri în zona 4 a fiecărei jumătăți de teren; atac la fileu la o minge susținută de coleg, deasupra fileului (așezat pe un scaun în terenul advers). La început cu fileul la 2,10 m, 2,15 m, 2,24 m; Dozare: 2x8–10 execuții cu schimbarea zonei de atac, respectiv din zona 2.",
-        "7. Lovitura de atac din zona 4 și zona 2, din minge ridicată de un jucător din zona 3; 2x1 min, pauza 1 min."
+        "7. Lovitura de atac din zona 4 și zona 2, din minge ridicată de un jucător din zona 3; 2x1 min, pauza 1 min.",
+        "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)",
+        "Călcarea liniilor la aterizare după săritura de atac (evitată prin sărituri apropiate de verticală).",
+        "Lipsa coordonării dintre elanul brațelor și cel al picioarelor la desprindere."
       ],
       "theoryBlocks": [
         {
@@ -15838,6 +15853,29 @@ window.ITIT_CUPRINS_DATA = {
               ]
             }
           ]
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Călcarea liniilor la aterizare după săritura de atac (evitată prin sărituri apropiate de verticală)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Lipsa coordonării dintre elanul brațelor și cel al picioarelor la desprindere."
+                }
+              ]
+            }
+          ]
         }
       ],
       "flashcards": [
@@ -15856,9 +15894,9 @@ window.ITIT_CUPRINS_DATA = {
         "3. În exercițiul 5 la atac, mingea este fixată pe scara fixă la cca __________ m de sol. [2]"
       ],
       "quiz": [
-        "1. Care este primul moment al loviturii de atac? a) Elanul; b) Bătaia; c) Aterizarea — Răspuns: a — Explicație: Sinteză editorială din textul lecției: momentele loviturii de atac încep cu elanul, urmat de bătaie, săritură, lucrul brațelor, lovirea mingii, aterizare și acțiunea de după aterizare.",
-        "2. Ce înălțimi inițiale ale fileului sunt menționate la atac? a) 1,80–2,00 m; b) 2,10 m, 2,15 m, 2,24 m; c) 2,43 m fix — Răspuns: b — Explicație: Sinteză editorială din textul lecției (ex. 6): inițial se lucrează cu fileul la 2,10 m, 2,15 m și 2,24 m.",
-        "3. La ce înălțime este fixată mingea pe scara fixă în ex. 5 atac? a) 1 m; b) 3 m; c) ~2 m — Răspuns: c — Explicație: Sinteză editorială din textul lecției (ex. 5): mingea este fixată pe scara fixă la cca 2 m de sol.",
+        "1. Care este primul moment al loviturii de atac? a) Elanul; b) Bătaia; c) Aterizarea — Răspuns: a — Explicație: Succesiunea începe cu elanul, urmat de bătaie, zbor și lovire.",
+        "2. Ce înălțimi inițiale ale fileului sunt menționate la atac? a) 1,80–2,00 m; b) 2,10 m, 2,15 m, 2,24 m; c) 2,43 m fix — Răspuns: b — Explicație: Sunt trecute explicit în exercițiul 6.",
+        "3. La ce înălțime este fixată mingea pe scara fixă în ex. 5 atac? a) 1 m; b) 3 m; c) ~2 m — Răspuns: c — Explicație: Mingea este fixată la aproximativ 2 m de sol.",
         "4. Ce se urmărește la aterizarea în ex. 1 atac? a) Să nu se calce liniile; b) Să se cadă pe spate; c) Să se alerge înapoi — Răspuns: a — Explicație: Sinteză editorială din textul lecției (ex. 1): la aterizare se urmărește să nu se calce liniile trasate.",
         "5. Din ce zone se execută atacul în ex. 7? a) Zonele 1 și 6; b) Zonele 4 și 2; c) Zona 5 — Răspuns: b — Explicație: Sinteză editorială din textul lecției (ex. 7): atacul se execută din zona 4 și zona 2, din minge ridicată din zona 3.",
         "6. Ce este lovitura de atac pe direcția elanului? a) Un procedeu rar; b) Doar pentru liberi; c) Cel mai frecvent procedeu la nivel de bază — Răspuns: c — Explicație: Sinteză editorială din textul lecției: procedeul este utilizat cel mai frecvent, mai ales la nivelul de bază al instruirii."
@@ -15868,19 +15906,19 @@ window.ITIT_CUPRINS_DATA = {
           "question": "1. Care este primul moment al loviturii de atac? a) Elanul; b) Bătaia; c) Aterizarea",
           "wrong_option": "b) Bătaia",
           "correct_option": "a) Elanul",
-          "explanation": "Sinteză editorială din textul lecției: momentele loviturii de atac încep cu elanul, urmat de bătaie, săritură, lucrul brațelor, lovirea mingii, aterizare și acțiunea de după aterizare."
+          "explanation": "Succesiunea începe cu elanul, urmat de bătaie, zbor și lovire."
         },
         {
           "question": "2. Ce înălțimi inițiale ale fileului sunt menționate la atac? a) 1,80–2,00 m; b) 2,10 m, 2,15 m, 2,24 m; c) 2,43 m fix",
           "wrong_option": "c) 2,43 m fix",
           "correct_option": "b) 2,10 m, 2,15 m, 2,24 m",
-          "explanation": "Sinteză editorială din textul lecției (ex. 6): inițial se lucrează cu fileul la 2,10 m, 2,15 m și 2,24 m."
+          "explanation": "Sunt trecute explicit în exercițiul 6."
         },
         {
           "question": "3. La ce înălțime este fixată mingea pe scara fixă în ex. 5 atac? a) 1 m; b) 3 m; c) ~2 m",
           "wrong_option": "a) 1 m",
           "correct_option": "c) ~2 m",
-          "explanation": "Sinteză editorială din textul lecției (ex. 5): mingea este fixată pe scara fixă la cca 2 m de sol."
+          "explanation": "Mingea este fixată la aproximativ 2 m de sol."
         },
         {
           "question": "4. Ce se urmărește la aterizarea în ex. 1 atac? a) Să nu se calce liniile; b) Să se cadă pe spate; c) Să se alerge înapoi",
@@ -15914,7 +15952,9 @@ window.ITIT_CUPRINS_DATA = {
         "4. Formația de lucru: pe perechi, cu o minge, de o parte și de alta a fileului; blocaj efectuat la minge aruncată de coleg și inversarea rolurilor; 2–3x8–10 execuții, pauză 1 min.",
         "5. Formația de lucru: în coloană câte unul; pe două scări fixe, se așază câte o minge în golul din scară, la 2 m de sol, unde pe rând, fiecare elev execută de 6–8 ori blocaj cu deplasare stânga–dreapta la fiecare scară; două serii, pauză pasivă 1 min.",
         "6. Formația de lucru: în coloană câte unul. Blocaj la minge ținută de partener deasupra fileului, cu deplasare spre dreapta din zona 4 (și invers spre stânga din zona 2); 2x2x1 min, pauză 1 min cu schimbarea rolurilor în terenul A și B.",
-        "7. Pasă la ridicător, ridicare, atac dirijat, blocaj în 2 pe zona 2 a terenului A și blocaj individual în zona 2 a terenului B; cel care a atacat rămâne la blocaj (sau rotează spre dreapta) și trece la coada șirului opus, 2–3x3 min, pauză 2 min."
+        "7. Pasă la ridicător, ridicare, atac dirijat, blocaj în 2 pe zona 2 a terenului A și blocaj individual în zona 2 a terenului B; cel care a atacat rămâne la blocaj (sau rotează spre dreapta) și trece la coada șirului opus, 2–3x3 min, pauză 2 min.",
+        "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)",
+        "Încrucișarea picioarelor sau pierderea orientării frontale la deplasarea laterală pentru blocaj."
       ],
       "theoryBlocks": [
         {
@@ -16001,6 +16041,22 @@ window.ITIT_CUPRINS_DATA = {
               ]
             }
           ]
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Încrucișarea picioarelor sau pierderea orientării frontale la deplasarea laterală pentru blocaj."
+                }
+              ]
+            }
+          ]
         }
       ],
       "flashcards": [
@@ -16022,8 +16078,8 @@ window.ITIT_CUPRINS_DATA = {
         "2. În exercițiul 3 la blocaj, retragerea se face oblic la linia de __________ m. [3]"
       ],
       "quiz": [
-        "1. Cu ce deplasare se lucrează la blocaj pe lângă fileu? a) Pas adăugat; b) Pas încrucișat; c) Pas săltat — Răspuns: a — Explicație: Sinteză editorială din textul lecției (ex. 1): deplasarea se face cu pas adăugat, spre stânga și spre dreapta, paralel cu fileul, lucru frontal.",
-        "2. Cum se retrage blocantul în exercițiul 3? a) În alergare spre linia de fund; b) Cu spatele, oblic la linia de 3 m; c) Nu se retrage — Răspuns: b — Explicație: Sinteză editorială din textul lecției (ex. 3): după blocaj, jucătorii se retrag oblic la linia de 3 m, cu spatele, schimbând locurile.",
+        "1. Cu ce deplasare se lucrează la blocaj pe lângă fileu? a) Pas adăugat; b) Pas încrucișat; c) Pas săltat — Răspuns: a — Explicație: Pasul adăugat menține orientarea frontală spre fileu.",
+        "2. Cum se retrage blocantul în exercițiul 3? a) În alergare spre linia de fund; b) Cu spatele, oblic la linia de 3 m; c) Nu se retrage — Răspuns: b — Explicație: Retragerea oblică cu spatele păstrează controlul vizual.",
         "3. Care este pauza în ex. 4 blocaj? a) 10 sec; b) 5 min; c) 1 min — Răspuns: c — Explicație: Sinteză editorială din textul lecției (ex. 4): dozarea este 2–3×8–10 execuții, pauză 1 min.",
         "4. Ce se exersează în ex. 2 blocaj? a) Săritura cu bătaia palmelor sus; b) Serviciul de sus; c) Preluarea de jos — Răspuns: a — Explicație: Sinteză editorială din textul lecției (ex. 2): la semnal sonor elevii se grupează câte doi și execută săritură ca pentru blocaj, cu bătaia palmelor sus."
       ],
@@ -16032,13 +16088,13 @@ window.ITIT_CUPRINS_DATA = {
           "question": "1. Cu ce deplasare se lucrează la blocaj pe lângă fileu? a) Pas adăugat; b) Pas încrucișat; c) Pas săltat",
           "wrong_option": "b) Pas încrucișat",
           "correct_option": "a) Pas adăugat",
-          "explanation": "Sinteză editorială din textul lecției (ex. 1): deplasarea se face cu pas adăugat, spre stânga și spre dreapta, paralel cu fileul, lucru frontal."
+          "explanation": "Pasul adăugat menține orientarea frontală spre fileu."
         },
         {
           "question": "2. Cum se retrage blocantul în exercițiul 3? a) În alergare spre linia de fund; b) Cu spatele, oblic la linia de 3 m; c) Nu se retrage",
           "wrong_option": "c) Nu se retrage",
           "correct_option": "b) Cu spatele, oblic la linia de 3 m",
-          "explanation": "Sinteză editorială din textul lecției (ex. 3): după blocaj, jucătorii se retrag oblic la linia de 3 m, cu spatele, schimbând locurile."
+          "explanation": "Retragerea oblică cu spatele păstrează controlul vizual."
         },
         {
           "question": "3. Care este pauza în ex. 4 blocaj? a) 10 sec; b) 5 min; c) 1 min",
@@ -16067,7 +16123,10 @@ window.ITIT_CUPRINS_DATA = {
         "5. Formația de lucru: în coloană câte unul, cu elan de 7–9 pași, desprindere cu aterizare în groapa de nisip în ghemuit, 3–4x; pauză pasivă 30 sec;",
         "6. Formația de lucru: în coloană câte unul, cu elan de 5–7, 9–11, 13–15 pași de alergare, săritură cu bătaie liberă, zbor și aterizare în poziția «fandat». Se insistă, pe lângă «avântare» și «impulsie», pe poziția avansată a bazinului, contactul cu nisipul fiind luat în primul rând pe piciorul pendulant, apoi aproape în același timp pe piciorul de bătaie. 3–4x; pauză pasivă 30–40 sec;",
         "7. Formația de lucru: în coloană câte unul «Cine totalizează cele mai multe puncte»: se efectuează sărituri cu elan complet și aterizare într-o zonă cât mai îndepărtată. În groapa de nisip se trasează linii din 30 în 30 cm, care delimitează anumite zone: prima zonă are un punct, a doua două puncte etc. Câștigă cine a acumulat cele mai multe puncte, 3–4x; pauză pasivă 30 sec;",
-        "8. Formația de lucru: în coloană câte unul, sărituri în lungime cu elan complet de 13–15 pași cu accent pe ritmul ultimilor pași și bătaie pe prag, apoi cu accent pe accelerarea uniformă a alergării pe lungimea elanului 3–4x; pauză pasivă 30 sec."
+        "8. Formația de lucru: în coloană câte unul, sărituri în lungime cu elan complet de 13–15 pași cu accent pe ritmul ultimilor pași și bătaie pe prag, apoi cu accent pe accelerarea uniformă a alergării pe lungimea elanului 3–4x; pauză pasivă 30 sec.",
+        "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)",
+        "Căderea înapoi la aterizarea în groapa de nisip (corectată prin banda elastică la ~20 cm).",
+        "Notă sursă: v4 menționează «banda elastică la ~20 cm» fără a preciza înălțimea față de sol sau distanța față de un reper fix."
       ],
       "theoryBlocks": [
         {
@@ -16170,6 +16229,33 @@ window.ITIT_CUPRINS_DATA = {
               ]
             }
           ]
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Căderea înapoi la aterizarea în groapa de nisip (corectată prin banda elastică la ~20 cm)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "b": "Notă sursă: "
+            },
+            {
+              "text": "ultimelecapitole-v4.docx menționează «banda elastică la ~20 cm» fără a preciza exact dacă reprezintă înălțimea față de nisip/sol sau distanța față de un alt reper."
+            }
+          ]
         }
       ],
       "flashcards": [
@@ -16180,13 +16266,18 @@ window.ITIT_CUPRINS_DATA = {
         {
           "front": "Aterizarea în ex. 6 (lungime)",
           "back": "Poziția «fandat»; contactul cu nisipul pe piciorul pendulant, apoi aproape simultan pe cel de bătaie."
+        },
+        {
+          "front": "Banda elastică la aterizare (lungime)",
+          "back": "Așezată la ~20 cm pentru a obliga ridicarea picioarelor."
         }
       ],
       "cloze": [
-        "1. La săritura în lungime cu elan complet (ex. 8), elanul are __________ pași. [13–15]"
+        "1. La săritura în lungime cu elan complet (ex. 8), elanul are __________ pași. [13–15]",
+        "2. Banda elastică la aterizare se așază la aproximativ __________ cm. [20]"
       ],
       "quiz": [
-        "1. Ce elan are exercițiul 8 la săritura în lungime? a) 3–5 pași; b) 13–15 pași; c) 30 pași — Răspuns: b — Explicație: Sinteză editorială din textul lecției (ex. 8): elan complet de 13–15 pași.",
+        "1. Ce elan are exercițiul 8 la săritura în lungime? a) 3–5 pași; b) 13–15 pași; c) 30 pași — Răspuns: b — Explicație: Exercițiul 8 folosește elan complet de 13–15 pași.",
         "2. Care este poziția de aterizare în ex. 6 lungime? a) Pe spate; b) Pe genunchi; c) «Fandat» — Răspuns: c — Explicație: Sinteză editorială din textul lecției (ex. 6): aterizare în poziția «fandat», contactul inițial fiind pe piciorul pendulant.",
         "3. Ce accent are ex. 8 lungime? a) Ritmul ultimilor pași și bătaia pe prag; b) Oprirea bruscă; c) Mersul — Răspuns: a — Explicație: Sinteză editorială din textul lecției (ex. 8): accent pe ritmul ultimilor pași și bătaie pe prag, apoi pe accelerarea uniformă a elanului.",
         "4. Ce se urmărește în ex. 7 lungime? a) Timpul; b) Punctajul pe zone de 30 cm; c) Stilul liber — Răspuns: b — Explicație: Sinteză editorială din textul lecției (ex. 7): «Cine totalizează cele mai multe puncte», cu linii din 30 în 30 cm în groapa de nisip."
@@ -16196,7 +16287,7 @@ window.ITIT_CUPRINS_DATA = {
           "question": "1. Ce elan are exercițiul 8 la săritura în lungime? a) 3–5 pași; b) 13–15 pași; c) 30 pași",
           "wrong_option": "c) 30 pași",
           "correct_option": "b) 13–15 pași",
-          "explanation": "Sinteză editorială din textul lecției (ex. 8): elan complet de 13–15 pași."
+          "explanation": "Exercițiul 8 folosește elan complet de 13–15 pași."
         },
         {
           "question": "2. Care este poziția de aterizare în ex. 6 lungime? a) Pe spate; b) Pe genunchi; c) «Fandat»",
@@ -16220,20 +16311,29 @@ window.ITIT_CUPRINS_DATA = {
     },
     {
       "code": "28",
-      "title": "28. Exerciții pentru însușirea alergării de rezistență (material parțial — rezumat)",
+      "title": "28. Atletism — Alergări de rezistență și viteză, Săritura în înălțime (material parțial — sinteză)",
       "theory": [
         "NOTĂ: Material parțial din ultimelecapitole-v3.docx (nu reprezintă transcrierea integrală).",
-        "28. EXERCIȚII PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ (Pasul alergător lansat de semifond–fond): include 8 formații de lucru (respirație în 2/3 timpi; controlul brațelor; alternări mers/pas întins/alergare ușoară; schimbarea tempoului pe zone de 40 m; menținerea tempoului 50–200 m; alergare pe linie 3–4x50 m; «Ghicește timpul realizat» 100–200 m; alergare în grup 100 m tempo 2/4) și învățarea startului înalt."
+        "28. EXERCIȚII PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ (Pasul alergător lansat de semifond–fond): include 8 formații de lucru (respirație în 2/3 timpi; controlul brațelor; alternări mers/pas întins/alergare ușoară; schimbarea tempoului pe zone de 40 m; menținerea tempoului 50–200 m; alergare pe linie 3–4x50 m; «Ghicește timpul realizat» 100–200 m; alergare în grup 100 m tempo 2/4) și învățarea startului înalt.",
+        "Completări sintetice din ultimelecapitole-v4.docx (pp. 137–139, 154–159)",
+        "27. SĂRITURA ÎN LUNGIME CU ELAN CU 1½ PAȘI — ÎNVĂȚARE (1–8); 28. EXERCIȚII PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ (Pasul alergător lansat de semifond–fond, startul înalt, alergare în grup); ALERGARE DE VITEZĂ (accelerare, pas alergător lansat, start de jos, sosire 5–6 m); 4. SĂRITURA ÎN LUNGIME (elan, bătaie, zbor, aterizare); 5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOLIRE VENTRALĂ; 6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ (FOSBURY).",
+        "Lungime 1½ pași: 1. bătaie/desprindere pe lățimea gropii; 2. pas sărit peste linii/obstacole joase; 3. pas săltat cu desprindere înaltă; 4. obstacole 40–60 cm; 5. aterizare în ghemuit; 6. aterizare în poziția «fandat» (contact pe piciorul pendulant, apoi aproape simultan pe cel de bătaie); 7. concurs pe zone de 30 cm; 8. elan complet 13–15 pași cu accent pe ritmul ultimilor pași și bătaia pe prag.",
+        "Rezistență: respirație 2/3 timpi (peste 200 m expirația este mai lungă), controlul brațelor, alternări mers/pas întins/alergare ușoară, «Ghicește timpul realizat» (100–200 m), alergare în grup (tempo 2/4).",
+        "Viteză: accelerare 20–30 m apoi 40–60 m (inițial 80–90%, apoi 95–100%); pas lansat cu contact exclusiv pe pingea, trunchi drept, brațe la unghi drept, continuare 5–6 m după sosire.",
+        "Înălțime (Rostogolire ventrală & Fosbury): atenție la suprafața de aterizare, prevenirea stării de inhibiție, rotație în jurul axei longitudinale la elan/bătaie Fosbury, aterizare pe spate (regiunea toracală).",
+        "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)",
+        "Alergarea sărită în cadrul exercițiilor de rezistență (80–150 m).",
+        "Atingerea vitezei maxime la începutul accelerării înainte de corectarea tehnicii."
       ],
       "theoryBlocks": [
         {
           "type": "def",
           "runs": [
             {
-              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL):"
+              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL — ACTUALIZAT CU v4):"
             },
             {
-              "text": " Acesta este un pachet parțial bazat exclusiv pe materialul efectiv existent în ultimelecapitole-v3.docx. Sursa conține doar o frază-rezumat pentru această secțiune (nu transcrierea integrală a manualului), deci capitolul rămâne «În pregătire» până la furnizarea textului complet. Include exercițiile de rezistență și itemii de atletism rămași din secțiunea 2 a fișierului Word (inclusiv doi itemi cloze referitori la alergarea de viteză, grupați acolo în sursă)."
+              "text": " Pachet actualizat din ultimelecapitole-v4.docx păstrând tot conținutul din v27 (ultimelecapitole-v3.docx). Deși v4 poartă titlul «Teorie integrală (fără scurtări)», secțiunea 2 oferă doar sinteze ale exercițiilor pentru rezistență, viteză și săritura în înălțime (fără formații, dozări și pauze complete), deci capitolul rămâne «În pregătire»."
             }
           ]
         },
@@ -16246,6 +16346,73 @@ window.ITIT_CUPRINS_DATA = {
           "runs": [
             {
               "text": "28. EXERCIȚII PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ (Pasul alergător lansat de semifond–fond): include 8 formații de lucru (respirație în 2/3 timpi; controlul brațelor; alternări mers/pas întins/alergare ușoară; schimbarea tempoului pe zone de 40 m; menținerea tempoului 50–200 m; alergare pe linie 3–4x50 m; «Ghicește timpul realizat» 100–200 m; alergare în grup 100 m tempo 2/4) și învățarea startului înalt."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Completări sintetice din ultimelecapitole-v4.docx (pp. 137–139, 154–159)"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "27. SĂRITURA ÎN LUNGIME CU ELAN CU 1½ PAȘI — ÎNVĂȚARE (1–8); 28. EXERCIȚII PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ (Pasul alergător lansat de semifond–fond, startul înalt, alergare în grup); ALERGARE DE VITEZĂ (accelerare, pas alergător lansat, start de jos, sosire 5–6 m); 4. SĂRITURA ÎN LUNGIME (elan, bătaie, zbor, aterizare); 5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOLIRE VENTRALĂ; 6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ (FOSBURY)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Lungime 1½ pași: 1. bătaie/desprindere pe lățimea gropii; 2. pas sărit peste linii/obstacole joase; 3. pas săltat cu desprindere înaltă; 4. obstacole 40–60 cm; 5. aterizare în ghemuit; 6. aterizare în poziția «fandat» (contact pe piciorul pendulant, apoi aproape simultan pe cel de bătaie); 7. concurs pe zone de 30 cm; 8. elan complet 13–15 pași cu accent pe ritmul ultimilor pași și bătaia pe prag."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Rezistență: respirație 2/3 timpi (peste 200 m expirația este mai lungă), controlul brațelor, alternări mers/pas întins/alergare ușoară, «Ghicește timpul realizat» (100–200 m), alergare în grup (tempo 2/4)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Viteză: accelerare 20–30 m apoi 40–60 m (inițial 80–90%, apoi 95–100%); pas lansat cu contact exclusiv pe pingea, trunchi drept, brațe la unghi drept, continuare 5–6 m după sosire."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Înălțime (Rostogolire ventrală & Fosbury): atenție la suprafața de aterizare, prevenirea stării de inhibiție, rotație în jurul axei longitudinale la elan/bătaie Fosbury, aterizare pe spate (regiunea toracală)."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Alergarea sărită în cadrul exercițiilor de rezistență (80–150 m)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Atingerea vitezei maxime la începutul accelerării înainte de corectarea tehnicii."
+                }
+              ]
             }
           ]
         }
@@ -16262,6 +16429,10 @@ window.ITIT_CUPRINS_DATA = {
         {
           "front": "Coordonarea la alergare",
           "back": "Încrucișată a brațelor cu picioarele; contact pe pingea sau toată talpa."
+        },
+        {
+          "front": "Pasul alergător lansat de viteză",
+          "back": "Contact exclusiv pe pingea, trunchi drept, brațe la unghi drept, continuare 5–6 m."
         }
       ],
       "cloze": [
@@ -16271,19 +16442,21 @@ window.ITIT_CUPRINS_DATA = {
         "4. După linia de sosire, alergarea continuă pe încă __________ m. [5–6]"
       ],
       "quiz": [
-        "1. Ce este «Ghicește timpul realizat»? a) Probă de viteză; b) Săritură; c) Joc metodic la rezistență — Răspuns: c",
+        "1. Ce este «Ghicește timpul realizat»? a) Probă de viteză; b) Săritură; c) Joc metodic la rezistență — Răspuns: c — Explicație: Se aplică pe distanțe de 100–200 m în tempo moderat.",
         "2. Ce se evită la alergarea de rezistență (80–150 m)? a) Alergarea sărită; b) Controlul pașilor; c) Respirația — Răspuns: a",
         "3. La ce distanță se învață ritmul respirator? a) Sub 50 m; b) Peste 200 m; c) 10 m — Răspuns: b",
         "4. Cum se așază tălpile pe linia marcată (ex. 6 rezistență)? a) Perpendicular; b) Pe călcâi; c) Paralel cu axa alergării — Răspuns: c",
         "5. Ce este «pasul ștrengarului»? a) Desprindere cu atingerea unui obiect suspendat; b) Start de jos; c) Sosire — Răspuns: a",
-        "6. Ce coordonare se subliniază la rezistență? a) Brațele pe lângă corp; b) Încrucișată a brațelor cu picioarele; c) Fără brațe — Răspuns: b"
+        "6. Ce coordonare se subliniază la rezistență? a) Brațele pe lângă corp; b) Încrucișată a brațelor cu picioarele; c) Fără brațe — Răspuns: b",
+        "7. Cum este contactul cu solul la pasul alergător lansat de viteză? a) Exclusiv și permanent pe pingea; b) Pe călcâi; c) Pe marginea externă — Răspuns: a — Explicație: Asigură frecvență și elasticitate maximă.",
+        "8. Cât se continuă alergarea în viteză după linia de sosire? a) 1–2 m; b) 5–6 m; c) 50 m — Răspuns: b — Explicație: Previne frânarea bruscă și accidentările."
       ],
       "mistakes": [
         {
           "question": "1. Ce este «Ghicește timpul realizat»? a) Probă de viteză; b) Săritură; c) Joc metodic la rezistență",
           "wrong_option": "a) Probă de viteză",
           "correct_option": "c) Joc metodic la rezistență",
-          "explanation": ""
+          "explanation": "Se aplică pe distanțe de 100–200 m în tempo moderat."
         },
         {
           "question": "2. Ce se evită la alergarea de rezistență (80–150 m)? a) Alergarea sărită; b) Controlul pașilor; c) Respirația",
@@ -16314,8 +16487,22 @@ window.ITIT_CUPRINS_DATA = {
           "wrong_option": "c) Fără brațe",
           "correct_option": "b) Încrucișată a brațelor cu picioarele",
           "explanation": ""
+        },
+        {
+          "question": "7. Cum este contactul cu solul la pasul alergător lansat de viteză? a) Exclusiv și permanent pe pingea; b) Pe călcâi; c) Pe marginea externă",
+          "wrong_option": "b) Pe călcâi",
+          "correct_option": "a) Exclusiv și permanent pe pingea",
+          "explanation": "Asigură frecvență și elasticitate maximă."
+        },
+        {
+          "question": "8. Cât se continuă alergarea în viteză după linia de sosire? a) 1–2 m; b) 5–6 m; c) 50 m",
+          "wrong_option": "c) 50 m",
+          "correct_option": "b) 5–6 m",
+          "explanation": "Previne frânarea bruscă și accidentările."
         }
-      ]
+      ],
+      "is_partial": true,
+      "partial_notice": "Sinteză parțială – conținutul integral este în curs de completare"
     },
     {
       "code": "29-30",
@@ -16324,17 +16511,25 @@ window.ITIT_CUPRINS_DATA = {
         "NOTĂ: Material parțial din ultimelecapitole-v3.docx (nu reprezintă transcrierea integrală).",
         "3. Săritura cu sprijin depărtat la capră și Aruncarea mingii de oină (pp. 139–140)",
         "29. SĂRITURA CU SPRIJIN DEPĂRTAT LA CAPRA DE GIMNASTICĂ — ÎNVĂȚARE: Descrierea tehnică (după bătaie, brațele se întind spre capră, corpul se înclină înainte ~45°, picioarele se depărtează, bazinul se ridică, împingere energică în brațe, extensie, apropierea picioarelor înainte de aterizare), ajutorul profesorului din față, și exercițiile 1–8 (inclusiv capra vie, în lățime, în lungime, cu elan 4–5 și 7–9 pași).",
-        "30. EXERCIȚII PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ: succesiune de la aruncarea fără elan la aruncarea cu elan (1–8: prindere/aruncare pe perechi, azvârlire fără/cu obiecte ușoare, din stând/șezând/genunchi, piciorul opus în față, din mers, elan de 3 pași cu «blocaj» pe stângul, elan de 4 pași sub formă de concurs)."
+        "30. EXERCIȚII PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ: succesiune de la aruncarea fără elan la aruncarea cu elan (1–8: prindere/aruncare pe perechi, azvârlire fără/cu obiecte ușoare, din stând/șezând/genunchi, piciorul opus în față, din mers, elan de 3 pași cu «blocaj» pe stângul, elan de 4 pași sub formă de concurs).",
+        "Completări sintetice din ultimelecapitole-v4.docx (pp. 139–140)",
+        "29. SĂRITURA CU SPRIJIN DEPĂRTAT LA CAPRA DE GIMNASTICĂ — ÎNVĂȚARE: după bătaie, brațele se întind spre capră, corpul se înclină înainte aproximativ 45° față de sol; la așezarea mâinilor picioarele se depărtează, bazinul se ridică ușor înapoi, urmează împingerea energică și scurtă cu mâinile, ridicarea umerilor, extensia corpului și apropierea picioarelor înainte de aterizare.",
+        "30. EXERCIȚII PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ: succesiune de la aruncarea fără elan la aruncarea cu elan (1–8).",
+        "Capră: bătaie pe trambulină, capra vie (partener cu trunchiul îndoit înainte), în lățime, în lungime, cu elan 4–5 și 7–9 pași; ajutorul profesorului din față, apucând săritorul de brațe aproape de umeri.",
+        "Oină: prindere/aruncare pe perechi, azvârlire fără/cu obiecte ușoare, din stând/șezând/genunchi, piciorul opus în față, din mers, elan de 3 pași (stângul, dreptul încrucișat, stângul cu «blocaj»), elan de 4 pași sub formă de concurs.",
+        "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)",
+        "Împingere insuficientă în brațe la capră sau întârzierea apropierii picioarelor.",
+        "Eliberarea mingii de oină prea jos sau lipsa «blocajului» pe piciorul din față."
       ],
       "theoryBlocks": [
         {
           "type": "def",
           "runs": [
             {
-              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL):"
+              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL — ACTUALIZAT CU v4):"
             },
             {
-              "text": " Acesta este un pachet parțial bazat exclusiv pe materialul efectiv existent în ultimelecapitole-v3.docx. Sursa conține doar o frază-rezumat pentru această secțiune (nu transcrierea integrală a manualului), deci capitolul rămâne «În pregătire» până la furnizarea textului complet."
+              "text": " Pachet actualizat din ultimelecapitole-v4.docx păstrând tot conținutul din v27. Sursa v4 oferă o descriere tehnică sintetică (nu lista integrală a exercițiilor 1–8 cu formații, dozări și pauze), deci capitolele rămân «În pregătire»."
             }
           ]
         },
@@ -16355,6 +16550,65 @@ window.ITIT_CUPRINS_DATA = {
           "runs": [
             {
               "text": "30. EXERCIȚII PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ: succesiune de la aruncarea fără elan la aruncarea cu elan (1–8: prindere/aruncare pe perechi, azvârlire fără/cu obiecte ușoare, din stând/șezând/genunchi, piciorul opus în față, din mers, elan de 3 pași cu «blocaj» pe stângul, elan de 4 pași sub formă de concurs)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Completări sintetice din ultimelecapitole-v4.docx (pp. 139–140)"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "29. SĂRITURA CU SPRIJIN DEPĂRTAT LA CAPRA DE GIMNASTICĂ — ÎNVĂȚARE: după bătaie, brațele se întind spre capră, corpul se înclină înainte aproximativ 45° față de sol; la așezarea mâinilor picioarele se depărtează, bazinul se ridică ușor înapoi, urmează împingerea energică și scurtă cu mâinile, ridicarea umerilor, extensia corpului și apropierea picioarelor înainte de aterizare."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "30. EXERCIȚII PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ: succesiune de la aruncarea fără elan la aruncarea cu elan (1–8)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Capră: bătaie pe trambulină, capra vie (partener cu trunchiul îndoit înainte), în lățime, în lungime, cu elan 4–5 și 7–9 pași; ajutorul profesorului din față, apucând săritorul de brațe aproape de umeri."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Oină: prindere/aruncare pe perechi, azvârlire fără/cu obiecte ușoare, din stând/șezând/genunchi, piciorul opus în față, din mers, elan de 3 pași (stângul, dreptul încrucișat, stângul cu «blocaj»), elan de 4 pași sub formă de concurs."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Împingere insuficientă în brațe la capră sau întârzierea apropierii picioarelor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Eliberarea mingii de oină prea jos sau lipsa «blocajului» pe piciorul din față."
+                }
+              ]
             }
           ]
         }
@@ -16385,14 +16639,14 @@ window.ITIT_CUPRINS_DATA = {
         "5. Așezarea piciorului stâng la finalul elanului la oină se numește __________. [blocaj]"
       ],
       "quiz": [
-        "1. Ce înclinare are corpul spre capră după bătaie? a) ~45°; b) 90°; c) 10° — Răspuns: a",
-        "2. Unde apucă profesorul săritorul la capră? a) De glezne; b) De brațe, aproape de umeri; c) De talie — Răspuns: b",
-        "3. Unde se eliberează mingea de oină? a) Sub genunchi; b) La șold; c) Deasupra umărului — Răspuns: c",
+        "1. Ce înclinare are corpul spre capră după bătaie? a) ~45°; b) 90°; c) 10° — Răspuns: a — Explicație: Descrierea tehnică precizează ~45° față de sol.",
+        "2. Unde apucă profesorul săritorul la capră? a) De glezne; b) De brațe, aproape de umeri; c) De talie — Răspuns: b — Explicație: Ajutorul se acordă din față pe saltea.",
+        "3. Unde se eliberează mingea de oină? a) Sub genunchi; b) La șold; c) Deasupra umărului — Răspuns: c — Explicație: Eliberarea deasupra umărului maximizează amplitudinea.",
         "4. Ce este «capra vie»? a) Partener cu trunchiul îndoit înainte; b) Aparat mobil; c) Bancă — Răspuns: a",
         "5. Ce picior este în față la aruncarea din stând (ex. 5)? a) Același picior; b) Piciorul opus brațului aruncător; c) Ambele lipite — Răspuns: b",
         "6. Cum se predă aruncarea mingii de oină? a) Direct cu elan maxim; b) Doar din șezând; c) Fără elan, apoi cu elan — Răspuns: c",
         "7. Ce se execută la pasul al doilea în elanul de 3 pași? a) Pas încrucișat; b) Săritură; c) Oprire — Răspuns: a",
-        "8. Ce este «blocajul» la oină? a) Prinderea mingii; b) Așezarea piciorului stâng pentru frânare/lansare; c) Fault — Răspuns: b",
+        "8. Ce este «blocajul» la oină? a) Prinderea mingii; b) Așezarea piciorului stâng pentru frânare/lansare; c) Fault — Răspuns: b — Explicație: Permite transferul energiei spre brațul aruncător.",
         "9. Ce elan are exercițiul 8 la oină? a) 1 pas; b) 10 pași; c) 4 pași — Răspuns: c",
         "10. Ce se urmărește în ex. 8 capră? a) Înălțime mărită; b) Culcat; c) Rostogolire — Răspuns: a"
       ],
@@ -16401,19 +16655,19 @@ window.ITIT_CUPRINS_DATA = {
           "question": "1. Ce înclinare are corpul spre capră după bătaie? a) ~45°; b) 90°; c) 10°",
           "wrong_option": "b) 90°",
           "correct_option": "a) ~45°",
-          "explanation": ""
+          "explanation": "Descrierea tehnică precizează ~45° față de sol."
         },
         {
           "question": "2. Unde apucă profesorul săritorul la capră? a) De glezne; b) De brațe, aproape de umeri; c) De talie",
           "wrong_option": "c) De talie",
           "correct_option": "b) De brațe, aproape de umeri",
-          "explanation": ""
+          "explanation": "Ajutorul se acordă din față pe saltea."
         },
         {
           "question": "3. Unde se eliberează mingea de oină? a) Sub genunchi; b) La șold; c) Deasupra umărului",
           "wrong_option": "a) Sub genunchi",
           "correct_option": "c) Deasupra umărului",
-          "explanation": ""
+          "explanation": "Eliberarea deasupra umărului maximizează amplitudinea."
         },
         {
           "question": "4. Ce este «capra vie»? a) Partener cu trunchiul îndoit înainte; b) Aparat mobil; c) Bancă",
@@ -16443,7 +16697,7 @@ window.ITIT_CUPRINS_DATA = {
           "question": "8. Ce este «blocajul» la oină? a) Prinderea mingii; b) Așezarea piciorului stâng pentru frânare/lansare; c) Fault",
           "wrong_option": "c) Fault",
           "correct_option": "b) Așezarea piciorului stâng pentru frânare/lansare",
-          "explanation": ""
+          "explanation": "Permite transferul energiei spre brațul aruncător."
         },
         {
           "question": "9. Ce elan are exercițiul 8 la oină? a) 1 pas; b) 10 pași; c) 4 pași",
@@ -16457,7 +16711,9 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "a) Înălțime mărită",
           "explanation": ""
         }
-      ]
+      ],
+      "is_partial": true,
+      "partial_notice": "Sinteză parțială – conținutul integral este în curs de completare"
     },
     {
       "code": "31-33",
@@ -16467,17 +16723,25 @@ window.ITIT_CUPRINS_DATA = {
         "4. Capacități coordinative, Banca de gimnastică și Scara fixă (pp. 140–142)",
         "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII): 8 structuri de joc/ștafetă cu mingi medicinale, mingi de baschet, «tunel», bancă de gimnastică (întoarcere 360°, dribling), aruncare cu picioarele, joc de glezne cu rotirea brațelor.",
         "32. EXERCIȚII PENTRU DEZVOLTARE FIZICĂ ARMONIOASĂ, EXECUTATE LA BANCA DE GIMNASTICĂ: 10 formații grupate pe brațe și centura scapulară (1–2), musculatura spatelui (3–5), musculatura abdominală (6–8) și musculatura membrelor inferioare (9–10).",
-        "33. EXERCIȚII PENTRU DEZVOLTAREA FIZICĂ ARMONIOASĂ, EXECUTATE LA SCARA FIXĂ: 8 formații (atârnat, urcare/coborâre din treaptă în treaptă, ridicare genunchi/picioare în echer, tracțiuni cu partener, genuflexiuni)."
+        "33. EXERCIȚII PENTRU DEZVOLTAREA FIZICĂ ARMONIOASĂ, EXECUTATE LA SCARA FIXĂ: 8 formații (atârnat, urcare/coborâre din treaptă în treaptă, ridicare genunchi/picioare în echer, tracțiuni cu partener, genuflexiuni).",
+        "Completări sintetice din ultimelecapitole-v4.docx (pp. 140–142)",
+        "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII) (1–8); 32. EXERCIȚII PENTRU DEZVOLTARE FIZICĂ ARMONIOASĂ, EXECUTATE LA BANCA DE GIMNASTICĂ (1–10); 33. EXERCIȚII PENTRU DEZVOLTARE FIZICĂ ARMONIOASĂ, EXECUTATE LA SCARA FIXĂ (1–8).",
+        "Coordinare: ștafete cu mingi medicinale și de baschet, «tunel», mers pe bancă cu întoarcere 360°, aruncarea mingii cu picioarele, prindere între genunchi după întoarcere 180°, joc de glezne cu rotirea brațelor.",
+        "Bancă: brațe și centura scapulară (1–2), musculatura spatelui (3–5), musculatura abdominală (6–8), membre inferioare (9–10).",
+        "Scara fixă: menținere în atârnat (10–25 sec), urcare/coborâre din treaptă în treaptă, ridicare genunchi/picioare în echer, tracțiuni cu partener, genuflexiuni.",
+        "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)",
+        "Pierderea echilibrului la întoarcerea de 360° pe partea îngustă a băncii.",
+        "Balansarea necontrolată în atârnat la scara fixă."
       ],
       "theoryBlocks": [
         {
           "type": "def",
           "runs": [
             {
-              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL):"
+              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL — ACTUALIZAT CU v4):"
             },
             {
-              "text": " Acesta este un pachet parțial bazat exclusiv pe materialul efectiv existent în ultimelecapitole-v3.docx. Sursa conține doar o frază-rezumat pentru această secțiune (nu transcrierea integrală a manualului), deci capitolul rămâne «În pregătire» până la furnizarea textului complet. Tema 32 (banca de gimnastică) este inclusă în acest pachet împreună cu temele 31 și 33, fără crearea unui capitol separat în cuprins, păstrând titlul și numerotarea originală."
+              "text": " Pachet actualizat din ultimelecapitole-v4.docx păstrând tot conținutul din v27 (inclusiv corectura cloze [armonioasă]). Tema 32 (banca de gimnastică) rămâne inclusă aici alături de 31 și 33 fără capitol separat în cuprins, păstrând titlul și numerotarea originală. Deoarece v4 oferă doar sinteze (nu exercițiile complete 1–8 / 1–10 cu dozări și pauze), secțiunea rămâne «În pregătire»."
             }
           ]
         },
@@ -16508,6 +16772,65 @@ window.ITIT_CUPRINS_DATA = {
               "text": "33. EXERCIȚII PENTRU DEZVOLTAREA FIZICĂ ARMONIOASĂ, EXECUTATE LA SCARA FIXĂ: 8 formații (atârnat, urcare/coborâre din treaptă în treaptă, ridicare genunchi/picioare în echer, tracțiuni cu partener, genuflexiuni)."
             }
           ]
+        },
+        {
+          "type": "h3",
+          "text": "Completări sintetice din ultimelecapitole-v4.docx (pp. 140–142)"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII) (1–8); 32. EXERCIȚII PENTRU DEZVOLTARE FIZICĂ ARMONIOASĂ, EXECUTATE LA BANCA DE GIMNASTICĂ (1–10); 33. EXERCIȚII PENTRU DEZVOLTARE FIZICĂ ARMONIOASĂ, EXECUTATE LA SCARA FIXĂ (1–8)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Coordinare: ștafete cu mingi medicinale și de baschet, «tunel», mers pe bancă cu întoarcere 360°, aruncarea mingii cu picioarele, prindere între genunchi după întoarcere 180°, joc de glezne cu rotirea brațelor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Bancă: brațe și centura scapulară (1–2), musculatura spatelui (3–5), musculatura abdominală (6–8), membre inferioare (9–10)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Scara fixă: menținere în atârnat (10–25 sec), urcare/coborâre din treaptă în treaptă, ridicare genunchi/picioare în echer, tracțiuni cu partener, genuflexiuni."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Pierderea echilibrului la întoarcerea de 360° pe partea îngustă a băncii."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Balansarea necontrolată în atârnat la scara fixă."
+                }
+              ]
+            }
+          ]
         }
       ],
       "flashcards": [
@@ -16532,10 +16855,10 @@ window.ITIT_CUPRINS_DATA = {
         "5. În exercițiul 6 coordinare, mingea se prinde între __________. [genunchi]"
       ],
       "quiz": [
-        "1. Cât durează menținerea în atârnat la scara fixă? a) 2 min; b) 10–25 sec; c) 5 sec — Răspuns: b",
-        "2. Ce întoarcere se face pe bancă în ex. 4? a) 90°; b) 180°; c) 360° — Răspuns: c",
+        "1. Cât durează menținerea în atârnat la scara fixă? a) 2 min; b) 10–25 sec; c) 5 sec — Răspuns: b — Explicație: Este indicat în exercițiul 1 la scara fixă.",
+        "2. Ce întoarcere se face pe bancă în ex. 4? a) 90°; b) 180°; c) 360° — Răspuns: c — Explicație: Se execută la jumătatea băncii, apoi se continuă deplasarea.",
         "3. Ce se fixează între glezne în ex. 5? a) O minge; b) Un baston; c) O saltea — Răspuns: a",
-        "4. Ce grupă este vizată în ex. 6–8 la bancă? a) Gâtul; b) Musculatura abdominală; c) Antebrațul — Răspuns: b",
+        "4. Ce grupă este vizată în ex. 6–8 la bancă? a) Gâtul; b) Musculatura abdominală; c) Antebrațul — Răspuns: b — Explicație: Include coborâri și ridicări de trunchi și echer.",
         "5. Cum se prinde mingea în ex. 6 (după întoarcere 180°)? a) Cu un deget; b) Pe cap; c) Între genunchi — Răspuns: c",
         "6. Ce poziție este la ex. 1 scara fixă? a) Atârnat; b) Culcat; c) Șezând — Răspuns: a",
         "7. Ce se exersează în ex. 3 coordinare? a) Aruncarea discului; b) Dribling pe bancă; c) Garduri — Răspuns: b",
@@ -16548,13 +16871,13 @@ window.ITIT_CUPRINS_DATA = {
           "question": "1. Cât durează menținerea în atârnat la scara fixă? a) 2 min; b) 10–25 sec; c) 5 sec",
           "wrong_option": "c) 5 sec",
           "correct_option": "b) 10–25 sec",
-          "explanation": ""
+          "explanation": "Este indicat în exercițiul 1 la scara fixă."
         },
         {
           "question": "2. Ce întoarcere se face pe bancă în ex. 4? a) 90°; b) 180°; c) 360°",
           "wrong_option": "a) 90°",
           "correct_option": "c) 360°",
-          "explanation": ""
+          "explanation": "Se execută la jumătatea băncii, apoi se continuă deplasarea."
         },
         {
           "question": "3. Ce se fixează între glezne în ex. 5? a) O minge; b) Un baston; c) O saltea",
@@ -16566,7 +16889,7 @@ window.ITIT_CUPRINS_DATA = {
           "question": "4. Ce grupă este vizată în ex. 6–8 la bancă? a) Gâtul; b) Musculatura abdominală; c) Antebrațul",
           "wrong_option": "c) Antebrațul",
           "correct_option": "b) Musculatura abdominală",
-          "explanation": ""
+          "explanation": "Include coborâri și ridicări de trunchi și echer."
         },
         {
           "question": "5. Cum se prinde mingea în ex. 6 (după întoarcere 180°)? a) Cu un deget; b) Pe cap; c) Între genunchi",
@@ -16604,7 +16927,9 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "b) Membrele inferioare",
           "explanation": ""
         }
-      ]
+      ],
+      "is_partial": true,
+      "partial_notice": "Sinteză parțială – conținutul integral este în curs de completare"
     },
     {
       "code": "34-28M",
@@ -16616,17 +16941,27 @@ window.ITIT_CUPRINS_DATA = {
         "28. METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE DIN GIMNASTICĂ: Bazele metodice ale învățării săriturilor cu sprijin (succesiunea fazelor: aterizare, elan, pasul sărit și bătaia, primul zbor și sprijinul mâinilor, zborul al doilea), indicații metodice generale, 1. SĂRITURA ÎN SPRIJIN DEPĂRTAT PESTE CAPRĂ, 2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME.",
         "GIMNASTICĂ ACROBATICĂ: 1. Elemente statice cu caracter de mare mobilitate — PODUL DE JOS (din culcat dorsal), PODUL DE SUS (din stând depărtat), PODUL DIN STÂND PE MÂINI, D) SFOARA ÎNAINTE (și semisfoara), E) SFOARA LATERALĂ; 3. Elemente acrobatice statice cu caracter de echilibru — A) CUMPĂNA ÎNAINTE, CUMPĂNA ÎNAPOI; 4. Elemente statice cu caracter de echilibru și forță — STÂND PE OMOPLAȚI, a) Stând pe cap, STÂND PE CAP DIN GHEMUIT.",
         "6. Continuare Gimnastică acrobatică, Atletism, Forme complementare și Jocuri de mișcare (pp. 148–161)",
-        "Include transcrierea integrală a paginilor 148–161 (stând pe cap din ghemuit/pe un picior/din forță, stând pe mâini, rulări și rostogoliri, cilindrul, roata laterală, alergări de rezistență și viteză, săritura în lungime, săritura în înălțime prin rostogolire ventrală și Fosbury, gimnastica zilnică/compensatorie/de înviorare, recreația organizată, momentul de educație fizică, activități turistice, competiții, serbări și jocurile de mișcare)."
+        "Include transcrierea integrală a paginilor 148–161 (stând pe cap din ghemuit/pe un picior/din forță, stând pe mâini, rulări și rostogoliri, cilindrul, roata laterală, alergări de rezistență și viteză, săritura în lungime, săritura în înălțime prin rostogolire ventrală și Fosbury, gimnastica zilnică/compensatorie/de înviorare, recreația organizată, momentul de educație fizică, activități turistice, competiții, serbări și jocurile de mișcare).",
+        "Completări sintetice din ultimelecapitole-v4.docx (pp. 142–154)",
+        "Include elementele statice și dinamice din gimnastica acrobatică: podul de jos, podul de sus, podul din stând pe mâini, sfoara înainte / semisfoara, sfoara laterală, cumpăna înainte și înapoi, stând pe omoplați, stând pe cap (din ghemuit, pe un picior, din forță), stând pe mâini (din elan, din forță), gruparea, rulările, rostogolirile (înainte, înapoi, depărtat, apropiat, din săritură), cilindrul și roata laterală.",
+        "Stând pe cap: capul și mâinile formează un triunghi echilateral; verticala din centrul de greutate cade în centrul poligonului; ajutor din lateral (bazin/gleznă) sau din față (coapse, la forță).",
+        "Stând pe mâini: unghiul brațe–trunchi ~180°, mâinile la lățimea umerilor, ajutor din lateral la glezne.",
+        "Rostogoliri & cilindru: grupare strânsă, spate rotunjit, cilindrul se oprește în sprijin înainte culcat.",
+        "Roata laterală: așezarea succesivă a palmelor, ajutor din spate de la mijloc (talie), ridicare în plan frontal.",
+        "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)",
+        "Așezarea capului pe creștet sau bărbia în piept la stând pe cap.",
+        "Brațele îndoite și unghiul sub 180° la stând pe mâini.",
+        "Deschiderea grupării la rostogoliri sau forfecarea picioarelor la roata laterală."
       ],
       "theoryBlocks": [
         {
           "type": "def",
           "runs": [
             {
-              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL):"
+              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL — ACTUALIZAT CU v4):"
             },
             {
-              "text": " Acesta este un pachet parțial bazat exclusiv pe materialul efectiv existent în ultimelecapitole-v3.docx. Sursa conține doar o frază-rezumat pentru această secțiune (nu transcrierea integrală a manualului), deci capitolul rămâne «În pregătire» până la furnizarea textului complet. Deși blocul pentru pp. 148–161 menționează «Include transcrierea integrală...», documentul Word conține doar enunțul-rezumat reprodus mai jos."
+              "text": " Pachet actualizat din ultimelecapitole-v4.docx păstrând tot conținutul din v27. Sursa v4 adaugă repere sintetice pentru stând pe cap, stând pe mâini, rostogoliri, cilindru și roata laterală, dar NU conține transcrierea integrală a celor 42 de subelemente din cap-33, nici pașii compleți pentru stând pe cap (ex. 1–7). Capitolul rămâne «În pregătire»."
             }
           ]
         },
@@ -16669,6 +17004,80 @@ window.ITIT_CUPRINS_DATA = {
               "text": "Include transcrierea integrală a paginilor 148–161 (stând pe cap din ghemuit/pe un picior/din forță, stând pe mâini, rulări și rostogoliri, cilindrul, roata laterală, alergări de rezistență și viteză, săritura în lungime, săritura în înălțime prin rostogolire ventrală și Fosbury, gimnastica zilnică/compensatorie/de înviorare, recreația organizată, momentul de educație fizică, activități turistice, competiții, serbări și jocurile de mișcare)."
             }
           ]
+        },
+        {
+          "type": "h3",
+          "text": "Completări sintetice din ultimelecapitole-v4.docx (pp. 142–154)"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Include elementele statice și dinamice din gimnastica acrobatică: podul de jos, podul de sus, podul din stând pe mâini, sfoara înainte / semisfoara, sfoara laterală, cumpăna înainte și înapoi, stând pe omoplați, stând pe cap (din ghemuit, pe un picior, din forță), stând pe mâini (din elan, din forță), gruparea, rulările, rostogolirile (înainte, înapoi, depărtat, apropiat, din săritură), cilindrul și roata laterală."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Stând pe cap: capul și mâinile formează un triunghi echilateral; verticala din centrul de greutate cade în centrul poligonului; ajutor din lateral (bazin/gleznă) sau din față (coapse, la forță)."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Stând pe mâini: unghiul brațe–trunchi ~180°, mâinile la lățimea umerilor, ajutor din lateral la glezne."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Rostogoliri & cilindru: grupare strânsă, spate rotunjit, cilindrul se oprește în sprijin înainte culcat."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Roata laterală: așezarea succesivă a palmelor, ajutor din spate de la mijloc (talie), ridicare în plan frontal."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Așezarea capului pe creștet sau bărbia în piept la stând pe cap."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Brațele îndoite și unghiul sub 180° la stând pe mâini."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Deschiderea grupării la rostogoliri sau forfecarea picioarelor la roata laterală."
+                }
+              ]
+            }
+          ]
         }
       ],
       "flashcards": [
@@ -16691,6 +17100,14 @@ window.ITIT_CUPRINS_DATA = {
         {
           "front": "Fosbury — aterizare",
           "back": "Pe spate, regiunea toracală, cu corpul în echer."
+        },
+        {
+          "front": "Stând pe mâini — unghi",
+          "back": "Aproximativ 180° între brațe și trunchi."
+        },
+        {
+          "front": "Cilindrul",
+          "back": "Rostogolire înapoi peste umăr în plan sagital, cu oprire în sprijin înainte culcat."
         }
       ],
       "cloze": [
@@ -16701,29 +17118,30 @@ window.ITIT_CUPRINS_DATA = {
         "5. La roata laterală, ajutorul se acordă din spatele executantului, de la __________. [mijloc (talie)]"
       ],
       "quiz": [
-        "1. Care este prima fază în succesiunea săriturilor cu sprijin? a) Zborul; b) Elanul; c) Aterizarea — Răspuns: c",
-        "2. Ce ajutor este contraindicat la podul de sus? a) La nivelul regiunii lombare; b) La braț; c) La omoplați — Răspuns: a",
+        "1. Care este prima fază în succesiunea săriturilor cu sprijin? a) Zborul; b) Elanul; c) Aterizarea — Răspuns: c — Explicație: Ordinea menționată în text începe cu aterizarea.",
+        "2. Ce ajutor este contraindicat la podul de sus? a) La nivelul regiunii lombare; b) La braț; c) La omoplați — Răspuns: a — Explicație: Se intervine din lateral la braț și omoplați.",
         "3. Cât se menține cumpăna înainte? a) 30 secunde; b) ~3 secunde; c) 1 minut — Răspuns: b",
         "4. Ce segmente sunt aliniate la stând pe omoplați? a) Doar genunchii; b) Doar coatele; c) Călcâiele, șezuta și umerii — Răspuns: c",
-        "5. Cum se aterizează la Fosbury? a) Pe spate (regiunea toracală); b) Pe burtă; c) Pe mâini — Răspuns: a",
+        "5. Cum se aterizează la Fosbury? a) Pe spate (regiunea toracală); b) Pe burtă; c) Pe mâini — Răspuns: a — Explicație: Aterizarea se face pe saltea în regiunea toracală.",
         "6. Ce este semisfoara? a) Săritură; b) Variantă mai ușoară a sforii; c) Rularea — Răspuns: b",
         "7. Din ce poziție pornește podul de jos? a) Stând; b) Pe genunchi; c) Culcat dorsal — Răspuns: c",
         "8. Ce se evită la stând pe cap? a) Așezarea pe creștet; b) Triunghiul; c) Echilibrul — Răspuns: a",
         "9. Ce mișcare este cilindrul? a) Salt; b) Rostogolire înapoi peste umăr; c) Sfoară — Răspuns: b",
-        "10. Unde se acordă ajutorul la roata laterală? a) Din față; b) De gleznă; c) Din spate, de mijloc/talie — Răspuns: c"
+        "10. Unde se acordă ajutorul la roata laterală? a) Din față; b) De gleznă; c) Din spate, de mijloc/talie — Răspuns: c — Explicație: Se apucă talia cu mâna corespunzătoare direcției.",
+        "11. Ce formă geometrică realizează capul și mâinile la stând pe cap? a) Pătrat; b) Dreptunghi; c) Triunghi echilateral — Răspuns: c — Explicație: Asigură baza stabilă de susținere."
       ],
       "mistakes": [
         {
           "question": "1. Care este prima fază în succesiunea săriturilor cu sprijin? a) Zborul; b) Elanul; c) Aterizarea",
           "wrong_option": "a) Zborul",
           "correct_option": "c) Aterizarea",
-          "explanation": ""
+          "explanation": "Ordinea menționată în text începe cu aterizarea."
         },
         {
           "question": "2. Ce ajutor este contraindicat la podul de sus? a) La nivelul regiunii lombare; b) La braț; c) La omoplați",
           "wrong_option": "b) La braț",
           "correct_option": "a) La nivelul regiunii lombare",
-          "explanation": ""
+          "explanation": "Se intervine din lateral la braț și omoplați."
         },
         {
           "question": "3. Cât se menține cumpăna înainte? a) 30 secunde; b) ~3 secunde; c) 1 minut",
@@ -16741,7 +17159,7 @@ window.ITIT_CUPRINS_DATA = {
           "question": "5. Cum se aterizează la Fosbury? a) Pe spate (regiunea toracală); b) Pe burtă; c) Pe mâini",
           "wrong_option": "b) Pe burtă",
           "correct_option": "a) Pe spate (regiunea toracală)",
-          "explanation": ""
+          "explanation": "Aterizarea se face pe saltea în regiunea toracală."
         },
         {
           "question": "6. Ce este semisfoara? a) Săritură; b) Variantă mai ușoară a sforii; c) Rularea",
@@ -16771,9 +17189,17 @@ window.ITIT_CUPRINS_DATA = {
           "question": "10. Unde se acordă ajutorul la roata laterală? a) Din față; b) De gleznă; c) Din spate, de mijloc/talie",
           "wrong_option": "a) Din față",
           "correct_option": "c) Din spate, de mijloc/talie",
-          "explanation": ""
+          "explanation": "Se apucă talia cu mâna corespunzătoare direcției."
+        },
+        {
+          "question": "11. Ce formă geometrică realizează capul și mâinile la stând pe cap? a) Pătrat; b) Dreptunghi; c) Triunghi echilateral",
+          "wrong_option": "a) Pătrat",
+          "correct_option": "c) Triunghi echilateral",
+          "explanation": "Asigură baza stabilă de susținere."
         }
-      ]
+      ],
+      "is_partial": true,
+      "partial_notice": "Sinteză parțială – conținutul integral este în curs de completare"
     },
     {
       "code": "23-FC",
@@ -16781,17 +17207,25 @@ window.ITIT_CUPRINS_DATA = {
       "theory": [
         "NOTĂ: Material parțial din ultimelecapitole-v3.docx (nu reprezintă transcrierea integrală).",
         "6. Continuare Gimnastică acrobatică, Atletism, Forme complementare și Jocuri de mișcare (pp. 148–161)",
-        "Include transcrierea integrală a paginilor 148–161 (stând pe cap din ghemuit/pe un picior/din forță, stând pe mâini, rulări și rostogoliri, cilindrul, roata laterală, alergări de rezistență și viteză, săritura în lungime, săritura în înălțime prin rostogolire ventrală și Fosbury, gimnastica zilnică/compensatorie/de înviorare, recreația organizată, momentul de educație fizică, activități turistice, competiții, serbări și jocurile de mișcare)."
+        "Include transcrierea integrală a paginilor 148–161 (stând pe cap din ghemuit/pe un picior/din forță, stând pe mâini, rulări și rostogoliri, cilindrul, roata laterală, alergări de rezistență și viteză, săritura în lungime, săritura în înălțime prin rostogolire ventrală și Fosbury, gimnastica zilnică/compensatorie/de înviorare, recreația organizată, momentul de educație fizică, activități turistice, competiții, serbări și jocurile de mișcare).",
+        "Completări sintetice din ultimelecapitole-v4.docx (pp. 159–161)",
+        "Forme complementare: gimnastica zilnică (Hotărârea M.Î. din 1972, 5–10 min), gimnastica compensatorie (3–4 min), gimnastica de înviorare (6–8 exerciții, 8–10 min), recreația organizată (15–20 min), momentul/minutul de educație fizică (1–1,30 min), activități turistice, competiții („OLIMPIADA SPORTULUI ȘCOLAR”), serbări.",
+        "Jocurile de mișcare: activitate complexă motrică și emoțională; jocul dinamic are funcție triplă (metodă, mijloc, formă de organizare); algoritmul realizării (1–7), inclusiv jocul probă și arbitrajul.",
+        "Durata jocului: 4–6' grupa mică, 7–8' grupa mare, 8–10' clasa I–IV.",
+        "Ponderea jocului în învățământul preprimar și clasele I–II: aproximativ 60–70% din activitate.",
+        "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)",
+        "Explicații lungi și neclare sau echipe dezechilibrate valoric.",
+        "Dozarea necorespunzătoare a efortului în raport cu vârsta și spațiul."
       ],
       "theoryBlocks": [
         {
           "type": "def",
           "runs": [
             {
-              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL):"
+              "b": "NOTĂ DE INTEGRARE (MATERIAL PARȚIAL — ACTUALIZAT CU v4):"
             },
             {
-              "text": " Acesta este un pachet parțial bazat exclusiv pe materialul efectiv existent în ultimelecapitole-v3.docx. Sursa conține doar o frază-rezumat pentru această secțiune (nu transcrierea integrală a manualului), deci capitolul rămâne «În pregătire» până la furnizarea textului complet. În fișierul Word nu există capitole separate redactate integral pentru formele complementare și jocurile de mișcare — acestea apar doar în fraza-rezumat pentru pp. 148–161 reprodusă mai jos."
+              "text": " Pachet actualizat din ultimelecapitole-v4.docx păstrând tot conținutul din v27. Sursa v4 oferă detalii sintetice utile (durate, funcție triplă, pondere 60–70%, OLIMPIADA SPORTULUI ȘCOLAR), dar NU conține integral algoritmul 1–7, sarcinile jocurilor, cerințele metodice generale și toate detaliile formelor complementare. Capitolul rămâne «În pregătire»."
             }
           ]
         },
@@ -16804,6 +17238,65 @@ window.ITIT_CUPRINS_DATA = {
           "runs": [
             {
               "text": "Include transcrierea integrală a paginilor 148–161 (stând pe cap din ghemuit/pe un picior/din forță, stând pe mâini, rulări și rostogoliri, cilindrul, roata laterală, alergări de rezistență și viteză, săritura în lungime, săritura în înălțime prin rostogolire ventrală și Fosbury, gimnastica zilnică/compensatorie/de înviorare, recreația organizată, momentul de educație fizică, activități turistice, competiții, serbări și jocurile de mișcare)."
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Completări sintetice din ultimelecapitole-v4.docx (pp. 159–161)"
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Forme complementare: gimnastica zilnică (Hotărârea M.Î. din 1972, 5–10 min), gimnastica compensatorie (3–4 min), gimnastica de înviorare (6–8 exerciții, 8–10 min), recreația organizată (15–20 min), momentul/minutul de educație fizică (1–1,30 min), activități turistice, competiții („OLIMPIADA SPORTULUI ȘCOLAR”), serbări."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Jocurile de mișcare: activitate complexă motrică și emoțională; jocul dinamic are funcție triplă (metodă, mijloc, formă de organizare); algoritmul realizării (1–7), inclusiv jocul probă și arbitrajul."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Durata jocului: 4–6' grupa mică, 7–8' grupa mare, 8–10' clasa I–IV."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Ponderea jocului în învățământul preprimar și clasele I–II: aproximativ 60–70% din activitate."
+            }
+          ]
+        },
+        {
+          "type": "h4",
+          "text": "Greșeli frecvente / Repere de corectare (ultimelecapitole-v4.docx)"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "text": "Explicații lungi și neclare sau echipe dezechilibrate valoric."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Dozarea necorespunzătoare a efortului în raport cu vârsta și spațiul."
+                }
+              ]
             }
           ]
         }
@@ -16834,15 +17327,15 @@ window.ITIT_CUPRINS_DATA = {
         "5. Durata jocului pentru clasele I–IV este de __________ minute. [8–10]"
       ],
       "quiz": [
-        "1. În ce an a fost introdusă gimnastica zilnică? a) 1972; b) 1990; c) 2005 — Răspuns: a",
+        "1. În ce an a fost introdusă gimnastica zilnică? a) 1972; b) 1990; c) 2005 — Răspuns: a — Explicație: Prin Hotărârea M.Î. din 1972.",
         "2. Care este durata gimnasticii compensatorii? a) 20 minute; b) 3–4 minute; c) 1 oră — Răspuns: b",
-        "3. Ce funcție are jocul dinamic? a) Unică; b) Dublă; c) Triplă — Răspuns: c",
+        "3. Ce funcție are jocul dinamic? a) Unică; b) Dublă; c) Triplă — Răspuns: c — Explicație: Metodă, mijloc și formă de organizare.",
         "4. Care este ponderea jocului în clasele I–II? a) 60–70%; b) 10%; c) 100% — Răspuns: a",
         "5. Care este durata jocului în clasele I–IV? a) 2 minute; b) 8–10 minute; c) 30 minute — Răspuns: b",
         "6. Ce cuprinde arbitrajul? a) Doar scor; b) Doar fluier; c) Începere, desfășurare, câștigători, sancțiuni/recompense — Răspuns: c",
         "7. Ce caracter are gimnastica de înviorare? a) Igienic; b) Competitiv; c) Terapeutic — Răspuns: a",
         "8. Cât durează recreația organizată? a) 1 minut; b) 15–20 minute; c) 60 minute — Răspuns: b",
-        "9. Ce etapă precede jocul propriu-zis? a) Premierea; b) Clasamentul; c) Jocul probă — Răspuns: c",
+        "9. Ce etapă precede jocul propriu-zis? a) Premierea; b) Clasamentul; c) Jocul probă — Răspuns: c — Explicație: Verifică înțelegerea regulilor.",
         "10. Ce intră în activitățile turistice? a) Campionate; b) Gimnastică; c) Plimbări, drumeții, excursii — Răspuns: c"
       ],
       "mistakes": [
@@ -16850,7 +17343,7 @@ window.ITIT_CUPRINS_DATA = {
           "question": "1. În ce an a fost introdusă gimnastica zilnică? a) 1972; b) 1990; c) 2005",
           "wrong_option": "b) 1990",
           "correct_option": "a) 1972",
-          "explanation": ""
+          "explanation": "Prin Hotărârea M.Î. din 1972."
         },
         {
           "question": "2. Care este durata gimnasticii compensatorii? a) 20 minute; b) 3–4 minute; c) 1 oră",
@@ -16862,7 +17355,7 @@ window.ITIT_CUPRINS_DATA = {
           "question": "3. Ce funcție are jocul dinamic? a) Unică; b) Dublă; c) Triplă",
           "wrong_option": "a) Unică",
           "correct_option": "c) Triplă",
-          "explanation": ""
+          "explanation": "Metodă, mijloc și formă de organizare."
         },
         {
           "question": "4. Care este ponderea jocului în clasele I–II? a) 60–70%; b) 10%; c) 100%",
@@ -16898,7 +17391,7 @@ window.ITIT_CUPRINS_DATA = {
           "question": "9. Ce etapă precede jocul propriu-zis? a) Premierea; b) Clasamentul; c) Jocul probă",
           "wrong_option": "a) Premierea",
           "correct_option": "c) Jocul probă",
-          "explanation": ""
+          "explanation": "Verifică înțelegerea regulilor."
         },
         {
           "question": "10. Ce intră în activitățile turistice? a) Campionate; b) Gimnastică; c) Plimbări, drumeții, excursii",
@@ -16906,7 +17399,9 @@ window.ITIT_CUPRINS_DATA = {
           "correct_option": "c) Plimbări, drumeții, excursii",
           "explanation": ""
         }
-      ]
+      ],
+      "is_partial": true,
+      "partial_notice": "Sinteză parțială – conținutul integral este în curs de completare"
     }
   ],
   "lesson_item_map": {
@@ -17209,7 +17704,58 @@ window.ITIT_CUPRINS_DATA = {
     "cap-23-sub-016": "24.II",
     "cap-24": "25",
     "cap-25": "26",
-    "cap-26": "27"
+    "cap-26": "27",
+    "cap-27": "28",
+    "cap-28": "29-30",
+    "cap-29": "29-30",
+    "cap-30": "31-33",
+    "cap-31": "31-33",
+    "cap-32": "34-28M",
+    "cap-33-sub-001": "34-28M",
+    "cap-33-sub-002": "34-28M",
+    "cap-33-sub-003": "34-28M",
+    "cap-33-sub-004": "34-28M",
+    "cap-33-sub-005": "34-28M",
+    "cap-33-sub-006": "34-28M",
+    "cap-33-sub-007": "34-28M",
+    "cap-33-sub-008": "34-28M",
+    "cap-33-sub-009": "34-28M",
+    "cap-33-sub-010": "34-28M",
+    "cap-33-sub-011": "34-28M",
+    "cap-33-sub-012": "34-28M",
+    "cap-33-sub-013": "34-28M",
+    "cap-33-sub-014": "34-28M",
+    "cap-33-sub-015": "34-28M",
+    "cap-33-sub-016": "34-28M",
+    "cap-33-sub-017": "34-28M",
+    "cap-33-sub-018": "34-28M",
+    "cap-33-sub-019": "34-28M",
+    "cap-33-sub-020": "34-28M",
+    "cap-33-sub-021": "34-28M",
+    "cap-33-sub-022": "34-28M",
+    "cap-33-sub-023": "34-28M",
+    "cap-33-sub-024": "34-28M",
+    "cap-33-sub-025": "28",
+    "cap-33-sub-026": "28",
+    "cap-33-sub-027": "28",
+    "cap-33-sub-028": "28",
+    "cap-33-sub-029": "28",
+    "cap-33-sub-030": "28",
+    "cap-33-sub-031": "28",
+    "cap-33-sub-032": "28",
+    "cap-33-sub-033": "28",
+    "cap-33-sub-034": "28",
+    "cap-33-sub-035": "23-FC",
+    "cap-33-sub-036": "23-FC",
+    "cap-33-sub-037": "23-FC",
+    "cap-33-sub-038": "23-FC",
+    "cap-33-sub-039": "23-FC",
+    "cap-33-sub-040": "23-FC",
+    "cap-33-sub-041": "23-FC",
+    "cap-33-sub-042": "23-FC",
+    "cap-34-sub-001": "23-FC",
+    "cap-34-sub-002": "23-FC",
+    "cap-34-sub-003": "23-FC"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -17982,5 +18528,7 @@ window.ITIT_CUPRINS_DATA = {
   "source_content_extra_cap12_13": "capitolele_12_13.docx",
   "source_content_extra_cap14_20": "capitole_14-20-v3.docx",
   "source_content_extra_cap21_22_24": "capitol21-22.docx",
-  "source_content_extra_ultimele_v3": "ultimelecapitole-v3.docx"
+  "source_content_extra_ultimele_v3": "ultimelecapitole-v3.docx",
+  "source_content_extra_ultimele_v4": "ultimelecapitole-v4.docx",
+  "partial_mapping_note_v29": "Cele 5 lecții sintetice existente (28, 29-30, 31-33, 34-28M, 23-FC) au fost asociate dupa titlu și conținut cu cele 51 de ID-uri oficiale din cap-27..cap-34 cu statusul 'sinteza_partiala' (nu 'disponibil'). Ordinea oficială a cuprinsului și cele 3 lecții complete (25, 26, 27) nu au fost modificate; avertismentele de sursă sunt păstrate integral."
 };

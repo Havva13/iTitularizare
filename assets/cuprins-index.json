@@ -2838,32 +2838,44 @@
     {
       "id": "cap-27",
       "title": "28. EXERCIȚII, PENTRU ÎNSUȘIREA ALERGĂRII DE REZISTENȚĂ",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "28"
     },
     {
       "id": "cap-28",
       "title": "29. SĂRITURA CU SPRIJIN DEPĂRTAT LA CAPRA DE GIMNASTICĂ - invatare",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "29-30"
     },
     {
       "id": "cap-29",
       "title": "30. EXERCIȚII, PENTRU ÎNVĂȚAREA ARUNCĂRII MINGII DE OINĂ",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "29-30"
     },
     {
       "id": "cap-30",
       "title": "31. EXERCIȚII PENTRU DEZVOLTAREA CAPACITĂȚII COORDINATIVE (ÎNDEMÂNĂRII)",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "31-33"
     },
     {
       "id": "cap-31",
       "title": "33. EXERCITII, PENTRU DEZVOLTAREA FIZICA ARMONIOASA, EXECUTATE LA SCARA FIXA",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "31-33"
     },
     {
       "id": "cap-32",
       "title": "34. EXERCITII, PENTRU INVATAREA STANDULUI PE CAP DIN GHEMUIT",
-      "items": []
+      "items": [],
+      "status": "sinteza_partiala",
+      "lesson_code": "34-28M"
     },
     {
       "id": "cap-33",
@@ -2873,295 +2885,295 @@
           "id": "cap-33-sub-001",
           "title": "2. SĂRITURĂ CU ROSTOGOLIRE ÎNAINTE PESTE LADA ÎN LUNGIME",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-002",
           "title": "Podul de jos ( din culcat dorsal )",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-003",
           "title": "Podul de sus, din stând depărtat",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-004",
           "title": "Podul din stând pe mâini",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-005",
           "title": "d) Sfoara înainte",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-006",
           "title": "e) Sfoara laterală",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-007",
           "title": "a) Cumpăna înainte",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-008",
           "title": "Cumpăna înapoi",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-009",
           "title": "Stând pe omoplați",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-010",
           "title": "Stând pe cap din ghemuit",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-011",
           "title": "Stând pe cap din sprijin ghemuit pe un picior, cu elan",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-012",
           "title": "Stând pe cap din sprijin depărtat, din forță",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-013",
           "title": "Stând pe mâini cu elan, din poziția stând",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-014",
           "title": "Stând pe mâini din forță cu plecare din sprijin depărtat",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-015",
           "title": "RULĂRILE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-016",
           "title": "a) Rostogolire înainte DIN GHEMUIT IN GHEMUIT(cu corpul grupat )",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-017",
           "title": "Rostogolire înainte din săritură",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-018",
           "title": "Rostogolire înapoi DIN GHEMUIT IN GHEMUIT",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-019",
           "title": "Rostogolire înapoi cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-020",
           "title": "Rostogolire înapoi cu picioarele apropiate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-021",
           "title": "Rostogolire înainte cu picioarele depărtate",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-022",
           "title": "Rostogoliri înapoi peste umăr ( cilindrul)",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-023",
           "title": "RĂSTURNĂRI",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-024",
           "title": "Roata laterală",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "34-28M"
         },
         {
           "id": "cap-33-sub-025",
           "title": "METODICA ÎNVĂȚĂRII PRINCIPALELOR ELEMENTE ȘI PROCEDEE TEHNICE ATLETISM",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-026",
           "title": "ALergare REZISTENTA",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-027",
           "title": "a) Pasul alergător, lansat în tempo moderat ( pasul alergător de semifond și fond )",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-028",
           "title": "ALERGARE DE VITEZA",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-029",
           "title": "Pasul alergător de accelerare",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-030",
           "title": "Pasul alergător lansat de viteză",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-031",
           "title": "Startul de jos și lansarea de la start",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-032",
           "title": "4. SĂRITURA ÎN LUNGIME",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-033",
           "title": "5. SĂRITURA ÎN ÎNĂLȚIME PRIN ROSTOGOURE VENTRALĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-034",
           "title": "6. SĂRITURA ÎN ÎNĂLȚIME CU RĂSTURNARE DORSALĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "28"
         },
         {
           "id": "cap-33-sub-035",
           "title": "GIMNASTICA ZILNICĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-036",
           "title": "GIMNASTICA COMPENSATORIE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-037",
           "title": "GIMNASTICA DE ÎNVIORARE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-038",
           "title": "RECREAȚIA ORGANIZATĂ",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-039",
           "title": "MOMENTUL DE EDUCAȚIE FIZICĂ, minutul de educație fizică",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-040",
           "title": "ACTIVITĂȚI TURISTICE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-041",
           "title": "ACTIVITĂȚI COMPETIȚIONALE \"PENTRU TOȚI\"",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-33-sub-042",
           "title": "SERBĂRI",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         }
       ]
     },
@@ -3173,22 +3185,22 @@
           "id": "cap-34-sub-001",
           "title": "SARCINILE JOCURILOR",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-34-sub-002",
           "title": "CERINȚE METODICE GENERALE",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         },
         {
           "id": "cap-34-sub-003",
           "title": "LOCUL JOCULUI în lecția de educație fizică",
           "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "status": "sinteza_partiala",
+          "lesson_code": "23-FC"
         }
       ]
     }
