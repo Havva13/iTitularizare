@@ -191,7 +191,7 @@ const CHAPTERS_MAP = {
 
 
 window.ITIT_CUPRINS_DATA = {
-  "stage": "cuprins_complet_1_1_1_22",
+  "stage": "cuprins_complet_1_1_1_23_cap2",
   "source_cuprins": "cuprins-fara-pagini.docx",
   "source_content": "notiuni-fundamentale i titu.docx",
   "cuprins": [
@@ -366,6 +366,13 @@ window.ITIT_CUPRINS_DATA = {
           "code": "1.22",
           "status": "disponibil",
           "lesson_code": "1.22"
+        },
+        {
+          "id": "cap-02-sub-031",
+          "title": "1.23. Relația educației fizice cu celelalte arii curriculare",
+          "code": "1.23",
+          "status": "disponibil",
+          "lesson_code": "1.23"
         }
       ]
     },
@@ -376,30 +383,30 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-03-sub-001",
           "title": "Idealul educației fizice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "2",
+          "status": "disponibil",
+          "lesson_code": "2"
         },
         {
           "id": "cap-03-sub-002",
-          "title": "idei fundamentale care definesc conceptia pe plan național",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "title": "Idei fundamentale care definesc concepția pe plan național",
+          "code": "2",
+          "status": "disponibil",
+          "lesson_code": "2"
         },
         {
           "id": "cap-03-sub-003",
           "title": "Funcțiile educației fizice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "2",
+          "status": "disponibil",
+          "lesson_code": "2"
         },
         {
           "id": "cap-03-sub-004",
-          "title": "ȘCOLI DE GÂNDIRE care au influentat evolutia educatiei fizice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "title": "ȘCOLI DE GÂNDIRE care au influențat evoluția educației fizice",
+          "code": "2. Școli de gândire",
+          "status": "disponibil",
+          "lesson_code": "2. Școli de gândire"
         }
       ]
     },
@@ -4711,6 +4718,346 @@ window.ITIT_CUPRINS_DATA = {
           "explanation": "În ontogeneză."
         }
       ]
+    },
+    {
+      "code": "1.23",
+      "title": "1.23. Relația educației fizice cu celelalte arii curriculare",
+      "theory": [
+        "Anatomie",
+        "Cunoașterea indicatorilor morfo-funcționali de bază (puls, respirație), a igienei personale (echipament adecvat) și a măsurilor de autoprotecție împotriva accidentărilor.",
+        "Integrarea cunoștințelor de biologie pentru conștientizarea posturii corecte în activități statice și dinamice, precum și prevenirea deficiențelor de postură.",
+        "Însușirea principiilor și procedeelor de dezvoltare a musculaturii pentru menținerea unei posturi corecte pe tot parcursul vieții.",
+        "Fiziologie",
+        "Înțelegerea legilor activității nervoase superioare, a mecanismelor de formare a deprinderilor, priceperilor și calităților motrice, a adaptării la efort și a corelației dintre sistemele de semnalizare.",
+        "Comunicare în limba maternă",
+        "Utilizarea metodelor verbale (expunerea/explicația și conversația) privind obiectivele, evaluarea, cauzele greșelilor și procedeele didactice.",
+        "Dezvoltarea terminologiei specifice (tehnică, tactică, bio-fiziologică, psihologică, igienică, organizatorică, metodică), a regulamentelor și a informațiilor sportive.",
+        "Matematică",
+        "Aplicarea unităților de măsură (masă, spațiu, timp), a direcției, amplitudinii și unghiurilor, precum și a formulelor de calcul pentru indici de proporționalitate.",
+        "Muzică / Artă",
+        "Exercițiile pe fond muzical susțin educația muzicală și estetică, stimulând creativitatea prin varietatea execuțiilor și a legărilor de elemente."
+      ],
+      "flashcards": [
+        {
+          "q": "Anatomie",
+          "a": "Indicii morfo-funcționali, igiena echipamentului, autoprotecția, postura corectă și prevenirea deficiențelor."
+        },
+        {
+          "q": "Fiziologie",
+          "a": "Activitatea nervoasă superioară, formarea deprinderilor/calităților, adaptarea la efort, sistemele de semnalizare."
+        },
+        {
+          "q": "Comunicare în limba maternă",
+          "a": "Explicația, conversația, terminologia de specialitate, regulamentele."
+        },
+        {
+          "q": "Matematică & Muzică/Artă",
+          "a": "Măsurare, unghiuri, proporționalitate; ritm, estetică și creativitate."
+        }
+      ],
+      "quiz": [
+        "1. Care aspect ține de anatomie în relația cu EFS? a) regulamentele; b) postura corectă și autoprotecția; c) muzica; d) arbitrajul — Răspuns: b. Explicație: Vizează indicii morfo-funcționali, igiena și prevenirea deficiențelor.",
+        "2. Fiziologia sprijină înțelegerea: a) bugetelor; b) istoriei; c) adaptării la efort; d) geografiei — Răspuns: c. Explicație: Include și legile activității nervoase superioare.",
+        "3. Terminologia dezvoltată prin limba maternă include: a) doar termeni juridici; b) terminologie tehnică, tactică și metodică; c) doar cifre; d) nimic — Răspuns: b. Explicație: Rezultă din dialogul didactic.",
+        "4. Contribuția matematicii se vede prin: a) echipament; b) ritm; c) fair-play; d) unghiuri și formule de proporționalitate — Răspuns: d. Explicație: Măsurarea spațiului, timpului, masei și indicilor.",
+        "5. Exercițiile pe muzică stimulează în special: a) creativitatea și simțul estetic; b) forța maximă; c) arbitrajul; d) cronometrarea — Răspuns: a. Explicație: Leagă mișcarea de componenta artistică.",
+        "6. Care metodă verbală este menționată? a) concursul; b) demonstrația; c) circuitul; d) conversația — Răspuns: d. Explicație: Alături de expunere/explicație.",
+        "7. Biologia este corelată cu: a) conștientizarea posturii; b) regulamentele FIFA; c) istoria; d) economia — Răspuns: a. Explicație: Ajută la prevenirea viciilor de postură.",
+        "8. Sistemele de semnalizare țin de: a) muzică; b) matematică; c) fiziologie; d) artă — Răspuns: c. Explicație: Menționate în secțiunea de fiziologie.",
+        "9. Dezvoltarea musculaturii contribuie la: a) menținerea posturii; b) scăderea atenției; c) eliminarea efortului; d) izolare — Răspuns: a. Explicație: Pe parcursul vieții.",
+        "10. Care arie NU apare în 1.23? a) anatomie; b) chimie anorganică; c) matematică; d) muzică/artă — Răspuns: b. Explicație: Chimia anorganică nu este enumerată."
+      ],
+      "cloze": [
+        "1. Relația cu ______ vizează postura corectă și autoprotecția. [anatomia] — Explicație: Alături de indicii morfo-funcționali.",
+        "2. Adaptarea organismului la efort este studiată în ______. [fiziologie] — Explicație: Împreună cu activitatea nervoasă superioară.",
+        "3. Formulele de calcul pentru indici de proporționalitate țin de ______. [matematică] — Explicație: Măsurare și raporturi."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care aspect ține de anatomie în relația cu EFS? a) regulamentele; b) postura corectă și autoprotecția; c) muzica; d) arbitrajul",
+          "wrong_option": "a) regulamentele",
+          "correct_option": "b) postura corectă și autoprotecția",
+          "explanation": "Vizează indicii morfo-funcționali, igiena și prevenirea deficiențelor."
+        },
+        {
+          "question": "2. Fiziologia sprijină înțelegerea: a) bugetelor; b) istoriei; c) adaptării la efort; d) geografiei",
+          "wrong_option": "b) istoriei",
+          "correct_option": "c) adaptării la efort",
+          "explanation": "Include și legile activității nervoase superioare."
+        },
+        {
+          "question": "3. Terminologia dezvoltată prin limba maternă include: a) doar termeni juridici; b) terminologie tehnică, tactică și metodică; c) doar cifre; d) nimic",
+          "wrong_option": "a) doar termeni juridici",
+          "correct_option": "b) terminologie tehnică, tactică și metodică",
+          "explanation": "Rezultă din dialogul didactic."
+        },
+        {
+          "question": "4. Contribuția matematicii se vede prin: a) echipament; b) ritm; c) fair-play; d) unghiuri și formule de proporționalitate",
+          "wrong_option": "b) ritm",
+          "correct_option": "d) unghiuri și formule de proporționalitate",
+          "explanation": "Măsurarea spațiului, timpului, masei și indicilor."
+        },
+        {
+          "question": "5. Exercițiile pe muzică stimulează în special: a) creativitatea și simțul estetic; b) forța maximă; c) arbitrajul; d) cronometrarea",
+          "wrong_option": "b) forța maximă",
+          "correct_option": "a) creativitatea și simțul estetic",
+          "explanation": "Leagă mișcarea de componenta artistică."
+        },
+        {
+          "question": "6. Care metodă verbală este menționată? a) concursul; b) demonstrația; c) circuitul; d) conversația",
+          "wrong_option": "b) demonstrația",
+          "correct_option": "d) conversația",
+          "explanation": "Alături de expunere/explicație."
+        },
+        {
+          "question": "7. Biologia este corelată cu: a) conștientizarea posturii; b) regulamentele FIFA; c) istoria; d) economia",
+          "wrong_option": "b) regulamentele FIFA",
+          "correct_option": "a) conștientizarea posturii",
+          "explanation": "Ajută la prevenirea viciilor de postură."
+        },
+        {
+          "question": "8. Sistemele de semnalizare țin de: a) muzică; b) matematică; c) fiziologie; d) artă",
+          "wrong_option": "b) matematică",
+          "correct_option": "c) fiziologie",
+          "explanation": "Menționate în secțiunea de fiziologie."
+        },
+        {
+          "question": "9. Dezvoltarea musculaturii contribuie la: a) menținerea posturii; b) scăderea atenției; c) eliminarea efortului; d) izolare",
+          "wrong_option": "b) scăderea atenției",
+          "correct_option": "a) menținerea posturii",
+          "explanation": "Pe parcursul vieții."
+        },
+        {
+          "question": "10. Care arie NU apare în 1.23? a) anatomie; b) chimie anorganică; c) matematică; d) muzică/artă",
+          "wrong_option": "a) anatomie",
+          "correct_option": "b) chimie anorganică",
+          "explanation": "Chimia anorganică nu este enumerată."
+        }
+      ]
+    },
+    {
+      "code": "2",
+      "title": "2. Idealul și funcțiile educației fizice și sportului",
+      "theory": [
+        "Idealul educației fizice",
+        "Definiție și concept",
+        "Reprezintă un reper prospectiv, orientat spre viitor, care ghidează întreaga activitate teoretică și practică din domeniu, fiind ancorat în comanda socială și în actele normative naționale.",
+        "Idei fundamentale la nivel național",
+        "Integrarea activităților motrice în dezvoltarea armonioasă și menținerea sănătății populației.",
+        "Subordonarea pregătirii pentru muncă și viață, cu susținerea performanței competitive.",
+        "Valorificarea timpului liber prin forme organizate utile și recreative.",
+        "Prioritizarea educației fizice și sportive a tinerei generații (în special școlare).",
+        "Coordonarea instituțională și normativă a domeniului în acord cu idealul educațional general al societății.",
+        "Elemente de referință",
+        "Dezvoltarea fizică armonioasă, calitățile motrice și deprinderile/priceperile motrice.",
+        "Competențe de autoorganizare, autoconducere, autoevaluare și refacere.",
+        "Trăsături și comportamente pozitive (moral, intelectual, estetic, tehnico-profesional).",
+        "Funcțiile educației fizice",
+        "Funcțiile sunt direcții constante de acțiune derivate din ideal, eficiente doar atunci când funcționează sistemic și complementar.",
+        "Funcții specifice: perfecționarea dezvoltării fizice armonioase (optimizarea potențialului biologic) și perfecționarea capacității motrice.",
+        "Funcții asociate: igienică (sanogenetică), recreativă, de emulație și educativă (cu laturile intelectuală, morală, estetică și tehnico-profesională).",
+        "Detaliere: dezvoltarea fizică și capacitatea motrică susțin sănătatea și randamentul; igiena previne și corectează; recreerea valorifică timpul liber; emulația cultivă spiritul competitiv și fair-play-ul; funcția educativă integrează cunoașterea, conduita, estetica și pregătirea profesională."
+      ],
+      "flashcards": [
+        {
+          "q": "Idealul EFS",
+          "a": "Model prospectiv, subordonat idealului educațional general și comenzii sociale."
+        },
+        {
+          "q": "Funcții specifice",
+          "a": "Perfecționarea dezvoltării fizice armonioase și perfecționarea capacității motrice."
+        },
+        {
+          "q": "Funcții asociate",
+          "a": "Igienică (sanogenetică), recreativă, de emulație, educativă."
+        },
+        {
+          "q": "Laturile funcției educative",
+          "a": "Intelectuală, morală, estetică, tehnico-profesională."
+        }
+      ],
+      "quiz": [
+        "1. Idealul educației fizice are un caracter: a) retrospectiv; b) prospectiv; c) strict local; d) ocazional — Răspuns: b. Explicație: Vizează perspectivele de dezvoltare.",
+        "2. Care este o funcție specifică? a) recreativă; b) emulația; c) perfecționarea capacității motrice; d) igienică — Răspuns: c. Explicație: Ține direct de obiectul Teoriei și Metodicii.",
+        "3. Funcția sanogenetică mai este numită: a) igienică; b) recreativă; c) estetică; d) competitivă — Răspuns: a. Explicație: Vizează menținerea și refacerea sănătății.",
+        "4. Funcția de emulație promovează: a) pasivitatea; b) sedentarismul; c) izolarea; d) fair-play-ul și spiritul competitiv — Răspuns: d. Explicație: Se manifestă prin întreceri și jocuri.",
+        "5. Care latură NU aparține funcției educative din text? a) morală; b) estetică; c) tehnico-profesională; d) fiscală — Răspuns: d. Explicație: Sunt patru laturi menționate.",
+        "6. Eficiența funcțiilor este maximă când sunt îndeplinite: a) izolat; b) în sistem; c) întâmplător; d) doar la adulți — Răspuns: b. Explicație: Se completează reciproc.",
+        "7. Absența stimulului motric poate duce la: a) adaptări involutive; b) recorduri; c) creștere somatică optimă; d) nimic — Răspuns: a. Explicație: Lipsa mișcării afectează adaptarea.",
+        "8. Componenta intelectuală a funcției educative include: a) arbitrajul; b) doar forța; c) atenția și memoria; d) cronometrul — Răspuns: c. Explicație: Alături de cunoștințe de biomecanică și igienă.",
+        "9. Componenta morală urmărește: a) evitarea regulilor; b) respectul față de adversari și arbitri; c) izolare; d) oboseală — Răspuns: b. Explicație: Disciplina și conduita corectă.",
+        "10. Idealul EFS se modifică odată cu: a) evoluția social-istorică; b) culoarea sălii; c) arbitrii; d) mingile — Răspuns: a. Explicație: Reflectă dinamica societății."
+      ],
+      "cloze": [
+        "1. Funcțiile EFS derivă din ______ și se realizează sistemic. [ideal] — Explicație: Direcții constante de acțiune.",
+        "2. Funcția ______ vizează păstrarea și optimizarea sănătății. [igienică] — Explicație: Numită și sanogenetică.",
+        "3. Funcția de ______ stimulează întrecerea corectă și fair-play-ul. [emulație] — Explicație: Spirit competitiv."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Idealul educației fizice are un caracter: a) retrospectiv; b) prospectiv; c) strict local; d) ocazional",
+          "wrong_option": "a) retrospectiv",
+          "correct_option": "b) prospectiv",
+          "explanation": "Vizează perspectivele de dezvoltare."
+        },
+        {
+          "question": "2. Care este o funcție specifică? a) recreativă; b) emulația; c) perfecționarea capacității motrice; d) igienică",
+          "wrong_option": "a) recreativă",
+          "correct_option": "c) perfecționarea capacității motrice",
+          "explanation": "Ține direct de obiectul Teoriei și Metodicii."
+        },
+        {
+          "question": "3. Funcția sanogenetică mai este numită: a) igienică; b) recreativă; c) estetică; d) competitivă",
+          "wrong_option": "b) recreativă",
+          "correct_option": "a) igienică",
+          "explanation": "Vizează menținerea și refacerea sănătății."
+        },
+        {
+          "question": "4. Funcția de emulație promovează: a) pasivitatea; b) sedentarismul; c) izolarea; d) fair-play-ul și spiritul competitiv",
+          "wrong_option": "b) sedentarismul",
+          "correct_option": "d) fair-play-ul și spiritul competitiv",
+          "explanation": "Se manifestă prin întreceri și jocuri."
+        },
+        {
+          "question": "5. Care latură NU aparține funcției educative din text? a) morală; b) estetică; c) tehnico-profesională; d) fiscală",
+          "wrong_option": "a) morală",
+          "correct_option": "d) fiscală",
+          "explanation": "Sunt patru laturi menționate."
+        },
+        {
+          "question": "6. Eficiența funcțiilor este maximă când sunt îndeplinite: a) izolat; b) în sistem; c) întâmplător; d) doar la adulți",
+          "wrong_option": "a) izolat",
+          "correct_option": "b) în sistem",
+          "explanation": "Se completează reciproc."
+        },
+        {
+          "question": "7. Absența stimulului motric poate duce la: a) adaptări involutive; b) recorduri; c) creștere somatică optimă; d) nimic",
+          "wrong_option": "b) recorduri",
+          "correct_option": "a) adaptări involutive",
+          "explanation": "Lipsa mișcării afectează adaptarea."
+        },
+        {
+          "question": "8. Componenta intelectuală a funcției educative include: a) arbitrajul; b) doar forța; c) atenția și memoria; d) cronometrul",
+          "wrong_option": "b) doar forța",
+          "correct_option": "c) atenția și memoria",
+          "explanation": "Alături de cunoștințe de biomecanică și igienă."
+        },
+        {
+          "question": "9. Componenta morală urmărește: a) evitarea regulilor; b) respectul față de adversari și arbitri; c) izolare; d) oboseală",
+          "wrong_option": "a) evitarea regulilor",
+          "correct_option": "b) respectul față de adversari și arbitri",
+          "explanation": "Disciplina și conduita corectă."
+        },
+        {
+          "question": "10. Idealul EFS se modifică odată cu: a) evoluția social-istorică; b) culoarea sălii; c) arbitrii; d) mingile",
+          "wrong_option": "b) culoarea sălii",
+          "correct_option": "a) evoluția social-istorică",
+          "explanation": "Reflectă dinamica societății."
+        }
+      ]
+    },
+    {
+      "code": "2. Școli de gândire",
+      "title": "Școli de gândire care au influențat evoluția educației fizice",
+      "theory": [
+        "Evoluția domeniului a fost marcată de trei orientări majore: franceză, suedeză și germană.",
+        "Școala franceză (Francesco Amoros): fundamentează exercițiile pe anatomie, fiziologie, biomecanică și individualizare; îmbină principiul psihologic (senzații kinestezice) cu cel utilitarist (depășirea obstacolelor).",
+        "Școala suedeză (Per Henrik Ling): promovează exerciții libere și analitice, cu sau fără aparate, completate de jocuri dinamice; a avut o largă răspândire școlară în Europa (în România, înlocuită în 1948 de gimnastica sportivă).",
+        "Școala germană (Fr. Ludwig Jahn): recunoscută pentru rolul în gimnastica sportivă, susținând exercițiul pentru toate vârstele și desfășurarea în aer liber, în condiții variate."
+      ],
+      "flashcards": [
+        {
+          "q": "Școala franceză — Amoros",
+          "a": "Individualizare, baze anatomo-fiziologice; principii psihologic și utilitarist."
+        },
+        {
+          "q": "Școala suedeză — Ling",
+          "a": "Exerciții analitice, cu/fără aparate, jocuri dinamice; influență școlară europeană."
+        },
+        {
+          "q": "Școala germană — Jahn",
+          "a": "Gimnastica sportivă, exercițiu pentru toate vârstele, aer liber."
+        }
+      ],
+      "quiz": [
+        "1. Cine a întemeiat școala franceză menționată? a) Ling; b) Dragnea; c) Jahn; d) Amoros — Răspuns: d. Explicație: Francesco Amoros.",
+        "2. Principiul utilitarist la Amoros vizează: a) arbitrajul; b) repausul; c) depășirea obstacolelor; d) statistica — Răspuns: c. Explicație: Împreună cu principiul psihologic.",
+        "3. Școala suedeză este asociată cu: a) Ludwig Jahn; b) Per Henrik Ling; c) Amoros; d) Cârștea — Răspuns: b. Explicație: Exerciții libere și analitice.",
+        "4. În România, în 1948, influența suedeză a fost înlocuită de: a) gimnastica sportivă (Jahn); b) natație; c) scrimă; d) atletism — Răspuns: a. Explicație: Menționat în text.",
+        "5. Fr. Ludwig Jahn este asociat cu: a) înotul sincron; b) dansul; c) șahul; d) gimnastica sportivă — Răspuns: d. Explicație: Școala germană.",
+        "6. Exersarea în aer liber în condiții variate este susținută în: a) teorie pură; b) arbitraj; c) școala germană; d) niciuna — Răspuns: c. Explicație: Element central la Jahn.",
+        "7. Care este un aparat menționat la școala suedeză? a) scară fixă; b) rachetă; c) bară paralelă; d) poartă — Răspuns: a. Explicație: Alături de saltea, bancă, ladă, cal.",
+        "8. Individualizarea în funcție de constituție și personalitate este un merit al lui: a) Ling; b) Amoros; c) Jahn; d) arbitrilor — Răspuns: b. Explicație: Școala franceză.",
+        "9. Câte școli de gândire sunt prezentate? a) 2; b) 3; c) 4; d) 5 — Răspuns: b. Explicație: Franceză, suedeză și germană.",
+        "10. Senzațiile kinestezice țin de principiul: a) psihologic; b) financiar; c) geografic; d) juridic — Răspuns: a. Explicație: La metoda lui Amoros."
+      ],
+      "cloze": [
+        "1. Școala franceză a fost întemeiată de Francesco ______. [Amoros] — Explicație: Principiile psihologic și utilitarist.",
+        "2. Școala suedeză este legată de Per Henrik ______. [Ling] — Explicație: Gimnastica analitică.",
+        "3. Fr. Ludwig Jahn este reprezentantul școlii ______. [germane] — Explicație: Gimnastica sportivă."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Cine a întemeiat școala franceză menționată? a) Ling; b) Dragnea; c) Jahn; d) Amoros",
+          "wrong_option": "a) Ling",
+          "correct_option": "d) Amoros",
+          "explanation": "Francesco Amoros."
+        },
+        {
+          "question": "2. Principiul utilitarist la Amoros vizează: a) arbitrajul; b) repausul; c) depășirea obstacolelor; d) statistica",
+          "wrong_option": "b) repausul",
+          "correct_option": "c) depășirea obstacolelor",
+          "explanation": "Împreună cu principiul psihologic."
+        },
+        {
+          "question": "3. Școala suedeză este asociată cu: a) Ludwig Jahn; b) Per Henrik Ling; c) Amoros; d) Cârștea",
+          "wrong_option": "a) Ludwig Jahn",
+          "correct_option": "b) Per Henrik Ling",
+          "explanation": "Exerciții libere și analitice."
+        },
+        {
+          "question": "4. În România, în 1948, influența suedeză a fost înlocuită de: a) gimnastica sportivă (Jahn); b) natație; c) scrimă; d) atletism",
+          "wrong_option": "b) natație",
+          "correct_option": "a) gimnastica sportivă (Jahn)",
+          "explanation": "Menționat în text."
+        },
+        {
+          "question": "5. Fr. Ludwig Jahn este asociat cu: a) înotul sincron; b) dansul; c) șahul; d) gimnastica sportivă",
+          "wrong_option": "b) dansul",
+          "correct_option": "d) gimnastica sportivă",
+          "explanation": "Școala germană."
+        },
+        {
+          "question": "6. Exersarea în aer liber în condiții variate este susținută în: a) teorie pură; b) arbitraj; c) școala germană; d) niciuna",
+          "wrong_option": "b) arbitraj",
+          "correct_option": "c) școala germană",
+          "explanation": "Element central la Jahn."
+        },
+        {
+          "question": "7. Care este un aparat menționat la școala suedeză? a) scară fixă; b) rachetă; c) bară paralelă; d) poartă",
+          "wrong_option": "b) rachetă",
+          "correct_option": "a) scară fixă",
+          "explanation": "Alături de saltea, bancă, ladă, cal."
+        },
+        {
+          "question": "8. Individualizarea în funcție de constituție și personalitate este un merit al lui: a) Ling; b) Amoros; c) Jahn; d) arbitrilor",
+          "wrong_option": "a) Ling",
+          "correct_option": "b) Amoros",
+          "explanation": "Școala franceză."
+        },
+        {
+          "question": "9. Câte școli de gândire sunt prezentate? a) 2; b) 3; c) 4; d) 5",
+          "wrong_option": "a) 2",
+          "correct_option": "b) 3",
+          "explanation": "Franceză, suedeză și germană."
+        },
+        {
+          "question": "10. Senzațiile kinestezice țin de principiul: a) psihologic; b) financiar; c) geografic; d) juridic",
+          "wrong_option": "b) financiar",
+          "correct_option": "a) psihologic",
+          "explanation": "La metoda lui Amoros."
+        }
+      ]
     }
   ],
   "lesson_item_map": {
@@ -4735,7 +5082,12 @@ window.ITIT_CUPRINS_DATA = {
     "cap-02-sub-027": "1.19",
     "cap-02-sub-028": "1.20",
     "cap-02-sub-029": "1.21",
-    "cap-02-sub-030": "1.22"
+    "cap-02-sub-030": "1.22",
+    "cap-02-sub-031": "1.23",
+    "cap-03-sub-001": "2",
+    "cap-03-sub-002": "2",
+    "cap-03-sub-003": "2",
+    "cap-03-sub-004": "2. Școli de gândire"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -4850,5 +5202,6 @@ window.ITIT_CUPRINS_DATA = {
         "educarea marilor funcții ale organismului, dar în mod special a funcției respiratorii"
       ]
     }
-  }
+  },
+  "source_content_extra": "Idealul si functiile educatiei fizice.docx"
 };

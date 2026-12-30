@@ -172,6 +172,13 @@
           "code": "1.22",
           "status": "disponibil",
           "lesson_code": "1.22"
+        },
+        {
+          "id": "cap-02-sub-031",
+          "title": "1.23. Relația educației fizice cu celelalte arii curriculare",
+          "code": "1.23",
+          "status": "disponibil",
+          "lesson_code": "1.23"
         }
       ]
     },
@@ -182,30 +189,30 @@
         {
           "id": "cap-03-sub-001",
           "title": "Idealul educației fizice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "2",
+          "status": "disponibil",
+          "lesson_code": "2"
         },
         {
           "id": "cap-03-sub-002",
-          "title": "idei fundamentale care definesc conceptia pe plan național",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "title": "Idei fundamentale care definesc concepția pe plan național",
+          "code": "2",
+          "status": "disponibil",
+          "lesson_code": "2"
         },
         {
           "id": "cap-03-sub-003",
           "title": "Funcțiile educației fizice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "2",
+          "status": "disponibil",
+          "lesson_code": "2"
         },
         {
           "id": "cap-03-sub-004",
-          "title": "ȘCOLI DE GÂNDIRE care au influentat evolutia educatiei fizice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "title": "ȘCOLI DE GÂNDIRE care au influențat evoluția educației fizice",
+          "code": "2. Școli de gândire",
+          "status": "disponibil",
+          "lesson_code": "2. Școli de gândire"
         }
       ]
     },
