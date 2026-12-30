@@ -185,8 +185,8 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
         btn.type = "button";
         btn.className = "btn";
         btn.style.cssText = "width:100%;text-align:left;justify-content:space-between;display:flex;gap:8px;";
-        const isAvail = it.status === "disponibil" && !!it.lesson_code;
-        const badge = isAvail ? "Disponibil" : "În pregătire";
+        const isAvail = (it.status === "disponibil" && !!it.lesson_code) || !!it.theory_only_ref;
+        const badge = (it.status === "disponibil" && !!it.lesson_code) ? "Disponibil" : (it.theory_only_ref ? "Teorie disponibilă" : "În pregătire");
         btn.innerHTML = '<span>' + esc(it.title) + '</span><span style="font-size:12px;opacity:.75;">' + badge + '</span>';
         btn.addEventListener("click", () => handleSelect(it));
         li.appendChild(btn);
@@ -379,32 +379,66 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     const gEl = document.getElementById("tab-grila");
     if (gEl){
       const qs = lesson.quiz || [];
-      gEl.innerHTML = '<div class="theory-sec"><h3 style="margin-top:0;">Grile — ' + esc(lesson.title) + '</h3>' +
-        (qs.length ? qs.map(raw => {
-          const q = parseQuiz(raw);
-          return '<div class="theory-sec itit-q" data-ans="' + esc(q.ans) + '" data-exp="' + esc(q.exp) + '" style="margin-top:10px;">' +
-            '<p style="margin-top:0;"><strong>' + esc(q.qText) + '</strong></p>' +
-            '<div class="actions">' +
-            q.opts.map(o => '<button type="button" class="btn itit-opt" data-k="' + esc(o.key) + '">' + esc(o.key) + ') ' + esc(o.label) + '</button>').join("") +
-            '</div><p class="status itit-q-fb hidden" style="margin-top:8px;"></p></div>';
-        }).join("") : '<p class="status">Nu există grile în sursă.</p>') + '</div>';
-      gEl.querySelectorAll(".itit-q").forEach(card => {
-        const ans = (card.getAttribute("data-ans") || "").toLowerCase();
-        const exp = card.getAttribute("data-exp") || "";
-        const fb = card.querySelector(".itit-q-fb");
-        card.querySelectorAll(".itit-opt").forEach(opt => {
-          opt.addEventListener("click", () => {
-            card.querySelectorAll(".itit-opt").forEach(x => x.classList.remove("primary"));
-            opt.classList.add("primary");
-            const k = (opt.getAttribute("data-k") || "").toLowerCase();
-            if (fb){
-              fb.classList.remove("hidden");
-              fb.innerHTML = '<strong>' + (k === ans ? 'Răspuns corect (' + esc(ans) + ')' : 'Varianta aleasă este greșită • Răspuns corect: ' + esc(ans)) + '</strong>' +
-                (exp ? ' — ' + esc(exp) : '');
-            }
+      const renderQuizSet = () => {
+        const answers = {};
+        gEl.innerHTML = '<div class="theory-sec"><h3 style="margin-top:0;">Grile — ' + esc(lesson.title) + '</h3>' +
+          (qs.length ? qs.map((raw, qIdx) => {
+            const q = parseQuiz(raw);
+            return '<div class="theory-sec itit-q" data-qidx="' + qIdx + '" data-ans="' + esc(q.ans) + '" data-exp="' + esc(q.exp) + '" style="margin-top:10px;">' +
+              '<p style="margin-top:0;"><strong>' + esc(q.qText) + '</strong></p>' +
+              '<div class="actions">' +
+              q.opts.map(o => '<button type="button" class="btn itit-opt" data-k="' + esc(o.key) + '">' + esc(o.key) + ') ' + esc(o.label) + '</button>').join("") +
+              '</div><p class="status itit-q-fb hidden" style="margin-top:8px;"></p></div>';
+          }).join("") +
+          '<div class="itit-quiz-summary" id="itit-quiz-summary">' +
+            '<div id="itit-quiz-score"><strong>Scor: 0 din ' + qs.length + ' întrebări (0%)</strong></div>' +
+            '<div class="status" id="itit-quiz-breakdown">Răspunse: 0 • Corecte: 0 • Greșite: 0</div>' +
+            '<div class="actions" style="margin-top:10px;"><button type="button" class="btn primary" id="itit-quiz-retry">Reia testul</button></div>' +
+          '</div>' : '<p class="status">Nu există grile în sursă.</p>') + '</div>';
+
+        const updateSummary = () => {
+          const total = qs.length;
+          const keys = Object.keys(answers);
+          const answered = keys.length;
+          const correct = keys.filter(k => answers[k].isCorrect).length;
+          const wrong = answered - correct;
+          const pct = total ? Math.round((correct / total) * 100) : 0;
+          const scEl = document.getElementById("itit-quiz-score");
+          const brEl = document.getElementById("itit-quiz-breakdown");
+          if (scEl) scEl.innerHTML = '<strong>Ai răspuns corect la ' + correct + ' din ' + total + ' întrebări (' + pct + '%).</strong>';
+          if (brEl) brEl.textContent = 'Răspunse: ' + answered + ' • Corecte: ' + correct + ' • Greșite: ' + wrong;
+        };
+
+        gEl.querySelectorAll(".itit-q").forEach(card => {
+          const qIdx = card.getAttribute("data-qidx");
+          const ans = (card.getAttribute("data-ans") || "").toLowerCase();
+          const exp = card.getAttribute("data-exp") || "";
+          const fb = card.querySelector(".itit-q-fb");
+          card.querySelectorAll(".itit-opt").forEach(opt => {
+            opt.addEventListener("click", () => {
+              const k = (opt.getAttribute("data-k") || "").toLowerCase();
+              card.querySelectorAll(".itit-opt").forEach(x => {
+                x.classList.remove("primary", "is-correct", "is-wrong");
+                const xk = (x.getAttribute("data-k") || "").toLowerCase();
+                if (xk === ans) x.classList.add("is-correct");
+              });
+              const isCorrect = (k === ans);
+              if (!isCorrect) opt.classList.add("is-wrong");
+              answers[qIdx] = { selected: k, isCorrect };
+              if (fb){
+                fb.classList.remove("hidden");
+                fb.innerHTML = '<strong>' + (isCorrect ? 'Corect (' + esc(ans) + ')' : 'Greșit (' + esc(k) + ') • Răspuns corect: ' + esc(ans)) + '</strong>' +
+                  (exp ? ' — ' + esc(exp) : '');
+              }
+              updateSummary();
+            });
           });
         });
-      });
+
+        const retryBtn = document.getElementById("itit-quiz-retry");
+        if (retryBtn) retryBtn.addEventListener("click", renderQuizSet);
+      };
+      renderQuizSet();
     }
 
     const mEl = document.getElementById("tab-fisa");
@@ -439,12 +473,42 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     });
   }
 
+  const theoryMap = payload.theory_item_map || {};
+  const theorySections = payload.theory_sections || {};
+  function renderTheoryOnly(itemId, refCode, itemObj, chapterTitle){
+    const sec = itemId && theorySections[itemId] ? theorySections[itemId] : null;
+    const parent = lessonByCode[refCode];
+    if (!sec && !parent){ renderInPreparation(itemObj); return; }
+    const lines = sec ? sec.lines : (parent.theory || []);
+    const heading = sec ? sec.heading : (itemObj.title || parent.title);
+    const crumb = document.getElementById("cap-crumb");
+    const title = document.getElementById("cap-title");
+    const sub = document.getElementById("cap-sub");
+    if (crumb) crumb.textContent = (chapterTitle || "Capitolul 1") + " • Secțiune din " + refCode;
+    if (title) title.textContent = itemObj.title || heading;
+    if (sub) sub.textContent = "Fragment de teorie extras din documentul Word (lecția " + refCode + "). Exercițiile separate nu există pentru acest subcapitol.";
+    const tEl = document.getElementById("tab-teorie");
+    if (tEl){
+      tEl.innerHTML = '<article class="theory-sec"><h3 style="margin-top:0;">' + esc(heading) + '</h3>' +
+        '<div style="white-space:pre-line;line-height:1.65;">' + esc(lines.join("\n")) + '</div></article>';
+    }
+    ["flash", "cloze", "grila", "fisa"].forEach(k => {
+      const el = document.getElementById("tab-" + k);
+      if (el) el.innerHTML = '<div class="theory-sec"><p class="status">Indisponibil pentru acest subcapitol (nu există exerciții separate în documentul Word).</p></div>';
+    });
+  }
+
   window.__ITIT_SELECT_ITEM = function(item){
     const id = item && item.id ? item.id : "";
     const meta = id && itemMetaById[id] ? itemMetaById[id] : null;
     const mappedCode = id && itemMap[id] ? itemMap[id] : null;
     if (mappedCode && lessonByCode[mappedCode]){
       renderLesson(lessonByCode[mappedCode], meta ? meta.chapter.title : "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
+      showTab("teorie");
+      return;
+    }
+    if (id && theoryMap[id]){
+      renderTheoryOnly(id, theoryMap[id], meta ? meta.item : item, meta ? meta.chapter.title : "1. NOȚIUNILE FUNDAMENTALE ÎN EDUCAȚIE FIZICĂ ȘI SPORT (CONCEPTE)");
       showTab("teorie");
       return;
     }
