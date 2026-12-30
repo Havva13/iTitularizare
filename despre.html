@@ -1,9 +1,90 @@
-<!doctype html>
-<html lang="ro"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Despre — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
-<body><header><a class="brand" href="index.html"><span>iT</span><span>iTitularizare</span></a>
-<nav style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">
-<a class="btn" href="capitole.html">Capitole</a><a class="btn" href="examene.html">Examene</a>
-<a class="btn" href="calendar.html">Calendar</a><a class="btn" href="blog.html">Blog</a>
-<a class="btn" href="cont.html">Cont VIP</a><a class="btn" href="despre.html">Despre</a>
-</nav></header><main class="container"><div class="card"><h1>Despre</h1><p>Cuprins integral conform cuprins-fara-pagini.docx și transcriere 1.1–1.22.</p></div></main></body></html>
+<!DOCTYPE html>
+<html lang="ro">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Despre noi — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <a class="brand-mark" href="index.html">iT</a>
+    <a class="brand-title" href="index.html">iTitularizare</a>
+  </div>
+  <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link active" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></nav>
+  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+</header>
+<div class="mobile-drawer" id="mobile-drawer"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link active" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="breadcrumb">Despre noi • iTitularizare</div>
+      <h1>Despre noi – iTitularizare</h1>
+      <p><strong>iTitularizare – un pas mai aproape de reușită!</strong></p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="score-strip" style="margin-top:0;">
+      <div class="score-box"><div class="status">Definitivat</div><div class="score-num">9,93</div></div>
+      <div class="score-box"><div class="status">Titularizare</div><div class="score-num">9,85</div></div>
+    </div>
+
+    <div class="theory-sec">
+      <p>iTitularizare este o platformă educațională dedicată candidaților care se pregătesc pentru examenele de titularizare și definitivat la disciplina Educație fizică și sport.</p>
+      <p>Platforma a luat naștere din dorința de a oferi candidaților un sprijin real în procesul de pregătire, printr-o modalitate de învățare mai organizată, mai accesibilă și mai eficientă.</p>
+      <p>Experiența personală în susținerea acestor examene a reprezentat punctul de plecare al acestui proiect. Am obținut nota 9,93 la examenul de definitivat și nota 9,85 la examenul de titularizare, rezultate care mi-au confirmat importanța unei pregătiri temeinice, bine structurate și orientate către cerințele examenului.</p>
+      <p>Pornind de la această experiență, am creat iTitularizare pentru a organiza materia într-un mod logic și ușor de parcurs, astfel încât fiecare candidat să poată învăța în ritmul propriu și să își urmărească progresul.</p>
+    </div>
+
+    <div class="theory-sec">
+      <h3>Ce ne propunem să oferim?</h3>
+      <ul>
+        <li>Materia structurată pe capitole și teme;</li>
+        <li>Explicații și sinteze care facilitează înțelegerea și memorarea;</li>
+        <li>Grile și exerciții pentru consolidarea cunoștințelor;</li>
+        <li>Flashcarduri pentru recapitulare;</li>
+        <li>Simulări de examen pentru familiarizarea cu formatul probei;</li>
+        <li>Instrumente care să ajute candidații să își evalueze nivelul de pregătire.</li>
+      </ul>
+    </div>
+
+    <div class="theory-sec">
+      <p>Credem că fiecare candidat merită acces la resurse bine organizate și la instrumente care să îi facă pregătirea mai clară și mai eficientă.</p>
+      <p>iTitularizare nu este doar o platformă cu materiale de studiu, ci un proiect construit din experiență, implicare și dorința sinceră de a-i ajuta pe cei care își doresc o carieră în învățământ.</p>
+      <p>Știm câtă muncă, disciplină și perseverență presupune acest drum. Tocmai de aceea, vrem să îți fim alături la fiecare pas.</p>
+      <p><strong>Mult succes în pregătire!</strong><br/>Echipa iTitularizare</p>
+    </div>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/itit-data.js"></script>
+<script>
+(function(){
+  const hb = document.getElementById("hamburger-btn");
+  const dr = document.getElementById("mobile-drawer");
+  if(hb && dr){
+    hb.addEventListener("click", ()=>{
+      const open = dr.classList.toggle("open");
+      hb.setAttribute("aria-expanded", String(open));
+      hb.textContent = open ? "✕" : "☰";
+    });
+  }
+  const sb = (LIVE_CONFIG.supabaseUrl && LIVE_CONFIG.supabaseAnonKey && window.supabase?.createClient)
+    ? window.supabase.createClient(LIVE_CONFIG.supabaseUrl, LIVE_CONFIG.supabaseAnonKey) : null;
+  window.__ititSb = sb;
+  async function refreshSession(){
+    if(!sb) return {user:null,isVip:false};
+    try{
+      const {data:{session}} = await sb.auth.getSession();
+      const user = session?.user || null;
+      window.__ititCurrentUser = user;
+      if(!user){ window.__ititDbVipActive=false; return {user:null,isVip:false}; }
+      const {data:profile} = await sb.from("profiles").select("is_vip,plan_status,paypal_subscription_id").eq("id",user.id).maybeSingle();
+      const active = Boolean(profile?.is_vip) || profile?.plan_status==="ACTIVE" || isOwnerEmail(user.email||"");
+      window.__ititDbVipActive = active;
+      return {user,isVip:active,profile};
+    }catch(_){ window.__ititDbVipActive=false; return {user:null,isVip:false}; }
+  }
+  window.refreshItitSession = refreshSession;
+  window.isVipUnlocked = () => Boolean(window.__ititDbVipActive) || isOwnerEmail(window.__ititCurrentUser?.email||"");
+  document.addEventListener("DOMContentLoaded", ()=>refreshSession().then(info=>window.dispatchEvent(new CustomEvent("itit:auth-ready",{detail:info}))));
+})();
+</script>
+</body></html>

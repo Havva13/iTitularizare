@@ -1,9 +1,66 @@
-<!doctype html>
-<html lang="ro"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Blog — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
-<body><header><a class="brand" href="index.html"><span>iT</span><span>iTitularizare</span></a>
-<nav style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap">
-<a class="btn" href="capitole.html">Capitole</a><a class="btn" href="examene.html">Examene</a>
-<a class="btn" href="calendar.html">Calendar</a><a class="btn" href="blog.html">Blog</a>
-<a class="btn" href="cont.html">Cont VIP</a><a class="btn" href="despre.html">Despre</a>
-</nav></header><main class="container"><div class="card"><h1>Blog</h1><p>Secțiune păstrată din pachetul original.</p></div></main></body></html>
+<!DOCTYPE html>
+<html lang="ro">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Blog — iTitularizare</title><link rel="stylesheet" href="assets/site.css"/></head>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    <a class="brand-mark" href="index.html">iT</a>
+    <a class="brand-title" href="index.html">iTitularizare</a>
+  </div>
+  <nav class="nav-links"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link active" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></nav>
+  <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Deschide meniul" aria-expanded="false">☰</button>
+</header>
+<div class="mobile-drawer" id="mobile-drawer"><a class="nav-link" href="index.html">Acasă</a><a class="nav-link" href="capitole.html">Capitole</a><a class="nav-link" href="examene.html">Examene</a><a class="nav-link" href="calendar.html">Calendar</a><a class="nav-link active" href="blog.html">Blog</a><a class="nav-link" href="despre.html">Despre noi</a><a class="nav-link" href="cont.html">Cont VIP</a></div>
+<main class="wrap">
+  <section class="hero"><div><div class="breadcrumb">Blog</div><h1>Blog iTitularizare</h1><p>Adaugă articole locale în browser.</p></div></section>
+  <section class="panel">
+    <div class="grid2"><input id="b-title" type="text" placeholder="Titlul articolului"/><input id="b-tag" type="text" placeholder="Categorie"/></div>
+    <textarea id="b-body" placeholder="Conținutul articolului..." style="margin-top:10px;"></textarea>
+    <div class="actions"><button class="btn primary" id="b-save" type="button">Salvează articol</button></div>
+    <div id="b-list" style="margin-top:14px;"></div>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/itit-data.js"></script>
+<script>
+(function(){
+  const hb = document.getElementById("hamburger-btn");
+  const dr = document.getElementById("mobile-drawer");
+  if(hb && dr){
+    hb.addEventListener("click", ()=>{
+      const open = dr.classList.toggle("open");
+      hb.setAttribute("aria-expanded", String(open));
+      hb.textContent = open ? "✕" : "☰";
+    });
+  }
+  const sb = (LIVE_CONFIG.supabaseUrl && LIVE_CONFIG.supabaseAnonKey && window.supabase?.createClient)
+    ? window.supabase.createClient(LIVE_CONFIG.supabaseUrl, LIVE_CONFIG.supabaseAnonKey) : null;
+  window.__ititSb = sb;
+  async function refreshSession(){
+    if(!sb) return {user:null,isVip:false};
+    try{
+      const {data:{session}} = await sb.auth.getSession();
+      const user = session?.user || null;
+      window.__ititCurrentUser = user;
+      if(!user){ window.__ititDbVipActive=false; return {user:null,isVip:false}; }
+      const {data:profile} = await sb.from("profiles").select("is_vip,plan_status,paypal_subscription_id").eq("id",user.id).maybeSingle();
+      const active = Boolean(profile?.is_vip) || profile?.plan_status==="ACTIVE" || isOwnerEmail(user.email||"");
+      window.__ititDbVipActive = active;
+      return {user,isVip:active,profile};
+    }catch(_){ window.__ititDbVipActive=false; return {user:null,isVip:false}; }
+  }
+  window.refreshItitSession = refreshSession;
+  window.isVipUnlocked = () => Boolean(window.__ititDbVipActive) || isOwnerEmail(window.__ititCurrentUser?.email||"");
+  document.addEventListener("DOMContentLoaded", ()=>refreshSession().then(info=>window.dispatchEvent(new CustomEvent("itit:auth-ready",{detail:info}))));
+})();
+</script>
+<script>
+(function(){
+  const KEY="itit_blog_posts_v1";
+  function render(){const posts=JSON.parse(localStorage.getItem(KEY)||"[]");document.getElementById("b-list").innerHTML=posts.map((p,i)=>`<div class="theory-sec"><h3>${p.title}</h3><div class="status">${p.tag||"Articol"} • ${p.date}</div><p>${p.body}</p><button class="btn" type="button" onclick="delPost(${i})">Șterge</button></div>`).join("");}
+  window.delPost=i=>{const p=JSON.parse(localStorage.getItem(KEY)||"[]");p.splice(i,1);localStorage.setItem(KEY,JSON.stringify(p));render();};
+  document.getElementById("b-save").addEventListener("click",()=>{const title=document.getElementById("b-title").value.trim(),tag=document.getElementById("b-tag").value.trim(),body=document.getElementById("b-body").value.trim();if(!title||!body)return;const p=JSON.parse(localStorage.getItem(KEY)||"[]");p.unshift({title,tag,body,date:new Date().toLocaleDateString("ro-RO")});localStorage.setItem(KEY,JSON.stringify(p));document.getElementById("b-title").value="";document.getElementById("b-tag").value="";document.getElementById("b-body").value="";render();});
+  render();
+})();
+</script>
+</body></html>
