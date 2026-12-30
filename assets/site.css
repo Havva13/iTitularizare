@@ -18,7 +18,8 @@
 }
 
 * { box-sizing: border-box; }
-html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; }
+html, html, body { max-width: 100%; overflow-x: clip; }
+body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; }
 a { color: var(--accent-dark); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
@@ -229,7 +230,13 @@ textarea { min-height: 110px; resize: vertical; }
 }
 
 
-/* Quiz colors & score summary */
+
+
+/* Safe mobile overflow & clean quiz colors */
+.grid, .cards-grid, .row, .cols, .hero, section, main, article {
+  max-width: 100%;
+  box-sizing: border-box;
+}
 #tab-grila .itit-q .itit-opt.is-correct,
 #tab-grila .itit-q .itit-opt.primary.is-correct {
   background: #166534 !important;
@@ -241,10 +248,58 @@ textarea { min-height: 110px; resize: vertical; }
   border-color: #991b1b !important;
   color: #ffffff !important;
 }
-.itit-quiz-summary {
-  border: 1px solid #cbd5e1;
-  border-radius: 12px;
-  padding: 16px;
-  background: #f8fafc;
-  margin-top: 14px;
+
+
+/* Clean mobile layout & menu restoration */
+@media (max-width: 768px) {
+  .grid, .cards-grid, .row, .cols, .pillars-grid, .benefits-grid, .preview-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .card, .card-box, .pillar-card, .benefit-card, .preview-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  header .nav-links {
+    display: none !important;
+  }
+  #mobile-drawer {
+    display: none;
+  }
+  #mobile-drawer.open {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* Mobile clean drawer & 1-col layout */
+@media (max-width: 768px) {
+  .grid, .cards-grid, .row, .cols, .pillars-grid, .benefits-grid, .preview-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .card, .card-box, .pillar-card, .benefit-card, .preview-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  header .nav-links {
+    display: none !important;
+  }
+  #mobile-drawer {
+    display: none;
+  }
+  #mobile-drawer.open {
+    display: flex;
+    flex-direction: column;
+  }
 }
