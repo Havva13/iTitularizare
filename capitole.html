@@ -59,14 +59,7 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
       <div class="actions"><button class="btn primary" id="gen-proiect" type="button">Generează schița</button></div>
       <textarea id="p-output" readonly style="margin-top:10px;"></textarea>
     </div>
-    <div id="tab-simulare" class="hidden">
-      <div class="actions" style="margin-top:0;margin-bottom:10px;">
-        <strong id="sim-timer">04:00:00</strong>
-        <button class="btn primary" id="sim-toggle" type="button">Pornește</button>
-        <button class="btn" id="sim-reset" type="button">Resetează 4h</button>
-        <button class="btn" id="sim-submit" type="button">Predă testul</button>
-      </div>
-      <div class="grid2" style="margin-bottom:10px;">
+    <div class="grid2" style="margin-bottom:10px;">
         <select id="sim-area-filter">
           <option value="ALL">Toate ariile (30 teste)</option>
           <option value="TEFS">TEFS (10 teste)</option>
@@ -236,4 +229,33 @@ Dozare: ${document.getElementById("p-dozare").value}`;});
   selectSlug(slug);
 })();
 </script>
+
+<script>
+(function(){
+  const integ = window.ITIT_INTEGRAT;
+  if (!integ) return;
+  window.ITIT_CUPRINS_FULL = integ.cuprins;
+  window.ITIT_CAP1_FULL = integ.capitol_1_sections;
+  // Expose helper to render full Chapter 1 subchapters in Teorie/Flashcarduri/Grilă/Cuvinte lipsă
+  const mount = () => {
+    const tEl = document.getElementById("tab-teorie");
+    if (tEl && !document.getElementById("cap1-full-appendix")) {
+      const box = document.createElement("div");
+      box.id = "cap1-full-appendix";
+      box.style.marginTop = "18px";
+      box.innerHTML = "<hr/><h3>Transcriere integrală Capitolul 1 (1.1–1.22)</h3>" +
+        integ.capitol_1_sections.map(s =>
+          `<details style="margin:8px 0;border:1px solid #e2e8f0;border-radius:10px;padding:10px;background:#fff">
+            <summary style="font-weight:700;cursor:pointer">${s.title}</summary>
+            <div style="margin-top:8px;white-space:pre-line">${s.theory_lines.join("\n")}</div>
+          </details>`
+        ).join("");
+      tEl.appendChild(box);
+    }
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
+  else mount();
+})();
+</script>
+
 </body></html>
