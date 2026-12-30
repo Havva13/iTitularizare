@@ -14,6 +14,178 @@ button.tab.active { background: linear-gradient(135deg, #0b63b6 0%, #0d9488 100%
 .cloze-inp { display: inline-block; width: 160px; background: #fff; margin: 0 4px; }
 label.check { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; cursor: pointer; }
 label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
+
+/* ===== Manual digital pentru secțiunea Teorie (#tab-teorie) ===== */
+.itit-textbook {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 16px;
+  padding: 28px 34px 32px;
+  box-shadow: var(--shadow-sm);
+  color: var(--text);
+}
+.itit-tb-inner {
+  max-width: 74ch;
+  margin: 0 auto;
+  font-size: 16.25px;
+  line-height: 1.72;
+  color: #162f47;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+.itit-tb-title {
+  margin: 0 0 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: clamp(20px, 2.3vw, 25px);
+  line-height: 1.28;
+  font-weight: 800;
+  color: var(--accent-deep);
+  letter-spacing: -0.015em;
+}
+.itit-tb-h3 {
+  margin: 26px 0 11px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #e2edf6;
+  font-size: 15.5px;
+  line-height: 1.38;
+  font-weight: 800;
+  color: var(--accent-dark);
+  letter-spacing: 0.02em;
+}
+.itit-tb-title + .itit-tb-h3,
+.itit-tb-inner > .itit-tb-h3:first-child {
+  margin-top: 6px;
+}
+.itit-tb-h4 {
+  margin: 20px 0 8px;
+  font-size: 15.5px;
+  line-height: 1.4;
+  font-weight: 700;
+  color: var(--accent-deep);
+}
+.itit-tb-p {
+  margin: 0 0 13px;
+  text-align: left;
+  color: #18324b;
+}
+.itit-tb-p:last-child {
+  margin-bottom: 0;
+}
+.itit-tb-def {
+  margin: 0 0 18px;
+  padding: 14px 18px 14px 19px;
+  border-left: 3.5px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: #f2f8fe;
+  font-size: 16.25px;
+  line-height: 1.7;
+  color: var(--accent-deep);
+}
+.itit-tb-ul,
+.itit-tb-ol {
+  margin: 8px 0 16px;
+  padding-left: 24px;
+}
+.itit-tb-ul {
+  list-style: disc;
+}
+.itit-tb-ol {
+  list-style: decimal;
+}
+.itit-tb-ul > li,
+.itit-tb-ol > li {
+  margin-bottom: 9px;
+  padding-left: 4px;
+  line-height: 1.68;
+}
+.itit-tb-ul > li:last-child,
+.itit-tb-ol > li:last-child {
+  margin-bottom: 0;
+}
+.itit-tb-ul > li::marker {
+  color: var(--accent);
+  font-size: 0.95em;
+}
+.itit-tb-ol > li::marker {
+  color: var(--accent-dark);
+  font-weight: 800;
+}
+.itit-tb-sublist {
+  margin: 8px 0 6px;
+  padding-left: 22px;
+  list-style: circle;
+}
+.itit-tb-sublist > li {
+  margin-bottom: 6px;
+  padding-left: 3px;
+  line-height: 1.64;
+}
+.itit-tb-sublist > li::marker {
+  color: var(--accent);
+}
+.itit-tb-inner strong {
+  color: var(--accent-deep);
+  font-weight: 700;
+}
+.itit-tb-empty {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+@media (max-width: 768px) {
+  .itit-textbook {
+    padding: 20px 18px 24px;
+    border-radius: 14px;
+  }
+  .itit-tb-inner {
+    font-size: 15.5px;
+    line-height: 1.68;
+  }
+  .itit-tb-title {
+    font-size: 20px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+  }
+  .itit-tb-h3 {
+    margin-top: 22px;
+    font-size: 15px;
+  }
+  .itit-tb-h4 {
+    margin-top: 17px;
+    font-size: 15px;
+  }
+  .itit-tb-def {
+    padding: 12px 14px;
+    font-size: 15.5px;
+    line-height: 1.66;
+  }
+  .itit-tb-ul,
+  .itit-tb-ol {
+    padding-left: 20px;
+  }
+  .itit-tb-sublist {
+    padding-left: 18px;
+  }
+}
+@media (max-width: 480px) {
+  .itit-textbook {
+    padding: 16px 14px 20px;
+    border-radius: 12px;
+  }
+  .itit-tb-inner {
+    font-size: 15px;
+    line-height: 1.66;
+  }
+  .itit-tb-title {
+    font-size: 18.5px;
+  }
+  .itit-tb-def {
+    padding: 11px 12px;
+    font-size: 15px;
+  }
+}
 </style></head>
 <body>
 <header class="topbar">
@@ -155,6 +327,51 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     }[m]));
   }
 
+  function renderRunsHtml(runs){
+    if (!Array.isArray(runs)) return esc(runs || "");
+    return runs.map(r => {
+      if (typeof r === "string") return esc(r);
+      if (r && Object.prototype.hasOwnProperty.call(r, "b")) return "<strong>" + esc(r.b) + "</strong>";
+      return esc(r && r.text ? r.text : "");
+    }).join("");
+  }
+
+  function renderTextbookHtml(heading, blocks, fallbackLines){
+    let body = "";
+    if (Array.isArray(blocks) && blocks.length){
+      body = blocks.map(b => {
+        if (!b || !b.type) return "";
+        if (b.type === "h3") return '<h3 class="itit-tb-h3">' + esc(b.text) + '</h3>';
+        if (b.type === "h4") return '<h4 class="itit-tb-h4">' + esc(b.text) + '</h4>';
+        if (b.type === "def") return '<div class="itit-tb-def">' + renderRunsHtml(b.runs) + '</div>';
+        if (b.type === "p") return '<p class="itit-tb-p">' + renderRunsHtml(b.runs) + '</p>';
+        if (b.type === "ul" || b.type === "ol"){
+          const tag = b.type;
+          const cls = tag === "ol" ? "itit-tb-ol" : "itit-tb-ul";
+          const startAttr = (tag === "ol" && b.start && b.start !== 1) ? ' start="' + Number(b.start) + '"' : "";
+          const itemsHtml = (b.items || []).map(it => {
+            const runs = Array.isArray(it) ? it : (it && it.runs ? it.runs : []);
+            const children = (it && Array.isArray(it.children) && it.children.length)
+              ? '<ul class="itit-tb-sublist">' + it.children.map(ch => '<li>' + renderRunsHtml(ch) + '</li>').join("") + '</ul>'
+              : "";
+            return '<li>' + renderRunsHtml(runs) + children + '</li>';
+          }).join("");
+          return '<' + tag + ' class="' + cls + '"' + startAttr + '>' + itemsHtml + '</' + tag + '>';
+        }
+        return "";
+      }).join("");
+    } else if (Array.isArray(fallbackLines) && fallbackLines.length){
+      body = fallbackLines.map(ln => '<p class="itit-tb-p">' + esc(ln) + '</p>').join("");
+    } else {
+      body = '<p class="itit-tb-empty">Nu există conținut teoretic disponibil pentru această lecție.</p>';
+    }
+    return '<article class="itit-textbook"><div class="itit-tb-inner">' +
+      '<h2 class="itit-tb-title">' + esc(heading) + '</h2>' +
+      body +
+      '</div></article>';
+  }
+
+
   function showTab(name){
     const target = TABS.includes(name) ? name : "teorie";
     if (tabsBar){
@@ -212,8 +429,7 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
 
     const tEl = document.getElementById("tab-teorie");
     if (tEl){
-      tEl.innerHTML = '<article class="theory-sec"><h3 style="margin-top:0;">' + esc(lesson.title) + '</h3>' +
-        '<div style="white-space:pre-line;line-height:1.65;">' + esc((lesson.theory || []).join("\n")) + '</div></article>';
+      tEl.innerHTML = renderTextbookHtml(lesson.title, lesson.theoryBlocks, lesson.theory || []);
     }
 
     const fEl = document.getElementById("tab-flash");
@@ -583,8 +799,8 @@ label.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; }
     if (sub) sub.textContent = "Fragment de teorie extras din documentul Word (lecția " + refCode + "). Exercițiile separate nu există pentru acest subcapitol.";
     const tEl = document.getElementById("tab-teorie");
     if (tEl){
-      tEl.innerHTML = '<article class="theory-sec"><h3 style="margin-top:0;">' + esc(heading) + '</h3>' +
-        '<div style="white-space:pre-line;line-height:1.65;">' + esc(lines.join("\n")) + '</div></article>';
+      const blocks = sec ? sec.theoryBlocks : (parent ? parent.theoryBlocks : null);
+      tEl.innerHTML = renderTextbookHtml(heading, blocks, lines);
     }
     ["flash", "cloze", "grila", "fisa"].forEach(k => {
       const el = document.getElementById("tab-" + k);
