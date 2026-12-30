@@ -1040,114 +1040,114 @@ window.ITIT_CUPRINS_DATA = {
         {
           "id": "cap-11-sub-025",
           "title": "RIDICARE ȘI TRANSPORT DE GREUTĂȚI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Ridicare și transport",
+          "status": "disponibil",
+          "lesson_code": "10. Ridicare și transport"
         },
         {
           "id": "cap-11-sub-026",
           "title": "ECHILIBRUL",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Echilibrul",
+          "status": "disponibil",
+          "lesson_code": "10. Echilibrul"
         },
         {
           "id": "cap-11-sub-027",
           "title": "PARCURSURILE APLICATIV- UTILITARE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Parcursuri aplicative",
+          "status": "disponibil",
+          "lesson_code": "10. Parcursuri aplicative"
         },
         {
           "id": "cap-11-sub-028",
           "title": "DEFINIȚIE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Parcursuri aplicative",
+          "status": "disponibil",
+          "lesson_code": "10. Parcursuri aplicative"
         },
         {
           "id": "cap-11-sub-029",
           "title": "CARACTERISTICI",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Parcursuri aplicative",
+          "status": "disponibil",
+          "lesson_code": "10. Parcursuri aplicative"
         },
         {
           "id": "cap-11-sub-030",
           "title": "CERINȚE ORGANIZATORICE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Parcursuri aplicative",
+          "status": "disponibil",
+          "lesson_code": "10. Parcursuri aplicative"
         },
         {
           "id": "cap-11-sub-031",
           "title": "CERINȚE METODICE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Parcursuri aplicative",
+          "status": "disponibil",
+          "lesson_code": "10. Parcursuri aplicative"
         },
         {
           "id": "cap-11-sub-032",
           "title": "POSIBILITĂȚI DE DOZARE PRIN REGLAREA",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Parcursuri aplicative",
+          "status": "disponibil",
+          "lesson_code": "10. Parcursuri aplicative"
         },
         {
           "id": "cap-11-sub-033",
           "title": "PROCEDEELE DE ORGANIZARE A PARCURSURILOR",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Parcursuri aplicative",
+          "status": "disponibil",
+          "lesson_code": "10. Parcursuri aplicative"
         },
         {
           "id": "cap-11-sub-034",
           "title": "LOCUL PARCURSURILOR APLICATIVE ÎN LECȚIA DE EDUCAȚIE FIZICĂ",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Parcursuri aplicative",
+          "status": "disponibil",
+          "lesson_code": "10. Parcursuri aplicative"
         },
         {
           "id": "cap-11-sub-035",
           "title": "Relatia intre priceperi motrice elementare, deprinderi motrice si priceperi motrice complexe",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10. Relație priceperi–deprinderi",
+          "status": "disponibil",
+          "lesson_code": "10. Relație priceperi–deprinderi"
         },
         {
           "id": "cap-11-sub-036",
           "title": "10.2. PRICEPERILE motrice",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10.2",
+          "status": "disponibil",
+          "lesson_code": "10.2"
         },
         {
           "id": "cap-11-sub-037",
           "title": "DEFINITIE",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10.2",
+          "status": "disponibil",
+          "lesson_code": "10.2"
         },
         {
           "id": "cap-11-sub-038",
           "title": "Caracteristici",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10.2",
+          "status": "disponibil",
+          "lesson_code": "10.2"
         },
         {
           "id": "cap-11-sub-039",
           "title": "Clasificare",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10.2",
+          "status": "disponibil",
+          "lesson_code": "10.2"
         },
         {
           "id": "cap-11-sub-040",
           "title": "factori",
-          "code": null,
-          "status": "in_pregatire",
-          "lesson_code": null
+          "code": "10.2",
+          "status": "disponibil",
+          "lesson_code": "10.2"
         }
       ]
     },
@@ -9296,6 +9296,837 @@ window.ITIT_CUPRINS_DATA = {
           ]
         }
       ]
+    },
+    {
+      "code": "10. Ridicare și transport",
+      "title": "10.1. Ridicarea și transportul de greutăți",
+      "theory": [
+        "Acțiuni uzuale care solicită întregul corp; execuția deficitară poate provoca leziuni lombare, articulare sau musculare. Cuprind două etape: priza/ridicarea și transportul. Susțin forța și forța în regim de rezistență.",
+        "Variante și moduri: individual, în perechi, în grup; obiecte, aparate, persoane, mobilier; susținere la șold, brațe, umeri, piept, spate sau cap.",
+        "Greșeli tipice: priză greșită, perechi neechilibrate, lipsa sincronizării la ridicare/depunere, mase sau distanțe excesive, aparate instabile.",
+        "Indicații metodice: coloană dreaptă, genunchi ușor flectați, comenzi unitare la grup, interzicerea aruncării încărcăturii, exerciții compensatorii și de respirație la final; aliniere după înălțime la obiecte lungi."
+      ],
+      "flashcards": [
+        {
+          "q": "Momente principale",
+          "a": "Priza/ridicarea și transportul propriu-zis."
+        },
+        {
+          "q": "Măsuri de protecție",
+          "a": "Spate drept, genunchi ușor flectați, comenzi comune, fără aruncare."
+        },
+        {
+          "q": "Dozare și revenire",
+          "a": "Gradare prin greutate/distanță/obstacole; relaxare și respirație la final."
+        }
+      ],
+      "cloze": [
+        "1. Acțiunea cuprinde priza și ______ obiectului, urmate de transport. [ridicarea] — Explicație: Două momente esențiale.",
+        "2. La depunere se interzice ______ obiectelor sau partenerilor. [aruncarea] — Explicație: Normă de securitate.",
+        "3. La final se execută mișcări ______ și respirație profundă. [compensatorii] — Explicație: Reechilibrare funcțională."
+      ],
+      "quiz": [
+        "1. Care zonă este expusă frecvent la ridicare greșită? a) zona lombară; b) pavilioanele urechii; c) călcâiul; d) clavicula — Răspuns: a. Explicație: Solicitare mecanică ridicată.",
+        "2. La ridicare se recomandă: a) coloana dreaptă și genunchii ușor îndoiți; b) trunchiul rotat brusc; c) apnee; d) smucituri — Răspuns: a. Explicație: Reduce presiunea discală.",
+        "3. Depunerea obiectelor pe sol presupune: a) control și interzicerea aruncării; b) eliberare bruscă; c) întoarcerea spatelui; d) grabă — Răspuns: a. Explicație: Previne accidentările.",
+        "4. La transportul în grup al obiectelor lungi, elevii se așază: a) în coloană, după înălțime; b) aleatoriu; c) în cerc; d) pe un rând — Răspuns: a. Explicație: Asigură echilibrul sarcinii.",
+        "5. După exercițiile de transport se recomandă: a) mișcări compensatorii, relaxare și respirație; b) sprint maxim; c) izometrie; d) oprire bruscă — Răspuns: a. Explicație: Reface postura și ventilația.",
+        "6. O greșeală frecventă în perechi este: a) constituirea incorectă după gabarit; b) sincronizarea; c) priza fermă; d) ritmul constant — Răspuns: a. Explicație: Dezechilibrează cuplul.",
+        "7. Gradarea efortului se poate face prin: a) greutăți, distanțe, obstacole mici; b) lipsa pauzelor; c) întuneric; d) zgomot — Răspuns: a. Explicație: Adaptare progresivă.",
+        "8. Ce calități sunt stimulate predominant? a) forța și forța în regim de rezistență; b) suplețea pasivă; c) viteza de reacție; d) precizia oculară — Răspuns: a. Explicație: Prin manipularea masei.",
+        "9. Numărul orientativ de repetări menționat pentru variante este: a) 5–6; b) 50; c) 1; d) 30 — Răspuns: a. Explicație: Repere din text.",
+        "10. Care este o formă de susținere menționată? a) pe umeri sau la șold; b) cu degetul mic; c) fără contact; d) prin salt — Răspuns: a. Explicație: În funcție de obiect."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Care zonă este expusă frecvent la ridicare greșită? a) zona lombară; b) pavilioanele urechii; c) călcâiul; d) clavicula",
+          "wrong_option": "b) pavilioanele urechii",
+          "correct_option": "a) zona lombară",
+          "explanation": "Solicitare mecanică ridicată."
+        },
+        {
+          "question": "2. La ridicare se recomandă: a) coloana dreaptă și genunchii ușor îndoiți; b) trunchiul rotat brusc; c) apnee; d) smucituri",
+          "wrong_option": "b) trunchiul rotat brusc",
+          "correct_option": "a) coloana dreaptă și genunchii ușor îndoiți",
+          "explanation": "Reduce presiunea discală."
+        },
+        {
+          "question": "3. Depunerea obiectelor pe sol presupune: a) control și interzicerea aruncării; b) eliberare bruscă; c) întoarcerea spatelui; d) grabă",
+          "wrong_option": "b) eliberare bruscă",
+          "correct_option": "a) control și interzicerea aruncării",
+          "explanation": "Previne accidentările."
+        },
+        {
+          "question": "4. La transportul în grup al obiectelor lungi, elevii se așază: a) în coloană, după înălțime; b) aleatoriu; c) în cerc; d) pe un rând",
+          "wrong_option": "b) aleatoriu",
+          "correct_option": "a) în coloană, după înălțime",
+          "explanation": "Asigură echilibrul sarcinii."
+        },
+        {
+          "question": "5. După exercițiile de transport se recomandă: a) mișcări compensatorii, relaxare și respirație; b) sprint maxim; c) izometrie; d) oprire bruscă",
+          "wrong_option": "b) sprint maxim",
+          "correct_option": "a) mișcări compensatorii, relaxare și respirație",
+          "explanation": "Reface postura și ventilația."
+        },
+        {
+          "question": "6. O greșeală frecventă în perechi este: a) constituirea incorectă după gabarit; b) sincronizarea; c) priza fermă; d) ritmul constant",
+          "wrong_option": "b) sincronizarea",
+          "correct_option": "a) constituirea incorectă după gabarit",
+          "explanation": "Dezechilibrează cuplul."
+        },
+        {
+          "question": "7. Gradarea efortului se poate face prin: a) greutăți, distanțe, obstacole mici; b) lipsa pauzelor; c) întuneric; d) zgomot",
+          "wrong_option": "b) lipsa pauzelor",
+          "correct_option": "a) greutăți, distanțe, obstacole mici",
+          "explanation": "Adaptare progresivă."
+        },
+        {
+          "question": "8. Ce calități sunt stimulate predominant? a) forța și forța în regim de rezistență; b) suplețea pasivă; c) viteza de reacție; d) precizia oculară",
+          "wrong_option": "b) suplețea pasivă",
+          "correct_option": "a) forța și forța în regim de rezistență",
+          "explanation": "Prin manipularea masei."
+        },
+        {
+          "question": "9. Numărul orientativ de repetări menționat pentru variante este: a) 5–6; b) 50; c) 1; d) 30",
+          "wrong_option": "b) 50",
+          "correct_option": "a) 5–6",
+          "explanation": "Repere din text."
+        },
+        {
+          "question": "10. Care este o formă de susținere menționată? a) pe umeri sau la șold; b) cu degetul mic; c) fără contact; d) prin salt",
+          "wrong_option": "b) cu degetul mic",
+          "correct_option": "a) pe umeri sau la șold",
+          "explanation": "În funcție de obiect."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "p",
+          "runs": [
+            {
+              "text": "Acțiuni uzuale care solicită întregul corp; execuția deficitară poate provoca leziuni lombare, articulare sau musculare. Cuprind "
+            },
+            {
+              "b": "două etape:"
+            },
+            {
+              "text": " "
+            },
+            {
+              "b": "priza/ridicarea"
+            },
+            {
+              "text": " și "
+            },
+            {
+              "b": "transportul"
+            },
+            {
+              "text": ". Susțin "
+            },
+            {
+              "b": "forța și forța în regim de rezistență"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Variante și moduri:"
+                },
+                {
+                  "text": " individual, în perechi, în grup; obiecte, aparate, persoane, mobilier; susținere la șold, brațe, umeri, piept, spate sau cap."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Greșeli tipice:"
+                },
+                {
+                  "text": " priză greșită, perechi neechilibrate, lipsa sincronizării la ridicare/depunere, mase sau distanțe excesive, aparate instabile."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Indicații metodice:"
+                },
+                {
+                  "text": " coloană dreaptă, genunchi ușor flectați, comenzi unitare la grup, interzicerea aruncării încărcăturii, exerciții compensatorii și de respirație la final; aliniere după înălțime la obiecte lungi."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "10. Echilibrul",
+      "title": "10.1. Echilibrul",
+      "theory": [
+        "Capacitate de menținere a stabilității corporale (abordată uneori ca componentă coordinativă, alteori ca deprindere), cu rol major al aparatului vestibular.",
+        "Manifestări: static (sprijin redus) și dinamic (în deplasare/acțiuni).",
+        "Gradare: reducerea bazei de sprijin, modificarea pozițiilor segmentelor, creșterea complexității/înălțimii, manipularea obiectelor.",
+        "Indicații și greșeli: suprafețe înguste, coborârea centrului de greutate, brațe compensator, privire înainte, ajutor direct/verbal; greșeli: neatenție, tonus insuficient."
+      ],
+      "flashcards": [
+        {
+          "q": "Rol fiziologic",
+          "a": "Aparatul vestibular informează SNC despre stabilitate."
+        },
+        {
+          "q": "Gradarea dificultății",
+          "a": "Bază de sprijin mai mică, înălțime mai mare, obiecte manevrate."
+        },
+        {
+          "q": "Mecanisme de compensare",
+          "a": "Genunchi flectați, centru de greutate coborât, privire înainte."
+        }
+      ],
+      "cloze": [
+        "1. Stabilitatea corpului este monitorizată de aparatul ______. [vestibular] — Explicație: Corelat cu SNC.",
+        "2. O modalitate de echilibrare este coborârea centrului de ______. [greutate] — Explicație: Prin flexia genunchilor.",
+        "3. Echilibrul se manifestă static și ______. [dinamic] — Explicație: În mișcare."
+      ],
+      "quiz": [
+        "1. Ce structură are un rol deosebit în realizarea echilibrului? a) aparatul vestibular; b) clavicula; c) splina; d) tibia — Răspuns: a. Explicație: Trimite informații către SNC.",
+        "2. Care este o modalitate de echilibrare? a) orientarea privirii înainte; b) închiderea ochilor la debut; c) rigiditatea; d) alergarea oarbă — Răspuns: a. Explicație: Stabilizează reperul vizual.",
+        "3. Gradarea exercițiilor de echilibru include: a) reducerea suprafeței de sprijin; b) lărgirea bazei la maximum; c) culcat; d) repaus — Răspuns: a. Explicație: Crește solicitarea.",
+        "4. O greșeală posibilă la echilibru este: a) lipsa de concentrare; b) privirea înainte; c) brațele echilibratoare; d) sprijinul ferm — Răspuns: a. Explicație: Scade controlul postural.",
+        "5. Echilibrul este prezent în lecție: a) pe tot parcursul; b) doar la apel; c) doar la final; d) opțional — Răspuns: a. Explicație: Integrat în diverse structuri.",
+        "6. Care suprafață este menționată ca exemplu îngust? a) bârnă sau bordură; b) teren de fotbal; c) pistă de 400 m; d) sală — Răspuns: a. Explicație: Solicită precizia sprijinului.",
+        "7. Pentru a reduce teama la început se folosește: a) ajutor direct sau verbal; b) grabă; c) izolare; d) sarcini maxime — Răspuns: a. Explicație: Asigură încredere.",
+        "8. Formele de manifestare sunt: a) static și dinamic; b) aerob și anaerob; c) intern și extern; d) activ și pasiv — Răspuns: a. Explicație: Poziții și acțiuni.",
+        "9. Tonusul muscular insuficient duce la: a) instabilitate; b) rigiditate controlată; c) viteză; d) precizie — Răspuns: a. Explicație: Încordare neadecvată.",
+        "10. Echilibrul poate fi exersat prin: a) jocuri, ștafete, parcursuri; b) doar teorie; c) arbitraj; d) cronometrare — Răspuns: a. Explicație: Crește atractivitatea."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Ce structură are un rol deosebit în realizarea echilibrului? a) aparatul vestibular; b) clavicula; c) splina; d) tibia",
+          "wrong_option": "b) clavicula",
+          "correct_option": "a) aparatul vestibular",
+          "explanation": "Trimite informații către SNC."
+        },
+        {
+          "question": "2. Care este o modalitate de echilibrare? a) orientarea privirii înainte; b) închiderea ochilor la debut; c) rigiditatea; d) alergarea oarbă",
+          "wrong_option": "b) închiderea ochilor la debut",
+          "correct_option": "a) orientarea privirii înainte",
+          "explanation": "Stabilizează reperul vizual."
+        },
+        {
+          "question": "3. Gradarea exercițiilor de echilibru include: a) reducerea suprafeței de sprijin; b) lărgirea bazei la maximum; c) culcat; d) repaus",
+          "wrong_option": "b) lărgirea bazei la maximum",
+          "correct_option": "a) reducerea suprafeței de sprijin",
+          "explanation": "Crește solicitarea."
+        },
+        {
+          "question": "4. O greșeală posibilă la echilibru este: a) lipsa de concentrare; b) privirea înainte; c) brațele echilibratoare; d) sprijinul ferm",
+          "wrong_option": "b) privirea înainte",
+          "correct_option": "a) lipsa de concentrare",
+          "explanation": "Scade controlul postural."
+        },
+        {
+          "question": "5. Echilibrul este prezent în lecție: a) pe tot parcursul; b) doar la apel; c) doar la final; d) opțional",
+          "wrong_option": "b) doar la apel",
+          "correct_option": "a) pe tot parcursul",
+          "explanation": "Integrat în diverse structuri."
+        },
+        {
+          "question": "6. Care suprafață este menționată ca exemplu îngust? a) bârnă sau bordură; b) teren de fotbal; c) pistă de 400 m; d) sală",
+          "wrong_option": "b) teren de fotbal",
+          "correct_option": "a) bârnă sau bordură",
+          "explanation": "Solicită precizia sprijinului."
+        },
+        {
+          "question": "7. Pentru a reduce teama la început se folosește: a) ajutor direct sau verbal; b) grabă; c) izolare; d) sarcini maxime",
+          "wrong_option": "b) grabă",
+          "correct_option": "a) ajutor direct sau verbal",
+          "explanation": "Asigură încredere."
+        },
+        {
+          "question": "8. Formele de manifestare sunt: a) static și dinamic; b) aerob și anaerob; c) intern și extern; d) activ și pasiv",
+          "wrong_option": "b) aerob și anaerob",
+          "correct_option": "a) static și dinamic",
+          "explanation": "Poziții și acțiuni."
+        },
+        {
+          "question": "9. Tonusul muscular insuficient duce la: a) instabilitate; b) rigiditate controlată; c) viteză; d) precizie",
+          "wrong_option": "b) rigiditate controlată",
+          "correct_option": "a) instabilitate",
+          "explanation": "Încordare neadecvată."
+        },
+        {
+          "question": "10. Echilibrul poate fi exersat prin: a) jocuri, ștafete, parcursuri; b) doar teorie; c) arbitraj; d) cronometrare",
+          "wrong_option": "b) doar teorie",
+          "correct_option": "a) jocuri, ștafete, parcursuri",
+          "explanation": "Crește atractivitatea."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "text": "Capacitate de menținere a "
+            },
+            {
+              "b": "stabilității corporale"
+            },
+            {
+              "text": " (abordată uneori ca componentă coordinativă, alteori ca deprindere), cu rol major al "
+            },
+            {
+              "b": "aparatului vestibular"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Manifestări:"
+                },
+                {
+                  "text": " static (sprijin redus) și dinamic (în deplasare/acțiuni)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Gradare:"
+                },
+                {
+                  "text": " reducerea bazei de sprijin, modificarea pozițiilor segmentelor, creșterea complexității/înălțimii, manipularea obiectelor."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Indicații și greșeli:"
+                },
+                {
+                  "text": " suprafețe înguste, coborârea centrului de greutate, brațe compensator, privire înainte, ajutor direct/verbal; greșeli: neatenție, tonus insuficient."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "10. Parcursuri aplicative",
+      "title": "10.1. Parcursurile aplicativ-utilitare",
+      "theory": [
+        "Succesiuni organizate de deprinderi motrice, aparate și obstacole, cu impact formativ și psihocomportamental (voință, disciplină, autocontrol, cooperare).",
+        "Cerințe organizatorice și metodice: adaptare la vârstă/nivel (1–2 deprinderi la preșcolar, 2–3 la primar); creștere progresivă (volum apoi intensitate); încălzire specifică; alternare dinamic/static și dificil/ușor; monitorizarea FC.",
+        "Dozare și organizare: lungime, repetări (min. 3), obstacole, îngreunări, viteză; grupe paralele, bandă continuă, torent.",
+        "Locul în lecție: pregătitoare (ușor, scurt), fundamentală (consolidare/aptitudini), încheiere (tempo lent, relaxare)."
+      ],
+      "flashcards": [
+        {
+          "q": "Rol formativ",
+          "a": "Consolidează deprinderile și dezvoltă voința, disciplina și autocontrolul."
+        },
+        {
+          "q": "Progresia efortului",
+          "a": "Mai întâi volumul, apoi intensitatea; încălzire specifică."
+        },
+        {
+          "q": "Organizare",
+          "a": "Grupe paralele, bandă continuă, torent."
+        }
+      ],
+      "cloze": [
+        "1. La parcursuri, efortul se mărește progresiv prin ______ și apoi intensitate. [volum] — Explicație: Principiu de dozare.",
+        "2. Printre procedeele de organizare se numără grupe paralele, bandă continuă și ______. [torent] — Explicație: Depinde de spațiu și materiale.",
+        "3. În partea de încheiere, parcursul are un tempo ______. [lent] — Explicație: Favorizează relaxarea."
+      ],
+      "quiz": [
+        "1. La ciclul primar, parcursul include de regulă: a) 2–3 deprinderi; b) 10 deprinderi; c) 0 deprinderi; d) doar alergare — Răspuns: a. Explicație: Adaptat particularităților.",
+        "2. În gradarea efortului se recomandă mai întâi creșterea: a) volumului; b) riscului; c) pantei; d) duratei pauzei — Răspuns: a. Explicație: Urmată de intensitate.",
+        "3. O cerință metodică esențială este: a) folosirea unor exerciții cunoscute; b) elemente noi neexersate; c) absența încălzirii; d) final dificil — Răspuns: a. Explicație: Asigură fluența și siguranța.",
+        "4. Care este un procedeu de organizare menționat? a) torent; b) piramidă; c) eliminatoriu; d) șah — Răspuns: a. Explicație: Alături de grupe paralele și bandă continuă.",
+        "5. Repetarea minimă orientativă a traseului este: a) 3x; b) 1x; c) 20x; d) 50x — Răspuns: a. Explicație: Repere de dozare.",
+        "6. În partea de încheiere, parcursul are: a) tempo lent și caracter relaxant; b) obstacole maxime; c) sprint; d) concurs — Răspuns: a. Explicație: Sprijină revenirea.",
+        "7. Adaptarea la efort se urmărește prin: a) înregistrarea FC; b) culoarea echipamentului; c) catalog; d) arbitraj — Răspuns: a. Explicație: Indicator funcțional.",
+        "8. Parcursurile se pot desfășura sub formă de: a) ștafetă sau torent; b) examen scris; c) dictare; d) conferință — Răspuns: a. Explicație: Stimulează motivația.",
+        "9. La finalul parcursului se evită: a) structurile foarte dificile; b) respirația; c) mersul; d) ordinea — Răspuns: a. Explicație: Previne accidentările.",
+        "10. Parcursurile sunt potrivite pentru: a) toate vârstele; b) doar seniori; c) doar adulți; d) doar sportivi — Răspuns: a. Explicație: Flexibilitate organizatorică."
+      ],
+      "mistakes": [
+        {
+          "question": "1. La ciclul primar, parcursul include de regulă: a) 2–3 deprinderi; b) 10 deprinderi; c) 0 deprinderi; d) doar alergare",
+          "wrong_option": "b) 10 deprinderi",
+          "correct_option": "a) 2–3 deprinderi",
+          "explanation": "Adaptat particularităților."
+        },
+        {
+          "question": "2. În gradarea efortului se recomandă mai întâi creșterea: a) volumului; b) riscului; c) pantei; d) duratei pauzei",
+          "wrong_option": "b) riscului",
+          "correct_option": "a) volumului",
+          "explanation": "Urmată de intensitate."
+        },
+        {
+          "question": "3. O cerință metodică esențială este: a) folosirea unor exerciții cunoscute; b) elemente noi neexersate; c) absența încălzirii; d) final dificil",
+          "wrong_option": "b) elemente noi neexersate",
+          "correct_option": "a) folosirea unor exerciții cunoscute",
+          "explanation": "Asigură fluența și siguranța."
+        },
+        {
+          "question": "4. Care este un procedeu de organizare menționat? a) torent; b) piramidă; c) eliminatoriu; d) șah",
+          "wrong_option": "b) piramidă",
+          "correct_option": "a) torent",
+          "explanation": "Alături de grupe paralele și bandă continuă."
+        },
+        {
+          "question": "5. Repetarea minimă orientativă a traseului este: a) 3x; b) 1x; c) 20x; d) 50x",
+          "wrong_option": "b) 1x",
+          "correct_option": "a) 3x",
+          "explanation": "Repere de dozare."
+        },
+        {
+          "question": "6. În partea de încheiere, parcursul are: a) tempo lent și caracter relaxant; b) obstacole maxime; c) sprint; d) concurs",
+          "wrong_option": "b) obstacole maxime",
+          "correct_option": "a) tempo lent și caracter relaxant",
+          "explanation": "Sprijină revenirea."
+        },
+        {
+          "question": "7. Adaptarea la efort se urmărește prin: a) înregistrarea FC; b) culoarea echipamentului; c) catalog; d) arbitraj",
+          "wrong_option": "b) culoarea echipamentului",
+          "correct_option": "a) înregistrarea FC",
+          "explanation": "Indicator funcțional."
+        },
+        {
+          "question": "8. Parcursurile se pot desfășura sub formă de: a) ștafetă sau torent; b) examen scris; c) dictare; d) conferință",
+          "wrong_option": "b) examen scris",
+          "correct_option": "a) ștafetă sau torent",
+          "explanation": "Stimulează motivația."
+        },
+        {
+          "question": "9. La finalul parcursului se evită: a) structurile foarte dificile; b) respirația; c) mersul; d) ordinea",
+          "wrong_option": "b) respirația",
+          "correct_option": "a) structurile foarte dificile",
+          "explanation": "Previne accidentările."
+        },
+        {
+          "question": "10. Parcursurile sunt potrivite pentru: a) toate vârstele; b) doar seniori; c) doar adulți; d) doar sportivi",
+          "wrong_option": "b) doar seniori",
+          "correct_option": "a) toate vârstele",
+          "explanation": "Flexibilitate organizatorică."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "Succesiuni organizate de deprinderi motrice, aparate și obstacole"
+            },
+            {
+              "text": ", cu impact formativ și psihocomportamental ("
+            },
+            {
+              "b": "voință, disciplină, autocontrol, cooperare"
+            },
+            {
+              "text": ")."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Cerințe organizatorice și metodice:"
+                },
+                {
+                  "text": " adaptare la vârstă/nivel (1–2 deprinderi la preșcolar, 2–3 la primar); creștere progresivă (volum apoi intensitate); încălzire specifică; alternare dinamic/static și dificil/ușor; monitorizarea FC."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Dozare și organizare:"
+                },
+                {
+                  "text": " lungime, repetări (min. 3), obstacole, îngreunări, viteză; grupe paralele, bandă continuă, torent."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Locul în lecție:"
+                },
+                {
+                  "text": " pregătitoare (ușor, scurt), fundamentală (consolidare/aptitudini), încheiere (tempo lent, relaxare)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "10. Relație priceperi–deprinderi",
+      "title": "Relația dintre priceperile motrice elementare, deprinderile motrice și priceperile complexe",
+      "theory": [
+        "Scop și conștientizare: priceperile elementare aleg gestul potrivit situației; deprinderile automatizează structuri orientate spre efect; priceperile complexe integrează motric și intelectual în condiții variabile.",
+        "Coordonare și decizie: de la experiențe inițiale și execuții standard la scheme operaționale și selecție decizională.",
+        "Control și stabilitate: feedback preponderent exterior (elementare) -> interior (deprinderi) -> mixt (complexe); stabilitatea crește prin plasticitate adaptativă."
+      ],
+      "flashcards": [
+        {
+          "q": "Feedback",
+          "a": "Exterior (elementare) -> Interior (deprinderi) -> Interior + exterior (complexe)."
+        },
+        {
+          "q": "Adaptabilitate",
+          "a": "Priceperile complexe se reorganizează rapid la factori perturbatori."
+        },
+        {
+          "q": "Rolul deciziei",
+          "a": "Central în priceperile complexe, în contexte schimbătoare."
+        }
+      ],
+      "cloze": [
+        "1. Priceperile complexe combină feedback-ul interior cu cel ______. [exterior] — Explicație: Control adaptativ.",
+        "2. Deprinderile motrice sunt structuri coordonate realizate în condiții ______. [standard] — Explicație: Stabilitate relativă.",
+        "3. Priceperile elementare se sprijină preponderent pe un ______. [model] — Explicație: Repere vizuale/demonstrative."
+      ],
+      "quiz": [
+        "1. La priceperile motrice complexe, controlul se realizează prin: a) feedback interior și exterior; b) doar exterior; c) absența feedback-ului; d) arbitraj — Răspuns: a. Explicație: Susține adaptarea rapidă.",
+        "2. Deprinderile motrice au stabilitate mai ales când: a) condițiile rămân standard; b) se schimbă haotic; c) lipsesc; d) oboseala e maximă — Răspuns: a. Explicație: Stereotip dinamic.",
+        "3. Priceperile elementare depind în mare măsură de: a) model și feedback exterior; b) automatizare totală; c) strategie; d) arbitraj — Răspuns: a. Explicație: Etapa inițială.",
+        "4. Reorganizarea rapidă la perturbări caracterizează: a) priceperile complexe; b) repausul; c) imobilitatea; d) uitarea — Răspuns: a. Explicație: Plasticitate SNC.",
+        "5. În priceperile complexe, secvențele se aleg prin: a) decizie între variante posibile; b) hazard; c) imitație oarbă; d) oprire — Răspuns: a. Explicație: Inteligență motrică.",
+        "6. Conștiința în deprinderea motrică este orientată spre: a) efectul acțiunii; b) buget; c) cronometru; d) regulament — Răspuns: a. Explicație: Eficiența execuției.",
+        "7. Priceperile elementare sunt vulnerabile dacă: a) dispare modelul; b) se face încălzirea; c) crește atenția; d) se repetă — Răspuns: a. Explicație: Necesită repere.",
+        "8. Care triadă este corectă? a) elementare -> deprinderi -> complexe; b) complexe -> uitare -> repaus; c) static -> pasiv -> mort; d) niciuna — Răspuns: a. Explicație: Evoluție funcțională.",
+        "9. Schemele operaționale mentale susțin: a) priceperile complexe; b) somnul; c) rigiditatea; d) absența — Răspuns: a. Explicație: Transfer în situații noi.",
+        "10. Baza adaptării la condiții variabile este: a) plasticitatea SNC; b) lipsa antrenamentului; c) izolarea; d) grabă — Răspuns: a. Explicație: Flexibilitate neurală."
+      ],
+      "mistakes": [
+        {
+          "question": "1. La priceperile motrice complexe, controlul se realizează prin: a) feedback interior și exterior; b) doar exterior; c) absența feedback-ului; d) arbitraj",
+          "wrong_option": "b) doar exterior",
+          "correct_option": "a) feedback interior și exterior",
+          "explanation": "Susține adaptarea rapidă."
+        },
+        {
+          "question": "2. Deprinderile motrice au stabilitate mai ales când: a) condițiile rămân standard; b) se schimbă haotic; c) lipsesc; d) oboseala e maximă",
+          "wrong_option": "b) se schimbă haotic",
+          "correct_option": "a) condițiile rămân standard",
+          "explanation": "Stereotip dinamic."
+        },
+        {
+          "question": "3. Priceperile elementare depind în mare măsură de: a) model și feedback exterior; b) automatizare totală; c) strategie; d) arbitraj",
+          "wrong_option": "b) automatizare totală",
+          "correct_option": "a) model și feedback exterior",
+          "explanation": "Etapa inițială."
+        },
+        {
+          "question": "4. Reorganizarea rapidă la perturbări caracterizează: a) priceperile complexe; b) repausul; c) imobilitatea; d) uitarea",
+          "wrong_option": "b) repausul",
+          "correct_option": "a) priceperile complexe",
+          "explanation": "Plasticitate SNC."
+        },
+        {
+          "question": "5. În priceperile complexe, secvențele se aleg prin: a) decizie între variante posibile; b) hazard; c) imitație oarbă; d) oprire",
+          "wrong_option": "b) hazard",
+          "correct_option": "a) decizie între variante posibile",
+          "explanation": "Inteligență motrică."
+        },
+        {
+          "question": "6. Conștiința în deprinderea motrică este orientată spre: a) efectul acțiunii; b) buget; c) cronometru; d) regulament",
+          "wrong_option": "b) buget",
+          "correct_option": "a) efectul acțiunii",
+          "explanation": "Eficiența execuției."
+        },
+        {
+          "question": "7. Priceperile elementare sunt vulnerabile dacă: a) dispare modelul; b) se face încălzirea; c) crește atenția; d) se repetă",
+          "wrong_option": "b) se face încălzirea",
+          "correct_option": "a) dispare modelul",
+          "explanation": "Necesită repere."
+        },
+        {
+          "question": "8. Care triadă este corectă? a) elementare -> deprinderi -> complexe; b) complexe -> uitare -> repaus; c) static -> pasiv -> mort; d) niciuna",
+          "wrong_option": "b) complexe -> uitare -> repaus",
+          "correct_option": "a) elementare -> deprinderi -> complexe",
+          "explanation": "Evoluție funcțională."
+        },
+        {
+          "question": "9. Schemele operaționale mentale susțin: a) priceperile complexe; b) somnul; c) rigiditatea; d) absența",
+          "wrong_option": "b) somnul",
+          "correct_option": "a) priceperile complexe",
+          "explanation": "Transfer în situații noi."
+        },
+        {
+          "question": "10. Baza adaptării la condiții variabile este: a) plasticitatea SNC; b) lipsa antrenamentului; c) izolarea; d) grabă",
+          "wrong_option": "b) lipsa antrenamentului",
+          "correct_option": "a) plasticitatea SNC",
+          "explanation": "Flexibilitate neurală."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "h3",
+          "text": "Compararea etapelor și mecanismelor de control"
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Scop și conștientizare:"
+                },
+                {
+                  "text": " priceperile elementare aleg gestul potrivit situației; deprinderile automatizează structuri orientate spre efect; priceperile complexe integrează motric și intelectual în condiții variabile."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Coordonare și decizie:"
+                },
+                {
+                  "text": " de la experiențe inițiale și execuții standard la scheme operaționale și selecție decizională."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Control și stabilitate:"
+                },
+                {
+                  "text": " feedback preponderent exterior (elementare) -> interior (deprinderi) -> mixt (complexe); stabilitatea crește prin plasticitate adaptativă."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "10.2",
+      "title": "10.2. Priceperile motrice",
+      "theory": [
+        "DEFINIȚIE: Capacitate de valorificare eficientă a deprinderilor în contexte variabile și neprevăzute (măiestrie motrică, îndeosebi competițională).",
+        "Caracteristici: depind de plasticitatea corticală, nu sunt complet automatizate, se sprijină pe experiența anterioară.",
+        "Clasificare: elementare (fază incipientă/receptare), complexe (sporturi aciclice, jocuri), superioare (integrare deplină motric-intelectuală).",
+        "Factori: înțelegerea sarcinii, repertoriul de deprinderi, experiența motrică, generalizarea, memoria, imaginația și creativitatea.",
+        "Tabel comparativ — Priceperea elementară vs. Deprinderea motrică",
+        "Priceperea elementară | Deprinderea motrică",
+        "Conștientizare situațională și selecția gestului. | Orientare predominantă spre efectul acțiunii.",
+        "Coordonare redusă, efort suplimentar. | Structuri coordonate și articulate.",
+        "Model demonstrativ și feedback exterior. | Diferențiere fină și feedback interior.",
+        "Sensibilă la lipsa modelului. | Stabilitate relativă și plasticitate."
+      ],
+      "flashcards": [
+        {
+          "q": "Definiție",
+          "a": "Aplicarea eficientă a deprinderilor în situații variabile și neprevăzute."
+        },
+        {
+          "q": "Clasificare",
+          "a": "Elementare, complexe, superioare."
+        },
+        {
+          "q": "Factori cheie",
+          "a": "Repertoriu motric, experiență, memorie, imaginație, creativitate."
+        }
+      ],
+      "cloze": [
+        "1. Priceperile motrice se manifestă în condiții variabile și ______. [neprevăzute] — Explicație: Capacitate adaptativă.",
+        "2. Nivelul lor depinde de ______ scoarței cerebrale. [plasticitatea] — Explicație: Flexibilitate neurală.",
+        "3. Printre categorii se numără priceperile elementare, complexe și ______. [superioare] — Explicație: Integrare deplină."
+      ],
+      "quiz": [
+        "1. Priceperile motrice exprimă în special: a) aplicarea eficientă în condiții variabile; b) imobilitatea; c) uitarea; d) pasivitatea — Răspuns: a. Explicație: Măiestrie adaptativă.",
+        "2. Nivelul de manifestare depinde de: a) plasticitatea scoarței cerebrale; b) arbitraj; c) buget; d) echipament — Răspuns: a. Explicație: Capacitate de reorganizare.",
+        "3. Priceperile superioare integrează: a) resurse motrice și intelectuale; b) doar forța; c) doar viteza; d) nimic — Răspuns: a. Explicație: Complexitate ridicată.",
+        "4. Care este un factor al priceperii motrice? a) volumul deprinderilor cunoscute; b) lipsa atenției; c) oboseala; d) izolarea — Răspuns: a. Explicație: Repertoriu disponibil.",
+        "5. Priceperile complexe se regăsesc frecvent în: a) jocuri sportive și sporturi aciclice; b) somn; c) repaus; d) arbitraj — Răspuns: a. Explicație: Contexte dinamice.",
+        "6. Sunt priceperile motrice complet automatizate? a) nu, sunt componente neautomatizate; b) da, întotdeauna; c) doar la copii; d) doar la seniori — Răspuns: a. Explicație: Cer adaptare conștientă.",
+        "7. Creativitatea și imaginația intervin ca: a) factori favorizanți; b) obstacole; c) erori; d) limite — Răspuns: a. Explicație: Sprijină soluțiile noi.",
+        "8. Finalitatea pregătirii în EFS include: a) realizarea priceperilor motrice; b) evitarea efortului; c) notarea; d) absența — Răspuns: a. Explicație: Transfer în practică.",
+        "9. Conștientizarea sarcinii motrice ajută la: a) alegerea mijloacelor optime; b) confuzie; c) risipă; d) blocaj — Răspuns: a. Explicație: Orientare corectă.",
+        "10. Experiența motrică anterioară este: a) esențială pentru priceperile complexe; b) inutilă; c) opțională; d) dăunătoare — Răspuns: a. Explicație: Bază de transfer."
+      ],
+      "mistakes": [
+        {
+          "question": "1. Priceperile motrice exprimă în special: a) aplicarea eficientă în condiții variabile; b) imobilitatea; c) uitarea; d) pasivitatea",
+          "wrong_option": "b) imobilitatea",
+          "correct_option": "a) aplicarea eficientă în condiții variabile",
+          "explanation": "Măiestrie adaptativă."
+        },
+        {
+          "question": "2. Nivelul de manifestare depinde de: a) plasticitatea scoarței cerebrale; b) arbitraj; c) buget; d) echipament",
+          "wrong_option": "b) arbitraj",
+          "correct_option": "a) plasticitatea scoarței cerebrale",
+          "explanation": "Capacitate de reorganizare."
+        },
+        {
+          "question": "3. Priceperile superioare integrează: a) resurse motrice și intelectuale; b) doar forța; c) doar viteza; d) nimic",
+          "wrong_option": "b) doar forța",
+          "correct_option": "a) resurse motrice și intelectuale",
+          "explanation": "Complexitate ridicată."
+        },
+        {
+          "question": "4. Care este un factor al priceperii motrice? a) volumul deprinderilor cunoscute; b) lipsa atenției; c) oboseala; d) izolarea",
+          "wrong_option": "b) lipsa atenției",
+          "correct_option": "a) volumul deprinderilor cunoscute",
+          "explanation": "Repertoriu disponibil."
+        },
+        {
+          "question": "5. Priceperile complexe se regăsesc frecvent în: a) jocuri sportive și sporturi aciclice; b) somn; c) repaus; d) arbitraj",
+          "wrong_option": "b) somn",
+          "correct_option": "a) jocuri sportive și sporturi aciclice",
+          "explanation": "Contexte dinamice."
+        },
+        {
+          "question": "6. Sunt priceperile motrice complet automatizate? a) nu, sunt componente neautomatizate; b) da, întotdeauna; c) doar la copii; d) doar la seniori",
+          "wrong_option": "b) da, întotdeauna",
+          "correct_option": "a) nu, sunt componente neautomatizate",
+          "explanation": "Cer adaptare conștientă."
+        },
+        {
+          "question": "7. Creativitatea și imaginația intervin ca: a) factori favorizanți; b) obstacole; c) erori; d) limite",
+          "wrong_option": "b) obstacole",
+          "correct_option": "a) factori favorizanți",
+          "explanation": "Sprijină soluțiile noi."
+        },
+        {
+          "question": "8. Finalitatea pregătirii în EFS include: a) realizarea priceperilor motrice; b) evitarea efortului; c) notarea; d) absența",
+          "wrong_option": "b) evitarea efortului",
+          "correct_option": "a) realizarea priceperilor motrice",
+          "explanation": "Transfer în practică."
+        },
+        {
+          "question": "9. Conștientizarea sarcinii motrice ajută la: a) alegerea mijloacelor optime; b) confuzie; c) risipă; d) blocaj",
+          "wrong_option": "b) confuzie",
+          "correct_option": "a) alegerea mijloacelor optime",
+          "explanation": "Orientare corectă."
+        },
+        {
+          "question": "10. Experiența motrică anterioară este: a) esențială pentru priceperile complexe; b) inutilă; c) opțională; d) dăunătoare",
+          "wrong_option": "b) inutilă",
+          "correct_option": "a) esențială pentru priceperile complexe",
+          "explanation": "Bază de transfer."
+        }
+      ],
+      "theoryBlocks": [
+        {
+          "type": "def",
+          "runs": [
+            {
+              "b": "DEFINIȚIE:"
+            },
+            {
+              "text": " Capacitate de valorificare eficientă a deprinderilor în "
+            },
+            {
+              "b": "contexte variabile și neprevăzute"
+            },
+            {
+              "text": " ("
+            },
+            {
+              "b": "măiestrie motrică"
+            },
+            {
+              "text": ", îndeosebi competițională)."
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "runs": [
+                {
+                  "b": "Caracteristici:"
+                },
+                {
+                  "text": " depind de plasticitatea corticală, nu sunt complet automatizate, se sprijină pe experiența anterioară."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Clasificare:"
+                },
+                {
+                  "text": " elementare (fază incipientă/receptare), complexe (sporturi aciclice, jocuri), superioare (integrare deplină motric-intelectuală)."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "b": "Factori:"
+                },
+                {
+                  "text": " înțelegerea sarcinii, repertoriul de deprinderi, experiența motrică, generalizarea, memoria, imaginația și creativitatea."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Tabel comparativ — Priceperea elementară vs. Deprinderea motrică"
+        },
+        {
+          "type": "table",
+          "caption": null,
+          "headers": [
+            "Priceperea elementară",
+            "Deprinderea motrică"
+          ],
+          "rows": [
+            [
+              "Conștientizare situațională și selecția gestului.",
+              "Orientare predominantă spre efectul acțiunii."
+            ],
+            [
+              "Coordonare redusă, efort suplimentar.",
+              "Structuri coordonate și articulate."
+            ],
+            [
+              "Model demonstrativ și feedback exterior.",
+              "Diferențiere fină și feedback interior."
+            ],
+            [
+              "Sensibilă la lipsa modelului.",
+              "Stabilitate relativă și plasticitate."
+            ]
+          ]
+        }
+      ]
     }
   ],
   "lesson_item_map": {
@@ -9384,7 +10215,23 @@ window.ITIT_CUPRINS_DATA = {
     "cap-10-sub-002": "9",
     "cap-10-sub-003": "9",
     "cap-10-sub-004": "9",
-    "cap-10-sub-005": "9"
+    "cap-10-sub-005": "9",
+    "cap-11-sub-025": "10. Ridicare și transport",
+    "cap-11-sub-026": "10. Echilibrul",
+    "cap-11-sub-027": "10. Parcursuri aplicative",
+    "cap-11-sub-028": "10. Parcursuri aplicative",
+    "cap-11-sub-029": "10. Parcursuri aplicative",
+    "cap-11-sub-030": "10. Parcursuri aplicative",
+    "cap-11-sub-031": "10. Parcursuri aplicative",
+    "cap-11-sub-032": "10. Parcursuri aplicative",
+    "cap-11-sub-033": "10. Parcursuri aplicative",
+    "cap-11-sub-034": "10. Parcursuri aplicative",
+    "cap-11-sub-035": "10. Relație priceperi–deprinderi",
+    "cap-11-sub-036": "10.2",
+    "cap-11-sub-037": "10.2",
+    "cap-11-sub-038": "10.2",
+    "cap-11-sub-039": "10.2",
+    "cap-11-sub-040": "10.2"
   },
   "theory_item_map": {
     "cap-02-sub-002": "1.1",
@@ -10151,5 +10998,6 @@ window.ITIT_CUPRINS_DATA = {
   },
   "source_content_extra": "Idealul si functiile educatiei fizice.docx",
   "source_content_extra_cap3_6": "Capitole 3-6.docx",
-  "source_content_extra_cap7_9": "capitole7-9.docx"
+  "source_content_extra_cap7_9": "capitole7-9.docx",
+  "source_content_extra_cap10": "capitol10.docx"
 };
