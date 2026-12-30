@@ -2817,17 +2817,23 @@
     {
       "id": "cap-24",
       "title": "25. LOVITURA DE ATAC PE DIRECȚIA ELANULUI(VOLEI) - ÎNSUȘIREA UNUI PROCEDEU TEHNIC DE ATAC",
-      "items": []
+      "items": [],
+      "status": "disponibil",
+      "lesson_code": "25"
     },
     {
       "id": "cap-25",
       "title": "26. BLOCAJUL(volei) - ÎNSUȘIREA UNUI PROCEDEU TEHNIC DE APARARE",
-      "items": []
+      "items": [],
+      "status": "disponibil",
+      "lesson_code": "26"
     },
     {
       "id": "cap-26",
       "title": "27. SĂRITURa ÎN LUNGIME CU ELAN CU 1 ½ PASI - INVATARE",
-      "items": []
+      "items": [],
+      "status": "disponibil",
+      "lesson_code": "27"
     },
     {
       "id": "cap-27",
